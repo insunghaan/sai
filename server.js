@@ -603,7 +603,7 @@ const server = http.createServer(async (req, res) => {
     res.statusCode = 200;
     res.setHeader('Content-Type', contentType);
     res.setHeader('Content-Length', stats.size);
-    if (targetFile.startsWith('archive/') || /^(teaser|pair|mobile-single|hello|ja\/)/.test(targetFile)) res.setHeader('X-Robots-Tag', 'noindex, follow');
+    if (targetFile.startsWith('archive/') || /^(teaser|pair|mobile-single|hello|imweb-|ja\/)/.test(targetFile)) res.setHeader('X-Robots-Tag', 'noindex, follow');
 
     if (ext === '.html' || targetFile.startsWith('hello/') || targetFile.startsWith('hello99/')) {
       res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
