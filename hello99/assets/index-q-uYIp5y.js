@@ -57,7 +57,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261202e";
+const ASSET_VER = "20261202f";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -255,34 +255,34 @@ function zh({ kind }) {
 function lc() {
   const stories = [
     {
-      num: "01",
-      tag: T("함께하는 시간", "Time together"),
-      enTag: "INTERLACED RHYTHM",
+      num: "I",
+      tag: T("함께하는 시간", "Shared Moment"),
+      enTag: "SHARED MOMENT",
       title: i.jsxs(i.Fragment, { children: [T("평범한 하루가", "An ordinary day,"), " ", T("우리의 순간으로.", "becoming our moment.")] }),
       modalTitle: i.jsxs(i.Fragment, { children: [T("평범한 하루가", "An ordinary day,"), i.jsx("br", {}), T("우리의 순간으로.", "becoming our moment.")] }),
-      image: "story-maison-01-v5",
+      image: "story-moment-v6",
       icon: dh,
-      body: T("각자의 하루를 보내고 난 뒤 서로의 안부를 조용히 확인하는 일, SAI의 연결은 그곳에서 시작됩니다.", "Quietly checking in after different days — that is where SAI begins.")
+      body: T("나른한 오후의 커피 한 잔이나 퇴근길 노을처럼, 스쳐 지나갈 하루의 장면에 20초의 심박을 담아 둘만의 순간으로 남깁니다.", "A quiet afternoon espresso or an evening sky — attach 20 seconds of your live heartbeat to turn ordinary hours into shared moments.")
     },
     {
-      num: "02",
-      tag: T("각자의 리듬", "Own rhythm"),
-      enTag: "QUIET SOLITUDE",
+      num: "II",
+      tag: T("각자의 리듬", "Personal Pace"),
+      enTag: "PERSONAL PACE",
       title: i.jsxs(i.Fragment, { children: [T("서로를 아끼는 만큼,", "Caring for each other,"), " ", T("나의 속도도 소중히.", "honoring your pace.")] }),
       modalTitle: i.jsxs(i.Fragment, { children: [T("서로를 아끼는 만큼,", "Caring for each other,"), i.jsx("br", {}), T("나의 속도도 소중히.", "honoring your pace.")] }),
-      image: "story-maison-02-v5",
+      image: "story-rhythm-v6",
       icon: rh,
-      body: T("모든 시간을 같게 만드는 대신 각자의 수면과 리듬을 있는 그대로 정교하게 살핍니다.", "Observing each person's sleep and rhythm without forcing every hour to match.")
+      body: T("모든 시간을 억지로 맞추는 대신, 각자의 깊은 잠과 고요한 아침 리듬을 있는 그대로 정교하게 살핍니다.", "Rather than forcing every hour to match, SAI quietly honors your own restorative sleep and unhurried morning pace.")
     },
     {
-      num: "03",
-      tag: T("조용한 연결", "Quiet touch"),
-      enTag: "SILENT PROXIMITY",
+      num: "III",
+      tag: T("조용한 연결", "Silent Resonance"),
+      enTag: "SILENT RESONANCE",
       title: i.jsxs(i.Fragment, { children: [T("말하지 않아도", "Without a word,"), " ", T("전해지는 마음.", "warmth that reaches you.")] }),
       modalTitle: i.jsxs(i.Fragment, { children: [T("말하지 않아도", "Without a word,"), i.jsx("br", {}), T("전해지는 마음.", "warmth that reaches you.")] }),
-      image: "story-maison-03-v5",
+      image: "story-resonance-v6",
       icon: yh,
-      body: T("화면도 알림 소음도 없이, 원하는 순간만 가볍게 건네는 두 사람만의 티타늄 링입니다.", "No screen or noisy alerts — a sculpted titanium pair sharing only what you choose.")
+      body: T("화면도 알림 소음도 없이, 손끝을 스치는 온기처럼 같은 호흡 리듬으로 조용히 이어집니다.", "With no screen and no noisy alerts, two people attune in real time through a single shared breath.")
     }
   ];
 
@@ -775,15 +775,15 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                 i.jsx("div", {
                   className: "pdp-diptych-frame",
                   children: i.jsx("img", {
-                    src: `${Fe}pdp-maison-skin-v5.webp?v=${ASSET_VER}`,
-                    alt: T("아이보리 실크 위 사이링을 착용한 두 손 매크로 화보", "Macro campaign shot of two hands wearing SAI Rings on raw ivory silk"),
+                    src: `${Fe}pdp-daylight-wear-v6.webp?v=${ASSET_VER}`,
+                    alt: T("아침 자연광 속 사이링 로즈골드를 착용한 손", "A relaxed hand wearing the Brushed Rose Gold SAI Ring on sunlit morning linen"),
                     loading: "lazy"
                   })
                 }),
                 i.jsxs("figcaption", {
                   children: [
-                    i.jsx("span", { className: "eyebrow", children: "01 · SECOND SKIN" }),
-                    i.jsx("h3", { children: T("2.5mm 슬림 프로파일, 2.6g 브러시드 티타늄.", "2.5mm architectural profile in 2.6g brushed titanium.") })
+                    i.jsx("span", { className: "eyebrow", children: "I · WEIGHTLESS PROFILE" }),
+                    i.jsx("h3", { children: T("잠들 때부터 아침까지 가벼운 2.6g 티타늄.", "2.6g brushed titanium, effortless day through night.") })
                   ]
                 })
               ]
@@ -801,7 +801,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                 }),
                 i.jsxs("figcaption", {
                   children: [
-                    i.jsx("span", { className: "eyebrow", children: "02 · COUPLE SET" }),
+                    i.jsx("span", { className: "eyebrow", children: "II · COUPLE EDITION" }),
                     i.jsx("h3", { children: T("전용 알루미늄 크래들 2세트 기본 포함.", "Two size-matched anodized charging cradles included.") })
                   ]
                 })
@@ -846,15 +846,15 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                   className: "pdp-atelier-copy",
                   children: [
                     i.jsx("span", { className: "eyebrow", children: "SAI APP · LIFETIME ₩0" }),
-                    i.jsxs("h3", { children: [T("원하는 기록만 나누고,", "Share what you choose,"), i.jsx("br", {}), T("같은 숨으로 연결.", "breathe in sync.")] }),
-                    i.jsx("p", { children: T("우리 · 순간 · 나 — 월 구독료 없이 평생 무료", "Us · Moments · Me — ₩0 forever") })
+                    i.jsxs("h3", { children: [T("이 순간을 보내고,", "Send this moment,"), i.jsx("br", {}), T("같은 숨을 고릅니다.", "breathe as one.")] }),
+                    i.jsx("p", { children: T("20초 실시간 심박 전송 · 두 사람 같은 호흡 · 평생 무료", "20s Live BPM Moment · Shared Breathing · ₩0 Forever") })
                   ]
                 }),
                 i.jsxs("div", {
                   className: "pdp-atelier-phones",
                   children: [
-                    i.jsx("img", { src: `${Fe}app-v2-us.webp?v=${ASSET_VER}`, alt: T("우리 홈 화면", "Us Home"), loading: "lazy" }),
-                    i.jsx("img", { src: `${Fe}app-v2-breathe.webp?v=${ASSET_VER}`, alt: T("함께 호흡 화면", "Shared Breathing"), loading: "lazy" })
+                    i.jsx("img", { src: `${Fe}app-v4-send-moment.webp?v=${ASSET_VER}`, alt: T("이 순간 보내기 화면", "Send This Moment"), loading: "lazy" }),
+                    i.jsx("img", { src: `${Fe}app-v4-breathe-sync.webp?v=${ASSET_VER}`, alt: T("두 사람 같은 숨 화면", "Shared Breathing Sync"), loading: "lazy" })
                   ]
                 })
               ]
@@ -1014,34 +1014,34 @@ function bh({ cart, setCart, promotion, setPromotion, onClose }) {
 function Ah() {
   const screens = [
     {
-      file: `app-v2-welcome.webp?v=${ASSET_VER}`,
-      tag: "WELCOME",
-      title: T("첫 화면", "Welcome"),
-      desc: T("내 하루를 살피고 원하는 기록만 편안하게 나누는 시작.", "Care for your day and share only what feels comfortable.")
-    },
-    {
-      file: `app-v2-us.webp?v=${ASSET_VER}`,
+      file: `app-v4-us-moment-bpm.webp?v=${ASSET_VER}`,
       tag: "US · 우리",
       title: T("우리 홈", "Us Home"),
-      desc: T("함께한 날과 지난밤 수면·아침 심박을 나란히 확인해요.", "Days together, overnight sleep, and morning bpm side by side.")
+      desc: T("두 사람의 하루 걸음과 지금 기록 중인 20초 실시간 심박 순간을 한눈에 확인해요.", "See your shared day and a live 20-second heartbeat moment arriving in real time.")
     },
     {
-      file: `app-v2-moments.webp?v=${ASSET_VER}`,
-      tag: "MOMENTS · 순간",
-      title: T("순간 달력", "Moments"),
-      desc: T("함께 남긴 순간과 하루의 안부가 달력 위에 쌓입니다.", "Shared breaths and daily check-ins archived on your calendar.")
+      file: `app-v4-send-moment.webp?v=${ASSET_VER}`,
+      tag: "MOMENT · 순간 전송",
+      title: T("이 순간 보내기", "Send This Moment"),
+      desc: T("퇴근길 문득 생각난 짧은 메모에 20초간의 현재 심박을 담아 연인에게 바로 전해요.", "Pair a quick note with 20 seconds of your live heartbeat and send it instantly.")
     },
     {
-      file: `app-v2-breathe.webp?v=${ASSET_VER}`,
-      tag: "HOTKEY · 호흡",
-      title: T("함께 호흡", "Shared Breath"),
-      desc: T("하트 핫키로 두 사람이 실시간으로 같은 숨을 고릅니다.", "Match inhale-exhale rhythms together in real time.")
+      file: `app-v4-breathe-hub.webp?v=${ASSET_VER}`,
+      tag: "BREATHE · 호흡 초대",
+      title: T("함께 호흡", "Shared Breathing"),
+      desc: T("클래식·밸런스·바디 힐링 등 먼저 시작하면 연인에게 같은 호흡 초대가 전송돼요.", "Choose from 6 calming rhythms — starting a session invites your partner to breathe with you.")
     },
     {
-      file: `app-v2-health.webp?v=${ASSET_VER}`,
-      tag: "ME · 나",
-      title: T("나의 추세", "My Trends"),
-      desc: T("프라이빗 공간에서 수면·활동·심박 추세를 돌아봅니다.", "Review private 7-day and 30-day wellness trends.")
+      file: `app-v4-breathe-sync.webp?v=${ASSET_VER}`,
+      tag: "IN SYNC · 같은 숨",
+      title: T("두 사람 같은 숨", "Breathe in Sync"),
+      desc: T("멀리 떨어져 있어도 들숨과 날숨, 두 사람의 실시간 심박 리듬을 나란히 맞춰요.", "Inhale and exhale to the exact same guide while viewing both live heart rates.")
+    },
+    {
+      file: `app-v4-day-overlap.webp?v=${ASSET_VER}`,
+      tag: "OVERLAP · 하루 겹쳐보기",
+      title: T("하루 겹쳐보기", "Day Overlap"),
+      desc: T("공유된 수면·활동 시간대와 함께 호흡한 공동 기록을 빈 구간 왜곡 없이 돌아봐요.", "Compare shared sleep, activity windows, and joint breathing sessions with honest non-interpolated timelines.")
     }
   ];
 
@@ -2179,14 +2179,14 @@ function Hh() {
 
   return i.jsxs(i.Fragment, {
     children: [
-      // Act 1: Maison Haute-Joaillerie 120mm Macro Chiaroscuro Hero
+      // Act 1: Aman × Hermès Architectural Horizon Still-Life Hero (Zero Hands, Converging Shadows)
       i.jsxs("section", {
         className: "hero",
         children: [
           i.jsx("img", {
             className: "hero-image",
-            src: `${Fe}hero-maison-v5.webp?v=${ASSET_VER}`,
-            alt: T("사이링 로즈골드와 실버를 착용한 두 손 하이주얼리 매크로 화보", "Haute-joaillerie macro portrait of two hands wearing Rose Gold and Satin Silver SAI Rings"),
+            src: `${Fe}hero-horizon-v6.webp?v=${ASSET_VER}`,
+            alt: T("노을 지는 수평선 앞 트래버틴 석재 위에 놓인 로즈골드와 실버 사이링", "Rose Gold and Satin Silver SAI Rings casting converging shadows on travertine at golden dusk"),
             fetchPriority: "high"
           }),
           i.jsx("div", { className: "hero-scrim", "aria-hidden": "true" }),
