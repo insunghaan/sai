@@ -57,7 +57,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261202d";
+const ASSET_VER = "20261202e";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -255,25 +255,34 @@ function zh({ kind }) {
 function lc() {
   const stories = [
     {
+      num: "01",
       tag: T("함께하는 시간", "Time together"),
-      title: i.jsxs(i.Fragment, { children: [T("평범한 하루가", "An ordinary day,"), i.jsx("br", {}), T("우리의 순간으로.", "becoming our moment.")] }),
-      image: "story-together-v4",
+      enTag: "INTERLACED RHYTHM",
+      title: i.jsxs(i.Fragment, { children: [T("평범한 하루가", "An ordinary day,"), " ", T("우리의 순간으로.", "becoming our moment.")] }),
+      modalTitle: i.jsxs(i.Fragment, { children: [T("평범한 하루가", "An ordinary day,"), i.jsx("br", {}), T("우리의 순간으로.", "becoming our moment.")] }),
+      image: "story-maison-01-v5",
       icon: dh,
-      body: T("같은 풍경을 보고 오늘의 작은 안부를 나누는 일, SAI의 연결은 그곳에서 시작됩니다.", "Sharing a quiet view and small notes from the day — that is where SAI begins.")
+      body: T("각자의 하루를 보내고 난 뒤 서로의 안부를 조용히 확인하는 일, SAI의 연결은 그곳에서 시작됩니다.", "Quietly checking in after different days — that is where SAI begins.")
     },
     {
+      num: "02",
       tag: T("각자의 리듬", "Own rhythm"),
-      title: i.jsxs(i.Fragment, { children: [T("서로를 아끼는 만큼,", "Caring for each other,"), i.jsx("br", {}), T("나의 속도도 소중히.", "honoring your pace.")] }),
-      image: "story-quiet-v4",
+      enTag: "QUIET SOLITUDE",
+      title: i.jsxs(i.Fragment, { children: [T("서로를 아끼는 만큼,", "Caring for each other,"), " ", T("나의 속도도 소중히.", "honoring your pace.")] }),
+      modalTitle: i.jsxs(i.Fragment, { children: [T("서로를 아끼는 만큼,", "Caring for each other,"), i.jsx("br", {}), T("나의 속도도 소중히.", "honoring your pace.")] }),
+      image: "story-maison-02-v5",
       icon: rh,
-      body: T("모든 시간을 같게 만드는 대신 각자의 수면과 리듬을 있는 그대로 존중합니다.", "Respecting each person's sleep, space, and pace without forcing every hour to match.")
+      body: T("모든 시간을 같게 만드는 대신 각자의 수면과 리듬을 있는 그대로 정교하게 살핍니다.", "Observing each person's sleep and rhythm without forcing every hour to match.")
     },
     {
+      num: "03",
       tag: T("조용한 연결", "Quiet touch"),
-      title: i.jsxs(i.Fragment, { children: [T("말하지 않아도", "Without a word,"), i.jsx("br", {}), T("전해지는 마음.", "warmth that reaches you.")] }),
-      image: "story-touch-v4",
+      enTag: "SILENT PROXIMITY",
+      title: i.jsxs(i.Fragment, { children: [T("말하지 않아도", "Without a word,"), " ", T("전해지는 마음.", "warmth that reaches you.")] }),
+      modalTitle: i.jsxs(i.Fragment, { children: [T("말하지 않아도", "Without a word,"), i.jsx("br", {}), T("전해지는 마음.", "warmth that reaches you.")] }),
+      image: "story-maison-03-v5",
       icon: yh,
-      body: T("화면도 알림 소음도 없이, 원하는 순간만 가볍게 건네는 두 사람만의 반지입니다.", "No screen or noisy alerts — just a calm titanium pair sharing only what you choose.")
+      body: T("화면도 알림 소음도 없이, 원하는 순간만 가볍게 건네는 두 사람만의 티타늄 링입니다.", "No screen or noisy alerts — a sculpted titanium pair sharing only what you choose.")
     }
   ];
 
@@ -754,7 +763,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
         ]
       }),
 
-      // 2. Museum Editorial Photography Diptych (Zero Overlay Text, Pure Quiet Luxury)
+      // 2. Museum Editorial Photography Diptych (Zero Overlay Text, Pure Maison Haute-Joaillerie)
       i.jsx("section", {
         className: "pdp-editorial-diptych",
         children: i.jsxs("div", {
@@ -766,15 +775,15 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                 i.jsx("div", {
                   className: "pdp-diptych-frame",
                   children: i.jsx("img", {
-                    src: `${Fe}pdp-morning-couple-v4.webp?v=${ASSET_VER}`,
-                    alt: T("아침 린넨 침구 위 사이링을 착용한 두 사람의 손", "Two hands wearing SAI Rings on morning linen"),
+                    src: `${Fe}pdp-maison-skin-v5.webp?v=${ASSET_VER}`,
+                    alt: T("아이보리 실크 위 사이링을 착용한 두 손 매크로 화보", "Macro campaign shot of two hands wearing SAI Rings on raw ivory silk"),
                     loading: "lazy"
                   })
                 }),
                 i.jsxs("figcaption", {
                   children: [
-                    i.jsx("span", { className: "eyebrow", children: "01 · EVERYDAY COMFORT" }),
-                    i.jsx("h3", { children: T("잠들 때부터 아침까지, 2.6g 티타늄.", "2.6g brushed titanium, day through night.") })
+                    i.jsx("span", { className: "eyebrow", children: "01 · SECOND SKIN" }),
+                    i.jsx("h3", { children: T("2.5mm 슬림 프로파일, 2.6g 브러시드 티타늄.", "2.5mm architectural profile in 2.6g brushed titanium.") })
                   ]
                 })
               ]
@@ -785,15 +794,15 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                 i.jsx("div", {
                   className: "pdp-diptych-frame",
                   children: i.jsx("img", {
-                    src: `${Fe}pdp-cradle-pair-v4.webp?v=${ASSET_VER}`,
-                    alt: T("트래버틴 스톤 위 두 개의 사이링과 전용 충전 크래들 세트", "Two SAI Rings docked in anodized aluminum charging cradles on travertine"),
+                    src: `${Fe}pdp-maison-cradle-v5.webp?v=${ASSET_VER}`,
+                    alt: T("다크 바살트 스톤 위 두 개의 사이링과 전용 알루미늄 크래들 세트", "Two SAI Rings docked in anodized aluminum charging cradles on dark basalt"),
                     loading: "lazy"
                   })
                 }),
                 i.jsxs("figcaption", {
                   children: [
                     i.jsx("span", { className: "eyebrow", children: "02 · COUPLE SET" }),
-                    i.jsx("h3", { children: T("전용 알루미늄 크래들 2세트 기본 포함.", "Two size-matched charging cradles included.") })
+                    i.jsx("h3", { children: T("전용 알루미늄 크래들 2세트 기본 포함.", "Two size-matched anodized charging cradles included.") })
                   ]
                 })
               ]
@@ -2170,92 +2179,78 @@ function Hh() {
 
   return i.jsxs(i.Fragment, {
     children: [
-      // Act 1: Quiet-Luxury 35mm Editorial Hero + Minimal Architectural Copy
+      // Act 1: Maison Haute-Joaillerie 120mm Macro Chiaroscuro Hero
       i.jsxs("section", {
         className: "hero",
         children: [
           i.jsx("img", {
             className: "hero-image",
-            src: `${Fe}hero-editorial-v4.webp?v=${ASSET_VER}`,
-            alt: T("사이링을 착용한 두 사람", "A couple wearing SAI Rings in afternoon sunlight"),
+            src: `${Fe}hero-maison-v5.webp?v=${ASSET_VER}`,
+            alt: T("사이링 로즈골드와 실버를 착용한 두 손 하이주얼리 매크로 화보", "Haute-joaillerie macro portrait of two hands wearing Rose Gold and Satin Silver SAI Rings"),
             fetchPriority: "high"
           }),
           i.jsx("div", { className: "hero-scrim", "aria-hidden": "true" }),
           i.jsxs("div", {
             className: "hero-copy",
             children: [
-              i.jsx("span", { className: "hero-eyebrow", children: "SAI RING · FOR TWO" }),
+              i.jsx("span", { className: "hero-eyebrow", children: "SAI RING · COUPLE EDITION" }),
               i.jsxs("h1", {
                 children: [T("서로 다른 일상,", "Different days,"), i.jsx("br", {}), T("우리만의 사이.", "one space between us.")]
               }),
-              i.jsx("p", { children: T("둘을 잇는 스마트 커플링.", "Smart rings crafted for two.") }),
+              i.jsx("p", { children: T("둘을 잇는 티타늄 스마트 커플링.", "Sculpted titanium smart rings for two.") }),
               i.jsx("div", {
                 className: "hero-actions",
-                children: i.jsxs("a", { className: "btn light", href: "#/shop", children: [T("사이링 세트 보기", "Explore Couple Set"), i.jsx(Tl, { size: 16 })] })
+                children: i.jsxs("a", { className: "btn light", href: "#/shop", children: [T("컬렉션 보기", "Explore Couple Set"), i.jsx(Tl, { size: 15 })] })
               })
             ]
           })
         ]
       }),
 
-      // Act 2: Story Rail (Headline Only -> 3 Editorial 35mm Portraits)
+      // Act 2: Maison Campaign Triptych (Untouched Plates + Museum Captions Below — Zero App-Store Card Overlays)
       i.jsxs("section", {
         id: "story",
-        className: "story-section",
+        className: "story-section maison-triptych-section",
         children: [
           i.jsxs("div", {
             className: "section-intro minimal-intro",
             children: [
-              i.jsx("span", { className: "eyebrow", children: "PHILOSOPHY" }),
+              i.jsx("span", { className: "eyebrow", children: "THE CAMPAIGN · FOR TWO" }),
               i.jsxs("h2", { children: [T("같아지지 않아도", "Together,"), i.jsx("br", {}), T("함께일 수 있도록.", "each at your own pace.")] })
             ]
           }),
           i.jsx("div", {
             ref: railRef,
-            className: "story-rail",
+            className: "maison-triptych",
             onScroll: (e) => setScrollPos(e.currentTarget.scrollLeft),
             children: stories.map((st, idx) =>
-              i.jsxs(
+              i.jsx(
                 "article",
                 {
-                  className: "story-card",
-                  children: [
-                    i.jsx("img", { src: `${Fe}${st.image}.webp?v=${ASSET_VER}`, alt: st.tag, loading: "lazy" }),
-                    i.jsx("div", { className: "card-shade" }),
-                    i.jsx("span", { className: "card-tag", children: st.tag }),
-                    i.jsx("button", {
-                      type: "button",
-                      className: "card-toggle icon",
-                      "aria-expanded": storyModalIdx === idx,
-                      "aria-label": st.tag,
-                      onClick: () => setStoryModalIdx(storyModalIdx === idx ? null : idx),
-                      children: storyModalIdx === idx ? i.jsx(H0, { size: 18 }) : i.jsx(Pu, { size: 18 })
-                    }),
-                    i.jsx("div", { className: "card-bottom", children: i.jsx("h3", { children: st.title }) })
-                  ]
+                  className: "maison-plate",
+                  children: i.jsxs("button", {
+                    type: "button",
+                    className: "maison-plate-trigger",
+                    onClick: () => setStoryModalIdx(idx),
+                    "aria-label": st.tag,
+                    children: [
+                      i.jsx("div", {
+                        className: "maison-plate-media",
+                        children: i.jsx("img", { src: `${Fe}${st.image}.webp?v=${ASSET_VER}`, alt: st.tag, loading: "lazy" })
+                      }),
+                      i.jsxs("div", {
+                        className: "maison-plate-caption",
+                        children: [
+                          i.jsxs("span", { className: "eyebrow", children: [st.num, " · ", st.enTag] }),
+                          i.jsx("h3", { children: st.title })
+                        ]
+                      })
+                    ]
+                  })
                 },
                 st.image
               )
             )
-          }),
-          i.jsxs("div", {
-            className: "rail-controls",
-            children: [
-              i.jsx("span", { className: "small", children: "SAI · FOR TWO" }),
-              i.jsxs("div", {
-                children: [
-                  i.jsx("button", { type: "button", className: "icon", "aria-label": T("이전", "Prev"), disabled: scrollPos < 5, onClick: () => scrollStories(-1), children: i.jsx(On, {}) }),
-                  i.jsx("button", {
-                    type: "button",
-                    className: "icon dark",
-                    "aria-label": T("다음", "Next"),
-                    disabled: !!railRef.current && scrollPos >= railRef.current.scrollWidth - railRef.current.clientWidth - 5,
-                    onClick: () => scrollStories(1),
-                    children: i.jsx(Tl, {})
-                  })
-                ]
-              })
-            ]
           })
         ]
       }),
@@ -2274,14 +2269,14 @@ function Hh() {
               i.jsxs("div", {
                 className: "story-modal-copy",
                 children: [
-                  i.jsx("span", { className: "eyebrow", children: stories[storyModalIdx].tag }),
-                  i.jsx("h2", { children: stories[storyModalIdx].title }),
+                  i.jsx("span", { className: "eyebrow", children: stories[storyModalIdx].enTag }),
+                  i.jsx("h2", { children: stories[storyModalIdx].modalTitle }),
                   i.jsx("p", { children: stories[storyModalIdx].body }),
                   i.jsxs("a", {
                     href: "#/shop",
                     className: "btn light",
                     onClick: () => setStoryModalIdx(null),
-                    children: [T("사이링 세트 보기", "Explore Set"), i.jsx(Tl, { size: 18 })]
+                    children: [T("사이링 세트 보기", "Explore Set"), i.jsx(Tl, { size: 16 })]
                   })
                 ]
               })
@@ -2300,7 +2295,7 @@ function Hh() {
               i.jsxs("div", {
                 className: "app-identity-badge",
                 children: [
-                  i.jsx(SaiAppEmblem, { variant: "dark", size: 38 }),
+                  i.jsx(SaiAppEmblem, { variant: "dark", size: 36 }),
                   i.jsxs("div", {
                     children: [
                       i.jsx("span", { className: "eyebrow", children: "SAI APP" }),
@@ -2318,10 +2313,10 @@ function Hh() {
         ]
       }),
 
-      // Act 4: Couple Set Feature Section (Editorial Hairline Note, Zero Pill Clutter)
+      // Act 4: Couple Set Sculptural Duo Feature Section
       i.jsxs("section", {
         id: "ring",
-        className: "feature",
+        className: "feature maison-duo-feature",
         children: [
           i.jsxs("div", {
             className: "feature-copy",
@@ -2332,12 +2327,12 @@ function Hh() {
                 className: "feature-quiet-meta",
                 children: T("기본 2개 세트 · 로즈골드 / 실버 / 골드 · 무료 사이즈키트", "2-Ring Couple Set · 3 Titanium Finishes · Free Sizing Kit")
               }),
-              i.jsxs("a", { href: "#/shop", className: "btn dark", children: [T("사이링 세트 구성하기", "Configure Couple Set"), i.jsx(Tl, { size: 16 })] })
+              i.jsxs("a", { href: "#/shop", className: "btn dark", children: [T("사이링 세트 구성하기", "Configure Couple Set"), i.jsx(Tl, { size: 15 })] })
             ]
           }),
           i.jsx("img", {
-            src: `${Fe}pair-sai.webp?v=20261109g`,
-            alt: T("사이링 커플 세트", "SAI Ring Couple Set"),
+            src: `${Fe}pair-maison-duo-v5.webp?v=${ASSET_VER}`,
+            alt: T("트래버틴 스톤 위 로즈골드와 실버 사이링 커플 세트", "Rose Gold and Satin Silver SAI Ring Couple Set on travertine plinth"),
             loading: "lazy"
           })
         ]

@@ -305,15 +305,15 @@ section[id] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  padding: 15px 28px;
-  border-radius: 999px;
-  font-size: 14.5px;
-  font-weight: 500;
+  gap: 12px;
+  padding: 16px 32px;
+  border-radius: 2px;
+  font-size: 13.5px;
+  font-weight: 400;
   line-height: 1.15;
   min-height: 50px;
-  letter-spacing: -0.01em;
-  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  letter-spacing: 0.02em;
+  transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
 }
 
 .btn:hover:not(:disabled) {
@@ -413,7 +413,7 @@ section[id] {
   height: 100svh;
   max-height: 1080px;
   position: relative;
-  background: #161412;
+  background: #070603;
   color: #faf6f0;
   overflow: hidden;
 }
@@ -424,7 +424,7 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 56% 42%;
+  object-position: 62% 48%;
   transform: none;
 }
 
@@ -432,8 +432,7 @@ section[id] {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(16, 13, 10, 0.34) 0%, rgba(16, 13, 10, 0.0) 22%, rgba(16, 13, 10, 0.0) 80%, rgba(16, 13, 10, 0.24) 100%),
-    linear-gradient(90deg, rgba(16, 14, 12, 0.36) 0%, rgba(16, 14, 12, 0.12) 30%, rgba(16, 14, 12, 0.0) 46%);
+    linear-gradient(180deg, rgba(7, 6, 3, 0.28) 0%, rgba(7, 6, 3, 0.0) 20%, rgba(7, 6, 3, 0.0) 84%, rgba(7, 6, 3, 0.28) 100%);
   pointer-events: none;
 }
 
@@ -3515,25 +3514,25 @@ html[lang="en"] .legal-table::before {
   }
 
   .hero {
-    height: 90svh;
+    height: 92svh;
     min-height: 700px;
     max-height: none;
-    background: #161412;
+    background: #070603;
   }
   .hero-image {
     inset: 0 0 auto 0;
-    height: 65%;
-    object-position: 58% 36%;
+    height: 66%;
+    object-position: 82% 48%;
     transform: none;
   }
   .hero-scrim {
     background: linear-gradient(
       180deg,
-      rgba(16, 13, 10, 0.42) 0%,
-      rgba(16, 13, 10, 0.0) 20%,
-      rgba(16, 13, 10, 0.02) 46%,
-      rgba(22, 20, 18, 0.9) 62%,
-      #161412 65%
+      rgba(7, 6, 3, 0.36) 0%,
+      rgba(7, 6, 3, 0.0) 20%,
+      rgba(7, 6, 3, 0.0) 50%,
+      rgba(7, 6, 3, 0.88) 63%,
+      #070603 66%
     );
   }
   .hero-copy {
@@ -3913,30 +3912,71 @@ h1, h2, h3 {
 
 .minimal-intro h2 {
   margin-bottom: 0;
-  font-weight: 350;
+  font-weight: 300;
   letter-spacing: -0.036em;
 }
 
-.story-section .story-rail {
-  margin-top: 68px;
+/* Maison Haute-Joaillerie 3-Plate Campaign Triptych */
+.maison-triptych {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  max-width: 1520px;
+  margin: 76px auto 0;
+  padding: 0 64px;
 }
 
-.story-card {
-  border-radius: 8px;
+.maison-plate {
+  margin: 0;
 }
 
-.card-tag {
-  background: rgba(246, 243, 235, 0.88);
-  color: var(--ink);
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: 0.04em;
-  padding: 7px 14px;
+.maison-plate-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  text-align: left;
 }
 
-.card-bottom h3 {
+.maison-plate-media {
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  background: #1a1714;
+  border-radius: 0;
+}
+
+.maison-plate-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.maison-plate-trigger:hover .maison-plate-media img {
+  transform: scale(1.03);
+}
+
+.maison-plate-caption {
+  padding-top: 20px;
+}
+
+.maison-plate-caption .eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.maison-plate-caption h3 {
+  font-size: clamp(17.5px, 1.4vw, 21px);
   font-weight: 350;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.025em;
+  line-height: 1.4;
+  margin: 0;
+  color: var(--ink);
+}
+
+.maison-duo-feature > img {
+  border-radius: 0 !important;
 }
 
 .feature-quiet-meta {
@@ -3960,7 +4000,7 @@ h1, h2, h3 {
 
 .product-gallery.studio-pedestal {
   background: #ece8e0;
-  border-radius: 0 16px 16px 0;
+  border-radius: 0;
   border: 0;
 }
 
@@ -4156,8 +4196,8 @@ h1, h2, h3 {
 
 .pdp-diptych-frame {
   overflow: hidden;
-  border-radius: 8px;
-  background: #e5e0d6;
+  border-radius: 0;
+  background: #1a1714;
   aspect-ratio: 16 / 10;
 }
 
@@ -4328,11 +4368,15 @@ h1, h2, h3 {
 }
 
 @media (max-width: 1120px) {
+  .maison-triptych,
   .pdp-editorial-diptych,
   .pdp-atelier-dark,
   .compact-specs {
     padding-left: 36px;
     padding-right: 36px;
+  }
+  .maison-triptych {
+    gap: 20px;
   }
   .pdp-diptych-grid,
   .pdp-atelier-row {
@@ -4359,8 +4403,21 @@ h1, h2, h3 {
 }
 
 @media (max-width: 767px) {
-  .story-section .story-rail {
+  .maison-triptych {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    gap: 16px;
+    padding: 0 24px;
     margin-top: 44px;
+  }
+  .maison-triptych::-webkit-scrollbar {
+    display: none;
+  }
+  .maison-plate {
+    flex: 0 0 78vw;
+    scroll-snap-align: start;
   }
   .product-page {
     padding-top: 76px;
