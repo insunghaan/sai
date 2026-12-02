@@ -58,7 +58,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261203c";
+const ASSET_VER = "20261203d";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -2321,65 +2321,33 @@ function MyPage({ user, onLogin, onSignup, onLogout, onUpdateUser, orders, onUpd
 }
 
 // ============================================================================
-// Main Landing Home (`Hh`) — Dual Warm Film Hero (Drafts A & B) + Bento + Tap Screens
+// Main Landing Home (`Hh`) — Dedicated Desktop (16:9) & Mobile (9:16) Hero
 // ============================================================================
 function Hh({ onNavigateSection }) {
-  const [heroIdx, setHeroIdx] = s.useState(0);
-  const [heroPaused, setHeroPaused] = s.useState(false);
-
-  const heroSlides = [
-    {
-      id: "moment",
-      src: `${Fe}hero-moment-a-v10.webp?v=${ASSET_VER}`,
-      posClass: "slide-moment",
-      label: "01",
-      alt: T(
-        "따뜻한 골든아워 사선광과 그림자 속에서 로즈골드와 실버 SAI Ring을 착용한 두 사람의 맞닿은 손",
-        "Golden afternoon sunlight illuminating two hands wearing Brushed Rose Gold and Satin Silver SAI Rings"
-      )
-    },
-    {
-      id: "breath",
-      src: `${Fe}hero-breath-b-v11.webp?v=${ASSET_VER}`,
-      posClass: "slide-breath",
-      label: "02",
-      alt: T(
-        "노을빛 골든아워 역광 속에서 손을 포갠 채 로즈골드와 실버 SAI Ring을 착용한 두 사람",
-        "Close-up of a couple's hands wearing Brushed Rose Gold and Satin Silver SAI Rings at golden dusk"
-      )
-    }
-  ];
-
-  s.useEffect(() => {
-    if (heroPaused) return undefined;
-    const timer = window.setInterval(() => {
-      setHeroIdx((prev) => (prev + 1) % 2);
-    }, 5400);
-    return () => window.clearInterval(timer);
-  }, [heroPaused]);
-
   return i.jsxs(i.Fragment, {
     children: [
-      // Act 1: Warm Analog Film Chiaroscuro Dual Hero (Draft A & Draft B)
+      // Act 1: Single Signature Golden-Hour SAI Ring Hero (Responsive Desktop / Mobile Art Direction)
       i.jsxs("section", {
         className: "hero",
-        onMouseEnter: () => setHeroPaused(true),
-        onMouseLeave: () => setHeroPaused(false),
         children: [
-          i.jsx("div", {
+          i.jsxs("picture", {
             className: "hero-media-stage",
-            children: heroSlides.map((sl, idx) =>
-              i.jsx(
-                "img",
-                {
-                  className: `hero-image ${sl.posClass}${idx === heroIdx ? " active" : ""}`,
-                  src: sl.src,
-                  alt: sl.alt,
-                  fetchPriority: idx === 0 ? "high" : "auto"
-                },
-                sl.id
-              )
-            )
+            children: [
+              i.jsx("source", {
+                media: "(max-width: 767px)",
+                srcSet: `${Fe}hero-mobile-v12.webp?v=${ASSET_VER}`,
+                type: "image/webp"
+              }),
+              i.jsx("img", {
+                className: "hero-image active",
+                src: `${Fe}hero-desktop-v12.webp?v=${ASSET_VER}`,
+                alt: T(
+                  "따뜻한 골든아워 노을 역광 속에서 미소 지으며 로즈골드와 실버 SAI Ring을 착용한 두 사람",
+                  "Close-up of a smiling couple wearing Brushed Rose Gold and Satin Silver SAI Rings in warm golden backlight"
+                ),
+                fetchPriority: "high"
+              })
+            ]
           }),
           i.jsx("div", { className: "hero-scrim", "aria-hidden": "true" }),
           i.jsxs("div", {
@@ -2403,29 +2371,6 @@ function Hh({ onNavigateSection }) {
                     children: T("기능 살펴보기", "Explore")
                   })
                 ]
-              }),
-              i.jsx("div", {
-                className: "hero-slide-dots",
-                role: "tablist",
-                "aria-label": T("히어로 장면 전환", "Hero scenes"),
-                children: heroSlides.map((sl, idx) =>
-                  i.jsxs(
-                    "button",
-                    {
-                      type: "button",
-                      role: "tab",
-                      "aria-selected": idx === heroIdx,
-                      "aria-label": `${T("장면", "Scene")} ${sl.label}`,
-                      className: "hero-dot-btn" + (idx === heroIdx ? " active" : ""),
-                      onClick: () => setHeroIdx(idx),
-                      children: [
-                        i.jsx("span", { className: "hero-dot-num", children: sl.label }),
-                        i.jsx("span", { className: "hero-dot-track", children: i.jsx("i", {}) })
-                      ]
-                    },
-                    sl.id
-                  )
-                )
               })
             ]
           })
