@@ -57,7 +57,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261202c";
+const ASSET_VER = "20261202d";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -257,21 +257,21 @@ function lc() {
     {
       tag: T("함께하는 시간", "Time together"),
       title: i.jsxs(i.Fragment, { children: [T("평범한 하루가", "An ordinary day,"), i.jsx("br", {}), T("우리의 순간으로.", "becoming our moment.")] }),
-      image: "together",
+      image: "story-together-v4",
       icon: dh,
       body: T("같은 풍경을 보고 오늘의 작은 안부를 나누는 일, SAI의 연결은 그곳에서 시작됩니다.", "Sharing a quiet view and small notes from the day — that is where SAI begins.")
     },
     {
       tag: T("각자의 리듬", "Own rhythm"),
       title: i.jsxs(i.Fragment, { children: [T("서로를 아끼는 만큼,", "Caring for each other,"), i.jsx("br", {}), T("나의 속도도 소중히.", "honoring your pace.")] }),
-      image: "quiet",
+      image: "story-quiet-v4",
       icon: rh,
       body: T("모든 시간을 같게 만드는 대신 각자의 수면과 리듬을 있는 그대로 존중합니다.", "Respecting each person's sleep, space, and pace without forcing every hour to match.")
     },
     {
       tag: T("조용한 연결", "Quiet touch"),
       title: i.jsxs(i.Fragment, { children: [T("말하지 않아도", "Without a word,"), i.jsx("br", {}), T("전해지는 마음.", "warmth that reaches you.")] }),
-      image: "touch",
+      image: "story-touch-v4",
       icon: yh,
       body: T("화면도 알림 소음도 없이, 원하는 순간만 가볍게 건네는 두 사람만의 반지입니다.", "No screen or noisy alerts — just a calm titanium pair sharing only what you choose.")
     }
@@ -354,7 +354,7 @@ function Wu({ open, onClose, children, side = false, wide = false, label }) {
   });
 }
 
-function or({ promotion, setPromotion }) {
+function or({ promotion, setPromotion, collapsible = false }) {
   const [code, setCode] = s.useState(() => {
     try {
       return localStorage.getItem("sai-coupon-code") || "";
@@ -363,6 +363,7 @@ function or({ promotion, setPromotion }) {
     }
   });
   const [err, setErr] = s.useState("");
+  const [expanded, setExpanded] = s.useState(false);
 
   const applyCode = (e) => {
     if (e) e.preventDefault();
@@ -386,7 +387,20 @@ function or({ promotion, setPromotion }) {
     setCode("");
     setErr("");
     setPromotion(false);
+    setExpanded(false);
   };
+
+  if (collapsible && !promotion && !expanded) {
+    return i.jsx("div", {
+      className: "promotion promotion-discreet",
+      children: i.jsxs("button", {
+        type: "button",
+        className: "promo-toggle-link",
+        onClick: () => setExpanded(true),
+        children: [T("프로모션 코드 입력", "Have a promo code?"), i.jsx("span", { children: "+" })]
+      })
+    });
+  }
 
   return i.jsxs("div", {
     className: "promotion",
@@ -395,7 +409,7 @@ function or({ promotion, setPromotion }) {
         className: "promotion-head",
         children: [
           i.jsx("span", { children: T("프로모션 코드", "Promo Code") }),
-          promotion && i.jsx("small", { children: T("세트당 140,000원 할인 적용", "₩140,000 off per set") })
+          promotion && i.jsx("small", { children: T("세트당 140,000원 혜택 적용", "₩140,000 benefit applied") })
         ]
       }),
       promotion
@@ -420,7 +434,7 @@ function or({ promotion, setPromotion }) {
                 onKeyDown: (e) => {
                   if (e.key === "Enter") applyCode(e);
                 },
-                placeholder: T("쿠폰 코드 입력", "Coupon code"),
+                placeholder: T("코드 입력", "Code"),
                 "aria-label": T("프로모션 코드", "Promo code")
               }),
               i.jsx("button", { type: "button", className: "coupon-btn", onClick: applyCode, children: T("적용", "Apply") })
@@ -485,16 +499,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
   return i.jsxs("div", {
     className: "product-page",
     children: [
-      i.jsxs("div", {
-        className: "shop-banner",
-        children: [
-          i.jsx("strong", { children: "2 RINGS COUPLE SET" }),
-          " · ",
-          T("기본 2개 세트 구성 · 무료 사이즈키트 · 앱 평생 0원", "2-Ring Couple Set · Free Sizing Kit · ₩0 App")
-        ]
-      }),
-
-      // 1. Minimal Studio Configurator (2-Ring Pair Only)
+      // 1. Quiet-Luxury Atelier Configurator (2-Ring Couple Set Only)
       i.jsxs("div", {
         id: "shop-configurator",
         className: "product-layout commerce-layout",
@@ -502,36 +507,21 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
           i.jsxs("div", {
             className: "product-gallery studio-pedestal",
             children: [
-              i.jsxs("div", {
-                className: "gallery-stage-meta",
-                children: [
-                  i.jsx("span", { className: "gallery-color-pill", children: (activeSlot === 0 ? T("링 1 · ", "Ring 1 · ") : T("링 2 · ", "Ring 2 · ")) + ee(currentRing.color) }),
-                  i.jsxs("span", { className: "gallery-angle-pill", children: ["0" + (imgIdx + 1) + " · ", labels[imgIdx]] })
-                ]
-              }),
               i.jsx("img", {
                 key: currentRing.color + "-" + imgIdx,
                 className: "studio-ring-main",
                 src: imgs[imgIdx] || imgs[0],
                 alt: `SAI Ring ${ee(currentRing.color)} ${labels[imgIdx]}`
               }),
-              i.jsx("div", {
-                className: "gallery-thumbs",
-                "aria-label": T("각도 선택", "Select angle"),
-                children: imgs.map((url, idx) =>
-                  i.jsx(
-                    "button",
-                    {
-                      type: "button",
-                      className: "gallery-thumb " + (imgIdx === idx ? "active" : ""),
-                      "aria-label": labels[idx],
-                      "aria-pressed": imgIdx === idx,
-                      onClick: () => setImgIdx(idx),
-                      children: i.jsx("img", { src: url, alt: "", loading: "lazy" })
-                    },
-                    idx
-                  )
-                )
+              i.jsxs("span", {
+                className: "product-image-note",
+                children: [
+                  activeSlot === 0 ? "RING 01" : "RING 02",
+                  " · ",
+                  currentRing.color.toUpperCase(),
+                  " · 0",
+                  imgIdx + 1
+                ]
               }),
               i.jsxs("div", {
                 className: "gallery-controls",
@@ -572,19 +562,19 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
           i.jsxs("div", {
             className: "product-options commerce-options",
             children: [
-              i.jsx("span", { className: "eyebrow accent-eyebrow", children: T("COUPLE SET · 기본 2개 세트", "COUPLE SET · 2 RINGS") }),
+              i.jsx("span", { className: "eyebrow", children: "COUPLE SET · 2 RINGS" }),
               i.jsx("h1", { children: "SAI Ring" }),
               i.jsxs("div", {
                 className: "price-block",
                 children: [
                   i.jsx("strong", { children: Tt(setPrice) }),
-                  i.jsx("span", { children: T("2개 세트 기준", "for 2 rings") }),
-                  promotion && i.jsx("del", { children: Tt(SET_REGULAR) })
+                  promotion && i.jsx("del", { children: Tt(SET_REGULAR) }),
+                  i.jsx("span", { children: T("기본 2개 세트 · 크래들 2개 포함", "2-Ring Set · 2 Cradles Included") })
                 ]
               }),
 
               i.jsx("div", {
-                className: "pair-tabs pair-tabs-prominent",
+                className: "pair-tabs pair-tabs-editorial",
                 role: "group",
                 "aria-label": T("구성할 링 선택", "Select ring in pair"),
                 children: rings.map((r, idx) =>
@@ -595,8 +585,9 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                       "aria-pressed": activeSlot === idx,
                       onClick: () => setActiveSlot(idx),
                       children: [
-                        idx === 0 ? T("링 1 · 나의 사이링", "Ring 1 · Yours") : T("링 2 · 상대의 사이링", "Ring 2 · Partner's"),
-                        isValidRing(r) && i.jsx(G2, { size: 14 })
+                        i.jsx("i", { className: "swatch-dot " + r.color }),
+                        i.jsx("span", { children: idx === 0 ? T("01 나의 사이링", "01 Yours") : T("02 상대의 사이링", "02 Partner's") }),
+                        isValidRing(r) && i.jsx(G2, { size: 13 })
                       ]
                     },
                     idx
@@ -609,7 +600,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                 children: [
                   i.jsxs("legend", {
                     children: [
-                      T("컬러", "Finish"),
+                      T("마감", "Finish"),
                       " ",
                       i.jsx("strong", { children: ee(currentRing.color) })
                     ]
@@ -628,7 +619,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                               onChange: () => updateCurrent({ color: c }),
                               "aria-label": ee(c)
                             }),
-                            i.jsx("span", { className: "swatch " + c, children: currentRing.color === c && i.jsx(G2, { size: 17 }) }),
+                            i.jsx("span", { className: "swatch " + c }),
                             i.jsx("small", { children: ee(c) })
                           ]
                         },
@@ -647,11 +638,11 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                     children: [
                       i.jsxs("span", {
                         children: [
-                          T("사이즈", "Size"),
+                          T("호수", "Size"),
                           " ",
                           i.jsx("em", {
                             children: currentRing.kit
-                              ? T("키트 확인 후 확정", "Sizing kit")
+                              ? T("키트 착용 후 확정", "Sizing kit")
                               : currentRing.size
                                 ? T(currentRing.size + "호", "Size " + currentRing.size)
                                 : T("선택", "Select")
@@ -705,11 +696,11 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                       }),
                       i.jsxs("span", {
                         children: [
-                          T("무료 사이즈키트 먼저 받기", "Get free sizing kit first"),
-                          i.jsx("small", { children: T("6–13호 착용 후 마이페이지에서 확정", "Try sizes 6–13 first, confirm later") })
+                          T("무료 사이즈키트 먼저 받기", "Receive free sizing kit first"),
+                          i.jsx("small", { children: T("6–13호 착용 후 마이페이지에서 호수 확정", "Try sizes 6–13 at home, confirm later") })
                         ]
                       }),
-                      i.jsx("strong", { children: T("0원", "Free") })
+                      i.jsx("strong", { children: T("무료", "Free") })
                     ]
                   })
                 ]
@@ -718,18 +709,12 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
               i.jsxs("div", {
                 className: "selection-summary",
                 children: [
-                  i.jsxs("span", {
-                    children: [
-                      T("2개 세트 구성 요약", "Couple Set Summary"),
-                      i.jsx("small", { children: T("무료 배송 · 크래들 2세트 포함", "Free shipping · 2 cradles") })
-                    ]
-                  }),
                   rings.map((r, idx) =>
                     i.jsxs(
                       "p",
                       {
                         children: [
-                          i.jsx("span", { children: idx === 0 ? T("링 1 · 나", "Ring 1 · Yours") : T("링 2 · 상대", "Ring 2 · Partner") }),
+                          i.jsx("span", { children: idx === 0 ? T("01 나의 링", "01 Yours") : T("02 상대의 링", "02 Partner") }),
                           i.jsx("strong", { children: formatRingOpt(r) })
                         ]
                       },
@@ -739,34 +724,26 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                 ]
               }),
 
-              i.jsx(or, { promotion, setPromotion }),
+              i.jsx(or, { promotion, setPromotion, collapsible: true }),
 
               i.jsxs("div", {
-                className: "product-total",
-                children: [
-                  i.jsx("span", { children: T("결제 예정 금액 (2개 세트)", "Total (2-Ring Set)") }),
-                  i.jsx("strong", { children: Tt(setPrice) })
-                ]
-              }),
-
-              i.jsxs("div", {
-                className: "add-area",
+                className: "atelier-cta-group",
                 children: [
                   showError &&
                     i.jsx("p", {
                       className: "selection-error",
                       role: "alert",
-                      children: T("링 1과 링 2의 호수 또는 무료 사이즈키트를 모두 선택해 주세요.", "Please choose a size or free sizing kit for both Ring 1 and Ring 2.")
+                      children: T("두 링의 호수 또는 무료 사이즈키트를 모두 선택해 주세요.", "Please choose a size or free sizing kit for both rings.")
                     }),
                   i.jsxs("div", {
                     className: "add-buttons",
                     children: [
-                      i.jsx("button", { type: "button", className: "btn dark full", onClick: () => handleAction(false), children: T("장바구니 담기", "Add Set") }),
+                      i.jsx("button", { type: "button", className: "btn outline-ink full", onClick: () => handleAction(false), children: T("장바구니 담기", "Add to Bag") }),
                       i.jsxs("button", {
                         type: "button",
-                        className: "btn accent full",
+                        className: "btn dark full",
                         onClick: () => handleAction(true),
-                        children: [T("세트 바로 구매", "Buy Set Now"), i.jsx(Tl, { size: 18 })]
+                        children: [T("바로 구매", "Buy Set"), " · ", Tt(setPrice)]
                       })
                     ]
                   })
@@ -777,173 +754,119 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
         ]
       }),
 
-      // 2. Ultra-Minimal Dark Function Bento (Visual-First, Zero Paragraphs)
-      i.jsxs("section", {
-        className: "pdp-bento-stage",
-        children: [
-          i.jsxs("div", {
-            className: "pdp-bento-inner",
-            children: [
-              i.jsxs("div", {
-                className: "pdp-minimal-head dark-head",
-                children: [
-                  i.jsx("span", { className: "eyebrow", children: "CORE FUNCTIONS" }),
-                  i.jsx("h2", { children: T("화면 없이, 둘의 리듬을 잇다.", "No screen. Attuned to two.") })
-                ]
-              }),
-              i.jsxs("div", {
-                className: "pdp-bento-main-grid",
-                children: [
-                  i.jsxs("article", {
-                    className: "pdp-bento-card",
-                    children: [
-                      i.jsxs("div", {
-                        className: "pdp-bento-meta",
-                        children: [
-                          i.jsx("span", { className: "eyebrow", children: "INNER SENSOR" }),
-                          i.jsx("h3", { children: T("수면 · 심박 · 활동 자동 기록", "Sleep · Heart · Activity") }),
-                          i.jsx("p", { children: T("내측 광학(PPG) · 모션 · 피부 온도 센서", "Optical PPG, 3D motion & skin temp sensors") })
-                        ]
-                      }),
-                      i.jsx("img", {
-                        className: "bento-sensor-img",
-                        src: `${Fe}pdp-trio-sensor.webp?v=${ASSET_VER}`,
-                        alt: T("사이링 내측 광학 센서", "SAI Ring inner sensor"),
-                        loading: "lazy"
-                      })
-                    ]
-                  }),
-                  i.jsxs("article", {
-                    className: "pdp-bento-card",
-                    children: [
-                      i.jsxs("div", {
-                        className: "pdp-bento-meta",
-                        children: [
-                          i.jsx("span", { className: "eyebrow", children: T("SAI APP · 구독료 0원", "SAI APP · ₩0 FOREVER") }),
-                          i.jsx("h3", { children: T("우리 · 순간 · 나, 같은 호흡", "Us · Moments · Me & Breathe") }),
-                          i.jsx("p", { children: T("원하는 기록만 나누고 실시간 호흡으로 연결", "Selective sharing & synchronized breathing") })
-                        ]
-                      }),
-                      i.jsxs("div", {
-                        className: "bento-phones-pair",
-                        children: [
-                          i.jsx("img", { src: `${Fe}app-v2-us.webp?v=${ASSET_VER}`, alt: T("우리 홈 화면", "Us Home"), loading: "lazy" }),
-                          i.jsx("img", { src: `${Fe}app-v2-breathe.webp?v=${ASSET_VER}`, alt: T("함께 호흡 화면", "Shared Breathing"), loading: "lazy" })
-                        ]
-                      })
-                    ]
-                  })
-                ]
-              }),
-              i.jsxs("div", {
-                className: "pdp-bento-stats",
-                children: [
-                  ["2.6g", T("초경량 티타늄", "Featherlight Titanium")],
-                  [T("최대 7일", "Up to 7d"), T("배터리 지속", "Battery Life")],
-                  ["5ATM", T("샤워 · 일상 방수", "Water-Resistant")],
-                  [T("무보간", "Honest Data"), T("빈 구간 정직한 비움", "Zero Fake Interpolation")]
-                ].map(([val, labelTxt]) =>
-                  i.jsxs(
-                    "div",
-                    {
-                      className: "pdp-stat-tile",
-                      children: [i.jsx("strong", { children: val }), i.jsx("span", { children: labelTxt })]
-                    },
-                    val
-                  )
-                )
-              })
-            ]
-          })
-        ]
-      }),
-
-      // 3. Minimal Trio Finishes + Comfort & 2-Set Box Visuals
-      i.jsxs("section", {
-        className: "pdp-minimal-gallery-section",
-        children: [
-          i.jsxs("div", {
-            className: "pdp-minimal-head",
-            children: [
-              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "THREE FINISHES" }),
-              i.jsx("h2", { children: T("같은 실루엣, 각자의 컬러.", "One silhouette. Each your own.") })
-            ]
-          }),
-          i.jsxs("div", {
-            className: "pdp-trio-stage minimal-trio",
-            children: [
-              i.jsx("img", {
-                src: `${Fe}pdp-trio-main.webp?v=${ASSET_VER}`,
-                alt: T("사이링 3가지 컬러", "SAI Ring 3 finishes"),
-                loading: "lazy"
-              }),
-              i.jsx("div", {
-                className: "pdp-swatch-pills",
-                children: [
-                  ["rosegold", T("로즈골드", "Rose Gold")],
-                  ["silver", T("실버", "Satin Silver")],
-                  ["gold", T("골드", "Champagne Gold")]
-                ].map(([k, nm]) =>
-                  i.jsxs("span", { className: "swatch-pill", children: [i.jsx("i", { className: "swatch " + k }), nm] }, k)
-                )
-              })
-            ]
-          }),
-
-          i.jsxs("div", {
-            className: "pdp-duo-visual-grid",
-            children: [
-              i.jsxs("article", {
-                className: "pdp-photo-tile",
-                children: [
-                  i.jsx("img", {
-                    src: `${Fe}pdp-morning-hands-v3.webp?v=${ASSET_VER}`,
-                    alt: T("아침 침구 위 사이링을 착용한 두 손", "Hands wearing SAI Rings on morning linen"),
+      // 2. Museum Editorial Photography Diptych (Zero Overlay Text, Pure Quiet Luxury)
+      i.jsx("section", {
+        className: "pdp-editorial-diptych",
+        children: i.jsxs("div", {
+          className: "pdp-diptych-grid",
+          children: [
+            i.jsxs("figure", {
+              className: "pdp-diptych-item",
+              children: [
+                i.jsx("div", {
+                  className: "pdp-diptych-frame",
+                  children: i.jsx("img", {
+                    src: `${Fe}pdp-morning-couple-v4.webp?v=${ASSET_VER}`,
+                    alt: T("아침 린넨 침구 위 사이링을 착용한 두 사람의 손", "Two hands wearing SAI Rings on morning linen"),
                     loading: "lazy"
-                  }),
-                  i.jsxs("div", {
-                    className: "pdp-photo-caption",
-                    children: [
-                      i.jsx("span", { className: "eyebrow", children: "24/7 COMFORT" }),
-                      i.jsx("h3", { children: T("잠들 때부터 아침까지 가볍게.", "Effortless day and night.") })
-                    ]
                   })
-                ]
-              }),
-              i.jsxs("article", {
-                className: "pdp-cradle-tile",
-                children: [
-                  i.jsxs("div", {
-                    children: [
-                      i.jsx("span", { className: "eyebrow accent-eyebrow", children: "IN THE BOX · 2 SET" }),
-                      i.jsx("h3", { children: T("전용 충전 크래들 2세트 기본 포함", "Includes Two Charging Cradles") }),
-                      i.jsxs("div", {
-                        className: "pdp-box-chips",
-                        children: [
-                          i.jsx("span", { children: T("사이링 × 2", "SAI Ring × 2") }),
-                          i.jsx("span", { children: T("전용 크래들 × 2", "Cradles × 2") }),
-                          i.jsx("span", { children: T("USB-C × 2", "USB-C × 2") }),
-                          i.jsx("span", { children: T("무료 사이즈키트 옵션", "Free Sizing Kit Option") })
-                        ]
-                      })
-                    ]
-                  }),
-                  i.jsx("div", {
-                    className: "pdp-cradle-illust",
-                    children: i.jsx("img", {
-                      src: `${Fe}pdp-charger-cradle.svg?v=${ASSET_VER}`,
-                      alt: T("마그네틱 충전 크래들", "Magnetic charging cradle"),
-                      loading: "lazy"
-                    })
+                }),
+                i.jsxs("figcaption", {
+                  children: [
+                    i.jsx("span", { className: "eyebrow", children: "01 · EVERYDAY COMFORT" }),
+                    i.jsx("h3", { children: T("잠들 때부터 아침까지, 2.6g 티타늄.", "2.6g brushed titanium, day through night.") })
+                  ]
+                })
+              ]
+            }),
+            i.jsxs("figure", {
+              className: "pdp-diptych-item",
+              children: [
+                i.jsx("div", {
+                  className: "pdp-diptych-frame",
+                  children: i.jsx("img", {
+                    src: `${Fe}pdp-cradle-pair-v4.webp?v=${ASSET_VER}`,
+                    alt: T("트래버틴 스톤 위 두 개의 사이링과 전용 충전 크래들 세트", "Two SAI Rings docked in anodized aluminum charging cradles on travertine"),
+                    loading: "lazy"
                   })
-                ]
-              })
-            ]
-          })
-        ]
+                }),
+                i.jsxs("figcaption", {
+                  children: [
+                    i.jsx("span", { className: "eyebrow", children: "02 · COUPLE SET" }),
+                    i.jsx("h3", { children: T("전용 알루미늄 크래들 2세트 기본 포함.", "Two size-matched charging cradles included.") })
+                  ]
+                })
+              ]
+            })
+          ]
+        })
       }),
 
-      // 4. Compact 2-Column Spec Table + Clean Return CTA
+      // 3. Borderless Obsidian Atelier Stage (Inner Sensor + App Screens + Hairline Metrics)
+      i.jsx("section", {
+        className: "pdp-atelier-dark",
+        children: i.jsxs("div", {
+          className: "pdp-atelier-dark-inner",
+          children: [
+            i.jsxs("div", {
+              className: "pdp-atelier-row",
+              children: [
+                i.jsxs("div", {
+                  className: "pdp-atelier-copy",
+                  children: [
+                    i.jsx("span", { className: "eyebrow", children: "THREE FINISHES · INNER SENSOR" }),
+                    i.jsxs("h2", { children: [T("화면 없이 기록하고,", "No screen."), i.jsx("br", {}), T("조용히 이어집니다.", "Quietly attuned.")] }),
+                    i.jsx("p", { children: T("로즈골드 · 실버 · 골드 / 광학 심박(PPG) · 3축 모션 · 피부 온도", "Rose Gold · Silver · Gold / Optical PPG · 3D Motion · Skin Temp") })
+                  ]
+                }),
+                i.jsx("div", {
+                  className: "pdp-atelier-sensor-visual",
+                  children: i.jsx("img", {
+                    src: `${Fe}pdp-trio-sensor.webp?v=${ASSET_VER}`,
+                    alt: T("사이링 3가지 컬러와 내측 광학 센서", "SAI Ring three finishes and inner sensor"),
+                    loading: "lazy"
+                  })
+                })
+              ]
+            }),
+
+            i.jsxs("div", {
+              className: "pdp-atelier-row pdp-atelier-app-row",
+              children: [
+                i.jsxs("div", {
+                  className: "pdp-atelier-copy",
+                  children: [
+                    i.jsx("span", { className: "eyebrow", children: "SAI APP · LIFETIME ₩0" }),
+                    i.jsxs("h3", { children: [T("원하는 기록만 나누고,", "Share what you choose,"), i.jsx("br", {}), T("같은 숨으로 연결.", "breathe in sync.")] }),
+                    i.jsx("p", { children: T("우리 · 순간 · 나 — 월 구독료 없이 평생 무료", "Us · Moments · Me — ₩0 forever") })
+                  ]
+                }),
+                i.jsxs("div", {
+                  className: "pdp-atelier-phones",
+                  children: [
+                    i.jsx("img", { src: `${Fe}app-v2-us.webp?v=${ASSET_VER}`, alt: T("우리 홈 화면", "Us Home"), loading: "lazy" }),
+                    i.jsx("img", { src: `${Fe}app-v2-breathe.webp?v=${ASSET_VER}`, alt: T("함께 호흡 화면", "Shared Breathing"), loading: "lazy" })
+                  ]
+                })
+              ]
+            }),
+
+            i.jsx("div", {
+              className: "pdp-hairline-metrics",
+              children: [
+                ["2.6g", T("초경량 티타늄", "Featherlight Titanium")],
+                [T("최대 7일", "Up to 7 Days"), T("배터리 지속", "Battery Life")],
+                ["5ATM", T("일상 · 샤워 방수", "Water-Resistant")],
+                [T("평생 0원", "₩0 Forever"), T("앱 구독료 없음", "No Subscription")]
+              ].map(([val, lbl]) =>
+                i.jsxs("div", { className: "pdp-hairline-metric", children: [i.jsx("strong", { children: val }), i.jsx("span", { children: lbl })] }, val)
+              )
+            })
+          ]
+        })
+      }),
+
+      // 4. Compact 2-Column Hairline Specifications
       i.jsxs("section", {
         className: "pdp-specs-section compact-specs",
         children: [
@@ -2247,35 +2170,35 @@ function Hh() {
 
   return i.jsxs(i.Fragment, {
     children: [
-      // Act 1: Faceless Real-SAI-Ring Golden Dusk Hero + Crisp Minimal Copy
+      // Act 1: Quiet-Luxury 35mm Editorial Hero + Minimal Architectural Copy
       i.jsxs("section", {
         className: "hero",
         children: [
           i.jsx("img", {
             className: "hero-image",
-            src: `${Fe}hero-hands-dusk-v3.webp?v=${ASSET_VER}`,
-            alt: T("사이링을 착용한 두 사람의 손", "Two hands wearing SAI Rings at golden dusk"),
+            src: `${Fe}hero-editorial-v4.webp?v=${ASSET_VER}`,
+            alt: T("사이링을 착용한 두 사람", "A couple wearing SAI Rings in afternoon sunlight"),
             fetchPriority: "high"
           }),
           i.jsx("div", { className: "hero-scrim", "aria-hidden": "true" }),
           i.jsxs("div", {
             className: "hero-copy",
             children: [
-              i.jsx("span", { className: "hero-eyebrow", children: "SAI RING · COUPLE SET" }),
+              i.jsx("span", { className: "hero-eyebrow", children: "SAI RING · FOR TWO" }),
               i.jsxs("h1", {
                 children: [T("서로 다른 일상,", "Different days,"), i.jsx("br", {}), T("우리만의 사이.", "one space between us.")]
               }),
-              i.jsx("p", { children: T("둘을 잇는 스마트 커플링.", "The smart ring crafted for two.") }),
+              i.jsx("p", { children: T("둘을 잇는 스마트 커플링.", "Smart rings crafted for two.") }),
               i.jsx("div", {
                 className: "hero-actions",
-                children: i.jsxs("a", { className: "btn accent", href: "#/shop", children: [T("사이링 세트 보기", "Explore Couple Set"), i.jsx(Tl, { size: 17 })] })
+                children: i.jsxs("a", { className: "btn light", href: "#/shop", children: [T("사이링 세트 보기", "Explore Couple Set"), i.jsx(Tl, { size: 16 })] })
               })
             ]
           })
         ]
       }),
 
-      // Act 2: Story Rail (Headline Only -> Visual Cards)
+      // Act 2: Story Rail (Headline Only -> 3 Editorial 35mm Portraits)
       i.jsxs("section", {
         id: "story",
         className: "story-section",
@@ -2283,7 +2206,7 @@ function Hh() {
           i.jsxs("div", {
             className: "section-intro minimal-intro",
             children: [
-              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "PHILOSOPHY" }),
+              i.jsx("span", { className: "eyebrow", children: "PHILOSOPHY" }),
               i.jsxs("h2", { children: [T("같아지지 않아도", "Together,"), i.jsx("br", {}), T("함께일 수 있도록.", "each at your own pace.")] })
             ]
           }),
@@ -2297,9 +2220,9 @@ function Hh() {
                 {
                   className: "story-card",
                   children: [
-                    i.jsx("img", { src: Fe + st.image + ".webp", alt: st.tag, loading: "lazy" }),
+                    i.jsx("img", { src: `${Fe}${st.image}.webp?v=${ASSET_VER}`, alt: st.tag, loading: "lazy" }),
                     i.jsx("div", { className: "card-shade" }),
-                    i.jsxs("span", { className: "card-tag", children: [i.jsx(st.icon, { size: 16, weight: "light" }), st.tag] }),
+                    i.jsx("span", { className: "card-tag", children: st.tag }),
                     i.jsx("button", {
                       type: "button",
                       className: "card-toggle icon",
@@ -2347,7 +2270,7 @@ function Hh() {
           i.jsxs("div", {
             className: "story-modal-grid",
             children: [
-              i.jsx("img", { src: Fe + stories[storyModalIdx].image + ".webp", alt: stories[storyModalIdx].tag }),
+              i.jsx("img", { src: `${Fe}${stories[storyModalIdx].image}.webp?v=${ASSET_VER}`, alt: stories[storyModalIdx].tag }),
               i.jsxs("div", {
                 className: "story-modal-copy",
                 children: [
@@ -2377,7 +2300,7 @@ function Hh() {
               i.jsxs("div", {
                 className: "app-identity-badge",
                 children: [
-                  i.jsx(SaiAppEmblem, { variant: "dark", size: 42 }),
+                  i.jsx(SaiAppEmblem, { variant: "dark", size: 38 }),
                   i.jsxs("div", {
                     children: [
                       i.jsx("span", { className: "eyebrow", children: "SAI APP" }),
@@ -2395,7 +2318,7 @@ function Hh() {
         ]
       }),
 
-      // Act 4: Couple Set Feature Section
+      // Act 4: Couple Set Feature Section (Editorial Hairline Note, Zero Pill Clutter)
       i.jsxs("section", {
         id: "ring",
         className: "feature",
@@ -2403,17 +2326,13 @@ function Hh() {
           i.jsxs("div", {
             className: "feature-copy",
             children: [
-              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "2 RINGS · COUPLE SET" }),
+              i.jsx("span", { className: "eyebrow", children: "COUPLE SET · 2 RINGS" }),
               i.jsxs("h2", { children: [T("둘이 함께 고르는", "Chosen by two,"), i.jsx("br", {}), T("작은 시작.", "worn every day.")] }),
-              i.jsxs("div", {
-                className: "feature-specs-mini",
-                children: [
-                  i.jsx("span", { children: T("기본 2개 세트", "2-Ring Set") }),
-                  i.jsx("span", { children: T("로즈골드 · 실버 · 골드", "3 Finishes") }),
-                  i.jsx("span", { children: T("무료 사이즈키트", "Free Sizing Kit") })
-                ]
+              i.jsx("p", {
+                className: "feature-quiet-meta",
+                children: T("기본 2개 세트 · 로즈골드 / 실버 / 골드 · 무료 사이즈키트", "2-Ring Couple Set · 3 Titanium Finishes · Free Sizing Kit")
               }),
-              i.jsxs("a", { href: "#/shop", className: "btn dark", children: [T("사이링 세트 구성하기", "Configure Couple Set"), i.jsx(Tl, { size: 17 })] })
+              i.jsxs("a", { href: "#/shop", className: "btn dark", children: [T("사이링 세트 구성하기", "Configure Couple Set"), i.jsx(Tl, { size: 16 })] })
             ]
           }),
           i.jsx("img", {
@@ -2438,7 +2357,7 @@ function Th() {
       i.jsxs("div", {
         className: "faq-intro",
         children: [
-          i.jsx("span", { className: "eyebrow accent-eyebrow", children: "FAQ" }),
+          i.jsx("span", { className: "eyebrow", children: "FAQ" }),
           i.jsx("h2", { children: T("자주 묻는 질문", "Questions") })
         ]
       }),
