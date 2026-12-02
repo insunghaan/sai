@@ -49,7 +49,8 @@ Error generating stack: `+a.message+`
 `).replace(n6,"")}function Ps(l,t){return t=Is(t),Is(l)===t}function ml(l,t,e,a,n,u){switch(e){case"children":typeof a=="string"?t==="body"||t==="textarea"&&a===""||ea(l,a):(typeof a=="number"||typeof a=="bigint")&&t!=="body"&&ea(l,""+a);break;case"className":qn(l,"class",a);break;case"tabIndex":qn(l,"tabindex",a);break;case"dir":case"role":case"viewBox":case"width":case"height":qn(l,e,a);break;case"style":I0(l,a,u);break;case"data":if(t!=="object"){qn(l,"data",a);break}case"src":case"href":if(a===""&&(t!=="a"||e!=="href")){l.removeAttribute(e);break}if(a==null||typeof a=="function"||typeof a=="symbol"||typeof a=="boolean"){l.removeAttribute(e);break}a=Yn(""+a),l.setAttribute(e,a);break;case"action":case"formAction":if(typeof a=="function"){l.setAttribute(e,"javascript:throw new Error('A React form was unexpectedly submitted. If you called form.submit() manually, consider using form.requestSubmit() instead. If you\\'re trying to use event.stopPropagation() in a submit event handler, consider also calling event.preventDefault().')");break}else typeof u=="function"&&(e==="formAction"?(t!=="input"&&ml(l,t,"name",n.name,n,null),ml(l,t,"formEncType",n.formEncType,n,null),ml(l,t,"formMethod",n.formMethod,n,null),ml(l,t,"formTarget",n.formTarget,n,null)):(ml(l,t,"encType",n.encType,n,null),ml(l,t,"method",n.method,n,null),ml(l,t,"target",n.target,n,null)));if(a==null||typeof a=="symbol"||typeof a=="boolean"){l.removeAttribute(e);break}a=Yn(""+a),l.setAttribute(e,a);break;case"onClick":a!=null&&(l.onclick=Lt);break;case"onScroll":a!=null&&P("scroll",l);break;case"onScrollEnd":a!=null&&P("scrollend",l);break;case"dangerouslySetInnerHTML":if(a!=null){if(typeof a!="object"||!("__html"in a))throw Error(d(61));if(e=a.__html,e!=null){if(n.children!=null)throw Error(d(60));l.innerHTML=e}}break;case"multiple":l.multiple=a&&typeof a!="function"&&typeof a!="symbol";break;case"muted":l.muted=a&&typeof a!="function"&&typeof a!="symbol";break;case"suppressContentEditableWarning":case"suppressHydrationWarning":case"defaultValue":case"defaultChecked":case"innerHTML":case"ref":break;case"autoFocus":break;case"xlinkHref":if(a==null||typeof a=="function"||typeof a=="boolean"||typeof a=="symbol"){l.removeAttribute("xlink:href");break}e=Yn(""+a),l.setAttributeNS("http://www.w3.org/1999/xlink","xlink:href",e);break;case"contentEditable":case"spellCheck":case"draggable":case"value":case"autoReverse":case"externalResourcesRequired":case"focusable":case"preserveAlpha":a!=null&&typeof a!="function"&&typeof a!="symbol"?l.setAttribute(e,""+a):l.removeAttribute(e);break;case"inert":case"allowFullScreen":case"async":case"autoPlay":case"controls":case"default":case"defer":case"disabled":case"disablePictureInPicture":case"disableRemotePlayback":case"formNoValidate":case"hidden":case"loop":case"noModule":case"noValidate":case"open":case"playsInline":case"readOnly":case"required":case"reversed":case"scoped":case"seamless":case"itemScope":a&&typeof a!="function"&&typeof a!="symbol"?l.setAttribute(e,""):l.removeAttribute(e);break;case"capture":case"download":a===!0?l.setAttribute(e,""):a!==!1&&a!=null&&typeof a!="function"&&typeof a!="symbol"?l.setAttribute(e,a):l.removeAttribute(e);break;case"cols":case"rows":case"size":case"span":a!=null&&typeof a!="function"&&typeof a!="symbol"&&!isNaN(a)&&1<=a?l.setAttribute(e,a):l.removeAttribute(e);break;case"rowSpan":case"start":a==null||typeof a=="function"||typeof a=="symbol"||isNaN(a)?l.removeAttribute(e):l.setAttribute(e,a);break;case"popover":P("beforetoggle",l),P("toggle",l),Vn(l,"popover",a);break;case"xlinkActuate":qt(l,"http://www.w3.org/1999/xlink","xlink:actuate",a);break;case"xlinkArcrole":qt(l,"http://www.w3.org/1999/xlink","xlink:arcrole",a);break;case"xlinkRole":qt(l,"http://www.w3.org/1999/xlink","xlink:role",a);break;case"xlinkShow":qt(l,"http://www.w3.org/1999/xlink","xlink:show",a);break;case"xlinkTitle":qt(l,"http://www.w3.org/1999/xlink","xlink:title",a);break;case"xlinkType":qt(l,"http://www.w3.org/1999/xlink","xlink:type",a);break;case"xmlBase":qt(l,"http://www.w3.org/XML/1998/namespace","xml:base",a);break;case"xmlLang":qt(l,"http://www.w3.org/XML/1998/namespace","xml:lang",a);break;case"xmlSpace":qt(l,"http://www.w3.org/XML/1998/namespace","xml:space",a);break;case"is":Vn(l,"is",a);break;case"innerText":case"textContent":break;default:(!(2<e.length)||e[0]!=="o"&&e[0]!=="O"||e[1]!=="n"&&e[1]!=="N")&&(e=_r.get(e)||e,Vn(l,e,a))}}function t0(l,t,e,a,n,u){switch(e){case"style":I0(l,a,u);break;case"dangerouslySetInnerHTML":if(a!=null){if(typeof a!="object"||!("__html"in a))throw Error(d(61));if(e=a.__html,e!=null){if(n.children!=null)throw Error(d(60));l.innerHTML=e}}break;case"children":typeof a=="string"?ea(l,a):(typeof a=="number"||typeof a=="bigint")&&ea(l,""+a);break;case"onScroll":a!=null&&P("scroll",l);break;case"onScrollEnd":a!=null&&P("scrollend",l);break;case"onClick":a!=null&&(l.onclick=Lt);break;case"suppressContentEditableWarning":case"suppressHydrationWarning":case"innerHTML":case"ref":break;case"innerText":case"textContent":break;default:if(!Q0.hasOwnProperty(e))l:{if(e[0]==="o"&&e[1]==="n"&&(n=e.endsWith("Capture"),t=e.slice(2,n?e.length-7:void 0),u=l[Pl]||null,u=u!=null?u[e]:null,typeof u=="function"&&l.removeEventListener(t,u,n),typeof a=="function")){typeof u!="function"&&u!==null&&(e in l?l[e]=null:l.hasAttribute(e)&&l.removeAttribute(e)),l.addEventListener(t,a,n);break l}e in l?l[e]=a:a===!0?l.setAttribute(e,""):Vn(l,e,a)}}}function Kl(l,t,e){switch(t){case"div":case"span":case"svg":case"path":case"a":case"g":case"p":case"li":break;case"img":P("error",l),P("load",l);var a=!1,n=!1,u;for(u in e)if(e.hasOwnProperty(u)){var c=e[u];if(c!=null)switch(u){case"src":a=!0;break;case"srcSet":n=!0;break;case"children":case"dangerouslySetInnerHTML":throw Error(d(137,t));default:ml(l,t,u,c,e,null)}}n&&ml(l,t,"srcSet",e.srcSet,e,null),a&&ml(l,t,"src",e.src,e,null);return;case"input":P("invalid",l);var f=u=c=n=null,r=null,g=null;for(a in e)if(e.hasOwnProperty(a)){var A=e[a];if(A!=null)switch(a){case"name":n=A;break;case"type":c=A;break;case"checked":r=A;break;case"defaultChecked":g=A;break;case"value":u=A;break;case"defaultValue":f=A;break;case"children":case"dangerouslySetInnerHTML":if(A!=null)throw Error(d(137,t));break;default:ml(l,t,a,A,e,null)}}F0(l,u,f,r,g,c,n,!1);return;case"select":P("invalid",l),a=c=u=null;for(n in e)if(e.hasOwnProperty(n)&&(f=e[n],f!=null))switch(n){case"value":u=f;break;case"defaultValue":c=f;break;case"multiple":a=f;default:ml(l,t,n,f,e,null)}t=u,e=c,l.multiple=!!a,t!=null?ta(l,!!a,t,!1):e!=null&&ta(l,!!a,e,!0);return;case"textarea":P("invalid",l),u=n=a=null;for(c in e)if(e.hasOwnProperty(c)&&(f=e[c],f!=null))switch(c){case"value":a=f;break;case"defaultValue":n=f;break;case"children":u=f;break;case"dangerouslySetInnerHTML":if(f!=null)throw Error(d(91));break;default:ml(l,t,c,f,e,null)}$0(l,a,n,u);return;case"option":for(r in e)if(e.hasOwnProperty(r)&&(a=e[r],a!=null))switch(r){case"selected":l.selected=a&&typeof a!="function"&&typeof a!="symbol";break;default:ml(l,t,r,a,e,null)}return;case"dialog":P("beforetoggle",l),P("toggle",l),P("cancel",l),P("close",l);break;case"iframe":case"object":P("load",l);break;case"video":case"audio":for(a=0;a<Sn.length;a++)P(Sn[a],l);break;case"image":P("error",l),P("load",l);break;case"details":P("toggle",l);break;case"embed":case"source":case"link":P("error",l),P("load",l);case"area":case"base":case"br":case"col":case"hr":case"keygen":case"meta":case"param":case"track":case"wbr":case"menuitem":for(g in e)if(e.hasOwnProperty(g)&&(a=e[g],a!=null))switch(g){case"children":case"dangerouslySetInnerHTML":throw Error(d(137,t));default:ml(l,t,g,a,e,null)}return;default:if(yc(t)){for(A in e)e.hasOwnProperty(A)&&(a=e[A],a!==void 0&&t0(l,t,A,a,e,void 0));return}}for(f in e)e.hasOwnProperty(f)&&(a=e[f],a!=null&&ml(l,t,f,a,e,null))}function u6(l,t,e,a){switch(t){case"div":case"span":case"svg":case"path":case"a":case"g":case"p":case"li":break;case"input":var n=null,u=null,c=null,f=null,r=null,g=null,A=null;for(S in e){var z=e[S];if(e.hasOwnProperty(S)&&z!=null)switch(S){case"checked":break;case"value":break;case"defaultValue":r=z;default:a.hasOwnProperty(S)||ml(l,t,S,null,a,z)}}for(var v in a){var S=a[v];if(z=e[v],a.hasOwnProperty(v)&&(S!=null||z!=null))switch(v){case"type":u=S;break;case"name":n=S;break;case"checked":g=S;break;case"defaultChecked":A=S;break;case"value":c=S;break;case"defaultValue":f=S;break;case"children":case"dangerouslySetInnerHTML":if(S!=null)throw Error(d(137,t));break;default:S!==z&&ml(l,t,v,S,a,z)}}dc(l,c,f,r,g,A,u,n);return;case"select":S=c=f=v=null;for(u in e)if(r=e[u],e.hasOwnProperty(u)&&r!=null)switch(u){case"value":break;case"multiple":S=r;default:a.hasOwnProperty(u)||ml(l,t,u,null,a,r)}for(n in a)if(u=a[n],r=e[n],a.hasOwnProperty(n)&&(u!=null||r!=null))switch(n){case"value":v=u;break;case"defaultValue":f=u;break;case"multiple":c=u;default:u!==r&&ml(l,t,n,u,a,r)}t=f,e=c,a=S,v!=null?ta(l,!!e,v,!1):!!a!=!!e&&(t!=null?ta(l,!!e,t,!0):ta(l,!!e,e?[]:"",!1));return;case"textarea":S=v=null;for(f in e)if(n=e[f],e.hasOwnProperty(f)&&n!=null&&!a.hasOwnProperty(f))switch(f){case"value":break;case"children":break;default:ml(l,t,f,null,a,n)}for(c in a)if(n=a[c],u=e[c],a.hasOwnProperty(c)&&(n!=null||u!=null))switch(c){case"value":v=n;break;case"defaultValue":S=n;break;case"children":break;case"dangerouslySetInnerHTML":if(n!=null)throw Error(d(91));break;default:n!==u&&ml(l,t,c,n,a,u)}k0(l,v,S);return;case"option":for(var V in e)if(v=e[V],e.hasOwnProperty(V)&&v!=null&&!a.hasOwnProperty(V))switch(V){case"selected":l.selected=!1;break;default:ml(l,t,V,null,a,v)}for(r in a)if(v=a[r],S=e[r],a.hasOwnProperty(r)&&v!==S&&(v!=null||S!=null))switch(r){case"selected":l.selected=v&&typeof v!="function"&&typeof v!="symbol";break;default:ml(l,t,r,v,a,S)}return;case"img":case"link":case"area":case"base":case"br":case"col":case"embed":case"hr":case"keygen":case"meta":case"param":case"source":case"track":case"wbr":case"menuitem":for(var K in e)v=e[K],e.hasOwnProperty(K)&&v!=null&&!a.hasOwnProperty(K)&&ml(l,t,K,null,a,v);for(g in a)if(v=a[g],S=e[g],a.hasOwnProperty(g)&&v!==S&&(v!=null||S!=null))switch(g){case"children":case"dangerouslySetInnerHTML":if(v!=null)throw Error(d(137,t));break;default:ml(l,t,g,v,a,S)}return;default:if(yc(t)){for(var yl in e)v=e[yl],e.hasOwnProperty(yl)&&v!==void 0&&!a.hasOwnProperty(yl)&&t0(l,t,yl,void 0,a,v);for(A in a)v=a[A],S=e[A],!a.hasOwnProperty(A)||v===S||v===void 0&&S===void 0||t0(l,t,A,v,a,S);return}}for(var m in e)v=e[m],e.hasOwnProperty(m)&&v!=null&&!a.hasOwnProperty(m)&&ml(l,t,m,null,a,v);for(z in a)v=a[z],S=e[z],!a.hasOwnProperty(z)||v===S||v==null&&S==null||ml(l,t,z,v,a,S)}function l2(l){switch(l){case"css":case"script":case"font":case"img":case"image":case"input":case"link":return!0;default:return!1}}function c6(){if(typeof performance.getEntriesByType=="function"){for(var l=0,t=0,e=performance.getEntriesByType("resource"),a=0;a<e.length;a++){var n=e[a],u=n.transferSize,c=n.initiatorType,f=n.duration;if(u&&f&&l2(c)){for(c=0,f=n.responseEnd,a+=1;a<e.length;a++){var r=e[a],g=r.startTime;if(g>f)break;var A=r.transferSize,z=r.initiatorType;A&&l2(z)&&(r=r.responseEnd,c+=A*(r<f?1:(f-g)/(r-g)))}if(--a,t+=8*(u+c)/(n.duration/1e3),l++,10<l)break}}if(0<l)return t/l/1e6}return navigator.connection&&(l=navigator.connection.downlink,typeof l=="number")?l:5}var e0=null,a0=null;function Zu(l){return l.nodeType===9?l:l.ownerDocument}function t2(l){switch(l){case"http://www.w3.org/2000/svg":return 1;case"http://www.w3.org/1998/Math/MathML":return 2;default:return 0}}function e2(l,t){if(l===0)switch(t){case"svg":return 1;case"math":return 2;default:return 0}return l===1&&t==="foreignObject"?0:l}function n0(l,t){return l==="textarea"||l==="noscript"||typeof t.children=="string"||typeof t.children=="number"||typeof t.children=="bigint"||typeof t.dangerouslySetInnerHTML=="object"&&t.dangerouslySetInnerHTML!==null&&t.dangerouslySetInnerHTML.__html!=null}var u0=null;function i6(){var l=window.event;return l&&l.type==="popstate"?l===u0?!1:(u0=l,!0):(u0=null,!1)}var a2=typeof setTimeout=="function"?setTimeout:void 0,f6=typeof clearTimeout=="function"?clearTimeout:void 0,n2=typeof Promise=="function"?Promise:void 0,s6=typeof queueMicrotask=="function"?queueMicrotask:typeof n2<"u"?function(l){return n2.resolve(null).then(l).catch(r6)}:a2;function r6(l){setTimeout(function(){throw l})}function xe(l){return l==="head"}function u2(l,t){var e=t,a=0;do{var n=e.nextSibling;if(l.removeChild(e),n&&n.nodeType===8)if(e=n.data,e==="/$"||e==="/&"){if(a===0){l.removeChild(n),Da(t);return}a--}else if(e==="$"||e==="$?"||e==="$~"||e==="$!"||e==="&")a++;else if(e==="html")An(l.ownerDocument.documentElement);else if(e==="head"){e=l.ownerDocument.head,An(e);for(var u=e.firstChild;u;){var c=u.nextSibling,f=u.nodeName;u[qa]||f==="SCRIPT"||f==="STYLE"||f==="LINK"&&u.rel.toLowerCase()==="stylesheet"||e.removeChild(u),u=c}}else e==="body"&&An(l.ownerDocument.body);e=n}while(e);Da(t)}function c2(l,t){var e=l;l=0;do{var a=e.nextSibling;if(e.nodeType===1?t?(e._stashedDisplay=e.style.display,e.style.display="none"):(e.style.display=e._stashedDisplay||"",e.getAttribute("style")===""&&e.removeAttribute("style")):e.nodeType===3&&(t?(e._stashedText=e.nodeValue,e.nodeValue=""):e.nodeValue=e._stashedText||""),a&&a.nodeType===8)if(e=a.data,e==="/$"){if(l===0)break;l--}else e!=="$"&&e!=="$?"&&e!=="$~"&&e!=="$!"||l++;e=a}while(e)}function c0(l){var t=l.firstChild;for(t&&t.nodeType===10&&(t=t.nextSibling);t;){var e=t;switch(t=t.nextSibling,e.nodeName){case"HTML":case"HEAD":case"BODY":c0(e),oc(e);continue;case"SCRIPT":case"STYLE":continue;case"LINK":if(e.rel.toLowerCase()==="stylesheet")continue}l.removeChild(e)}}function o6(l,t,e,a){for(;l.nodeType===1;){var n=e;if(l.nodeName.toLowerCase()!==t.toLowerCase()){if(!a&&(l.nodeName!=="INPUT"||l.type!=="hidden"))break}else if(a){if(!l[qa])switch(t){case"meta":if(!l.hasAttribute("itemprop"))break;return l;case"link":if(u=l.getAttribute("rel"),u==="stylesheet"&&l.hasAttribute("data-precedence"))break;if(u!==n.rel||l.getAttribute("href")!==(n.href==null||n.href===""?null:n.href)||l.getAttribute("crossorigin")!==(n.crossOrigin==null?null:n.crossOrigin)||l.getAttribute("title")!==(n.title==null?null:n.title))break;return l;case"style":if(l.hasAttribute("data-precedence"))break;return l;case"script":if(u=l.getAttribute("src"),(u!==(n.src==null?null:n.src)||l.getAttribute("type")!==(n.type==null?null:n.type)||l.getAttribute("crossorigin")!==(n.crossOrigin==null?null:n.crossOrigin))&&u&&l.hasAttribute("async")&&!l.hasAttribute("itemprop"))break;return l;default:return l}}else if(t==="input"&&l.type==="hidden"){var u=n.name==null?null:""+n.name;if(n.type==="hidden"&&l.getAttribute("name")===u)return l}else return l;if(l=Mt(l.nextSibling),l===null)break}return null}function h6(l,t,e){if(t==="")return null;for(;l.nodeType!==3;)if((l.nodeType!==1||l.nodeName!=="INPUT"||l.type!=="hidden")&&!e||(l=Mt(l.nextSibling),l===null))return null;return l}function i2(l,t){for(;l.nodeType!==8;)if((l.nodeType!==1||l.nodeName!=="INPUT"||l.type!=="hidden")&&!t||(l=Mt(l.nextSibling),l===null))return null;return l}function i0(l){return l.data==="$?"||l.data==="$~"}function f0(l){return l.data==="$!"||l.data==="$?"&&l.ownerDocument.readyState!=="loading"}function d6(l,t){var e=l.ownerDocument;if(l.data==="$~")l._reactRetry=t;else if(l.data!=="$?"||e.readyState!=="loading")t();else{var a=function(){t(),e.removeEventListener("DOMContentLoaded",a)};e.addEventListener("DOMContentLoaded",a),l._reactRetry=a}}function Mt(l){for(;l!=null;l=l.nextSibling){var t=l.nodeType;if(t===1||t===3)break;if(t===8){if(t=l.data,t==="$"||t==="$!"||t==="$?"||t==="$~"||t==="&"||t==="F!"||t==="F")break;if(t==="/$"||t==="/&")return null}}return l}var s0=null;function f2(l){l=l.nextSibling;for(var t=0;l;){if(l.nodeType===8){var e=l.data;if(e==="/$"||e==="/&"){if(t===0)return Mt(l.nextSibling);t--}else e!=="$"&&e!=="$!"&&e!=="$?"&&e!=="$~"&&e!=="&"||t++}l=l.nextSibling}return null}function s2(l){l=l.previousSibling;for(var t=0;l;){if(l.nodeType===8){var e=l.data;if(e==="$"||e==="$!"||e==="$?"||e==="$~"||e==="&"){if(t===0)return l;t--}else e!=="/$"&&e!=="/&"||t++}l=l.previousSibling}return null}function r2(l,t,e){switch(t=Zu(e),l){case"html":if(l=t.documentElement,!l)throw Error(d(452));return l;case"head":if(l=t.head,!l)throw Error(d(453));return l;case"body":if(l=t.body,!l)throw Error(d(454));return l;default:throw Error(d(451))}}function An(l){for(var t=l.attributes;t.length;)l.removeAttributeNode(t[0]);oc(l)}var Ht=new Map,o2=new Set;function Ru(l){return typeof l.getRootNode=="function"?l.getRootNode():l.nodeType===9?l:l.ownerDocument}var te=D.d;D.d={f:m6,r:y6,D:p6,C:g6,L:v6,m:S6,X:A6,S:b6,M:x6};function m6(){var l=te.f(),t=Hu();return l||t}function y6(l){var t=Ie(l);t!==null&&t.tag===5&&t.type==="form"?Tf(t):te.r(l)}var Oa=typeof document>"u"?null:document;function h2(l,t,e){var a=Oa;if(a&&typeof t=="string"&&t){var n=St(t);n='link[rel="'+l+'"][href="'+n+'"]',typeof e=="string"&&(n+='[crossorigin="'+e+'"]'),o2.has(n)||(o2.add(n),l={rel:l,crossOrigin:e,href:t},a.querySelector(n)===null&&(t=a.createElement("link"),Kl(t,"link",l),ql(t),a.head.appendChild(t)))}}function p6(l){te.D(l),h2("dns-prefetch",l,null)}function g6(l,t){te.C(l,t),h2("preconnect",l,t)}function v6(l,t,e){te.L(l,t,e);var a=Oa;if(a&&l&&t){var n='link[rel="preload"][as="'+St(t)+'"]';t==="image"&&e&&e.imageSrcSet?(n+='[imagesrcset="'+St(e.imageSrcSet)+'"]',typeof e.imageSizes=="string"&&(n+='[imagesizes="'+St(e.imageSizes)+'"]')):n+='[href="'+St(l)+'"]';var u=n;switch(t){case"style":u=_a(l);break;case"script":u=Ca(l)}Ht.has(u)||(l=N({rel:"preload",href:t==="image"&&e&&e.imageSrcSet?void 0:l,as:t},e),Ht.set(u,l),a.querySelector(n)!==null||t==="style"&&a.querySelector(xn(u))||t==="script"&&a.querySelector(En(u))||(t=a.createElement("link"),Kl(t,"link",l),ql(t),a.head.appendChild(t)))}}function S6(l,t){te.m(l,t);var e=Oa;if(e&&l){var a=t&&typeof t.as=="string"?t.as:"script",n='link[rel="modulepreload"][as="'+St(a)+'"][href="'+St(l)+'"]',u=n;switch(a){case"audioworklet":case"paintworklet":case"serviceworker":case"sharedworker":case"worker":case"script":u=Ca(l)}if(!Ht.has(u)&&(l=N({rel:"modulepreload",href:l},t),Ht.set(u,l),e.querySelector(n)===null)){switch(a){case"audioworklet":case"paintworklet":case"serviceworker":case"sharedworker":case"worker":case"script":if(e.querySelector(En(u)))return}a=e.createElement("link"),Kl(a,"link",l),ql(a),e.head.appendChild(a)}}}function b6(l,t,e){te.S(l,t,e);var a=Oa;if(a&&l){var n=Pe(a).hoistableStyles,u=_a(l);t=t||"default";var c=n.get(u);if(!c){var f={loading:0,preload:null};if(c=a.querySelector(xn(u)))f.loading=5;else{l=N({rel:"stylesheet",href:l,"data-precedence":t},e),(e=Ht.get(u))&&r0(l,e);var r=c=a.createElement("link");ql(r),Kl(r,"link",l),r._p=new Promise(function(g,A){r.onload=g,r.onerror=A}),r.addEventListener("load",function(){f.loading|=1}),r.addEventListener("error",function(){f.loading|=2}),f.loading|=4,Vu(c,t,a)}c={type:"stylesheet",instance:c,count:1,state:f},n.set(u,c)}}}function A6(l,t){te.X(l,t);var e=Oa;if(e&&l){var a=Pe(e).hoistableScripts,n=Ca(l),u=a.get(n);u||(u=e.querySelector(En(n)),u||(l=N({src:l,async:!0},t),(t=Ht.get(n))&&o0(l,t),u=e.createElement("script"),ql(u),Kl(u,"link",l),e.head.appendChild(u)),u={type:"script",instance:u,count:1,state:null},a.set(n,u))}}function x6(l,t){te.M(l,t);var e=Oa;if(e&&l){var a=Pe(e).hoistableScripts,n=Ca(l),u=a.get(n);u||(u=e.querySelector(En(n)),u||(l=N({src:l,async:!0,type:"module"},t),(t=Ht.get(n))&&o0(l,t),u=e.createElement("script"),ql(u),Kl(u,"link",l),e.head.appendChild(u)),u={type:"script",instance:u,count:1,state:null},a.set(n,u))}}function d2(l,t,e,a){var n=(n=W.current)?Ru(n):null;if(!n)throw Error(d(446));switch(l){case"meta":case"title":return null;case"style":return typeof e.precedence=="string"&&typeof e.href=="string"?(t=_a(e.href),e=Pe(n).hoistableStyles,a=e.get(t),a||(a={type:"style",instance:null,count:0,state:null},e.set(t,a)),a):{type:"void",instance:null,count:0,state:null};case"link":if(e.rel==="stylesheet"&&typeof e.href=="string"&&typeof e.precedence=="string"){l=_a(e.href);var u=Pe(n).hoistableStyles,c=u.get(l);if(c||(n=n.ownerDocument||n,c={type:"stylesheet",instance:null,count:0,state:{loading:0,preload:null}},u.set(l,c),(u=n.querySelector(xn(l)))&&!u._p&&(c.instance=u,c.state.loading=5),Ht.has(l)||(e={rel:"preload",as:"style",href:e.href,crossOrigin:e.crossOrigin,integrity:e.integrity,media:e.media,hrefLang:e.hrefLang,referrerPolicy:e.referrerPolicy},Ht.set(l,e),u||E6(n,l,e,c.state))),t&&a===null)throw Error(d(528,""));return c}if(t&&a!==null)throw Error(d(529,""));return null;case"script":return t=e.async,e=e.src,typeof e=="string"&&t&&typeof t!="function"&&typeof t!="symbol"?(t=Ca(e),e=Pe(n).hoistableScripts,a=e.get(t),a||(a={type:"script",instance:null,count:0,state:null},e.set(t,a)),a):{type:"void",instance:null,count:0,state:null};default:throw Error(d(444,l))}}function _a(l){return'href="'+St(l)+'"'}function xn(l){return'link[rel="stylesheet"]['+l+"]"}function m2(l){return N({},l,{"data-precedence":l.precedence,precedence:null})}function E6(l,t,e,a){l.querySelector('link[rel="preload"][as="style"]['+t+"]")?a.loading=1:(t=l.createElement("link"),a.preload=t,t.addEventListener("load",function(){return a.loading|=1}),t.addEventListener("error",function(){return a.loading|=2}),Kl(t,"link",e),ql(t),l.head.appendChild(t))}function Ca(l){return'[src="'+St(l)+'"]'}function En(l){return"script[async]"+l}function y2(l,t,e){if(t.count++,t.instance===null)switch(t.type){case"style":var a=l.querySelector('style[data-href~="'+St(e.href)+'"]');if(a)return t.instance=a,ql(a),a;var n=N({},e,{"data-href":e.href,"data-precedence":e.precedence,href:null,precedence:null});return a=(l.ownerDocument||l).createElement("style"),ql(a),Kl(a,"style",n),Vu(a,e.precedence,l),t.instance=a;case"stylesheet":n=_a(e.href);var u=l.querySelector(xn(n));if(u)return t.state.loading|=4,t.instance=u,ql(u),u;a=m2(e),(n=Ht.get(n))&&r0(a,n),u=(l.ownerDocument||l).createElement("link"),ql(u);var c=u;return c._p=new Promise(function(f,r){c.onload=f,c.onerror=r}),Kl(u,"link",a),t.state.loading|=4,Vu(u,e.precedence,l),t.instance=u;case"script":return u=Ca(e.src),(n=l.querySelector(En(u)))?(t.instance=n,ql(n),n):(a=e,(n=Ht.get(u))&&(a=N({},e),o0(a,n)),l=l.ownerDocument||l,n=l.createElement("script"),ql(n),Kl(n,"link",a),l.head.appendChild(n),t.instance=n);case"void":return null;default:throw Error(d(443,t.type))}else t.type==="stylesheet"&&(t.state.loading&4)===0&&(a=t.instance,t.state.loading|=4,Vu(a,e.precedence,l));return t.instance}function Vu(l,t,e){for(var a=e.querySelectorAll('link[rel="stylesheet"][data-precedence],style[data-precedence]'),n=a.length?a[a.length-1]:null,u=n,c=0;c<a.length;c++){var f=a[c];if(f.dataset.precedence===t)u=f;else if(u!==n)break}u?u.parentNode.insertBefore(l,u.nextSibling):(t=e.nodeType===9?e.head:e,t.insertBefore(l,t.firstChild))}function r0(l,t){l.crossOrigin==null&&(l.crossOrigin=t.crossOrigin),l.referrerPolicy==null&&(l.referrerPolicy=t.referrerPolicy),l.title==null&&(l.title=t.title)}function o0(l,t){l.crossOrigin==null&&(l.crossOrigin=t.crossOrigin),l.referrerPolicy==null&&(l.referrerPolicy=t.referrerPolicy),l.integrity==null&&(l.integrity=t.integrity)}var qu=null;function p2(l,t,e){if(qu===null){var a=new Map,n=qu=new Map;n.set(e,a)}else n=qu,a=n.get(e),a||(a=new Map,n.set(e,a));if(a.has(l))return a;for(a.set(l,null),e=e.getElementsByTagName(l),n=0;n<e.length;n++){var u=e[n];if(!(u[qa]||u[Bl]||l==="link"&&u.getAttribute("rel")==="stylesheet")&&u.namespaceURI!=="http://www.w3.org/2000/svg"){var c=u.getAttribute(t)||"";c=l+c;var f=a.get(c);f?f.push(u):a.set(c,[u])}}return a}function g2(l,t,e){l=l.ownerDocument||l,l.head.insertBefore(e,t==="title"?l.querySelector("head > title"):null)}function j6(l,t,e){if(e===1||t.itemProp!=null)return!1;switch(l){case"meta":case"title":return!0;case"style":if(typeof t.precedence!="string"||typeof t.href!="string"||t.href==="")break;return!0;case"link":if(typeof t.rel!="string"||typeof t.href!="string"||t.href===""||t.onLoad||t.onError)break;switch(t.rel){case"stylesheet":return l=t.disabled,typeof t.precedence=="string"&&l==null;default:return!0}case"script":if(t.async&&typeof t.async!="function"&&typeof t.async!="symbol"&&!t.onLoad&&!t.onError&&t.src&&typeof t.src=="string")return!0}return!1}function v2(l){return!(l.type==="stylesheet"&&(l.state.loading&3)===0)}function z6(l,t,e,a){if(e.type==="stylesheet"&&(typeof a.media!="string"||matchMedia(a.media).matches!==!1)&&(e.state.loading&4)===0){if(e.instance===null){var n=_a(a.href),u=t.querySelector(xn(n));if(u){t=u._p,t!==null&&typeof t=="object"&&typeof t.then=="function"&&(l.count++,l=Lu.bind(l),t.then(l,l)),e.state.loading|=4,e.instance=u,ql(u);return}u=t.ownerDocument||t,a=m2(a),(n=Ht.get(n))&&r0(a,n),u=u.createElement("link"),ql(u);var c=u;c._p=new Promise(function(f,r){c.onload=f,c.onerror=r}),Kl(u,"link",a),e.instance=u}l.stylesheets===null&&(l.stylesheets=new Map),l.stylesheets.set(e,t),(t=e.state.preload)&&(e.state.loading&3)===0&&(l.count++,e=Lu.bind(l),t.addEventListener("load",e),t.addEventListener("error",e))}}var h0=0;function M6(l,t){return l.stylesheets&&l.count===0&&Bu(l,l.stylesheets),0<l.count||0<l.imgCount?function(e){var a=setTimeout(function(){if(l.stylesheets&&Bu(l,l.stylesheets),l.unsuspend){var u=l.unsuspend;l.unsuspend=null,u()}},6e4+t);0<l.imgBytes&&h0===0&&(h0=62500*c6());var n=setTimeout(function(){if(l.waitingForImages=!1,l.count===0&&(l.stylesheets&&Bu(l,l.stylesheets),l.unsuspend)){var u=l.unsuspend;l.unsuspend=null,u()}},(l.imgBytes>h0?50:800)+t);return l.unsuspend=e,function(){l.unsuspend=null,clearTimeout(a),clearTimeout(n)}}:null}function Lu(){if(this.count--,this.count===0&&(this.imgCount===0||!this.waitingForImages)){if(this.stylesheets)Bu(this,this.stylesheets);else if(this.unsuspend){var l=this.unsuspend;this.unsuspend=null,l()}}}var Yu=null;function Bu(l,t){l.stylesheets=null,l.unsuspend!==null&&(l.count++,Yu=new Map,t.forEach(H6,l),Yu=null,Lu.call(l))}function H6(l,t){if(!(t.state.loading&4)){var e=Yu.get(l);if(e)var a=e.get(null);else{e=new Map,Yu.set(l,e);for(var n=l.querySelectorAll("link[data-precedence],style[data-precedence]"),u=0;u<n.length;u++){var c=n[u];(c.nodeName==="LINK"||c.getAttribute("media")!=="not all")&&(e.set(c.dataset.precedence,c),a=c)}a&&e.set(null,a)}n=t.instance,c=n.getAttribute("data-precedence"),u=e.get(c)||a,u===a&&e.set(null,n),e.set(c,n),this.count++,a=Lu.bind(this),n.addEventListener("load",a),n.addEventListener("error",a),u?u.parentNode.insertBefore(n,u.nextSibling):(l=l.nodeType===9?l.head:l,l.insertBefore(n,l.firstChild)),t.state.loading|=4}}var jn={$$typeof:Zl,Provider:null,Consumer:null,_currentValue:J,_currentValue2:J,_threadCount:0};function T6(l,t,e,a,n,u,c,f,r){this.tag=1,this.containerInfo=l,this.pingCache=this.current=this.pendingChildren=null,this.timeoutHandle=-1,this.callbackNode=this.next=this.pendingContext=this.context=this.cancelPendingCommit=null,this.callbackPriority=0,this.expirationTimes=ic(-1),this.entangledLanes=this.shellSuspendCounter=this.errorRecoveryDisabledLanes=this.expiredLanes=this.warmLanes=this.pingedLanes=this.suspendedLanes=this.pendingLanes=0,this.entanglements=ic(0),this.hiddenUpdates=ic(null),this.identifierPrefix=a,this.onUncaughtError=n,this.onCaughtError=u,this.onRecoverableError=c,this.pooledCache=null,this.pooledCacheLanes=0,this.formState=r,this.incompleteTransitions=new Map}function S2(l,t,e,a,n,u,c,f,r,g,A,z){return l=new T6(l,t,e,c,r,g,A,z,f),t=1,u===!0&&(t|=24),u=rt(3,null,null,t),l.current=u,u.stateNode=l,t=Kc(),t.refCount++,l.pooledCache=t,t.refCount++,u.memoizedState={element:a,isDehydrated:e,cache:t},kc(u),l}function b2(l){return l?(l=sa,l):sa}function A2(l,t,e,a,n,u){n=b2(n),a.context===null?a.context=n:a.pendingContext=n,a=oe(t),a.payload={element:e},u=u===void 0?null:u,u!==null&&(a.callback=u),e=he(l,a,t),e!==null&&(ut(e,l,t),tn(e,l,t))}function x2(l,t){if(l=l.memoizedState,l!==null&&l.dehydrated!==null){var e=l.retryLane;l.retryLane=e!==0&&e<t?e:t}}function d0(l,t){x2(l,t),(l=l.alternate)&&x2(l,t)}function E2(l){if(l.tag===13||l.tag===31){var t=Ze(l,67108864);t!==null&&ut(t,l,67108864),d0(l,67108864)}}function j2(l){if(l.tag===13||l.tag===31){var t=yt();t=fc(t);var e=Ze(l,t);e!==null&&ut(e,l,t),d0(l,t)}}var Gu=!0;function N6(l,t,e,a){var n=x.T;x.T=null;var u=D.p;try{D.p=2,m0(l,t,e,a)}finally{D.p=u,x.T=n}}function O6(l,t,e,a){var n=x.T;x.T=null;var u=D.p;try{D.p=8,m0(l,t,e,a)}finally{D.p=u,x.T=n}}function m0(l,t,e,a){if(Gu){var n=y0(a);if(n===null)l0(l,t,a,Qu,e),M2(l,a);else if(C6(n,l,t,e,a))a.stopPropagation();else if(M2(l,a),t&4&&-1<_6.indexOf(l)){for(;n!==null;){var u=Ie(n);if(u!==null)switch(u.tag){case 3:if(u=u.stateNode,u.current.memoizedState.isDehydrated){var c=Oe(u.pendingLanes);if(c!==0){var f=u;for(f.pendingLanes|=2,f.entangledLanes|=2;c;){var r=1<<31-ft(c);f.entanglements[1]|=r,c&=~r}Rt(u),(cl&6)===0&&(zu=ct()+500,vn(0))}}break;case 31:case 13:f=Ze(u,2),f!==null&&ut(f,u,2),Hu(),d0(u,2)}if(u=y0(a),u===null&&l0(l,t,a,Qu,e),u===n)break;n=u}n!==null&&a.stopPropagation()}else l0(l,t,a,null,e)}}function y0(l){return l=gc(l),p0(l)}var Qu=null;function p0(l){if(Qu=null,l=We(l),l!==null){var t=C(l);if(t===null)l=null;else{var e=t.tag;if(e===13){if(l=Z(t),l!==null)return l;l=null}else if(e===31){if(l=G(t),l!==null)return l;l=null}else if(e===3){if(t.stateNode.current.memoizedState.isDehydrated)return t.tag===3?t.stateNode.containerInfo:null;l=null}else t!==l&&(l=null)}}return Qu=l,null}function z2(l){switch(l){case"beforetoggle":case"cancel":case"click":case"close":case"contextmenu":case"copy":case"cut":case"auxclick":case"dblclick":case"dragend":case"dragstart":case"drop":case"focusin":case"focusout":case"input":case"invalid":case"keydown":case"keypress":case"keyup":case"mousedown":case"mouseup":case"paste":case"pause":case"play":case"pointercancel":case"pointerdown":case"pointerup":case"ratechange":case"reset":case"resize":case"seeked":case"submit":case"toggle":case"touchcancel":case"touchend":case"touchstart":case"volumechange":case"change":case"selectionchange":case"textInput":case"compositionstart":case"compositionend":case"compositionupdate":case"beforeblur":case"afterblur":case"beforeinput":case"blur":case"fullscreenchange":case"focus":case"hashchange":case"popstate":case"select":case"selectstart":return 2;case"drag":case"dragenter":case"dragexit":case"dragleave":case"dragover":case"mousemove":case"mouseout":case"mouseover":case"pointermove":case"pointerout":case"pointerover":case"scroll":case"touchmove":case"wheel":case"mouseenter":case"mouseleave":case"pointerenter":case"pointerleave":return 8;case"message":switch(yr()){case C0:return 2;case D0:return 8;case Cn:case pr:return 32;case U0:return 268435456;default:return 32}default:return 32}}var g0=!1,Ee=null,je=null,ze=null,zn=new Map,Mn=new Map,Me=[],_6="mousedown mouseup touchcancel touchend touchstart auxclick dblclick pointercancel pointerdown pointerup dragend dragstart drop compositionend compositionstart keydown keypress keyup input textInput copy cut paste click change contextmenu reset".split(" ");function M2(l,t){switch(l){case"focusin":case"focusout":Ee=null;break;case"dragenter":case"dragleave":je=null;break;case"mouseover":case"mouseout":ze=null;break;case"pointerover":case"pointerout":zn.delete(t.pointerId);break;case"gotpointercapture":case"lostpointercapture":Mn.delete(t.pointerId)}}function Hn(l,t,e,a,n,u){return l===null||l.nativeEvent!==u?(l={blockedOn:t,domEventName:e,eventSystemFlags:a,nativeEvent:u,targetContainers:[n]},t!==null&&(t=Ie(t),t!==null&&E2(t)),l):(l.eventSystemFlags|=a,t=l.targetContainers,n!==null&&t.indexOf(n)===-1&&t.push(n),l)}function C6(l,t,e,a,n){switch(t){case"focusin":return Ee=Hn(Ee,l,t,e,a,n),!0;case"dragenter":return je=Hn(je,l,t,e,a,n),!0;case"mouseover":return ze=Hn(ze,l,t,e,a,n),!0;case"pointerover":var u=n.pointerId;return zn.set(u,Hn(zn.get(u)||null,l,t,e,a,n)),!0;case"gotpointercapture":return u=n.pointerId,Mn.set(u,Hn(Mn.get(u)||null,l,t,e,a,n)),!0}return!1}function H2(l){var t=We(l.target);if(t!==null){var e=C(t);if(e!==null){if(t=e.tag,t===13){if(t=Z(e),t!==null){l.blockedOn=t,Y0(l.priority,function(){j2(e)});return}}else if(t===31){if(t=G(e),t!==null){l.blockedOn=t,Y0(l.priority,function(){j2(e)});return}}else if(t===3&&e.stateNode.current.memoizedState.isDehydrated){l.blockedOn=e.tag===3?e.stateNode.containerInfo:null;return}}}l.blockedOn=null}function Xu(l){if(l.blockedOn!==null)return!1;for(var t=l.targetContainers;0<t.length;){var e=y0(l.nativeEvent);if(e===null){e=l.nativeEvent;var a=new e.constructor(e.type,e);pc=a,e.target.dispatchEvent(a),pc=null}else return t=Ie(e),t!==null&&E2(t),l.blockedOn=e,!1;t.shift()}return!0}function T2(l,t,e){Xu(l)&&e.delete(t)}function D6(){g0=!1,Ee!==null&&Xu(Ee)&&(Ee=null),je!==null&&Xu(je)&&(je=null),ze!==null&&Xu(ze)&&(ze=null),zn.forEach(T2),Mn.forEach(T2)}function Ku(l,t){l.blockedOn===t&&(l.blockedOn=null,g0||(g0=!0,y.unstable_scheduleCallback(y.unstable_NormalPriority,D6)))}var Ju=null;function N2(l){Ju!==l&&(Ju=l,y.unstable_scheduleCallback(y.unstable_NormalPriority,function(){Ju===l&&(Ju=null);for(var t=0;t<l.length;t+=3){var e=l[t],a=l[t+1],n=l[t+2];if(typeof a!="function"){if(p0(a||e)===null)continue;break}var u=Ie(e);u!==null&&(l.splice(t,3),t-=3,yi(u,{pending:!0,data:n,method:e.method,action:a},a,n))}}))}function Da(l){function t(r){return Ku(r,l)}Ee!==null&&Ku(Ee,l),je!==null&&Ku(je,l),ze!==null&&Ku(ze,l),zn.forEach(t),Mn.forEach(t);for(var e=0;e<Me.length;e++){var a=Me[e];a.blockedOn===l&&(a.blockedOn=null)}for(;0<Me.length&&(e=Me[0],e.blockedOn===null);)H2(e),e.blockedOn===null&&Me.shift();if(e=(l.ownerDocument||l).$$reactFormReplay,e!=null)for(a=0;a<e.length;a+=3){var n=e[a],u=e[a+1],c=n[Pl]||null;if(typeof u=="function")c||N2(e);else if(c){var f=null;if(u&&u.hasAttribute("formAction")){if(n=u,c=u[Pl]||null)f=c.formAction;else if(p0(n)!==null)continue}else f=c.action;typeof f=="function"?e[a+1]=f:(e.splice(a,3),a-=3),N2(e)}}}function O2(){function l(u){u.canIntercept&&u.info==="react-transition"&&u.intercept({handler:function(){return new Promise(function(c){return n=c})},focusReset:"manual",scroll:"manual"})}function t(){n!==null&&(n(),n=null),a||setTimeout(e,20)}function e(){if(!a&&!navigation.transition){var u=navigation.currentEntry;u&&u.url!=null&&navigation.navigate(u.url,{state:u.getState(),info:"react-transition",history:"replace"})}}if(typeof navigation=="object"){var a=!1,n=null;return navigation.addEventListener("navigate",l),navigation.addEventListener("navigatesuccess",t),navigation.addEventListener("navigateerror",t),setTimeout(e,100),function(){a=!0,navigation.removeEventListener("navigate",l),navigation.removeEventListener("navigatesuccess",t),navigation.removeEventListener("navigateerror",t),n!==null&&(n(),n=null)}}}function v0(l){this._internalRoot=l}wu.prototype.render=v0.prototype.render=function(l){var t=this._internalRoot;if(t===null)throw Error(d(409));var e=t.current,a=yt();A2(e,a,l,t,null,null)},wu.prototype.unmount=v0.prototype.unmount=function(){var l=this._internalRoot;if(l!==null){this._internalRoot=null;var t=l.containerInfo;A2(l.current,2,null,l,null,null),Hu(),t[$e]=null}};function wu(l){this._internalRoot=l}wu.prototype.unstable_scheduleHydration=function(l){if(l){var t=L0();l={blockedOn:null,target:l,priority:t};for(var e=0;e<Me.length&&t!==0&&t<Me[e].priority;e++);Me.splice(e,0,l),e===0&&H2(l)}};var _2=j.version;if(_2!=="19.2.0")throw Error(d(527,_2,"19.2.0"));D.findDOMNode=function(l){var t=l._reactInternals;if(t===void 0)throw typeof l.render=="function"?Error(d(188)):(l=Object.keys(l).join(","),Error(d(268,l)));return l=b(t),l=l!==null?R(l):null,l=l===null?null:l.stateNode,l};var U6={bundleType:0,version:"19.2.0",rendererPackageName:"react-dom",currentDispatcherRef:x,reconcilerVersion:"19.2.0"};if(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__<"u"){var Fu=__REACT_DEVTOOLS_GLOBAL_HOOK__;if(!Fu.isDisabled&&Fu.supportsFiber)try{Za=Fu.inject(U6),it=Fu}catch{}}return Nn.createRoot=function(l,t){if(!q(l))throw Error(d(299));var e=!1,a="",n=qf,u=Lf,c=Yf;return t!=null&&(t.unstable_strictMode===!0&&(e=!0),t.identifierPrefix!==void 0&&(a=t.identifierPrefix),t.onUncaughtError!==void 0&&(n=t.onUncaughtError),t.onCaughtError!==void 0&&(u=t.onCaughtError),t.onRecoverableError!==void 0&&(c=t.onRecoverableError)),t=S2(l,1,!1,null,null,e,a,null,n,u,c,O2),l[$e]=t.current,Pi(l),new v0(t)},Nn.hydrateRoot=function(l,t,e){if(!q(l))throw Error(d(299));var a=!1,n="",u=qf,c=Lf,f=Yf,r=null;return e!=null&&(e.unstable_strictMode===!0&&(a=!0),e.identifierPrefix!==void 0&&(n=e.identifierPrefix),e.onUncaughtError!==void 0&&(u=e.onUncaughtError),e.onCaughtError!==void 0&&(c=e.onCaughtError),e.onRecoverableError!==void 0&&(f=e.onRecoverableError),e.formState!==void 0&&(r=e.formState)),t=S2(l,1,!0,t,e??null,a,n,r,u,c,f,O2),t.context=b2(null),e=t.current,a=yt(),a=fc(a),n=oe(a),n.callback=null,he(e,n,a),e=a,t.current.lanes=e,Va(t,e),Rt(t),l[$e]=t.current,Pi(l),new wu(t)},Nn.version="19.2.0",Nn}var B2;function J6(){if(B2)return A0.exports;B2=1;function y(){if(!(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__>"u"||typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE!="function"))try{__REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE(y)}catch(j){console.error(j)}}return y(),A0.exports=K6(),A0.exports}var w6=J6();const F6=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M228,128a12,12,0,0,1-12,12H69l51.52,51.51a12,12,0,0,1-17,17l-72-72a12,12,0,0,1,0-17l72-72a12,12,0,0,1,17,17L69,116H216A12,12,0,0,1,228,128Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M112,56V200L40,128Z",opacity:"0.2"}),s.createElement("path",{d:"M216,120H120V56a8,8,0,0,0-13.66-5.66l-72,72a8,8,0,0,0,0,11.32l72,72A8,8,0,0,0,120,200V136h96a8,8,0,0,0,0-16ZM104,180.69,51.31,128,104,75.31Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M224,128a8,8,0,0,1-8,8H120v64a8,8,0,0,1-13.66,5.66l-72-72a8,8,0,0,1,0-11.32l72-72A8,8,0,0,1,120,56v64h96A8,8,0,0,1,224,128Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M222,128a6,6,0,0,1-6,6H54.49l61.75,61.76a6,6,0,1,1-8.48,8.48l-72-72a6,6,0,0,1,0-8.48l72-72a6,6,0,0,1,8.48,8.48L54.49,122H216A6,6,0,0,1,222,128Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M220,128a4,4,0,0,1-4,4H49.66l65.17,65.17a4,4,0,0,1-5.66,5.66l-72-72a4,4,0,0,1,0-5.66l72-72a4,4,0,0,1,5.66,5.66L49.66,124H216A4,4,0,0,1,220,128Z"}))]]),k6=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M216,128l-72,72V56Z",opacity:"0.2"}),s.createElement("path",{d:"M221.66,122.34l-72-72A8,8,0,0,0,136,56v64H40a8,8,0,0,0,0,16h96v64a8,8,0,0,0,13.66,5.66l72-72A8,8,0,0,0,221.66,122.34ZM152,180.69V75.31L204.69,128Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M221.66,133.66l-72,72A8,8,0,0,1,136,200V136H40a8,8,0,0,1,0-16h96V56a8,8,0,0,1,13.66-5.66l72,72A8,8,0,0,1,221.66,133.66Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M220.24,132.24l-72,72a6,6,0,0,1-8.48-8.48L201.51,134H40a6,6,0,0,1,0-12H201.51L139.76,60.24a6,6,0,0,1,8.48-8.48l72,72A6,6,0,0,1,220.24,132.24Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M218.83,130.83l-72,72a4,4,0,0,1-5.66-5.66L206.34,132H40a4,4,0,0,1,0-8H206.34L141.17,58.83a4,4,0,0,1,5.66-5.66l72,72A4,4,0,0,1,218.83,130.83Z"}))]]),$6=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M192,64V168L88,64Z",opacity:"0.2"}),s.createElement("path",{d:"M192,56H88a8,8,0,0,0-5.66,13.66L128.69,116,58.34,186.34a8,8,0,0,0,11.32,11.32L140,127.31l46.34,46.35A8,8,0,0,0,200,168V64A8,8,0,0,0,192,56Zm-8,92.69-38.34-38.34h0L107.31,72H184Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M200,64V168a8,8,0,0,1-13.66,5.66L140,127.31,69.66,197.66a8,8,0,0,1-11.32-11.32L128.69,116,82.34,69.66A8,8,0,0,1,88,56H192A8,8,0,0,1,200,64Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M196,64V168a4,4,0,0,1-8,0V73.66L66.83,194.83a4,4,0,0,1-5.66-5.66L182.34,68H88a4,4,0,0,1,0-8H192A4,4,0,0,1,196,64Z"}))]]),W6=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M232,44H160a43.86,43.86,0,0,0-32,13.85A43.86,43.86,0,0,0,96,44H24A12,12,0,0,0,12,56V200a12,12,0,0,0,12,12H96a20,20,0,0,1,20,20,12,12,0,0,0,24,0,20,20,0,0,1,20-20h72a12,12,0,0,0,12-12V56A12,12,0,0,0,232,44ZM96,188H36V68H96a20,20,0,0,1,20,20V192.81A43.79,43.79,0,0,0,96,188Zm124,0H160a43.71,43.71,0,0,0-20,4.83V88a20,20,0,0,1,20-20h60Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M232,56V200H160a32,32,0,0,0-32,32,32,32,0,0,0-32-32H24V56H96a32,32,0,0,1,32,32,32,32,0,0,1,32-32Z",opacity:"0.2"}),s.createElement("path",{d:"M232,48H160a40,40,0,0,0-32,16A40,40,0,0,0,96,48H24a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H96a24,24,0,0,1,24,24,8,8,0,0,0,16,0,24,24,0,0,1,24-24h72a8,8,0,0,0,8-8V56A8,8,0,0,0,232,48ZM96,192H32V64H96a24,24,0,0,1,24,24V200A39.81,39.81,0,0,0,96,192Zm128,0H160a39.81,39.81,0,0,0-24,8V88a24,24,0,0,1,24-24h64Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M240,56V200a8,8,0,0,1-8,8H160a24,24,0,0,0-24,23.94,7.9,7.9,0,0,1-5.12,7.55A8,8,0,0,1,120,232a24,24,0,0,0-24-24H24a8,8,0,0,1-8-8V56a8,8,0,0,1,8-8H88a32,32,0,0,1,32,32v87.73a8.17,8.17,0,0,0,7.47,8.25,8,8,0,0,0,8.53-8V80a32,32,0,0,1,32-32h64A8,8,0,0,1,240,56Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M232,50H160a38,38,0,0,0-32,17.55A38,38,0,0,0,96,50H24a6,6,0,0,0-6,6V200a6,6,0,0,0,6,6H96a26,26,0,0,1,26,26,6,6,0,0,0,12,0,26,26,0,0,1,26-26h72a6,6,0,0,0,6-6V56A6,6,0,0,0,232,50ZM96,194H30V62H96a26,26,0,0,1,26,26V204.31A37.86,37.86,0,0,0,96,194Zm130,0H160a37.87,37.87,0,0,0-26,10.32V88a26,26,0,0,1,26-26h66Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M232,48H160a40,40,0,0,0-32,16A40,40,0,0,0,96,48H24a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H96a24,24,0,0,1,24,24,8,8,0,0,0,16,0,24,24,0,0,1,24-24h72a8,8,0,0,0,8-8V56A8,8,0,0,0,232,48ZM96,192H32V64H96a24,24,0,0,1,24,24V200A39.81,39.81,0,0,0,96,192Zm128,0H160a39.81,39.81,0,0,0-24,8V88a24,24,0,0,1,24-24h64Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M232,52H160a36,36,0,0,0-32,19.54A36,36,0,0,0,96,52H24a4,4,0,0,0-4,4V200a4,4,0,0,0,4,4H96a28,28,0,0,1,28,28,4,4,0,0,0,8,0,28,28,0,0,1,28-28h72a4,4,0,0,0,4-4V56A4,4,0,0,0,232,52ZM96,196H28V60H96a28,28,0,0,1,28,28V209.4A35.93,35.93,0,0,0,96,196Zm132,0H160a35.94,35.94,0,0,0-28,13.41V88a28,28,0,0,1,28-28h68Z"}))]]),I6=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M216.49,104.49l-80,80a12,12,0,0,1-17,0l-80-80a12,12,0,0,1,17-17L128,159l71.51-71.52a12,12,0,0,1,17,17Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M208,96l-80,80L48,96Z",opacity:"0.2"}),s.createElement("path",{d:"M215.39,92.94A8,8,0,0,0,208,88H48a8,8,0,0,0-5.66,13.66l80,80a8,8,0,0,0,11.32,0l80-80A8,8,0,0,0,215.39,92.94ZM128,164.69,67.31,104H188.69Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,48,88H208a8,8,0,0,1,5.66,13.66Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M212.24,100.24l-80,80a6,6,0,0,1-8.48,0l-80-80a6,6,0,0,1,8.48-8.48L128,167.51l75.76-75.75a6,6,0,0,1,8.48,8.48Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M210.83,98.83l-80,80a4,4,0,0,1-5.66,0l-80-80a4,4,0,0,1,5.66-5.66L128,170.34l77.17-77.17a4,4,0,1,1,5.66,5.66Z"}))]]),P6=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M232,56V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56Z",opacity:"0.2"}),s.createElement("path",{d:"M205.66,85.66l-96,96a8,8,0,0,1-11.32,0l-40-40a8,8,0,0,1,11.32-11.32L104,164.69l90.34-90.35a8,8,0,0,1,11.32,11.32Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM205.66,85.66l-96,96a8,8,0,0,1-11.32,0l-40-40a8,8,0,0,1,11.32-11.32L104,164.69l90.34-90.35a8,8,0,0,1,11.32,11.32Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M226.83,74.83l-128,128a4,4,0,0,1-5.66,0l-56-56a4,4,0,0,1,5.66-5.66L96,194.34,221.17,69.17a4,4,0,1,1,5.66,5.66Z"}))]]),lh=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M228,144v64a12,12,0,0,1-12,12H40a12,12,0,0,1-12-12V144a12,12,0,0,1,24,0v52H204V144a12,12,0,0,1,24,0Zm-108.49,8.49a12,12,0,0,0,17,0l40-40a12,12,0,0,0-17-17L140,115V32a12,12,0,0,0-24,0v83L96.49,95.51a12,12,0,0,0-17,17Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M216,48V208H40V48A16,16,0,0,1,56,32H200A16,16,0,0,1,216,48Z",opacity:"0.2"}),s.createElement("path",{d:"M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40A8,8,0,0,0,168,96H136V32a8,8,0,0,0-16,0V96H88a8,8,0,0,0-5.66,13.66Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M222,144v64a6,6,0,0,1-6,6H40a6,6,0,0,1-6-6V144a6,6,0,0,1,12,0v58H210V144a6,6,0,0,1,12,0Zm-98.24,4.24a6,6,0,0,0,8.48,0l40-40a6,6,0,0,0-8.48-8.48L134,129.51V32a6,6,0,0,0-12,0v97.51L92.24,99.76a6,6,0,0,0-8.48,8.48Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M220,144v64a4,4,0,0,1-4,4H40a4,4,0,0,1-4-4V144a4,4,0,0,1,8,0v60H212V144a4,4,0,0,1,8,0Zm-94.83,2.83a4,4,0,0,0,5.66,0l40-40a4,4,0,1,0-5.66-5.66L132,134.34V32a4,4,0,0,0-8,0V134.34L90.83,101.17a4,4,0,0,0-5.66,5.66Z"}))]]),th=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M178,36c-20.09,0-37.92,7.93-50,21.56C115.92,43.93,98.09,36,78,36a66.08,66.08,0,0,0-66,66c0,72.34,105.81,130.14,110.31,132.57a12,12,0,0,0,11.38,0C138.19,232.14,244,174.34,244,102A66.08,66.08,0,0,0,178,36Zm-5.49,142.36A328.69,328.69,0,0,1,128,210.16a328.69,328.69,0,0,1-44.51-31.8C61.82,159.77,36,131.42,36,102A42,42,0,0,1,78,60c17.8,0,32.7,9.4,38.89,24.54a12,12,0,0,0,22.22,0C145.3,69.4,160.2,60,178,60a42,42,0,0,1,42,42C220,131.42,194.18,159.77,172.51,178.36Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M232,102c0,66-104,122-104,122S24,168,24,102A54,54,0,0,1,78,48c22.59,0,41.94,12.31,50,32,8.06-19.69,27.41-32,50-32A54,54,0,0,1,232,102Z",opacity:"0.2"}),s.createElement("path",{d:"M178,40c-20.65,0-38.73,8.88-50,23.89C116.73,48.88,98.65,40,78,40a62.07,62.07,0,0,0-62,62c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,228.66,240,172,240,102A62.07,62.07,0,0,0,178,40ZM128,214.8C109.74,204.16,32,155.69,32,102A46.06,46.06,0,0,1,78,56c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,155.61,146.24,204.15,128,214.8Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M240,102c0,70-103.79,126.66-108.21,129a8,8,0,0,1-7.58,0C119.79,228.66,16,172,16,102A62.07,62.07,0,0,1,78,40c20.65,0,38.73,8.88,50,23.89C139.27,48.88,157.35,40,178,40A62.07,62.07,0,0,1,240,102Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M178,42c-21,0-39.26,9.47-50,25.34C117.26,51.47,99,42,78,42a60.07,60.07,0,0,0-60,60c0,29.2,18.2,59.59,54.1,90.31a334.68,334.68,0,0,0,53.06,37,6,6,0,0,0,5.68,0,334.68,334.68,0,0,0,53.06-37C219.8,161.59,238,131.2,238,102A60.07,60.07,0,0,0,178,42ZM128,217.11C111.59,207.64,30,157.72,30,102A48.05,48.05,0,0,1,78,54c20.28,0,37.31,10.83,44.45,28.27a6,6,0,0,0,11.1,0C140.69,64.83,157.72,54,178,54a48.05,48.05,0,0,1,48,48C226,157.72,144.41,207.64,128,217.11Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M178,40c-20.65,0-38.73,8.88-50,23.89C116.73,48.88,98.65,40,78,40a62.07,62.07,0,0,0-62,62c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,228.66,240,172,240,102A62.07,62.07,0,0,0,178,40ZM128,214.8C109.74,204.16,32,155.69,32,102A46.06,46.06,0,0,1,78,56c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,155.61,146.24,204.15,128,214.8Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M178,44c-21.44,0-39.92,10.19-50,27.07C117.92,54.19,99.44,44,78,44a58.07,58.07,0,0,0-58,58c0,28.59,18,58.47,53.4,88.79a333.81,333.81,0,0,0,52.7,36.73,4,4,0,0,0,3.8,0,333.81,333.81,0,0,0,52.7-36.73C218,160.47,236,130.59,236,102A58.07,58.07,0,0,0,178,44ZM128,219.42c-14-8-100-59.35-100-117.42A50.06,50.06,0,0,1,78,52c21.11,0,38.85,11.31,46.3,29.51a4,4,0,0,0,7.4,0C139.15,63.31,156.89,52,178,52a50.06,50.06,0,0,1,50,50C228,160,142,211.46,128,219.42Z"}))]]),eh=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128ZM40,76H216a12,12,0,0,0,0-24H40a12,12,0,0,0,0,24ZM216,180H40a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M216,64V192H40V64Z",opacity:"0.2"}),s.createElement("path",{d:"M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM192,184H64a8,8,0,0,1,0-16H192a8,8,0,0,1,0,16Zm0-48H64a8,8,0,0,1,0-16H192a8,8,0,0,1,0,16Zm0-48H64a8,8,0,0,1,0-16H192a8,8,0,0,1,0,16Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128ZM40,70H216a6,6,0,0,0,0-12H40a6,6,0,0,0,0,12ZM216,186H40a6,6,0,0,0,0,12H216a6,6,0,0,0,0-12Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M220,128a4,4,0,0,1-4,4H40a4,4,0,0,1,0-8H216A4,4,0,0,1,220,128ZM40,68H216a4,4,0,0,0,0-8H40a4,4,0,0,0,0,8ZM216,188H40a4,4,0,0,0,0,8H216a4,4,0,0,0,0-8Z"}))]]),ah=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M216,56V200a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V56A16,16,0,0,1,56,40H200A16,16,0,0,1,216,56Z",opacity:"0.2"}),s.createElement("path",{d:"M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM184,136H72a8,8,0,0,1,0-16H184a8,8,0,0,1,0,16Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M220,128a4,4,0,0,1-4,4H40a4,4,0,0,1,0-8H216A4,4,0,0,1,220,128Z"}))]]),nh=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M216,56V200a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V56A16,16,0,0,1,56,40H200A16,16,0,0,1,216,56Z",opacity:"0.2"}),s.createElement("path",{d:"M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM184,136H136v48a8,8,0,0,1-16,0V136H72a8,8,0,0,1,0-16h48V72a8,8,0,0,1,16,0v48h48a8,8,0,0,1,0,16Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M222,128a6,6,0,0,1-6,6H134v82a6,6,0,0,1-12,0V134H40a6,6,0,0,1,0-12h82V40a6,6,0,0,1,12,0v82h82A6,6,0,0,1,222,128Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M220,128a4,4,0,0,1-4,4H132v84a4,4,0,0,1-8,0V132H40a4,4,0,0,1,0-8h84V40a4,4,0,0,1,8,0v84h84A4,4,0,0,1,220,128Z"}))]]),uh=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M241.55,64.74A12,12,0,0,0,232,60H60.23L51.56,28.79A12,12,0,0,0,40,20H20a12,12,0,0,0,0,24H30.88l34.3,123.49a28.09,28.09,0,0,0,27,20.51H191a28.09,28.09,0,0,0,27-20.51l25.63-92.28A12,12,0,0,0,241.55,64.74ZM194.8,161.07A4,4,0,0,1,191,164H92.16a4,4,0,0,1-3.85-2.93L66.9,84H216.21ZM108,220a20,20,0,1,1-20-20A20,20,0,0,1,108,220Zm104,0a20,20,0,1,1-20-20A20,20,0,0,1,212,220Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M232,72l-25.63,92.28A16,16,0,0,1,191,176H92.16a16,16,0,0,1-15.41-11.72L51.11,72Z",opacity:"0.2"}),s.createElement("path",{d:"M104,216a16,16,0,1,1-16-16A16,16,0,0,1,104,216Zm88-16a16,16,0,1,0,16,16A16,16,0,0,0,192,200ZM239.71,74.14l-25.64,92.28A24.06,24.06,0,0,1,191,184H92.16A24.06,24.06,0,0,1,69,166.42L33.92,40H16a8,8,0,0,1,0-16H40a8,8,0,0,1,7.71,5.86L57.19,64H232a8,8,0,0,1,7.71,10.14ZM221.47,80H61.64l22.81,82.14A8,8,0,0,0,92.16,168H191a8,8,0,0,0,7.71-5.86Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M239.71,74.14l-25.64,92.28A24.06,24.06,0,0,1,191,184H92.16A24.06,24.06,0,0,1,69,166.42L33.92,40H16a8,8,0,0,1,0-16H40a8,8,0,0,1,7.71,5.86L57.19,64H232a8,8,0,0,1,7.71,10.14ZM88,200a16,16,0,1,0,16,16A16,16,0,0,0,88,200Zm104,0a16,16,0,1,0,16,16A16,16,0,0,0,192,200Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M236.78,68.37A6,6,0,0,0,232,66H55.67L45.78,30.39A6,6,0,0,0,40,26H16a6,6,0,0,0,0,12H35.44L71,165.89A22.08,22.08,0,0,0,92.16,182H191a22.08,22.08,0,0,0,21.2-16.11l25.63-92.28A6,6,0,0,0,236.78,68.37Zm-36.2,94.31A10,10,0,0,1,191,170H92.16a10,10,0,0,1-9.63-7.32L59,78H224.11ZM102,216a14,14,0,1,1-14-14A14,14,0,0,1,102,216Zm104,0a14,14,0,1,1-14-14A14,14,0,0,1,206,216Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M104,216a16,16,0,1,1-16-16A16,16,0,0,1,104,216Zm88-16a16,16,0,1,0,16,16A16,16,0,0,0,192,200ZM239.71,74.14l-25.64,92.28A24.06,24.06,0,0,1,191,184H92.16A24.06,24.06,0,0,1,69,166.42L33.92,40H16a8,8,0,0,1,0-16H40a8,8,0,0,1,7.71,5.86L57.19,64H232a8,8,0,0,1,7.71,10.14ZM221.47,80H61.64l22.81,82.14A8,8,0,0,0,92.16,168H191a8,8,0,0,0,7.71-5.86Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M235.18,69.58A4,4,0,0,0,232,68H54.15L43.85,30.93A4,4,0,0,0,40,28H16a4,4,0,0,0,0,8H37L72.89,165.35A20.06,20.06,0,0,0,92.16,180H191a20.06,20.06,0,0,0,19.27-14.65l25.63-92.28A4,4,0,0,0,235.18,69.58Zm-32.67,93.63A12,12,0,0,1,191,172H92.16a12,12,0,0,1-11.56-8.79L56.37,76H226.74ZM100,216a12,12,0,1,1-12-12A12,12,0,0,1,100,216Zm104,0a12,12,0,1,1-12-12A12,12,0,0,1,204,216Z"}))]]),ch=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M199,125.31l-49.88-18.39L130.69,57a19.92,19.92,0,0,0-37.38,0L74.92,106.92,25,125.31a19.92,19.92,0,0,0,0,37.38l49.88,18.39L93.31,231a19.92,19.92,0,0,0,37.38,0l18.39-49.88L199,162.69a19.92,19.92,0,0,0,0-37.38Zm-63.38,35.16a12,12,0,0,0-7.11,7.11L112,212.28l-16.47-44.7a12,12,0,0,0-7.11-7.11L43.72,144l44.7-16.47a12,12,0,0,0,7.11-7.11L112,75.72l16.47,44.7a12,12,0,0,0,7.11,7.11L180.28,144ZM140,40a12,12,0,0,1,12-12h12V16a12,12,0,0,1,24,0V28h12a12,12,0,0,1,0,24H188V64a12,12,0,0,1-24,0V52H152A12,12,0,0,1,140,40ZM252,88a12,12,0,0,1-12,12h-4v4a12,12,0,0,1-24,0v-4h-4a12,12,0,0,1,0-24h4V72a12,12,0,0,1,24,0v4h4A12,12,0,0,1,252,88Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M194.82,151.43l-55.09,20.3-20.3,55.09a7.92,7.92,0,0,1-14.86,0l-20.3-55.09-55.09-20.3a7.92,7.92,0,0,1,0-14.86l55.09-20.3,20.3-55.09a7.92,7.92,0,0,1,14.86,0l20.3,55.09,55.09,20.3A7.92,7.92,0,0,1,194.82,151.43Z",opacity:"0.2"}),s.createElement("path",{d:"M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88ZM137,164.22a8,8,0,0,0-4.74,4.74L112,223.85,91.78,169A8,8,0,0,0,87,164.22L32.15,144,87,123.78A8,8,0,0,0,91.78,119L112,64.15,132.22,119a8,8,0,0,0,4.74,4.74L191.85,144ZM144,40a8,8,0,0,1,8-8h16V16a8,8,0,0,1,16,0V32h16a8,8,0,0,1,0,16H184V64a8,8,0,0,1-16,0V48H152A8,8,0,0,1,144,40ZM248,88a8,8,0,0,1-8,8h-8v8a8,8,0,0,1-16,0V96h-8a8,8,0,0,1,0-16h8V72a8,8,0,0,1,16,0v8h8A8,8,0,0,1,248,88Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M208,144a15.78,15.78,0,0,1-10.42,14.94L146,178l-19,51.62a15.92,15.92,0,0,1-29.88,0L78,178l-51.62-19a15.92,15.92,0,0,1,0-29.88L78,110l19-51.62a15.92,15.92,0,0,1,29.88,0L146,110l51.62,19A15.78,15.78,0,0,1,208,144ZM152,48h16V64a8,8,0,0,0,16,0V48h16a8,8,0,0,0,0-16H184V16a8,8,0,0,0-16,0V32H152a8,8,0,0,0,0,16Zm88,32h-8V72a8,8,0,0,0-16,0v8h-8a8,8,0,0,0,0,16h8v8a8,8,0,0,0,16,0V96h8a8,8,0,0,0,0-16Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M196.89,130.94,144.4,111.6,125.06,59.11a13.92,13.92,0,0,0-26.12,0L79.6,111.6,27.11,130.94a13.92,13.92,0,0,0,0,26.12L79.6,176.4l19.34,52.49a13.92,13.92,0,0,0,26.12,0L144.4,176.4l52.49-19.34a13.92,13.92,0,0,0,0-26.12Zm-4.15,14.86-55.08,20.3a6,6,0,0,0-3.56,3.56l-20.3,55.08a1.92,1.92,0,0,1-3.6,0L89.9,169.66a6,6,0,0,0-3.56-3.56L31.26,145.8a1.92,1.92,0,0,1,0-3.6l55.08-20.3a6,6,0,0,0,3.56-3.56l20.3-55.08a1.92,1.92,0,0,1,3.6,0l20.3,55.08a6,6,0,0,0,3.56,3.56l55.08,20.3a1.92,1.92,0,0,1,0,3.6ZM146,40a6,6,0,0,1,6-6h18V16a6,6,0,0,1,12,0V34h18a6,6,0,0,1,0,12H182V64a6,6,0,0,1-12,0V46H152A6,6,0,0,1,146,40ZM246,88a6,6,0,0,1-6,6H230v10a6,6,0,0,1-12,0V94H208a6,6,0,0,1,0-12h10V72a6,6,0,0,1,12,0V82h10A6,6,0,0,1,246,88Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88ZM137,164.22a8,8,0,0,0-4.74,4.74L112,223.85,91.78,169A8,8,0,0,0,87,164.22L32.15,144,87,123.78A8,8,0,0,0,91.78,119L112,64.15,132.22,119a8,8,0,0,0,4.74,4.74L191.85,144ZM144,40a8,8,0,0,1,8-8h16V16a8,8,0,0,1,16,0V32h16a8,8,0,0,1,0,16H184V64a8,8,0,0,1-16,0V48H152A8,8,0,0,1,144,40ZM248,88a8,8,0,0,1-8,8h-8v8a8,8,0,0,1-16,0V96h-8a8,8,0,0,1,0-16h8V72a8,8,0,0,1,16,0v8h8A8,8,0,0,1,248,88Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M196.2,132.81l-53.36-19.65L123.19,59.8a11.93,11.93,0,0,0-22.38,0L81.16,113.16,27.8,132.81a11.93,11.93,0,0,0,0,22.38l53.36,19.65,19.65,53.36a11.93,11.93,0,0,0,22.38,0l19.65-53.36,53.36-19.65a11.93,11.93,0,0,0,0-22.38Zm-2.77,14.87L138.35,168a4,4,0,0,0-2.37,2.37l-20.3,55.08a3.92,3.92,0,0,1-7.36,0L88,170.35A4,4,0,0,0,85.65,168l-55.08-20.3a3.92,3.92,0,0,1,0-7.36L85.65,120A4,4,0,0,0,88,117.65l20.3-55.08a3.92,3.92,0,0,1,7.36,0L136,117.65a4,4,0,0,0,2.37,2.37l55.08,20.3a3.92,3.92,0,0,1,0,7.36ZM148,40a4,4,0,0,1,4-4h20V16a4,4,0,0,1,8,0V36h20a4,4,0,0,1,0,8H180V64a4,4,0,0,1-8,0V44H152A4,4,0,0,1,148,40Zm96,48a4,4,0,0,1-4,4H228v12a4,4,0,0,1-8,0V92H208a4,4,0,0,1,0-8h12V72a4,4,0,0,1,8,0V84h12A4,4,0,0,1,244,88Z"}))]]),ih=new Map([["bold",s.createElement(s.Fragment,null,s.createElement("path",{d:"M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"}))],["duotone",s.createElement(s.Fragment,null,s.createElement("path",{d:"M216,56V200a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V56A16,16,0,0,1,56,40H200A16,16,0,0,1,216,56Z",opacity:"0.2"}),s.createElement("path",{d:"M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"}))],["fill",s.createElement(s.Fragment,null,s.createElement("path",{d:"M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM181.66,170.34a8,8,0,0,1-11.32,11.32L128,139.31,85.66,181.66a8,8,0,0,1-11.32-11.32L116.69,128,74.34,85.66A8,8,0,0,1,85.66,74.34L128,116.69l42.34-42.35a8,8,0,0,1,11.32,11.32L139.31,128Z"}))],["light",s.createElement(s.Fragment,null,s.createElement("path",{d:"M204.24,195.76a6,6,0,1,1-8.48,8.48L128,136.49,60.24,204.24a6,6,0,0,1-8.48-8.48L119.51,128,51.76,60.24a6,6,0,0,1,8.48-8.48L128,119.51l67.76-67.75a6,6,0,0,1,8.48,8.48L136.49,128Z"}))],["regular",s.createElement(s.Fragment,null,s.createElement("path",{d:"M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"}))],["thin",s.createElement(s.Fragment,null,s.createElement("path",{d:"M202.83,197.17a4,4,0,0,1-5.66,5.66L128,133.66,58.83,202.83a4,4,0,0,1-5.66-5.66L122.34,128,53.17,58.83a4,4,0,0,1,5.66-5.66L128,122.34l69.17-69.17a4,4,0,1,1,5.66,5.66L133.66,128Z"}))]]),fh=s.createContext({color:"currentColor",size:"1em",weight:"regular",mirrored:!1}),Wl=s.forwardRef((y,j)=>{const{alt:O,color:d,size:q,weight:C,mirrored:Z,children:G,weights:_,...b}=y,{color:R="currentColor",size:N,weight:ll="regular",mirrored:jl=!1,...Nl}=s.useContext(fh);return s.createElement("svg",{ref:j,xmlns:"http://www.w3.org/2000/svg",width:q??N,height:q??N,fill:d??R,viewBox:"0 0 256 256",transform:Z||jl?"scale(-1, 1)":void 0,...Nl,...b},!!O&&s.createElement("title",null,O),G,_.get(C??ll))});Wl.displayName="IconBase";const K2=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:F6}));K2.displayName="ArrowLeftIcon";const On=K2,J2=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:k6}));J2.displayName="ArrowRightIcon";const Tl=J2,w2=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:$6}));w2.displayName="ArrowUpRightIcon";const sh=w2,F2=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:W6}));F2.displayName="BookOpenIcon";const rh=F2,k2=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:I6}));k2.displayName="CaretDownIcon";const oh=k2,$2=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:P6}));$2.displayName="CheckIcon";const G2=$2,W2=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:lh}));W2.displayName="DownloadSimpleIcon";const hh=W2,I2=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:th}));I2.displayName="HeartIcon";const dh=I2,P2=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:eh}));P2.displayName="ListIcon";const mh=P2,lr=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:ah}));lr.displayName="MinusIcon";const tr=lr,er=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:nh}));er.displayName="PlusIcon";const Pu=er,ar=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:uh}));ar.displayName="ShoppingCartSimpleIcon";const nr=ar,ur=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:ch}));ur.displayName="SparkleIcon";const yh=ur,cr=s.forwardRef((y,j)=>s.createElement(Wl,{ref:j,...y,weights:ih}));cr.displayName="XIcon";const H0=cr;
 const xh=JSON.parse('[{"type":"paragraph","text":"SAI 서비스 이용약관"},{"type":"heading","text":"제1조 목적"},{"type":"paragraph","text":"이 약관은 주식회사 유비스랩(이하 “회사”)이 제공하는 SAI 하드웨어의 컴패니언 애플리케이션 및 관련 연동 서비스의 이용에 관하여 회사와 회원의 권리, 의무 및 책임, 기록의 공유와 이용 절차를 정합니다."},{"type":"heading","text":"제2조 용어의 뜻"},{"type":"paragraph","text":"1. “서비스”는 별도 쇼핑몰에서 판매되는 SAI 링의 컴패니언 앱 및 연동 기능을 말합니다. 링 연결·관리, 기록의 동기화·조회, 개인 기록 작성과 선택적 공유 등을 포함하며, 기기의 주문·결제·배송은 이 약관의 판매 업무에 포함하지 않습니다."},{"type":"paragraph","text":"2. “회원”은 이 약관에 동의하고 이용계약을 체결한 사람입니다. “파트너”는 서로의 연결 요청을 수락하여 서비스 안에서 연결된 다른 회원 1명을 말합니다."},{"type":"paragraph","text":"3. “개인 기록”은 건강·활동 데이터, 기분, 주기 기록, 일기, 메모, 사진 등 회원에 관한 기록입니다. “공유 기록”은 회원이 상대방 또는 공개 대상에게 보여주기로 선택한 기록입니다."},{"type":"paragraph","text":"4. “공동 기록”은 애플리케이션 서비스 중 두 회원의 데이터를 함께 표시한 기록입니다. 각 회원의 데이터에 관한 권리는 공동 기록에 포함되어도 각 회원에게 있습니다."},{"type":"heading","text":"제3조 회사 정보와 약관의 게시"},{"type":"paragraph","text":"회사는 앱 및 웹사이트에서 이 약관을 확인하고 저장할 수 있도록 제공합니다. 중요한 내용은 이용계약 체결 전에 알기 쉽게 안내합니다."},{"type":"paragraph","text":"상호 주식회사 유비스랩 / 대표자 황건우 / 사업자등록번호 540-81-00701\\n주소 서울 성동구 아차산로17길 48 성수 SK V1센터1 815호\\n고객지원 support@ubeeslab.com · 070-4786-1360"},{"type":"heading","text":"제4조 이용계약과 계정 관리"},{"type":"paragraph","text":"1. 서비스 이용은 만 14세 이상부터 가능하며, 만 14세 미만 아동의 회원가입은 받지 않습니다. 회사는 이용자가 직접 입력한 생년월일을 기준으로 가입 가능 연령을 확인하며, 이용자는 정확한 정보를 입력해야 합니다. 이용자가 소셜 로그인 등 회사가 제공하는 방식으로 인증하고, 필수 약관 및 동의 항목에 동의한 후 회원가입을 완료하면 이용계약이 성립합니다."},{"type":"paragraph","text":"2. 허위 정보, 타인의 이메일 무단 사용, 서비스 침해 목적 등 합리적인 사유가 있으면 가입을 보류하거나 거절할 수 있으며, 가능한 범위에서 사유를 안내합니다."},{"type":"paragraph","text":"3. 회원은 인증수단을 안전하게 관리하고 도용이 의심되면 회사에 알려야 합니다. 계정 도용 등의 책임은 각 당사자의 귀책사유에 따라 판단하며, 회원에게 모든 책임을 일률적으로 전가하지 않습니다."},{"type":"paragraph","text":"하드웨어와 컴패니언 앱의 관계"},{"type":"heading","text":"제5조 기기 구매와 앱 이용계약"},{"type":"paragraph","text":"1. SAI 링 및 부속 기기는 별도 쇼핑몰에서 판매합니다. 주문·결제·배송·청약철회·교환·환불은 구매 시 표시된 판매자와의 판매계약 및 관계 법령에 따릅니다. 앱 운영자와 쇼핑몰 판매자가 같은 법인인지 여부는 별도로 표시하며, 판매 채널이 다르다는 이유만으로 별도 법인이라고 간주하지 않습니다."},{"type":"paragraph","text":"2. 이 약관은 링을 연결하여 관리하고 기록을 확인·활용하는 컴패니언 앱에 적용합니다. 앱 가입·탈퇴는 기기 주문·취소와 별개의 절차입니다. 앱 탈퇴만으로 기기 구매가 취소되거나 환불이 접수되지 않으며, 기기 반품만으로 앱 계정과 기존 기록이 자동 삭제되지 않습니다."},{"type":"paragraph","text":"3. 구매자와 실제 착용자는 다를 수 있습니다. 선물이나 커플링 세트 구매 시 각 착용자는 자신의 계정으로 이용하고, 자신에 관한 건강정보 처리와 공유를 직접 선택합니다. 구매자·결제자라는 이유로 다른 착용자의 계정이나 건강 기록에 접근할 수 없습니다."},{"type":"paragraph","text":"4. 기기 소유권과 앱 소프트웨어의 권리는 구분됩니다. 회사는 회원에게 서비스 이용에 필요한 범위의 비독점적 앱 사용 권한을 부여합니다. 이 조항은 회원 자신의 기록에 대한 권리나 법령이 허용하는 이용을 제한하지 않습니다."},{"type":"heading","text":"제6조 호환성 및 지원 범위"},{"type":"paragraph","text":"1. 자동 측정·동기화 기능에는 지원되는 SAI 링과 호환 스마트폰, 운영체제, 필요한 통신 연결 및 권한이 필요합니다. 회사는 지원 기종·OS·앱 및 펌웨어 버전과 링 없이 이용 가능한 기능을 사전에 안내합니다. 지원 범위와 기간은 앱의 기기 지원 안내에서 확인할 수 있습니다."},{"type":"paragraph","text":"2. 링이 연결되지 않거나 반품·교체된 경우 새 측정값의 수집은 제한될 수 있습니다. 기존 기록의 조회·삭제와 회원의 권리행사는 기기 연결 여부와 구분하여 제공합니다. 새 링 연결 시 이전 착용자의 기록을 승계하지 않습니다."},{"type":"paragraph","text":"3. 회사는 보안 업데이트와 주요 호환성 변경의 영향, 지원 종료 일정 및 기록 확인·내보내기 방법을 사전에 안내합니다. 법령상 소비자 권리와 제조자·판매자·앱 운영자 각자의 책임은 유지됩니다."},{"type":"paragraph","text":"서비스 제공과 건강 기록"},{"type":"heading","text":"제7조 서비스의 범위"},{"type":"paragraph","text":"1. 회사는 수면, 심박수, 심박변이도, 혈중 산소포화도, 체온 관련 지표, 활동 및 주기 기록과 에너지·스트레스 점수 등을 제공합니다. 지원 항목은 실제 링 사양, 앱 버전 및 회원이 허용한 권한에 따릅니다."},{"type":"paragraph","text":"2. 애플리케이션 기능은 출시 화면에 안내된 범위에서 제공합니다. 파트너 연결은 선택이며 개인 기능 이용의 전제조건이 아닙니다."},{"type":"paragraph","text":"3. 회사는 각 기능의 지원 범위와 이용 조건을 앱에서 안내합니다. 제공 기능은 사용하는 링과 앱 버전에 따라 다를 수 있습니다."},{"type":"heading","text":"제8조 건강정보와 점수의 의미"},{"type":"paragraph","text":"1. 건강정보와 점수는 자신의 일상 변화를 살펴보기 위한 웰니스 참고 정보입니다. 질병의 진단·치료·예방, 응급상황 감시, 피임이나 임신 판단을 위한 용도로 제공하지 않습니다."},{"type":"paragraph","text":"2. 심박 변화, 스트레스 점수 및 상대방의 공유 기록은 감정, 호감, 거짓말, 관계 상태 또는 건강 이상을 확정하지 않습니다. 회사는 이러한 해석을 보장하지 않습니다."},{"type":"paragraph","text":"3. 측정과 계산은 착용 상태, 움직임, 기기 연결, 배터리, 측정 누락 등에 영향을 받을 수 있습니다. 누락되거나 동기화되지 않은 데이터가 있으면 비교값이나 순위가 달라질 수 있습니다."},{"type":"paragraph","text":"4. 공유된 파트너의 생체 활동 비교는 일정 기간의 평균·순위 및 사전에 정한 기준에 따른 표시입니다. 생성형 인공지능의 진단이나 상대방 감정 추정 기능으로 제공하지 않습니다. 적용 기준과 비교 기간은 해당 화면에서 안내합니다."},{"type":"heading","text":"제9조 링과 앱의 연결"},{"type":"paragraph","text":"1. 링 연결, 동기화, 배터리 확인, 펌웨어 업데이트 및 초기화는 지원 기기와 운영체제에서 제공됩니다. 회사는 업데이트와 초기화의 주요 영향 및 필요한 조건을 실행 전에 안내합니다."},{"type":"paragraph","text":"2. 링 연결 해제는 새 데이터 동기화를 중단하는 조치이며, 기존 앱 기록 삭제나 회원 탈퇴와 다릅니다. 기기 초기화의 삭제 범위는 실행 화면에서 안내하며, 서버에 저장된 기록은 별도의 삭제 절차에 따릅니다."},{"type":"paragraph","text":"3. 필요한 기기 권한을 거부하거나 철회하면 해당 권한을 사용하는 기능이 제한될 수 있습니다. 회사는 그 사유만으로 관련 없는 기능을 부당하게 제한하지 않습니다."},{"type":"heading","text":"제9조의2 외부 건강 서비스와의 연동"},{"type":"paragraph","text":"1. 회사는 지원되는 기기와 앱에서 애플 건강(Apple Health·HealthKit), 안드로이드 Health Connect 및 삼성 헬스 등 외부 건강 서비스와의 연동 기능을 제공할 수 있습니다. 실제 지원 서비스, 연동 방식, 데이터 항목, 읽기·쓰기 가능 여부와 지원 기종은 연동 화면에서 안내합니다. 삼성 헬스는 직접 연동 또는 Health Connect를 통한 연동 등 실제 지원 방식에 따르며, 모든 플랫폼 간 전송이나 모든 항목의 호환을 보장하지 않습니다."},{"type":"paragraph","text":"2. 연동은 회원이 선택하는 기능입니다. 회사는 외부 기록을 SAI로 가져오는 읽기와 SAI 기록을 외부 건강 서비스에 저장하는 쓰기를 구분하여 목적과 항목을 설명하고 필요한 권한을 요청합니다. 과거 기록이나 백그라운드 접근이 필요한 경우 그 범위와 목적도 안내합니다. 일반 약관 동의, 소셜 로그인 또는 링 연결만으로 건강 서비스 접근 권한이 부여되지 않습니다. 민감정보 처리 및 제3자 제공 등에 필요한 동의는 별도로 받으며, 운영체제의 권한 허용이 이러한 동의를 대신하지 않습니다."},{"type":"paragraph","text":"3. 회사는 허용된 기록을 회원의 건강·활동 기록 조회, 추이 확인 및 해당 화면에 안내된 건강관리 기능에 필요한 범위에서 이용합니다. 외부 기록의 출처와 측정 시점, 단위 및 중복 여부를 고려하여 처리하며, 동기화 지연·누락이나 제공자별 계산 방식에 따라 원래 서비스와 표시값이 다를 수 있습니다. 연동 데이터에도 제8조의 웰니스 참고 정보에 관한 기준을 적용합니다."},{"type":"paragraph","text":"4. 외부 건강 서비스 연동은 파트너 공유 또는 전체 공개와 별개입니다. 외부에서 가져온 기록을 공유하려면 해당 출처의 이용 조건이 허용하는 범위에서 공유 대상·항목·목적을 안내하고 필요한 별도 동의를 받아야 합니다. 기존 파트너 연결이나 공유 설정을 외부 데이터의 포괄적 공유 동의로 간주하지 않습니다. 회사는 파트너의 기록이나 임의·허위 데이터를 회원 본인의 측정값으로 외부 건강 서비스에 저장하지 않습니다."},{"type":"paragraph","text":"5. 회원은 SAI의 연동 설정이나 해당 건강 서비스·운영체제의 권한 설정에서 항목별 접근을 변경하거나 연동을 해제할 수 있습니다. 해제한 범위의 새로운 읽기·쓰기는 중단되며, 관련 없는 SAI 기능은 계속 이용할 수 있습니다. 권한 철회, 기존 기록 삭제 및 회원 탈퇴는 구분되며, 회사는 이미 가져온 기록의 보유 여부와 삭제 방법을 안내합니다. 민감정보 처리 동의를 철회하거나 삭제·탈퇴를 요청한 경우에는 법령상 보존 의무가 없는 해당 정보를 파기합니다."},{"type":"paragraph","text":"6. SAI에서 기록을 삭제하거나 탈퇴해도 외부 건강 서비스의 원본 또는 이미 내보낸 사본이 모두 자동 삭제되는 것은 아닙니다. 회사는 SAI가 기록한 데이터의 삭제를 지원하는 범위와 외부 서비스에서 직접 삭제하는 방법을 안내합니다. 반대로 외부 서비스의 삭제가 SAI에 보관된 사본에 자동 반영되는지 여부도 안내하며, 회사의 통제 범위에 있는 정보에 대한 삭제 의무를 면제하지 않습니다."},{"type":"paragraph","text":"7. 외부 서비스의 정책·API·권한 또는 지원 환경 변경으로 연동이 제한되거나 중단될 수 있습니다. 회사는 확인된 주요 변경과 회원의 기록에 미치는 영향, 가능한 대체 방법을 안내하며 회사의 귀책사유에 따른 책임을 일률적으로 면제하지 않습니다. 개인정보 처리 항목, 저장 위치, 보유기간 및 권리행사 방법은 개인정보 처리방침의 외부 건강 서비스 연동 항목에 따릅니다."},{"type":"heading","text":"제10조 이용요금, 구독 및 기기 구매"},{"type":"paragraph","text":"1. SAI 기기는 별도 쇼핑몰의 판매계약에 따라 구매하며, 본 약관은 기기의 판매약관을 대신하지 않습니다. 기기 구매와 앱의 유료 구독은 별개의 계약입니다."},{"type":"paragraph","text":"2. 회사는 향후 서비스의 전부 또는 일부에 월 정기구독제를 도입할 수 있습니다. 현재 무료로 제공되는 기능도 유료 구독 대상에 포함될 수 있으며, 구독 대상 기능, 이용요금 및 도입 시점은 서비스 내에서 사전에 안내합니다."},{"type":"paragraph","text":"3. 유료 구독은 이용자가 요금과 이용 조건을 확인하고 별도로 신청한 경우에 시작됩니다. 회원가입이나 기기 구매만으로 유료 구독이 시작되거나 구독료가 자동으로 결제되지는 않습니다. 회사는 구독 신청 전에 결제 주기, 자동 갱신 여부, 해지 방법 및 환불 조건을 안내하고 필요한 동의를 받습니다."},{"type":"paragraph","text":"4. 얼리버드 등 프로모션 대상자에게는 신청 또는 구매 당시 안내한 조건에 따라 할인이나 구독료 면제 혜택을 제공합니다. 해당 혜택의 대상, 기간 및 적용 범위는 당시 안내한 내용에 따르며, 본 약관이나 구독제 도입만을 이유로 기존에 약속한 혜택을 일방적으로 축소하지 않습니다."},{"type":"paragraph","text":"5. 기기의 배송·교환·반품은 구매처에서, 품질보증은 제품 보증 안내에 표시된 담당 접수처에서 처리합니다. 앱의 이용·연결·동기화·계정 및 구독 관련 문의는 앱 내 고객지원 또는 support@ubeeslab.com · 070-4786-1360로 접수할 수 있습니다."},{"type":"paragraph","text":"파트너 연결과 선택적 공유"},{"type":"heading","text":"제11조 연결과 공유의 구분"},{"type":"paragraph","text":"1. 파트너 연결은 상호 수락으로 성립합니다. 연결 자체가 모든 건강정보나 과거 기록의 열람 권한을 부여하지 않습니다. 회사는 필요한 개인정보 제공 안내와 동의를 별도로 받습니다."},{"type":"paragraph","text":"2. 기본 프로필과 요약의 공개 범위는 공유 설정 기능에서 관리합니다. 공유에 동의한 범위에서만 파트너에게 표시하며, 파트너가 바뀌면 이전의 공유 동의를 새 파트너에게 자동 승계하지 않습니다."},{"type":"paragraph","text":"3. 공유하고자 하는 개별 기록은 보낼 때 표시된 대상과 항목을 회원이 확인하여 공유합니다. 기본 요약 공유를 끄는 것만으로 이미 보낸 개별 기록이 자동으로 공유 해제되지는 않으며, 개별 기록에서 별도로 해제할 수 있습니다."},{"type":"heading","text":"제12조 순간과 데이트 및 함께 호흡"},{"type":"paragraph","text":"1. 순간 보내기는 보내기 시점 직전 20초의 심박 기록과 회원이 입력한 메시지를 공유합니다. 수집된 구간이 짧거나 기록이 누락되면 실제 제공 범위를 표시합니다."},{"type":"paragraph","text":"2. 데이트 자동 기록은 두 회원이 함께 있는 상태를 감지하는 기능에 대해 각자 필요한 권한과 동의를 제공한 경우에만 작동합니다. 자동 모드라도 최초 이용 전 설명과 선택을 제공하며, 회원은 감지를 중단하거나 수동 모드로 변경할 수 있습니다. 위치정보 및 근접 정보의 처리에 관한 사항은 제12조의2에 따릅니다."},{"type":"paragraph","text":"3. 데이트 중 최고 심박 구간 알림은 각자의 당일 기록과 관찰 구간에 따라 제공됩니다. 기록 후보 생성과 파트너 공유는 별개이며 회원이 선택한 구간과 메모만 공유 캘린더에 남깁니다."},{"type":"paragraph","text":"4. 함께 호흡은 초대와 수락 후 두 사람의 심박이 함께 표시되고 완료 기록이 공유 캘린더에 저장되는 기능입니다. 회사는 시작 전에 공유 항목과 완료 기록의 저장 여부를 양쪽 회원에게 안내하고 동의를 확인합니다."},{"type":"heading","text":"제12조의2 위치정보 및 근접 정보의 이용"},{"type":"paragraph","text":"1. 회사는 회원이 선택한 활동 경로 기록 및 파트너와 함께 있는 상태의 감지 등 위치정보를 사용하는 기능을 제공하는 경우, 해당 기능에 필요한 최소한의 위치정보 또는 기기 간 근접 정보를 처리합니다. 실제 처리 항목과 수집 방법, 이용 목적, 처리 시점 및 보유기간은 해당 기능 이용 전에 안내합니다."},{"type":"paragraph","text":"2. 개인위치정보의 수집·이용 또는 제공에 필요한 동의는 일반 서비스 이용약관 동의와 구분하여 받습니다. 스마트폰의 위치 또는 블루투스 등 접근 권한을 허용한 사실만으로 법령상 필요한 동의가 이루어진 것으로 보지 않습니다. 앱을 사용하지 않는 동안에도 위치정보를 처리하는 기능은 그 필요성과 처리 범위를 별도로 안내하고 필요한 동의와 권한을 확인합니다."},{"type":"paragraph","text":"3. 파트너와 함께 있는 상태를 감지하는 기능은 양쪽 회원이 각각 필요한 동의와 권한을 제공하고 해당 기능의 이용을 선택한 경우에만 작동합니다. 파트너 연결이나 기기 구매만으로 상대방의 위치정보를 확인할 권한이 부여되지 않습니다."},{"type":"paragraph","text":"4. 회사는 회원의 별도 동의 없이 위치정보를 파트너에게 제공하지 않습니다. 위치, 이동 경로 또는 함께 있는 상태와 시각 등 개인위치정보에 해당하는 정보를 파트너에게 제공하는 경우에는 제공받는 자, 제공 목적 및 제공 항목 등을 사전에 안내하고 동의를 받으며, 제공 사실은 관계 법령에 따라 통보합니다."},{"type":"paragraph","text":"5. 회원은 언제든지 위치정보의 수집·이용·제공에 관한 동의의 전부 또는 일부를 철회하거나 일시적인 중지를 요구할 수 있습니다. 해당 기능의 설정이나 고객지원을 통해 요청할 수 있으며, 스마트폰 설정에서 접근 권한을 변경할 수도 있습니다. 회사는 필요한 조치를 제공하고, 위치정보 처리에 동의하지 않았다는 이유로 관련 없는 개인 기록 기능의 이용을 부당하게 제한하지 않습니다. 데이트 자동 감지를 중단한 회원은 수동 기록 기능을 이용할 수 있습니다."},{"type":"paragraph","text":"6. 회사는 개인위치정보의 처리 목적을 달성하면 관계 법령에 따른 보유 사유가 있는 경우를 제외하고 해당 정보를 즉시 파기합니다. 개인위치정보와 위치정보 수집·이용·제공사실 확인자료는 구분하여 관리하며, 각각의 보유 근거와 기간, 파기 방법은 위치기반서비스 이용약관 및 개인정보 처리방침에서 구체적으로 안내합니다."},{"type":"paragraph","text":"7. 회원은 본인의 위치정보 수집·이용·제공사실 확인자료와 제3자 제공 이유 및 내용에 대한 열람 또는 고지를 요구하고, 오류가 있는 경우 정정을 요구할 수 있습니다. 관련 권리행사 및 문의는 앱 고객지원 또는 support@ubeeslab.com · 070-4786-1360으로 접수할 수 있습니다."},{"type":"paragraph","text":"8. 위치와 근접 상태의 감지 결과는 기기·통신 환경, 접근 권한, 배터리 상태 및 측정 오차 등의 영향을 받을 수 있습니다. 감지 결과만으로 두 회원이 실제로 함께 있었는지 또는 특정 활동을 했는지를 확정하지 않습니다."},{"type":"heading","text":"제13조 공유 해제와 연결 해제"},{"type":"paragraph","text":"1. 회원은 자신의 공유 기록에 대한 공유를 해제하거나 파트너 연결을 끊을 수 있습니다. 회사는 이후 서비스 안에서 상대방이 해당 정보에 접근하지 못하도록 처리합니다. 공유 해제는 본인의 원본 기록 삭제와 구분합니다."},{"type":"paragraph","text":"2. 공동 기록 중 한 사람의 데이터에 대한 공유가 철회되면 상대방 화면에서 해당 데이터를 제외하거나 공동 표시를 중단합니다. 상대방 자신의 원본 기록은 유지할 수 있습니다."},{"type":"paragraph","text":"3. 단말에 이미 표시된 알림, 상대방이 촬영한 화면, 내려받은 스냅샷 및 외부 서비스에 게시된 사본까지 회사가 원격으로 회수할 수는 없습니다. 이러한 한계는 회사의 접근 차단·삭제 의무나 귀책사유에 따른 책임을 면제하지 않습니다."},{"type":"paragraph","text":"4. 받는 회원은 공유된 타인의 건강정보·사진·메모를 별도 허락 없이 외부에 공개하거나 감시·괴롭힘·차별의 목적으로 이용해서는 안 됩니다."},{"type":"paragraph","text":"일기와 콘텐츠의 이용"},{"type":"heading","text":"제14조 일기와 댓글"},{"type":"paragraph","text":"1. 일기는 작성자 개인의 기록입니다. 작성자는 나만 보기, 연결된 파트너에게 공유, 프로필을 숨긴 전체 공개 중 공개 범위를 선택하고 변경할 수 있습니다. 신규 회원의 초기 공개 범위는 나만 보기이며, 이후 회원이 설정한 기본값은 새 일기에만 적용됩니다."},{"type":"paragraph","text":"2. 파트너는 공유받은 일기에 댓글을 남길 수 있으나 본문을 공동 편집하거나 작성자의 권한을 대신 행사할 수 없습니다. 댓글 등록과 기록 공유 시 관련 알림이 전달될 수 있습니다."},{"type":"paragraph","text":"3. 전체 공개 일기는 다른 이용자가 볼 수 있습니다. 프로필을 숨겨도 본문, 사진, 날짜와 장소 등으로 작성자나 다른 사람을 알아볼 수 있으므로 완전한 익명성을 보장하지 않습니다. 건강·주기·사생활 정보가 포함되면 함께 공개될 수 있습니다."},{"type":"paragraph","text":"4. 회원은 공개 범위를 변경하거나 게시물을 삭제할 수 있습니다. 원문 공유가 해제되면 상대방의 해당 기록 및 그에 연결된 댓글 열람도 제한됩니다. 법령상 보존이 필요한 자료는 별도로 보관하며 서비스에 공개하지 않습니다."},{"type":"heading","text":"제15조 콘텐츠의 권리와 스냅샷"},{"type":"paragraph","text":"1. 회원이 작성한 일기, 메모, 사진 등 콘텐츠의 권리는 회원 또는 원래 권리자에게 있습니다. 회사는 서비스 저장·전송·표시·형식 변환·백업에 필요한 범위에서만 이를 이용하며, 선택한 공개 범위를 넘지 않습니다."},{"type":"paragraph","text":"2. 콘텐츠의 광고 활용, 판매 또는 인공지능 학습 등 본래 서비스 제공과 다른 이용은 이 약관의 포괄적 허락에 포함되지 않습니다. 필요한 경우 구체적인 내용을 안내하고 적법한 별도 절차를 거칩니다."},{"type":"paragraph","text":"3. 커플 활동 스냅샷은 공유받은 활동을 선택하여 두 사람의 정보를 이미지로 구성하는 기능입니다. 다른 회원의 기록을 서비스 안에서 받은 사실만으로 외부 공개에 동의한 것으로 간주하지 않습니다. 외부 공유 전 상대방의 허락을 확인해야 합니다."},{"type":"paragraph","text":"4. 외부로 내보내는 사진·활동 경로에는 얼굴, 집이나 직장 위치 등 개인정보가 포함될 수 있습니다. 회원은 내보내기 전에 표시 항목과 공개 범위를 확인할 수 있습니다."},{"type":"heading","text":"제16조 금지 행위와 게시물 조치"},{"type":"paragraph","text":"회원은 타인의 계정·건강정보 무단 수집, 동의 없는 위치 추적, 초대·공유 강요, 불법 촬영물 게시, 개인정보 노출, 저작권 침해, 협박·괴롭힘, 악성코드 유포, 서비스의 정상 운영을 침해하는 행위를 해서는 안 됩니다."},{"type":"paragraph","text":"회사는 신고 또는 위반 사실을 확인한 경우 해당 콘텐츠를 임시 제한하거나 삭제할 수 있습니다. 위반의 정도와 긴급성을 고려하여 필요한 범위에서 조치하며, 법령상 제한이나 긴급한 사유가 없으면 조치 이유와 이의제기 방법을 안내합니다. 권리 침해 신고 및 이의제기는 support@ubeeslab.com · 070-4786-1360에서 접수합니다."},{"type":"paragraph","text":"계약 종료와 책임"},{"type":"heading","text":"제17조 개인정보와 알림"},{"type":"paragraph","text":"회사는 개인정보 보호법, 위치정보의 보호 및 이용 등에 관한 법률 등 관계 법령과 별도의 개인정보 처리방침을 준수합니다. 민감정보 처리, 파트너 제공, 개인위치정보의 수집·이용·제공, 국외 이전 등에 필요한 동의는 일반 서비스 이용약관 동의와 구분합니다. 이 약관에 대한 동의나 단말의 접근 권한 허용이 모든 개인정보 및 개인위치정보 처리에 대한 동의를 대신하지 않습니다."},{"type":"paragraph","text":"연결 요청, 공유·댓글 안내, 보안 및 중요한 서비스 안내는 기능 수행에 필요한 알림으로 제공할 수 있습니다. 광고성 안내는 법령에 따른 동의를 받은 범위에서 보내며, 회원은 관련 설정이나 안내된 방법으로 수신을 거부할 수 있습니다."},{"type":"heading","text":"제18조 서비스 변경과 이용 제한"},{"type":"paragraph","text":"1. 회사는 안정성, 보안, 기술 또는 운영상 합리적인 사유로 서비스를 변경하거나 일시 중단할 수 있습니다. 예정된 중단이나 중요한 변경은 사전에 알리고, 긴급한 경우에는 사유가 해소된 뒤 지체 없이 안내합니다."},{"type":"paragraph","text":"2. 위반 행위에 따른 이용 제한은 사유, 범위, 기간 및 이의제기 방법을 통지하고 필요한 범위에서 시행합니다. 이의가 타당하면 제한을 해제하거나 정정합니다."},{"type":"paragraph","text":"3. 서비스를 종료할 때에는 종료 일정, 기록 확인·내보내기 지원 범위 및 삭제 절차를 충분한 기간을 두고 안내합니다. 유료 계약이나 별도 보장한 혜택은 관계 법령과 계약에 따라 정산합니다."},{"type":"heading","text":"제19조 탈퇴와 데이터 처리"},{"type":"paragraph","text":"회원은 애플리케이션 회원 탈퇴 또는 support@ubeeslab.com · 070-4786-1360로 탈퇴를 신청할 수 있습니다. 탈퇴 시 파트너 연결과 공유 접근을 종료하고 개인정보는 처리방침에 따라 파기합니다. 법령상 보존 자료는 목적을 제한하여 별도 보관합니다."},{"type":"paragraph","text":"탈퇴 전 본인 기록의 보관이 필요하면 회사에 열람 또는 사본 제공을 요청할 수 있습니다. 기술적으로 제공 가능한 범위와 법령상 권리를 안내하며, 내려받기 메뉴가 없는 경우에도 권리행사 접수는 보장합니다."},{"type":"paragraph","text":"책임과 약관 변경"},{"type":"heading","text":"제20조 손해배상과 책임 범위"},{"type":"paragraph","text":"회사 또는 회원이 법령이나 약관을 위반하여 상대방에게 손해를 입힌 경우 관계 법령과 각자의 귀책사유에 따라 책임을 부담합니다."},{"type":"paragraph","text":"천재지변 등 합리적으로 통제할 수 없는 사유, 회원의 귀책사유, 제3자 서비스 장애 등은 원인과 예방·대응 의무의 이행 여부에 따라 책임을 판단합니다. 무료 서비스라는 이유로 회사의 책임을 전부 면제하지 않으며, 회사의 고의·중과실이나 법령상 제한할 수 없는 책임은 면제하지 않습니다."},{"type":"heading","text":"제21조 약관의 변경"},{"type":"paragraph","text":"회사는 변경 사유, 내용과 적용일을 원칙적으로 적용 7일 전까지 공지하고, 회원에게 불리하거나 중요한 변경은 30일 전까지 개별 통지합니다. 관계 법령상 더 엄격한 기준이 있으면 그 기준을 적용합니다."},{"type":"paragraph","text":"법령상 동의가 필요한 변경은 별도로 동의를 받습니다. 회원은 변경에 동의하지 않을 때 이용계약을 해지할 수 있으며, 이의를 제기하지 않았다는 사실만으로 모든 변경에 동의한 것으로 간주하지 않습니다."},{"type":"heading","text":"제22조 분쟁 해결과 시행"},{"type":"paragraph","text":"회사와 회원은 분쟁 해결을 위해 성실히 협의합니다. 대한민국 법령을 적용하며 소송의 관할은 민사소송법 등 관계 법령에 따릅니다. 회원의 법정 권리나 소비자에게 인정되는 강행규정상 보호를 제한하지 않습니다."},{"type":"paragraph","text":"이 약관은 2026년 12월 15일 부터 적용합니다. 앱 이용계약과 판매계약의 구분은 법령상 구매자의 권리를 제한하지 않습니다."}]'),Eh=JSON.parse('[{"type":"paragraph","text":"SAI 개인정보 처리방침"},{"type":"heading","text":"1 개인정보처리자와 적용 범위"},{"type":"paragraph","text":"주식회사 유비스랩 (이하 “회사”)은 SAI 컴패니언 앱 및 링 연동 서비스의 개인정보를 보호하기 위하여 이 방침을 정합니다. 이 방침은 계정 관리, 링 동기화, 건강·활동 기록, 개인 콘텐츠 및 선택한 공유 기능에 적용합니다."},{"type":"paragraph","text":"링의 주문·결제·배송·교환·반품은 구매처의 개인정보 처리방침에 따릅니다. 쇼핑몰 구매자가 실제 착용자와 다를 수 있으며, 두 링을 함께 결제하거나 파트너로 연결된 사실만으로 다른 착용자의 건강 기록에 접근할 수 없습니다."},{"type":"paragraph","text":"회사는 필요한 최소한의 개인정보만 처리하며, 민감정보 처리와 제3자 제공 등 동의가 필요한 사항은 각각 안내하고 동의를 받습니다. 이 방침의 공개가 이용자의 동의를 대신하지 않습니다."},{"type":"heading","text":"2 수집 방법과 필수 및 선택 정보"},{"type":"paragraph","text":"회사는 회원의 직접 입력, 회원이 선택한 소셜 로그인 제공자로부터의 정보 수신, 링과 앱 간 동기화, 회원이 허용한 외부 건강 서비스의 연동 인터페이스를 통한 수신, 요청한 기능의 수행 중 생성되는 기록, 서비스 이용 및 고객지원 접수를 통하여 개인정보를 수집합니다."},{"type":"paragraph","text":"계정과 기기 연결에 필요한 정보가 없으면 해당 서비스 제공이 어려울 수 있습니다. 선택 프로필, 건강 기록, 파트너 공유 및 공개 콘텐츠는 해당 기능의 선택과 적법한 동의 범위에서 처리합니다. 선택 동의를 거부하여도 관련 없는 기능은 이용할 수 있습니다."},{"type":"heading","text":"3 계정과 서비스 운영을 위한 처리"},{"type":"table","rows":[["목적과 처리 근거","처리 항목","보유 및 이용기간"],["가입·인증·계정 관리\\n계약 체결·이행","이메일(선택한 가입 방식에서 제공받거나 직접 입력한 경우), 닉네임, SAI 회원 식별자, 연령 확인 항목, 인증 결과, 가입 일시\\n소셜 로그인 정보는 아래 항목에 따름","계정 탈퇴까지\\n인증 코드는 사용·만료 시, 세션은 로그아웃·만료·폐기 시 삭제"],["동의 및 철회 관리\\n동의 확인·철회 이행 등 법적 의무 이행","동의 항목·버전·일시, 철회 일시","관련 개인정보 처리 종료 및 철회 조치 완료 시까지\\n법정 보존은 제7항에 따름"],["선택 프로필\\n선택 동의","연령, 키, 몸무게\\n건강 계산에 사용하는 키·몸무게 등은 민감정보 동의에도 포함","삭제·동의 철회·탈퇴 중 먼저 도래한 때까지"],["링 등록과 동기화\\n계약 이행","링 식별자·모델, 펌웨어 버전, 연결·배터리 상태, 동기화 시각, 앱·OS 버전, 연결·오류 진단 로그","기기 등록 종료·탈퇴 중 먼저 도래한 때까지\\n진단 로그: 생성일부터 최대 90일"],["문의 및 권리행사\\n계약 이행·법적 의무","회신 연락처, 문의·신고 내용과 처리 내역, 최소 본인 확인 정보","문의 처리 완료 후 1년\\n법정 보존 대상은 제7항에 따름"]]},{"type":"paragraph","text":"주민등록번호는 법률상 근거 없이 수집하지 않습니다. 고객지원에는 문제 확인에 필요한 최소 정보만 제출해 주세요. 파트너의 기록이나 불필요한 건강정보가 포함된 화면 전체를 요구하지 않습니다."},{"type":"paragraph","text":"소셜 로그인으로 수집하는 정보"},{"type":"paragraph","text":"회사는 카카오, 네이버, 구글(Google), 애플(Apple) 계정을 이용한 가입과 로그인을 지원합니다. 회원이 선택한 제공자의 인증 절차를 거쳐 SAI 계정을 생성·식별하고 로그인 상태를 관리합니다. 제공자로부터 정보를 받는 데 필요한 동의는 해당 제공자의 동의 화면에서 확인하며, 회사는 가입·로그인 계약의 체결·이행에 필요한 최소한의 정보만 처리합니다."},{"type":"paragraph","text":"카카오: 카카오가 SAI에 부여한 회원번호(사용자 식별자)와 인증 결과를 처리하며, 이메일은 해당 항목의 제공에 동의하여 전달받은 경우에 처리합니다."},{"type":"paragraph","text":"네이버: 네이버가 SAI에 제공하는 이용자 고유 식별자와 인증 결과를 처리하며, 이메일은 해당 항목의 제공에 동의하여 전달받은 경우에 처리합니다."},{"type":"paragraph","text":"구글: 구글 계정의 고유 식별자(sub)와 인증 결과를 처리하며, 이메일 및 이메일 확인 상태는 로그인 과정에서 제공받은 경우에 처리합니다."},{"type":"paragraph","text":"애플: 애플이 앱 또는 개발자 팀 범위에서 부여한 사용자 식별자와 인증 결과를 처리하며, 이메일 및 이메일 확인 상태는 로그인 과정에서 제공받은 경우에 처리합니다. 회원이 “이메일 가리기”를 선택하면 실제 이메일 대신 애플의 비공개 중계 이메일 주소를 처리합니다."},{"type":"paragraph","text":"공통으로 로그인 제공자 구분, SAI 계정과의 연결 정보 및 연결 일시를 처리합니다. 소셜 계정의 비밀번호는 회사가 수집하거나 저장하지 않습니다. 이름·닉네임·프로필 사진 등 추가 프로필 정보는 가입에 일괄 요구하지 않으며, 수집하는 경우 실제 항목·목적·필수 또는 선택 여부·보유기간을 별도로 안내하고 필요한 동의를 받습니다. 소셜 로그인 성공이나 이메일 확인만으로 회원의 나이가 확인된 것으로 보지 않습니다."},{"type":"paragraph","text":"소셜 로그인 식별자와 계정 연결 정보는 해당 연결의 해제 또는 SAI 회원 탈퇴 중 먼저 도래한 때까지 보유합니다. 이메일을 SAI 계정 연락처로 계속 사용하는 경우에는 계정 탈퇴 또는 해당 연락처의 변경·삭제 시까지 보유합니다. 인증 토큰은 인증·세션 유지·연결 해제에 필요한 범위에서만 처리하며, 만료·폐기 또는 해당 연결 해제 시 삭제합니다. 법령상 별도 보존이 필요한 정보와 파기 절차는 7항에 따릅니다."},{"type":"paragraph","text":"회원은 각 소셜 로그인 제공자의 계정 설정에서 SAI에 대한 정보 제공 동의를 철회하거나 연결을 해제할 수 있습니다. SAI에서의 연결 해제 및 관련 정보 삭제는 개인정보 문의 접수처로 요청할 수 있습니다. 유일한 로그인 수단을 해제하면 해당 방식으로 로그인할 수 없으므로, 계속 이용하려는 경우 먼저 고객지원에 다른 로그인 수단의 이용 가능 여부를 확인해 주세요. 소셜 제공자에서의 연결 해제가 SAI 회원 탈퇴를 항상 대신하는 것은 아니며, SAI 계정과 기록 전체의 삭제는 11항의 회원 탈퇴 절차로 요청할 수 있습니다."},{"type":"paragraph","text":"소셜 로그인 이용만으로 SAI의 건강 기록, 일기 또는 파트너 공유 기록이 소셜 로그인 제공자에게 제공되지는 않습니다. 로그인 제공자가 자신의 계정 인증 과정에서 직접 처리하는 정보에는 해당 제공자의 개인정보 처리방침이 적용됩니다. 회사가 인증 SDK 등을 통해 별도로 전송하는 개인정보가 있는 경우에는 실제 처리 관계에 따라 제3자 제공·처리위탁·국외 이전 내역을 5항·9항·10항에 공개하고 필요한 절차를 이행합니다."},{"type":"paragraph","text":"건강 기록과 개인 콘텐츠"},{"type":"heading","text":"4 민감정보와 기능별 처리"},{"type":"paragraph","text":"건강정보는 일반 개인정보와 구분하여 별도의 동의를 받은 뒤 처리합니다. 주기 기록은 해당 기능을 선택하고 별도 동의한 경우에만 처리하며, 성별 정보 입력만으로 생리 기록의 처리에 동의한 것으로 보지 않습니다."},{"type":"table","rows":[["기능과 목적","처리 항목과 근거","보유 및 이용기간"],["수면 및 건강 기록","수면 시작·종료·단계·시간·효율·점수, 심박수·안정 심박·HRV, 혈중 산소포화도, 체온, 에너지·스트레스 점수, 측정 시각\\n민감정보 별도 동의","기록 삭제·해당 동의 철회·탈퇴 중 먼저 도래한 때까지"],["활동 및 스냅샷","활동 종류·시작·종료·지속 시간·걸음 수·거리·페이스·칼로리·활동 중 심박, 선택 사진\\n건강정보 별도 동의, 사진은 선택 입력","동일\\n경로 정보는 아래 위치 항목"],["주기 및 아침 체크인","생리 시작·종료일, 양·몸의 느낌·메모, 기분·한마디, 선택한 아침 요약\\n민감정보 별도 동의","동일"],["순간·데이트·함께 호흡","심박 시계열·최고값·평균, 세션 시작·종료·참여 상태, 선택 메시지·메모\\n민감정보 별도 동의","원본은 동일\\n상대방 접근은 5항"],["생체 기록 비교","선택한 수면·심박·에너지·스트레스 기록, 최근 7일 평균·순위, 기준 이상·미만 발생 정보\\n민감정보 별도 동의","원본과 동일"],["일기·댓글·사진","작성 날짜, 본문·댓글·첨부 사진, 공개 범위, 작성·수정 시각\\n계약 이행 및 선택 공개, 건강 등 민감정보 별도 동의","삭제·탈퇴까지\\n연결 댓글은 7항"]]},{"type":"paragraph","text":"위치 및 근접 정보"},{"type":"paragraph","text":"회사는 회원이 활동 경로 기록 또는 데이트 자동 기록을 선택하고 필요한 권한과 동의를 허용한 경우에 위치·근접 정보를 처리합니다. 활동 경로 기록에는 단말의 GPS 등 위치 서비스를 통해 얻은 위도·경도, 측정 시각과 위치 정확도를 사용합니다. 함께 있는 상태의 감지에는 블루투스 기반 기기 식별정보, 신호 세기, 감지 시각과 근접 여부를 사용하며, 위치 기반 감지를 제공하는 경우에는 그에 필요한 위치정보의 항목과 범위를 기능 이용 전에 별도로 안내합니다. 파트너 연결만으로 상대방의 위치를 수집하거나 실시간 위치를 공유하지 않습니다."},{"type":"paragraph","text":"근접 여부는 우선 단말에서 판단하며, 서버에는 기록 동기화와 회원이 선택한 공유에 필요한 활동 경로, 함께 있었던 시간과 기록 식별정보만 전송합니다. 감지 과정의 임시 위치·신호 정보는 판단 목적 달성 후 즉시 삭제합니다. 회원이 저장에 동의한 활동 경로와 데이트 기록은 해당 기록 삭제, 관련 동의 철회 또는 회원 탈퇴 중 먼저 도래하는 때까지 보관하고, 더 이상 필요하지 않으면 즉시 파기합니다. 자동 기록을 위해 백그라운드 접근이 필요한 경우에는 그 목적과 범위를 별도로 설명하고 필요한 권한과 동의를 받은 동안에만 처리합니다."},{"type":"paragraph","text":"회원은 데이트 기록 화면의 자동 기록 설정을 끄고 수동 모드로 변경하거나, 휴대전화 설정에서 SAI의 위치·주변 기기·블루투스 접근 권한을 변경하여 감지를 중단할 수 있습니다. 동의의 전부 또는 일부 철회, 일시 중지, 관련 기록의 열람·정정·삭제는 앱의 개인정보·동의 관리 또는 제16항의 문의 접수처에서 요청할 수 있습니다. 권한 중단과 동의 철회·기존 기록 삭제를 구분하여 처리하고, 위치 접근을 거부해도 수동 기록 등 관련 없는 기능은 이용할 수 있습니다."},{"type":"paragraph","text":"회사는 위치정보 처리 목적·항목·보유기간·공유 범위와 동의 거부의 영향을 기능 이용 전에 안내하고 별도 동의를 받습니다. 단말 권한 허용만으로 법령상 필요한 동의를 대신하지 않습니다. 개인위치정보의 이용·제공에 관한 상세 사항은 앱의 약관 및 정책 메뉴에 게시하는 위치기반서비스 이용약관에서 안내합니다."},{"type":"paragraph","text":"위치정보의 수집·이용·제공사실 확인자료는 위치정보법 제16조제2항에 따라 기록하며, 기록일부터 6개월간 보관 후 파기합니다. 동의 철회 시에는 위치정보법 제24조제4항에 따라 철회 범위의 개인위치정보와 관련 확인자료를 지체 없이 파기합니다. 이 확인자료의 보관을 이유로 이동 경로 원본을 일괄 보관하지 않습니다. 개인위치정보를 파트너 등 제3자에게 제공하는 경우에는 별도 동의를 받고 제공받는 자, 제공 일시와 목적을 법령이 정한 방식으로 통보합니다."},{"type":"paragraph","text":"외부 건강 서비스 연동"},{"type":"paragraph","text":"연동 대상과 수집 방법. 회사는 회원이 선택한 애플 건강(Apple Health·HealthKit), 안드로이드 Health Connect 및 삼성 헬스의 지원 인터페이스를 통해 허용된 건강·활동 기록을 읽거나 기록할 수 있습니다. 실제 제공 기능이 있는 경우에만 필요한 항목과 읽기·쓰기 권한을 요청합니다. 삼성 헬스 데이터가 Health Connect를 통해 전달되는 경우와 삼성 헬스에 직접 접근하는 경우를 구분하여 안내합니다. 구글·애플 소셜 로그인은 건강 서비스 연동 동의가 아닙니다."},{"type":"paragraph","text":"처리 목적과 근거. 회원 본인의 건강·활동 기록을 함께 조회하고, 추이를 확인하며, 회원이 선택한 건강 서비스에 기록을 동기화하기 위해 처리합니다. 건강정보의 수집·이용은 별도의 민감정보 처리 동의에 따르며, 외부 제공이 발생하는 경우 필요한 별도 동의를 받습니다. 운영체제의 접근 권한과 법령상 동의는 구분합니다. 연동에 동의하지 않거나 일부 항목의 권한을 거부해도 관련 없는 개인 기록 및 링 기능을 부당하게 제한하지 않습니다."},{"type":"paragraph","text":"가져오는 항목과 범위. Apple Health, Health Connect 및 삼성 헬스에서 회원이 읽기를 허용한 수면 시간·단계, 심박수·안정 심박수·심박변이도(HRV), 걸음 수·거리·활동 시간·운동 종류·소모 열량, 혈중 산소포화도 및 체온 중 지원되는 항목과 해당 기능에 필요한 항목만 가져옵니다. 기록에 부수되는 측정 시각·단위·출처 앱 또는 기기·기록 식별자를 함께 처리합니다. 서비스별 실제 지원 항목과 과거 기록의 조회 범위는 연동 안내 및 권한 화면에서 선택·확인하도록 합니다. 최초 연결과 회원의 새로고침 시 동기화하며, 자동·백그라운드 동기화는 이를 별도로 허용한 경우에만 수행합니다. 지원되지 않는 점수나 데이터 항목을 임의로 다른 항목에 대응시켜 기록하지 않습니다."},{"type":"paragraph","text":"저장 위치와 보유기간. 가져온 건강 기록은 단말에서 조회·처리하며, 계정 간 기기 변경에 따른 복원, 기록 추이 제공 및 회원이 선택한 파트너 공유를 위해 필요한 기록과 메타데이터는 사전에 안내하고 별도 동의를 받은 범위에서 SAI 서버에 저장합니다. 단말에서만 처리하는 항목은 서버로 전송하지 않습니다. SAI가 보유하는 기록과 연결 메타데이터는 기록 삭제, 해당 민감정보 처리 동의 철회 또는 회원 탈퇴 중 먼저 도래하는 때까지 보유하며, 먼저 불필요해지면 지체 없이 파기합니다. 백업 파기와 법정 보존은 제7항, 서버 처리의 수탁자와 국외 이전 내역은 제9항·제10항에 따릅니다."},{"type":"paragraph","text":"외부로 기록하기. 회원이 쓰기 권한을 허용하면 SAI에서 측정·저장한 본인의 수면·심박·활동 기록 중 대상 플랫폼이 지원하고 회원이 선택한 항목을 Apple Health, Health Connect 또는 삼성 헬스의 건강 기록 저장소에 기록합니다. 항목별 측정 시각·단위·출처를 함께 기록하며, 수동 전송 또는 회원이 켠 자동 동기화 시 전송합니다. 목적은 회원이 선택한 건강 서비스에서 자신의 기록을 조회·관리하는 것입니다. 단말 저장소에 쓰는 행위와 외부 사업자 서버로 전송하는 행위를 구분하고, 제3자 제공 또는 국외 이전에 해당하는 전송은 실제 수신 법인, 항목, 목적, 보유기간 및 거부 방법을 별도로 알리고 필요한 절차를 이행한 후 수행합니다. 외부 저장소에 기록된 사본의 보유·삭제는 해당 서비스의 설정과 정책에 따르며 회원이 해당 서비스에서도 삭제를 요청할 수 있습니다. 쓰기 권한 거부 시 해당 내보내기만 제한됩니다. 회원이 별도로 권한을 부여한 다른 앱이 기록을 읽을 수 있으므로 외부 건강 서비스의 앱별 권한을 확인해 주세요."},{"type":"paragraph","text":"파트너 공유와 이용 제한. 외부에서 가져온 건강정보는 연동만으로 파트너 또는 전체 공개 대상에게 공유되지 않습니다. 공유 기능은 해당 플랫폼이 허용한 건강관리 목적과 범위에 한하며, 출처·대상·항목·목적을 명확히 안내하고 별도 동의를 받은 경우에만 제공합니다. 단순히 동의를 받았다는 이유로 플랫폼이 금지한 활용을 하지 않습니다. 외부 건강 데이터 및 그로부터 도출한 정보는 광고·마케팅·광고 타기팅, 데이터 판매·중개, 신용평가·대출 심사에 사용하거나 제공하지 않습니다. Health Connect에서 받은 정보의 이용과 다른 앱으로의 전송에는 Health Connect 권한 정책의 제한적 이용(Limited Use) 요건을 준수합니다."},{"type":"paragraph","text":"권한 철회와 삭제. 회원은 애플 건강의 앱 접근 설정, Health Connect의 앱 권한 설정 또는 삼성 헬스의 연결 앱 권한 설정에서 SAI의 읽기·쓰기 권한을 변경할 수 있습니다. SAI의 연동 설정 또는 개인정보 문의 접수처에서도 중단·삭제를 요청할 수 있습니다. 접근 권한만 철회한 경우 새 동기화를 중단하며, 기존에 적법하게 가져온 SAI 사본은 별도 처리 동의가 유지되는 범위에서 위 보유기간에 따라 처리합니다. 민감정보 처리 동의 철회·삭제·탈퇴 요청 시에는 법정 보존 의무가 없는 해당 사본을 파기하고, 동의 철회 또는 삭제 요청을 단순 연동 중단으로만 처리하지 않습니다."},{"type":"paragraph","text":"외부 기록과 사본. SAI 기록 삭제나 회원 탈퇴만으로 외부 서비스의 원본과 이미 내보낸 사본이 모두 자동 삭제되지는 않습니다. 외부 기록 삭제도 SAI 사본 삭제를 항상 대신하지 않습니다. 회사는 연동별 삭제 반영 범위와 SAI가 기록한 데이터의 삭제 지원 여부를 안내하며, 지원 범위 밖의 원본·사본은 해당 서비스의 삭제 기능을 이용하도록 안내합니다. SAI가 통제하는 데이터의 파기 책임은 유지됩니다."},{"type":"paragraph","text":"안전한 처리. 회사는 전송 구간 암호화, 저장 정보 보호와 접근 권한 제한 등 14항의 안전조치를 적용하고, 외부 건강정보에 대한 담당자의 접근도 업무상 필요한 최소 범위로 제한합니다. 회사는 SAI가 수집·보관하는 개인 건강정보를 자체 iCloud 저장·백업 대상으로 사용하지 않습니다. 회원이 직접 설정한 애플 건강 자체의 동기화나 외부 서비스의 독립적인 처리는 해당 서비스의 방침과 설정에 따릅니다."},{"type":"paragraph","text":"파트너 공유와 전체 공개"},{"type":"heading","text":"5 개인정보의 제3자 제공"},{"type":"paragraph","text":"회사는 회원이 선택한 공유를 위해 아래 상대방에게 정보를 제공합니다. 제공 전에 받는 자·목적·항목·기간과 동의 거부권 및 영향을 안내하며, 건강정보 제공 동의는 다른 개인정보 처리 동의와 구분하여 받습니다. 법령상 허용되는 경우 외에는 동의 범위를 넘어 제공하지 않습니다."},{"type":"table","rows":[["받는 자와 목적","제공 항목","서비스 내 이용기간"],["연결 요청·수락 상대방\\n상대 확인 및 연결 관리","닉네임, 요청·승인 상태, 연결 시작일","요청 종료 또는 연결 해제까지"],["연결된 파트너\\n선택한 프로필·요약 확인","회원이 켠 프로필 항목과 기분·수면·안정 심박·주기 요약 중 동의한 항목","해당 공유 해제·연결 해제·탈퇴 중 먼저 도래한 때까지"],["연결된 파트너\\n개별 기록과 댓글 확인","회원이 선택한 아침·생체·활동·순간·데이트 기록, 메시지·메모·사진, 파트너 공유 일기·댓글, 기록 시각","해당 기록 공유 해제·삭제·연결 해제·탈퇴 중 먼저 도래한 때까지"],["함께 호흡 상대방\\n실시간 참여 및 완료 기록","참여 상태·시간, 공유에 동의한 양측 심박 시계열·요약, 완료 상태","세션 중 및 동의한 완료 기록의 공유 해제·삭제·연결 해제·탈퇴까지"],["전체 공개 일기의 열람자\\n공개 일기 열람","회원이 공개한 본문·사진·작성 날짜 등\\n프로필은 숨겨 표시","공개 범위 변경·삭제·탈퇴까지\\n외부 사본은 6항"]]},{"type":"paragraph","text":"공유에 동의하지 않아도 개인 건강 기록과 비공개 일기 등 관련 없는 기능은 이용할 수 있습니다. 연결 자체는 전체 건강 기록 제공 동의가 아닙니다. 새 파트너에게 기존 파트너의 동의나 열람 권한을 자동 승계하지 않습니다."},{"type":"heading","text":"6 공개 범위의 변경과 외부 사본"},{"type":"paragraph","text":"나의 공유 설정에서 프로필·요약 공유를 변경하고, 개별 기록에서 공유를 해제하거나 삭제할 수 있습니다. 파트너 관리에서 연결을 해제하면 상대방의 서비스 내 공유 정보 접근을 종료합니다. 앱에서 처리되지 않는 요청은 제16항의 개인정보 문의 접수처로 접수할 수 있습니다. 기본 공유 설정 변경은 이미 보낸 개별 기록의 일괄 회수를 뜻하지 않습니다."},{"type":"paragraph","text":"일기는 나만 보기, 파트너 공유, 프로필을 숨긴 전체 공개 중 선택할 수 있습니다. 전체 공개 시 본문·사진에 건강·생리·사생활 정보가 포함되면 함께 공개될 수 있습니다. 프로필을 숨겨도 내용으로 작성자나 타인을 알아볼 수 있으므로 완전한 익명성을 보장하지 않습니다. 일기 상세에서 비공개로 바꾸거나 삭제할 수 있습니다."},{"type":"paragraph","text":"커플 활동 스냅샷을 내려받거나 외부 앱에 게시한 사본, 상대방의 화면 촬영, 이미 단말에 표시된 알림은 서비스 내 공유 철회만으로 회수되지 않습니다. 다른 회원의 기록을 외부 공개할 때에는 별도 허락을 확인해야 합니다. 이러한 한계는 회사의 서비스 내 접근 차단과 삭제 의무를 면제하지 않습니다."},{"type":"paragraph","text":"보유기간과 삭제 및 기기 구매"},{"type":"heading","text":"7 보유기간과 파기 절차"},{"type":"paragraph","text":"처리 목적 달성, 보유기간 만료, 유효한 삭제 요청이나 동의 철회 등으로 개인정보가 불필요해지면 지체 없이 파기합니다. 탈퇴 후 모든 정보를 일정 기간 일괄 보유하지 않습니다. 법령상 보존이 필요한 경우 해당 항목을 분리 보관하고 그 목적에 한하여 이용합니다."},{"type":"paragraph","text":"전자파일은 복구·재생할 수 없도록 삭제하며 종이 자료는 파쇄 또는 소각합니다. 운영 저장소뿐 아니라 캐시와 임시 저장소에도 삭제를 반영합니다. 삭제 대상이 포함된 백업 사본은 운영 목적의 접근과 이용을 차단하고 정기 교체 과정에서 최대 30일 이내 소거합니다. 백업 복원 시 기존 삭제 요청을 다시 반영하며, 법령이 더 빠른 파기를 요구하는 정보에는 해당 기준을 적용합니다."},{"type":"paragraph","text":"공유가 해제되면 상대방의 해당 기록 및 연결 댓글 접근을 차단합니다. 원문 삭제 시 연결 댓글도 삭제하며, 댓글 작성자의 다른 개인 기록은 유지됩니다. 공동 기록의 한 회원이 공유를 철회하면 상대방 화면에서 그 회원의 데이터를 제외하거나 공동 표시를 중단합니다."},{"type":"table","rows":[["보존하는 기록","법적 근거","기간"],["앱의 유료 거래가 있는 경우 계약·청약철회 기록","전자상거래법 시행령 제6조","5년"],["같은 조건의 대금결제·서비스 공급 기록","동일","5년"],["같은 조건의 소비자 불만·분쟁 처리 기록","동일","3년"],["같은 조건의 표시·광고 기록","동일","6개월"]]},{"type":"paragraph","text":"동의 및 철회 이력은 동의 항목·문서 버전·동의 일시·철회 일시 등 필요한 최소 정보로 관리하며 건강정보 원문을 포함하지 않습니다. 관련 개인정보의 처리 종료 및 철회에 따른 조치 완료 후에는 법령상 보존 의무가 없는 이력을 지체 없이 파기합니다. 기기 연결·오류 진단 로그는 생성일부터 최대 90일, 일반 문의 기록은 처리 완료 후 최대 1년간 보유하되 목적이 먼저 달성되어 불필요해지면 지체 없이 파기합니다. 권리행사를 위한 본인 확인 자료는 확인 목적 달성 후 지체 없이 파기합니다. 법령상 별도 보존 의무가 있는 개인정보처리시스템 접속기록 등 보안 기록에는 진단 로그의 90일 기준을 적용하지 않고 해당 법령의 기준을 적용합니다."},{"type":"paragraph","text":"위 기간은 해당 거래기록에만 적용하며 건강 원본·일기 전체를 보관하는 근거로 사용하지 않습니다. 진행 중인 신고·분쟁 자료를 별도로 보존해야 하는 경우에도 적법한 근거, 필요한 항목과 기간을 정하고 해당 사유가 종료되면 파기합니다."},{"type":"heading","text":"8 쇼핑몰 및 반품과의 관계"},{"type":"paragraph","text":"회사는 링 연결에 필요하다는 이유로 주문서 전체·배송지·결제카드 정보를 앱에 자동 수집하지 않습니다. 건강 기록을 쇼핑몰 주문정보나 광고 자료에 자동 결합하지 않습니다. 구매 확인이나 보증 연동을 도입하는 경우에는 필요한 최소 항목, 목적·근거·기간 및 제공 대상을 별도로 안내합니다."},{"type":"paragraph","text":"기기 반품·쇼핑몰 탈퇴와 앱 탈퇴·기록 삭제는 서로 다른 절차입니다. 반품·양도 전 연결 해제와 기기 초기화 방법을 안내하며, 새 착용자는 자신의 계정으로 이용합니다. 기기 초기화만으로 서버에 있는 앱 기록이 삭제되지는 않습니다. 앱 계정과 기록 삭제는 앱 또는 제16항의 개인정보 문의 접수처로 요청할 수 있습니다."},{"type":"paragraph","text":"건강정보 처리와 제공 동의의 철회"},{"type":"paragraph","text":"회원은 앱의 개인정보·동의 관리 메뉴 또는 제16항의 개인정보 문의 접수처로 동의를 철회할 수 있습니다. 철회한 범위의 새 건강정보 수집·공유를 중단하고 적법한 보존 근거가 없는 기존 자료를 삭제합니다. 일부 기능만 중단하는 경우에는 적용 범위를 안내하며 관련 없는 기능까지 일률적으로 제한하지 않습니다."},{"type":"paragraph","text":"처리위탁과 국외 이전"},{"type":"heading","text":"9 개인정보 처리업무의 위탁"},{"type":"paragraph","text":"회사는 서비스 운영에 필요한 업무를 외부 업체에 위탁하는 경우 수탁자와 위탁 업무를 아래에 공개합니다. 위탁계약에 목적 외 처리 금지, 안전성 확보 조치, 재위탁 관리 및 책임 등을 명시하고 수탁자의 처리 현황을 감독합니다. 건강정보 등은 해당 위탁 업무에 필요한 최소 범위에서만 처리하도록 합니다."},{"type":"table","rows":[["수탁자","위탁 업무","처리하는 정보"],["Google Cloud Platform (GCP)\\n계약자: 주식회사 유비스랩","앱 서버·데이터베이스·파일 및 백업 운영","회원 식별정보, 계정·기기·건강·활동·공유 기록 중 서버에 저장하는 정보"]]},{"type":"heading","text":"10 개인정보의 국외 이전"},{"type":"paragraph","text":"회사는 Google Cloud Platform(GCP)의 국내 인프라를 이용하여 이용자의 개인정보를 대한민국 내에서 보관·처리합니다. 개인정보의 저장 및 백업은 국내에서 이루어지며, 해외에서의 개인정보 접근·조회·처리를 허용하지 않습니다. 회사는 이용자의 개인정보를 국외로 이전하지 않습니다."},{"type":"paragraph","text":"향후 개인정보의 국외 이전이 필요한 경우, 관계 법령에 따라 이전받는 자, 이전 국가, 이전 항목, 목적, 시기 및 방법, 보유·이용기간, 거부 방법과 그에 따른 영향을 사전에 안내하고, 필요한 동의 등 적법한 절차를 이행한 후 이전합니다."},{"type":"paragraph","text":"권리행사와 개인정보 보호"},{"type":"heading","text":"11 이용자와 대리인의 권리"},{"type":"paragraph","text":"이용자는 개인정보 열람, 정정·삭제, 처리정지 및 동의 철회를 요청할 수 있습니다. 법령상 요건에 해당하면 전송요구권과 자동화된 결정에 관한 권리도 행사할 수 있습니다. 적법한 위임을 받은 대리인도 권리를 행사할 수 있습니다."},{"type":"paragraph","text":"프로필과 공유 범위는 나 메뉴에서, 기록은 각 기록 화면에서 관리할 수 있습니다. 앱에서 처리되지 않는 요청은 제16항의 개인정보 문의 접수처로 접수합니다. 회사는 필요한 최소한의 본인·대리권 확인 후 법정 기한 내 조치하고 결과를 안내합니다. 열람은 원칙적으로 요청일부터 10일 이내에 처리하며, 제한 사유가 있으면 근거와 이의제기 방법을 알립니다."},{"type":"paragraph","text":"회원 탈퇴는 나 메뉴의 계정 관리 내 회원 탈퇴 또는 제16항의 개인정보 문의 접수처에서 신청할 수 있습니다. 동의 철회·탈퇴를 가입·동의보다 부당하게 어렵게 하지 않습니다. 법정 보존 자료는 삭제 요청 후에도 정해진 기간 보관할 수 있으나 다른 목적으로 사용하지 않습니다."},{"type":"heading","text":"12 자동 수집 정보와 광고 수신"},{"type":"paragraph","text":"로그인과 서비스 제공을 위해 인증 토큰·세션 식별자, 앱 설정, 앱·운영체제 버전과 접속 시각을 처리하며, 장애 대응과 안전성 확보를 위해 IP 주소, 오류 코드와 접속·오류 로그를 필요한 범위에서 처리합니다. 서비스 제공에 필요한 정보는 계약 이행, 법령상 보안 기록은 해당 의무 이행을 근거로 처리합니다. 인증 코드는 사용 완료 또는 만료 시, 세션·토큰은 로그아웃·만료·폐기 시 삭제합니다. 앱 설정은 변경·삭제 또는 탈퇴 시까지, 일반 접속·오류 로그는 생성일부터 최대 90일간 보유하되 목적이 먼저 달성되면 삭제합니다. 법정 보안 기록은 해당 법령의 기간을 적용합니다. 로그인·설정 유지를 위한 쿠키와 단말 저장소를 사용할 수 있으며, 선택적 분석·광고 SDK를 도입하는 경우에는 실제 도구명·업체·수집 항목·목적·보유기간·거부 방법을 먼저 공개하고 필요한 동의를 받은 후 사용합니다."},{"type":"paragraph","text":"브라우저의 개인정보·사이트 데이터 설정과 단말의 앱 권한·알림 설정에서 관련 기능을 차단할 수 있습니다. 필수 세션 정보를 차단하면 로그인 등이 제한될 수 있습니다. 광고 안내는 별도의 선택 동의 범위에서만 발송하며 앱의 알림 설정 내 광고성 정보 수신 설정 또는 제16항의 개인정보 문의 접수처로 철회할 수 있습니다. 건강정보는 맞춤형 광고에 사용하지 않습니다."},{"type":"heading","text":"13 계산 지표와 자동화된 결정"},{"type":"paragraph","text":"점수와 평균·순위·기준 비교는 생활 기록을 이해하기 위한 계산 결과입니다. 생성형 AI의 진단이나 상대방 감정 추정으로 제공하지 않습니다. 회사는 이러한 지표만으로 회원의 권리·의무에 중대한 영향을 미치는 완전히 자동화된 결정을 하지 않습니다. 향후 해당 결정을 도입하는 경우에는 적용 대상·목적·주요 기준·절차와 설명 요구·거부 등 권리행사 방법을 별도로 안내하고 필요한 절차를 이행합니다."},{"type":"heading","text":"14 안전성 확보 조치"},{"type":"paragraph","text":"회사는 개인정보 보호를 위한 내부 관리계획과 담당자 교육, 접근 권한 관리, 필요한 암호화, 접속기록 관리·점검, 보안 프로그램과 취약점 관리, 물리적 접근 통제 등 안전조치를 시행합니다. 개인정보 유출 등이 발생하면 관계 법령에 따른 통지·신고 및 피해 최소화 조치를 취합니다."},{"type":"heading","text":"15 이용 연령과 아동의 개인정보"},{"type":"paragraph","text":"서비스는 만 14세 이상부터 이용할 수 있으며 만 14세 미만 아동의 회원 가입은 받지 않습니다. 회사는 가입 시 회원이 입력하거나 확인한 생년월일 또는 연령 정보를 기준으로 가입 가능 여부를 확인합니다. 소셜 로그인이나 이메일 인증만으로 연령이 확인되는 것은 아닙니다. 만 14세 미만 아동의 정보가 수집된 사실을 알게 되면 필요한 확인 후 가입 제한과 해당 정보 삭제 등 조치를 취합니다."},{"type":"paragraph","text":"개인정보 문의와 방침 변경"},{"type":"heading","text":"16 개인정보 보호책임자와 접수처"},{"type":"table","rows":[["구분","담당 정보"],["개인정보처리자","주식회사 유비스랩 / 서울 성동구 아차산로17길 48 성수 SK V1센터1 815호"],["개인정보 보호책임자 또는 담당 부서","대표 황건우"],["개인정보 문의 및 권리행사","support@ubeeslab.com / 070-4786-1360"],["개인위치정보 보호책임자","대표 황건우"]]},{"type":"paragraph","text":"개인정보 처리, 동의 철회, 열람·정정·삭제 및 피해 구제에 관한 문의를 위 접수처로 하실 수 있습니다. 회사는 문의를 확인하여 신속히 처리하고 결과를 안내합니다."},{"type":"heading","text":"17 권익 침해 구제"},{"type":"paragraph","text":"개인정보 침해에 관한 상담이나 분쟁조정은 아래 기관에도 신청할 수 있습니다. 회사 내부 절차를 먼저 거쳐야만 외부 기관에 신청할 수 있는 것은 아닙니다."},{"type":"paragraph","text":"개인정보분쟁조정위원회  1833 6972"},{"type":"paragraph","text":"개인정보침해신고센터  국번 없이 118"},{"type":"paragraph","text":"경찰청 사이버범죄 신고  국번 없이 182"},{"type":"heading","text":"18 개인정보 처리방침의 변경"},{"type":"paragraph","text":"이 방침은 2026년 12월 15일부터 적용합니다. 변경 시 시행일과 변경 내용을 앱의 공지사항과 약관 및 정책 메뉴에 안내하고, 이전 방침도 같은 메뉴에서 확인할 수 있도록 제공합니다. 새로운 동의가 필요한 처리는 방침 게시만으로 대신하지 않고 별도로 안내하여 동의를 받습니다."}]'),jh={terms:xh,privacy:Eh};
 // ============================================================================
-// SAI (/hello99) — Ultra-Minimal Couple-Set-Only Landing, PDP, Cart, Checkout & MyPage
+// SAI (/hello99) — Pure White & Black Luxury Concept
+// Standalone SAI Logo Only · Latest Live Figma App Screens · 2-Ring Couple Set
 // ============================================================================
 
 let T0 = "ko";
@@ -57,7 +58,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261202f";
+const ASSET_VER = "20261202h";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -112,19 +113,26 @@ const ee = (color) => ({
   gold: T("골드", "Gold")
 })[color];
 
-const rr = (color) => `${Fe}ring-v2-${color}-1.webp?v=${ASSET_VER}`;
-const rrList = (color) => [1, 2, 3, 4, 5, 6].map((idx) => `${Fe}ring-v2-${color}-${idx}.webp?v=${ASSET_VER}`);
+const finishDesc = (color) => ({
+  rosegold: T("은은하고 차분한 샴페인 톤 브러시드 티타늄", "Understated champagne-rose brushed titanium"),
+  silver: T("모던하고 정제된 무광 새틴 실버 티타늄", "Clean architectural satin silver titanium"),
+  gold: T("깊이감 있는 클래식 샴페인 골드 티타늄", "Timeless warm gold brushed titanium")
+})[color];
+
+// Pure RGBA Transparent Studio Cutouts (Zero cream/brown background)
+const rr = (color) => `${Fe}ring-bw-${color}-1.webp?v=${ASSET_VER}`;
+const rrList = (color) => [1, 2, 3, 4, 5, 6].map((idx) => `${Fe}ring-bw-${color}-${idx}.webp?v=${ASSET_VER}`);
 const viewLabels = () => [
   T("대표 뷰", "3/4 View"),
   T("내측 센서", "Inner Sensor"),
   T("정면", "Front"),
-  T("측면 밴드", "Side Profile"),
-  T("브러시드 결", "Brushed Detail"),
-  T("센서 컷", "Sensor Cut")
+  T("측면 슬림", "Slim Band"),
+  T("브러시드 결", "Brushed Grain"),
+  T("다크 센서", "Sensor Detail")
 ];
-const formatRingOpt = (r) => `${ee(r.color)} · ${r.kit ? T("무료 사이즈키트", "Free Sizing Kit") : r.size ? T(r.size + "호", "Size " + r.size) : T("미선택", "Select size")}`;
+const formatRingOpt = (r) => `${ee(r.color)} · ${r.kit ? T("무료 사이즈키트", "Free Sizing Kit") : r.size ? T(r.size + "호", "Size " + r.size) : T("호수 미선택", "Select size")}`;
 
-// Official Figma Vector Brand Wordmark (`354:48807`, without ®)
+// Standalone Official SAI Vector Wordmark ONLY (`354:48807`, no ®, never paired with Korean text or app emblem)
 function z0({ className = "" }) {
   return i.jsxs("svg", {
     xmlns: "http://www.w3.org/2000/svg",
@@ -147,30 +155,151 @@ function z0({ className = "" }) {
   });
 }
 
-// Official Figma App Icon Squircle Emblem (`354:48779`)
-function SaiAppEmblem({ variant = "dark", size = 44, className = "" }) {
-  const isLight = variant === "light";
-  const bg = isLight ? "#F3EFE6" : "#231D19";
-  const fg = isLight ? "#231D19" : "#F7F3EC";
-  return i.jsxs("svg", {
-    xmlns: "http://www.w3.org/2000/svg",
-    width: size,
-    height: size,
-    viewBox: "28 16 77 77",
-    fill: "none",
-    className: ("sai-app-emblem " + className).trim(),
-    role: "img",
-    "aria-label": T("SAI 앱 아이콘", "SAI app icon"),
-    children: [
-      i.jsx("rect", { x: "28", y: "16", width: "77", height: "77", rx: "21", fill: bg }),
-      i.jsx("path", {
-        fillRule: "evenodd",
-        clipRule: "evenodd",
-        d: "M86.6358 65.7372C85.5363 67.4378 83.9602 68.9624 81.9502 70.2723C79.9403 71.5866 77.604 72.6087 75.0014 73.3302C72.313 74.0732 69.444 74.4512 66.4936 74.4512C63.5431 74.4512 60.6828 74.0732 57.9857 73.3302C55.3874 72.613 53.0468 71.5822 51.0369 70.2723C49.0313 68.9582 47.4508 67.4378 46.3514 65.7372C45.2089 63.9849 44.6334 62.1124 44.6334 60.1883C44.6334 58.2643 45.2089 56.4004 46.3514 54.6396C46.4071 54.5623 46.463 54.4763 46.5189 54.3948C47.2231 53.364 48.0993 52.3978 49.1472 51.513C49.4908 51.2167 50.1865 51.2296 50.5087 51.5388C54.0114 54.8444 59.8617 57.0128 66.4936 57.0145C73.1254 57.0128 78.9757 54.8488 82.4785 51.5388C82.8007 51.2296 83.4877 51.2167 83.8399 51.513C84.8836 52.4063 85.7682 53.364 86.4683 54.3948C86.5241 54.4721 86.58 54.558 86.6358 54.6396C87.7782 56.3918 88.3537 58.2643 88.3537 60.1883C88.3537 62.1124 87.7782 63.9763 86.6358 65.7372ZM88.3708 52.0799C88.3708 52.3892 87.7481 52.4923 87.5119 52.2303C86.6058 51.2124 85.5278 50.2675 84.308 49.4086C84.1019 49.2626 83.8958 49.1165 83.6767 48.9792C79.2832 46.1145 73.5412 44.3408 66.5064 44.3408C59.4717 44.3408 53.137 46.2907 48.7048 49.4086C48.1981 49.7651 47.717 50.1345 47.2661 50.5166C46.6219 51.0621 46.0335 51.6333 45.5009 52.2303C45.2648 52.5008 44.6421 52.3934 44.6421 52.0842V48.9792C44.6421 40.8364 54.9794 34.2096 67.4598 34.5617C79.09 34.8925 88.3708 41.1413 88.3708 48.8117V52.0799Z",
-        fill: fg
-      })
+// Key Features Data (Directly mapped to Latest Live Figma Desktop Frames `2070:*`, `1787:*`, `1978:*`, `1331:*`, `1812:*`)
+function getKeyFeatures() {
+  return [
+    {
+      num: "01",
+      code: "LIVE MOMENT",
+      theme: "dark",
+      title: T("눈앞의 풍경에 20초의 심박을 담아, 이 순간 보내기", "Send This Moment with Live Video & 20s Heartbeat"),
+      desc: T(
+        "문득 연인이 떠오른 순간, 짧은 한 줄 메모나 실시간 LIVE 카메라 배경 위에 지금 뛰는 20초간의 심박 파형을 그대로 기록해 보내고 영상 카드로 간직합니다.",
+        "Capture the view in front of you or a quick note overlaid with 20 seconds of your live heartbeat waveform, then send or save it as a video card."
+      ),
+      pills: [
+        T("LIVE 카메라 배경 녹화", "Live Camera Video"),
+        T("20초 실시간 심박 파형", "20s Live BPM Wave"),
+        T("영상 카드 저장 · 공유", "Save & Share Video")
+      ],
+      screens: [
+        {
+          file: `app-v5-moment-compose.webp?v=${ASSET_VER}`,
+          label: T("상황 · 한 줄 메모 선택", "Choose Moment & Note"),
+          caption: T("‘퇴근길 문득 생각나서’ 등 상황과 짧은 메모를 고르고 20초 심박 측정을 시작합니다.", "Pick a moment prompt and short note before recording 20 seconds of live heartbeat.")
+        },
+        {
+          file: `app-v5-moment-live.webp?v=${ASSET_VER}`,
+          label: T("LIVE 배경 + 77 bpm 파형", "Live Video + 77 bpm"),
+          caption: T("지금 보고 있는 풍경 영상 위에 실시간 심박수와 파형이 함께 기록되어 전송됩니다.", "Your live camera scene and real-time heartbeat waveform are recorded together.")
+        }
+      ]
+    },
+    {
+      num: "02",
+      code: "SHARED BREATHING",
+      theme: "dark",
+      title: T("멀리 떨어져 있어도, 같은 리듬으로 맞추는 함께 호흡", "Breathe in Real-Time Resonance Together"),
+      desc: T(
+        "잠금화면 초대로 동시에 시작해 클래식·밸런스·바디힐링 가이드를 따라 들숨과 날숨을 포개며, 두 사람의 실시간 심박과 호흡 동조율(94%)을 느낍니다.",
+        "Start via lock-screen invite and follow Classic, Balance, or Body-Healing guides while watching both live heart rates and resonance sync."
+      ),
+      pills: [
+        T("클래식 · 밸런스 · 바디힐링", "3 Guided Rhythms"),
+        T("두 사람 실시간 심박 파동", "Dual Live BPM Waves"),
+        T("호흡 동조율 94% 리포트", "Resonance Sync Score")
+      ],
+      screens: [
+        {
+          file: `app-v5-breathe-sync.webp?v=${ASSET_VER}`,
+          label: T("실시간 듀얼 심박 · 호흡 파동", "Live Dual BPM & Breath"),
+          caption: T("수현(62 bpm)과 지우(64 bpm)의 실시간 심박과 호흡 파동이 한 화면에서 마주칩니다.", "Watch both partners' live heart rates and breathing waves converge in real time.")
+        },
+        {
+          file: `app-v5-breathe-done.webp?v=${ASSET_VER}`,
+          label: T("호흡 동조율 94% 완료 기록", "94% Resonance Summary"),
+          caption: T("세션이 끝나면 함께한 시간, 평균 심박, 호흡 동조율이 차분한 기록으로 남습니다.", "Review duration, paired average heart rates, and breathing resonance after each session.")
+        }
+      ]
+    },
+    {
+      num: "03",
+      code: "US HOME & PRIVACY",
+      theme: "light",
+      title: T("서로의 하루는 한눈에, 공개 범위는 내가 원하는 만큼만", "Shared Daily Rhythm with Selective Privacy"),
+      desc: T(
+        "만나면 ‘함께 있음’으로 자동 전환되는 프로필 칩과 두 사람의 심박·걸음 흐름을 나란히 살피되, 수면·걸음·심박 중 내가 허용한 항목만 연인에게 보입니다.",
+        "See your partner's status, heart rate, and steps side by side — while sharing only the exact metrics you choose to toggle on."
+      ),
+      pills: [
+        T("만나면 ‘함께 있음’ 도킹", "Together Status Chip"),
+        T("두 사람 심박 · 걸음 비교", "Couple HR & Steps"),
+        T("수면 · 걸음 · 심박 선택 공개", "Granular Privacy Toggles")
+      ],
+      screens: [
+        {
+          file: `app-v5-us-together.webp?v=${ASSET_VER}`,
+          label: T("우리 홈 · 함께 있음 & 심박 비교", "Us Home · Together View"),
+          caption: T("함께한 날(134일), 현재 상태, 최근 1시간 두 사람의 심박 흐름과 걸음 수를 한눈에 확인합니다.", "View days together, current mood, 1-hour paired heart rate curves, and daily steps.")
+        },
+        {
+          file: `app-v5-share-select.webp?v=${ASSET_VER}`,
+          label: T("공유할 기록 개별 선택", "Selective Sharing Control"),
+          caption: T("수면·걸음·심박 중 원하는 항목만 켜고 끌 수 있어 각자의 사생활을 편안하게 지킵니다.", "Toggle Sleep, Steps, and Heart Rate sharing individually anytime.")
+        }
+      ]
+    },
+    {
+      num: "04",
+      code: "TOGETHER & WELLNESS",
+      theme: "light",
+      title: T("함께 달린 경로의 심박부터, 24시간 나만의 건강 추세까지", "Joint Workouts & 24/7 Personal Health Trends"),
+      desc: T(
+        "둘이 함께 달린 거리·페이스·실시간 심박과 반지 자동 운동 감지는 물론, 혈중산소(98%)·심박변이도(HRV)·수면·피부 온도·생리 주기를 정교하게 관리합니다.",
+        "Track joint outdoor runs with live dual BPM and auto-detected workouts alongside 7/30-day SpO2, HRV, sleep, skin temperature, and cycle trends."
+      ),
+      pills: [
+        T("함께 달리기 경로 · 자동 운동 감지", "Joint Run & Auto-Detect"),
+        T("혈중산소 · HRV · 피부 온도", "SpO2 · HRV · Skin Temp"),
+        T("생리 주기 예측 (비공개 보호)", "Private Cycle Insights")
+      ],
+      screens: [
+        {
+          file: `app-v5-run-together.webp?v=${ASSET_VER}`,
+          label: T("함께 야외 달리기 · 실시간 심박", "Joint Run GPS & Dual BPM"),
+          caption: T("두 사람의 실시간 심박(142 · 146 bpm)과 이동 경로·평균 페이스를 동시에 기록합니다.", "Record shared route, pace, and live dual heart rates during workouts together.")
+        },
+        {
+          file: `app-v5-health-trend.webp?v=${ASSET_VER}`,
+          label: T("7일 · 30일 개인 건강 추세", "Personal Wellness Trends"),
+          caption: T("나만 볼 수 있는 영역에서 혈중산소(98%), 심박(72 bpm), 심박변이도(42 ms), 스트레스를 추적합니다.", "Private 7-day trends for SpO2, resting heart rate, HRV, stress, and sleep recovery.")
+        }
+      ]
+    }
+  ];
+}
+
+function getFaqs() {
+  return [
+    [
+      T("1개만 단독으로 구매할 수 있나요?", "Can I purchase a single SAI Ring?"),
+      T(
+        "SAI Ring은 두 사람의 연결을 위해 설계된 스마트 커플링으로, 기본 2개 세트로만 판매됩니다. 두 링의 컬러(로즈골드 · 실버 · 골드)와 호수(6–13호)는 각각 다르게 선택하실 수 있습니다.",
+        "SAI Ring is designed exclusively for two and is sold only as a 2-Ring Couple Set. Each ring's finish and size (6–13) can be selected independently."
+      )
+    ],
+    [
+      T("상대방의 반지 호수를 모르면 어떻게 주문하나요?", "What if I don't know my partner's ring size?"),
+      T(
+        "옵션에서 ‘무료 사이즈키트 먼저 받기’를 선택해 주문해 주세요. 6–13호 측정 키트가 먼저 무료 발송되며, 직접 착용해 본 뒤 마이페이지에서 두 분의 호수를 입력하시면 즉시 새 본품 2개 세트가 출고됩니다.",
+        "Select 'Receive Free Sizing Kit First' at checkout. We ship a complimentary 6–13 sizing kit first; once both sizes are confirmed in My Page, your 2-Ring Set ships immediately."
+      )
+    ],
+    [
+      T("2개 세트 구성품과 앱 구독료는 어떻게 되나요?", "What comes in the box and is there a subscription fee?"),
+      T(
+        "패키지에는 SAI Ring 본품 2개, 전용 클리어 리드 충전 케이스 2개, USB-C 케이블 2개가 기본 포함됩니다. 전용 iOS · Android 앱의 모든 커플 연결 및 건강 분석 기능은 월 구독료 없이 평생 0원입니다.",
+        "Every set includes 2 SAI Rings, 2 clear-lid charging cases, and 2 USB-C cables. Full iOS & Android app access is ₩0 for life with no monthly subscription."
+      )
+    ],
+    [
+      T("일상 방수와 배터리 지속 시간은 어느 정도인가요?", "Is it water-resistant and how long does the battery last?"),
+      T(
+        "5ATM 방수 설계로 손 씻기, 샤워, 수영 시에도 그대로 착용할 수 있으며, 전용 케이스에서 약 1시간 충전하면 최대 7일간 연속 사용이 가능합니다.",
+        "Rated 5ATM water-resistant for handwashing, showers, and swimming, with up to 7 days of battery life on a ~1-hour charge."
+      )
     ]
-  });
+  ];
 }
 
 function zh({ kind }) {
@@ -188,17 +317,17 @@ function zh({ kind }) {
         children: [
           i.jsxs("span", {
             className: "eyebrow",
-            children: ["SAI APP · ", kind === "privacy" ? "PRIVACY POLICY" : "TERMS OF SERVICE"]
+            children: ["SAI · ", kind === "privacy" ? "PRIVACY POLICY" : "TERMS OF SERVICE"]
           }),
           i.jsx("h1", {
-            children: kind === "privacy" ? T("SAI 앱 개인정보처리방침", "SAI App Privacy Policy") : T("SAI 앱 서비스 이용약관", "SAI App Terms of Service")
+            children: kind === "privacy" ? T("개인정보처리방침", "Privacy Policy") : T("서비스 이용약관", "Terms of Service")
           }),
           i.jsx("p", { children: T("시행 예정일 · 2026년 12월 15일", "Effective date · December 15, 2026") }),
           i.jsx("p", {
             className: "legal-notice",
             children: T(
-              "SAI 앱 서비스 공식 한국어 원문이며, 스토어 판매약관과는 별도로 운영됩니다.",
-              "Official Korean original for the SAI app service, separate from store sales terms."
+              "앱 서비스 공식 한국어 원문이며, 스토어 판매약관과는 별도로 운영됩니다.",
+              "Official Korean policy document for the app service, separate from store sales terms."
             )
           }),
           i.jsxs("a", {
@@ -252,74 +381,6 @@ function zh({ kind }) {
   });
 }
 
-function lc() {
-  const stories = [
-    {
-      num: "I",
-      tag: T("함께하는 시간", "Shared Moment"),
-      enTag: "SHARED MOMENT",
-      title: i.jsxs(i.Fragment, { children: [T("평범한 하루가", "An ordinary day,"), " ", T("우리의 순간으로.", "becoming our moment.")] }),
-      modalTitle: i.jsxs(i.Fragment, { children: [T("평범한 하루가", "An ordinary day,"), i.jsx("br", {}), T("우리의 순간으로.", "becoming our moment.")] }),
-      image: "story-moment-v6",
-      icon: dh,
-      body: T("나른한 오후의 커피 한 잔이나 퇴근길 노을처럼, 스쳐 지나갈 하루의 장면에 20초의 심박을 담아 둘만의 순간으로 남깁니다.", "A quiet afternoon espresso or an evening sky — attach 20 seconds of your live heartbeat to turn ordinary hours into shared moments.")
-    },
-    {
-      num: "II",
-      tag: T("각자의 리듬", "Personal Pace"),
-      enTag: "PERSONAL PACE",
-      title: i.jsxs(i.Fragment, { children: [T("서로를 아끼는 만큼,", "Caring for each other,"), " ", T("나의 속도도 소중히.", "honoring your pace.")] }),
-      modalTitle: i.jsxs(i.Fragment, { children: [T("서로를 아끼는 만큼,", "Caring for each other,"), i.jsx("br", {}), T("나의 속도도 소중히.", "honoring your pace.")] }),
-      image: "story-rhythm-v6",
-      icon: rh,
-      body: T("모든 시간을 억지로 맞추는 대신, 각자의 깊은 잠과 고요한 아침 리듬을 있는 그대로 정교하게 살핍니다.", "Rather than forcing every hour to match, SAI quietly honors your own restorative sleep and unhurried morning pace.")
-    },
-    {
-      num: "III",
-      tag: T("조용한 연결", "Silent Resonance"),
-      enTag: "SILENT RESONANCE",
-      title: i.jsxs(i.Fragment, { children: [T("말하지 않아도", "Without a word,"), " ", T("전해지는 마음.", "warmth that reaches you.")] }),
-      modalTitle: i.jsxs(i.Fragment, { children: [T("말하지 않아도", "Without a word,"), i.jsx("br", {}), T("전해지는 마음.", "warmth that reaches you.")] }),
-      image: "story-resonance-v6",
-      icon: yh,
-      body: T("화면도 알림 소음도 없이, 손끝을 스치는 온기처럼 같은 호흡 리듬으로 조용히 이어집니다.", "With no screen and no noisy alerts, two people attune in real time through a single shared breath.")
-    }
-  ];
-
-  const faqs = [
-    [
-      T("사이링 1개만 단독 구매할 수 있나요?", "Can I buy just one SAI Ring?"),
-      T(
-        "사이링은 두 사람의 연결을 위해 설계된 커플 스마트링으로 기본 2개 세트로만 구성됩니다. 두 링의 컬러와 호수는 각각 자유롭게 다르게 선택할 수 있습니다.",
-        "SAI Ring is crafted exclusively for couples and is offered only as a 2-Ring Couple Set. Each ring's finish and size can be chosen independently."
-      )
-    ],
-    [
-      T("무료 사이즈키트는 어떻게 이용하나요?", "How does the free sizing kit work?"),
-      T(
-        "옵션에서 ‘무료 사이즈키트’를 체크하면 6–13호 측정 키트가 먼저 발송되며, 착용 후 마이페이지에서 각자의 호수를 확정하면 본품이 출고됩니다.",
-        "Check 'Free sizing kit' to receive sizes 6–13 first, then confirm each ring's final size in My Page for dispatch."
-      )
-    ],
-    [
-      T("세트 가격과 앱 구독료는 어떻게 되나요?", "What is the Couple Set price and app fee?"),
-      T(
-        "2개 세트 정상가는 698,000원(쿠폰 적용 시 558,000원)이며, 전용 충전 크래들 2세트가 포함됩니다. SAI 앱은 월 구독료 없이 평생 0원입니다.",
-        "The 2-Ring Set is ₩698,000 (₩558,000 with promo coupon) including two charging cradles, with ₩0 lifetime app access."
-      )
-    ],
-    [
-      T("방수와 배터리 사용 시간은 어느 정도인가요?", "Is it water-resistant and how long does the battery last?"),
-      T(
-        "5ATM 방수로 손 씻기와 샤워 시 그대로 착용할 수 있으며, 약 1시간 충전으로 최대 7일간 지속됩니다.",
-        "5ATM water-resistant for everyday wear and showers, lasting up to 7 days on a ~1-hour charge."
-      )
-    ]
-  ];
-
-  return { stories, faqs };
-}
-
 function Wu({ open, onClose, children, side = false, wide = false, label }) {
   const dialogRef = s.useRef(null);
   s.useEffect(() => {
@@ -360,6 +421,230 @@ function Wu({ open, onClose, children, side = false, wide = false, label }) {
         children
       ]
     })
+  });
+}
+
+// Reusable Screen Zoom Lightbox Modal
+function ScreenZoomModal({ items, activeIdx, onClose, onSelect }) {
+  const modalRef = s.useRef(null);
+  s.useEffect(() => {
+    const dialog = modalRef.current;
+    if (activeIdx !== null) {
+      if (!dialog.open) dialog.showModal();
+      document.body.style.overflow = "hidden";
+    } else if (dialog.open) {
+      dialog.close();
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [activeIdx]);
+
+  const current = activeIdx !== null ? items[activeIdx] : null;
+  return i.jsxs("dialog", {
+    className: "app-screen-modal",
+    ref: modalRef,
+    "aria-label": T("앱 화면 확대 보기", "App screen zoom"),
+    onCancel: (e) => {
+      e.preventDefault();
+      onClose();
+    },
+    onClick: (e) => {
+      if (e.target === e.currentTarget) onClose();
+    },
+    children: [
+      i.jsx("button", { type: "button", className: "icon screen-close", "aria-label": T("닫기", "Close"), onClick: onClose, children: i.jsx(H0, {}) }),
+      current &&
+        i.jsxs(i.Fragment, {
+          children: [
+            i.jsx("img", { src: Fe + current.file, alt: current.label }),
+            i.jsxs("div", {
+              className: "screen-modal-controls",
+              children: [
+                i.jsx("button", {
+                  type: "button",
+                  className: "icon",
+                  disabled: activeIdx === 0,
+                  "aria-label": T("이전 화면", "Previous"),
+                  onClick: () => onSelect(activeIdx - 1),
+                  children: i.jsx(On, {})
+                }),
+                i.jsxs("div", {
+                  className: "screen-modal-caption",
+                  children: [
+                    i.jsx("small", { children: `${current.code || "APP"} · ${activeIdx + 1} / ${items.length}` }),
+                    i.jsx("strong", { children: current.label }),
+                    i.jsx("p", { children: current.caption })
+                  ]
+                }),
+                i.jsx("button", {
+                  type: "button",
+                  className: "icon",
+                  disabled: activeIdx === items.length - 1,
+                  "aria-label": T("다음 화면", "Next"),
+                  onClick: () => onSelect(activeIdx + 1),
+                  children: i.jsx(Tl, {})
+                })
+              ]
+            })
+          ]
+        })
+    ]
+  });
+}
+
+// ============================================================================
+// Latest Live Figma Key Features Grid (Used on Landing & PDP)
+// ============================================================================
+function KeyFeaturesShowcase({ compact = false }) {
+  const features = getKeyFeatures();
+  const allScreens = features.flatMap((f) =>
+    f.screens.map((sc) => ({ ...sc, code: f.code }))
+  );
+  const [zoomIdx, setZoomIdx] = s.useState(null);
+
+  if (compact) {
+    const pdpHighlights = [
+      {
+        code: "01 · LIVE MOMENT",
+        title: T("이 순간 보내기", "Send This Moment"),
+        desc: T("눈앞의 LIVE 영상·메모 위에 20초 실시간 심박 파형(77 bpm)을 기록해 연인에게 바로 전합니다.", "Record 20s of live heartbeat waveform over real-time camera video or a short note."),
+        file: `app-v5-moment-live.webp?v=${ASSET_VER}`,
+        zoomTarget: 1
+      },
+      {
+        code: "02 · SHARED BREATHING",
+        title: T("함께 호흡", "Shared Breathing"),
+        desc: T("멀리 있어도 밸런스·바디힐링 리듬에 맞춰 두 사람의 실시간 심박과 호흡 파동을 일치시킵니다.", "Synchronize inhale, exhale, and live dual heart rates from anywhere."),
+        file: `app-v5-breathe-sync.webp?v=${ASSET_VER}`,
+        zoomTarget: 2
+      },
+      {
+        code: "03 · US HOME & PRIVACY",
+        title: T("우리 홈 & 선택 공유", "Us Home & Privacy"),
+        desc: T("함께 있음 상태와 두 사람의 심박·걸음을 한눈에 보되, 내가 허용한 기록만 안전하게 공개됩니다.", "See paired daily rhythms while sharing only the metrics you toggle on."),
+        file: `app-v5-us-together.webp?v=${ASSET_VER}`,
+        zoomTarget: 4
+      },
+      {
+        code: "04 · HEALTH & WORKOUT",
+        title: T("건강 추세 & 함께 운동", "Wellness & Joint Runs"),
+        desc: T("함께 달리기 경로·자동 운동 감지부터 혈중산소(98%)·HRV(42ms)·수면·생리 주기까지 24시간 관리합니다.", "Track joint GPS runs, auto-detected workouts, SpO2, HRV, sleep, and cycle trends."),
+        file: `app-v5-health-trend.webp?v=${ASSET_VER}`,
+        zoomTarget: 7
+      }
+    ];
+
+    return i.jsxs(i.Fragment, {
+      children: [
+        i.jsx("div", {
+          className: "pdp-app-feature-grid",
+          children: pdpHighlights.map((item) =>
+            i.jsxs(
+              "article",
+              {
+                className: "pdp-app-card",
+                children: [
+                  i.jsxs("button", {
+                    type: "button",
+                    className: "iphone-frame-btn pdp-single-phone",
+                    onClick: () => setZoomIdx(item.zoomTarget),
+                    "aria-label": item.title + " " + T("화면 확대", "zoom"),
+                    children: [
+                      i.jsxs("div", {
+                        className: "iphone-bezel",
+                        children: [
+                          i.jsx("img", { src: Fe + item.file, alt: item.title, loading: "lazy" }),
+                          i.jsx("span", { className: "screen-zoom-chip", children: i.jsx(sh, { size: 15 }) })
+                        ]
+                      })
+                    ]
+                  }),
+                  i.jsxs("div", {
+                    className: "pdp-app-card-copy",
+                    children: [
+                      i.jsx("span", { className: "eyebrow", children: item.code }),
+                      i.jsx("h3", { children: item.title }),
+                      i.jsx("p", { children: item.desc })
+                    ]
+                  })
+                ]
+              },
+              item.code
+            )
+          )
+        }),
+        i.jsx(ScreenZoomModal, { items: allScreens, activeIdx: zoomIdx, onClose: () => setZoomIdx(null), onSelect: setZoomIdx })
+      ]
+    });
+  }
+
+  return i.jsxs(i.Fragment, {
+    children: [
+      i.jsx("div", {
+        className: "key-features-bento",
+        children: features.map((feat, fIdx) =>
+          i.jsxs(
+            "article",
+            {
+              className: `kf-card kf-${feat.theme}`,
+              children: [
+                i.jsxs("div", {
+                  className: "kf-copy",
+                  children: [
+                    i.jsxs("div", {
+                      className: "kf-meta-row",
+                      children: [
+                        i.jsx("span", { className: "kf-num", children: feat.num }),
+                        i.jsx("span", { className: "kf-code", children: feat.code })
+                      ]
+                    }),
+                    i.jsx("h3", { children: feat.title }),
+                    i.jsx("p", { children: feat.desc }),
+                    i.jsx("div", {
+                      className: "kf-pills",
+                      children: feat.pills.map((pill) => i.jsx("span", { children: pill }, pill))
+                    })
+                  ]
+                }),
+                i.jsx("div", {
+                  className: "kf-phones-pair",
+                  children: feat.screens.map((scr, sIdx) => {
+                    const flatIdx = fIdx * 2 + sIdx;
+                    return i.jsxs(
+                      "figure",
+                      {
+                        className: "kf-phone-col " + (sIdx === 1 ? "is-secondary" : "is-primary"),
+                        children: [
+                          i.jsx("button", {
+                            type: "button",
+                            className: "iphone-frame-btn",
+                            onClick: () => setZoomIdx(flatIdx),
+                            "aria-label": scr.label + " " + T("확대 보기", "zoom"),
+                            children: i.jsxs("div", {
+                              className: "iphone-bezel",
+                              children: [
+                                i.jsx("img", { src: Fe + scr.file, alt: scr.label, width: 750, height: 1624, loading: "lazy" }),
+                                i.jsx("span", { className: "screen-zoom-chip", children: i.jsx(sh, { size: 15 }) })
+                              ]
+                            })
+                          }),
+                          i.jsx("figcaption", { children: scr.label })
+                        ]
+                      },
+                      scr.file
+                    );
+                  })
+                })
+              ]
+            },
+            feat.num
+          )
+        )
+      }),
+      i.jsx(ScreenZoomModal, { items: allScreens, activeIdx: zoomIdx, onClose: () => setZoomIdx(null), onSelect: setZoomIdx })
+    ]
   });
 }
 
@@ -443,7 +728,7 @@ function or({ promotion, setPromotion, collapsible = false }) {
                 onKeyDown: (e) => {
                   if (e.key === "Enter") applyCode(e);
                 },
-                placeholder: T("코드 입력", "Code"),
+                placeholder: T("코드 입력", "Enter code"),
                 "aria-label": T("프로모션 코드", "Promo code")
               }),
               i.jsx("button", { type: "button", className: "coupon-btn", onClick: applyCode, children: T("적용", "Apply") })
@@ -455,7 +740,7 @@ function or({ promotion, setPromotion, collapsible = false }) {
 }
 
 // ============================================================================
-// Product Detail Page (#/shop) — Ultra-Minimal, Visual-First, 2-Ring Set Only
+// Product Detail Page (#/shop) — Friendly, Persuasive, White & Black Luxury Store
 // ============================================================================
 function Sh({ add, promotion, setPromotion, showInfo }) {
   const [rings, setRings] = s.useState([
@@ -488,27 +773,28 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
     add({ ring1: r1, ring2: r2, qty: 1, key: pairKey(r1, r2) }, goCheckout);
   };
 
-  const scrollToTopConfig = () => {
+  const scrollToTopConfig = (pickColor = null) => {
+    if (pickColor) updateCurrent({ color: pickColor });
     const el = document.getElementById("shop-configurator");
     if (el) el.scrollIntoView({ behavior: "smooth" });
     else window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   const specs = [
-    [T("구성", "Set"), T("사이링 2개 커플 세트 (단일 구성)", "2-Ring Couple Set Only")],
-    [T("소재", "Material"), T("브러시드 티타늄 · 저자극 내측 몰딩", "Brushed Titanium · Hypoallergenic Inner")],
-    [T("컬러 · 호수", "Finishes · Sizes"), T("로즈골드 · 실버 · 골드 / 6–13호", "Rose Gold · Silver · Gold / Sizes 6–13")],
-    [T("크기 · 무게", "Size · Weight"), T("폭 7.5mm · 두께 2.5mm · 2.6–3.2g", "7.5mm × 2.5mm · 2.6–3.2g")],
-    [T("내장 센서", "Sensors"), T("광학 심박·혈중산소(PPG) · 3축 모션 · 피부 온도", "Optical HR & SpO2 · 3-Axis Motion · Skin Temp")],
-    [T("방수 · 배터리", "Water · Battery"), T("5ATM 방수 · 최대 7일 (약 1시간 충전)", "5ATM · Up to 7 days (~1h charge)")],
-    [T("동봉품", "In the Box"), T("사이링 × 2 · 호수 전용 크래들 × 2 · 케이블 × 2", "2 Rings · 2 Size-Matched Cradles · 2 Cables")],
-    [T("전용 앱", "Companion App"), T("iOS · Android (구독료 평생 0원)", "iOS & Android (₩0 Lifetime)")]
+    [T("판매 구성", "Configuration"), T("기본 2개 커플 세트 (단품 구매 불가)", "2-Ring Couple Set Only")],
+    [T("외장 · 내장 소재", "Materials"), T("브러시드 티타늄 외장 · 저자극 생체적합 내측 몰딩", "Brushed Titanium · Hypoallergenic Inner")],
+    [T("컬러 · 호수", "Finishes · Sizes"), T("로즈골드 · 실버 · 골드 / 6–13호 (각 링 개별 선택)", "Rose Gold · Silver · Gold / Sizes 6–13")],
+    [T("폭 · 두께 · 무게", "Dimensions"), T("폭 7.5mm · 두께 2.5mm · 초경량 2.6–3.2g", "7.5mm × 2.5mm · 2.6–3.2g")],
+    [T("바이오 센서", "Sensors"), T("광학 심박·혈중산소(PPG) · 피부 온도 · 3축 모션 센서", "Optical HR & SpO2 · Skin Temp · 3D Motion")],
+    [T("방수 · 배터리", "Water · Battery"), T("5ATM 방수 (샤워·수영 가능) · 최대 7일 지속 (약 1시간 충전)", "5ATM Water-Resistant · Up to 7 Days")],
+    [T("패키지 동봉품", "In the Box"), T("SAI Ring × 2 · 클리어 리드 충전 케이스 × 2 · USB-C 케이블 × 2", "2 Rings · 2 Clear-Lid Cases · 2 USB-C Cables")],
+    [T("전용 앱 · 구독료", "Companion App"), T("iOS · Android 지원 / 월 구독료 평생 0원", "iOS & Android / ₩0 Lifetime Access")]
   ];
 
   return i.jsxs("div", {
     className: "product-page",
     children: [
-      // 1. Quiet-Luxury Atelier Configurator (2-Ring Couple Set Only)
+      // Block 1: Pure Neutral Monochrome Studio Configurator
       i.jsxs("div", {
         id: "shop-configurator",
         className: "product-layout commerce-layout",
@@ -516,52 +802,53 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
           i.jsxs("div", {
             className: "product-gallery studio-pedestal",
             children: [
+              i.jsxs("div", {
+                className: "gallery-pair-switcher",
+                children: rings.map((r, idx) =>
+                  i.jsxs(
+                    "button",
+                    {
+                      type: "button",
+                      className: "pair-mini-pill " + (activeSlot === idx ? "active" : ""),
+                      onClick: () => setActiveSlot(idx),
+                      children: [
+                        i.jsx("img", { src: rr(r.color), alt: ee(r.color) }),
+                        i.jsx("span", { children: idx === 0 ? T("01 나의 링", "01 Yours") : T("02 상대의 링", "02 Partner") })
+                      ]
+                    },
+                    idx
+                  )
+                )
+              }),
               i.jsx("img", {
                 key: currentRing.color + "-" + imgIdx,
                 className: "studio-ring-main",
                 src: imgs[imgIdx] || imgs[0],
                 alt: `SAI Ring ${ee(currentRing.color)} ${labels[imgIdx]}`
               }),
-              i.jsxs("span", {
-                className: "product-image-note",
-                children: [
-                  activeSlot === 0 ? "RING 01" : "RING 02",
-                  " · ",
-                  currentRing.color.toUpperCase(),
-                  " · 0",
-                  imgIdx + 1
-                ]
-              }),
               i.jsxs("div", {
-                className: "gallery-controls",
+                className: "gallery-bottom-bar",
                 children: [
-                  i.jsx("button", {
-                    type: "button",
-                    className: "icon",
-                    "aria-label": T("이전", "Prev"),
-                    onClick: () => setImgIdx((imgIdx + imgs.length - 1) % imgs.length),
-                    children: i.jsx(On, {})
-                  }),
-                  imgs.map((_, idx) =>
-                    i.jsx(
-                      "button",
-                      {
-                        type: "button",
-                        className: "gallery-dot " + (imgIdx === idx ? "active" : ""),
-                        "aria-label": labels[idx],
-                        "aria-pressed": imgIdx === idx,
-                        onClick: () => setImgIdx(idx),
-                        children: i.jsx("span", {})
-                      },
-                      idx
+                  i.jsx("div", {
+                    className: "gallery-thumbs",
+                    children: imgs.map((src, idx) =>
+                      i.jsx(
+                        "button",
+                        {
+                          type: "button",
+                          className: "gallery-thumb " + (imgIdx === idx ? "active" : ""),
+                          "aria-label": labels[idx],
+                          "aria-pressed": imgIdx === idx,
+                          onClick: () => setImgIdx(idx),
+                          children: i.jsx("img", { src, alt: labels[idx] })
+                        },
+                        idx
+                      )
                     )
-                  ),
-                  i.jsx("button", {
-                    type: "button",
-                    className: "icon",
-                    "aria-label": T("다음", "Next"),
-                    onClick: () => setImgIdx((imgIdx + 1) % imgs.length),
-                    children: i.jsx(Tl, {})
+                  }),
+                  i.jsxs("span", {
+                    className: "gallery-angle-caption",
+                    children: [ee(currentRing.color), " · ", labels[imgIdx]]
                   })
                 ]
               })
@@ -571,37 +858,75 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
           i.jsxs("div", {
             className: "product-options commerce-options",
             children: [
-              i.jsx("span", { className: "eyebrow", children: "COUPLE SET · 2 RINGS" }),
+              i.jsx("span", { className: "eyebrow", children: "COUPLE SET ONLY · 2 RINGS" }),
               i.jsx("h1", { children: "SAI Ring" }),
+              i.jsx("p", {
+                className: "product-subtitle",
+                children: T(
+                  "두 사람의 일상을 조용히 잇는 2.6g 티타늄 스마트 커플링. 기본 2개 세트로 구성됩니다.",
+                  "Featherlight 2.6g brushed titanium smart couple rings, crafted exclusively as a pair of two."
+                )
+              }),
               i.jsxs("div", {
                 className: "price-block",
                 children: [
                   i.jsx("strong", { children: Tt(setPrice) }),
                   promotion && i.jsx("del", { children: Tt(SET_REGULAR) }),
-                  i.jsx("span", { children: T("기본 2개 세트 · 크래들 2개 포함", "2-Ring Set · 2 Cradles Included") })
+                  i.jsx("span", { children: T("2개 세트 가격 · 무료 배송", "Price for 2-Ring Set · Free Shipping") })
                 ]
               }),
 
               i.jsx("div", {
-                className: "pair-tabs pair-tabs-editorial",
-                role: "group",
-                "aria-label": T("구성할 링 선택", "Select ring in pair"),
-                children: rings.map((r, idx) =>
-                  i.jsxs(
-                    "button",
-                    {
-                      type: "button",
-                      "aria-pressed": activeSlot === idx,
-                      onClick: () => setActiveSlot(idx),
-                      children: [
-                        i.jsx("i", { className: "swatch-dot " + r.color }),
-                        i.jsx("span", { children: idx === 0 ? T("01 나의 사이링", "01 Yours") : T("02 상대의 사이링", "02 Partner's") }),
-                        isValidRing(r) && i.jsx(G2, { size: 13 })
-                      ]
-                    },
-                    idx
-                  )
-                )
+                className: "pdp-included-strip",
+                children: [
+                  T("본품 링 2개", "2 Rings"),
+                  T("충전 케이스 2세트", "2 Charging Cases"),
+                  T("무료 사이즈키트 지원", "Free Sizing Kit"),
+                  T("앱 평생 0원", "₩0 App Forever")
+                ].map((txt) => i.jsx("span", { children: txt }, txt))
+              }),
+
+              // Interactive Dual-Ring Cards
+              i.jsxs("div", {
+                className: "pair-slot-section",
+                children: [
+                  i.jsx("div", {
+                    className: "step-label-row",
+                    children: i.jsx("span", { className: "step-heading", children: T("구성할 링 선택 (2개 각각 설정)", "1. Select Ring to Configure") })
+                  }),
+                  i.jsx("div", {
+                    className: "pair-slot-cards",
+                    role: "group",
+                    "aria-label": T("구성할 링 선택", "Select ring in pair"),
+                    children: rings.map((r, idx) =>
+                      i.jsxs(
+                        "button",
+                        {
+                          type: "button",
+                          className: "pair-slot-card " + (activeSlot === idx ? "active" : ""),
+                          "aria-pressed": activeSlot === idx,
+                          onClick: () => setActiveSlot(idx),
+                          children: [
+                            i.jsx("img", { src: rr(r.color), alt: ee(r.color) }),
+                            i.jsxs("div", {
+                              className: "pair-slot-text",
+                              children: [
+                                i.jsxs("small", {
+                                  children: [
+                                    idx === 0 ? T("RING 01 · 나의 링", "RING 01 · YOURS") : T("RING 02 · 상대의 링", "RING 02 · PARTNER"),
+                                    isValidRing(r) && i.jsx(G2, { size: 13 })
+                                  ]
+                                }),
+                                i.jsx("strong", { children: formatRingOpt(r) })
+                              ]
+                            })
+                          ]
+                        },
+                        idx
+                      )
+                    )
+                  })
+                ]
               }),
 
               i.jsxs("fieldset", {
@@ -609,8 +934,8 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                 children: [
                   i.jsxs("legend", {
                     children: [
-                      T("마감", "Finish"),
-                      " ",
+                      activeSlot === 0 ? T("나의 링 컬러", "Ring 01 Finish") : T("상대의 링 컬러", "Ring 02 Finish"),
+                      " — ",
                       i.jsx("strong", { children: ee(currentRing.color) })
                     ]
                   }),
@@ -635,7 +960,8 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                         c
                       )
                     )
-                  })
+                  }),
+                  i.jsx("p", { className: "finish-micro-note", children: finishDesc(currentRing.color) })
                 ]
               }),
 
@@ -647,14 +973,14 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                     children: [
                       i.jsxs("span", {
                         children: [
-                          T("호수", "Size"),
+                          activeSlot === 0 ? T("나의 링 호수", "Ring 01 Size") : T("상대의 링 호수", "Ring 02 Size"),
                           " ",
                           i.jsx("em", {
                             children: currentRing.kit
-                              ? T("키트 착용 후 확정", "Sizing kit")
+                              ? T("무료 사이즈키트 선택됨", "Free sizing kit")
                               : currentRing.size
                                 ? T(currentRing.size + "호", "Size " + currentRing.size)
-                                : T("선택", "Select")
+                                : T("호수 또는 키트 선택", "Choose size or kit")
                           })
                         ]
                       }),
@@ -663,13 +989,13 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                         className: "size-guide-trigger",
                         onClick: () =>
                           showInfo(
-                            T("사이즈 선택 안내", "Sizing Guide"),
+                            T("사이즈 측정 및 착용 가이드", "Ring Sizing Guide"),
                             T(
-                              "검지·중지·약지 중 편안하게 밀착되는 손가락을 권장합니다. 호수를 모르실 경우 ‘무료 사이즈키트’를 선택하시면 6–13호 키트를 먼저 보내드립니다.",
-                              "Wear snugly on your index, middle, or ring finger. Choose the free sizing kit to test sizes 6–13 at home before dispatch."
+                              "내측 바이오 센서가 피부에 자연스럽게 밀착되도록 검지·중지·약지 착용을 권장합니다. 일반 주얼리 반지와 내부 곡률이 다를 수 있으니 정확한 호수를 모르실 경우 ‘무료 사이즈키트 먼저 받기’를 선택해 집에서 직접 껴보신 뒤 확정해 주세요.",
+                              "Wear snugly on your index, middle, or ring finger for optimal sensor contact. If unsure, select the complimentary sizing kit to test sizes 6–13 at home before your rings ship."
                             )
                           ),
-                        children: T("사이즈 안내", "Size guide")
+                        children: T("착용 가이드", "Sizing tip")
                       })
                     ]
                   }),
@@ -705,31 +1031,13 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                       }),
                       i.jsxs("span", {
                         children: [
-                          T("무료 사이즈키트 먼저 받기", "Receive free sizing kit first"),
-                          i.jsx("small", { children: T("6–13호 착용 후 마이페이지에서 호수 확정", "Try sizes 6–13 at home, confirm later") })
+                          T("호수를 몰라도 괜찮아요 · 무료 사이즈키트 먼저 받기", "Unsure of size? Receive Free Sizing Kit first"),
+                          i.jsx("small", { children: T("6–13호 측정 키트 수령 후 마이페이지에서 호수를 입력하면 본품이 발송됩니다.", "Try sizes 6–13 at home, then confirm in My Page for immediate dispatch.") })
                         ]
                       }),
                       i.jsx("strong", { children: T("무료", "Free") })
                     ]
                   })
-                ]
-              }),
-
-              i.jsxs("div", {
-                className: "selection-summary",
-                children: [
-                  rings.map((r, idx) =>
-                    i.jsxs(
-                      "p",
-                      {
-                        children: [
-                          i.jsx("span", { children: idx === 0 ? T("01 나의 링", "01 Yours") : T("02 상대의 링", "02 Partner") }),
-                          i.jsx("strong", { children: formatRingOpt(r) })
-                        ]
-                      },
-                      idx
-                    )
-                  )
                 ]
               }),
 
@@ -742,7 +1050,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                     i.jsx("p", {
                       className: "selection-error",
                       role: "alert",
-                      children: T("두 링의 호수 또는 무료 사이즈키트를 모두 선택해 주세요.", "Please choose a size or free sizing kit for both rings.")
+                      children: T("두 링(01 나의 링 · 02 상대의 링)의 호수 또는 무료 사이즈키트를 모두 선택해 주세요.", "Please select a size or free sizing kit for both Ring 01 and Ring 02.")
                     }),
                   i.jsxs("div", {
                     className: "add-buttons",
@@ -752,8 +1060,15 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                         type: "button",
                         className: "btn dark full",
                         onClick: () => handleAction(true),
-                        children: [T("바로 구매", "Buy Set"), " · ", Tt(setPrice)]
+                        children: [T("세트 바로 구매", "Buy Couple Set"), " · ", Tt(setPrice)]
                       })
+                    ]
+                  }),
+                  i.jsxs("ul", {
+                    className: "pdp-assurance-list",
+                    children: [
+                      i.jsx("li", { children: T("전 주문 무료 배송 · 1년 하드웨어 무상 보증", "Complimentary shipping · 1-year hardware warranty") }),
+                      i.jsx("li", { children: T("두 링의 컬러·호수를 서로 다르게 자유 조합 가능", "Mix and match any finish and size across the two rings") })
                     ]
                   })
                 ]
@@ -763,127 +1078,250 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
         ]
       }),
 
-      // 2. Museum Editorial Photography Diptych (Zero Overlay Text, Pure Maison Haute-Joaillerie)
-      i.jsx("section", {
-        className: "pdp-editorial-diptych",
-        children: i.jsxs("div", {
-          className: "pdp-diptych-grid",
-          children: [
-            i.jsxs("figure", {
-              className: "pdp-diptych-item",
-              children: [
-                i.jsx("div", {
-                  className: "pdp-diptych-frame",
-                  children: i.jsx("img", {
-                    src: `${Fe}pdp-daylight-wear-v6.webp?v=${ASSET_VER}`,
-                    alt: T("아침 자연광 속 사이링 로즈골드를 착용한 손", "A relaxed hand wearing the Brushed Rose Gold SAI Ring on sunlit morning linen"),
-                    loading: "lazy"
-                  })
-                }),
-                i.jsxs("figcaption", {
+      // Block 2: Three Brushed Titanium Finishes (Pure White & Neutral Pedestal Cards)
+      i.jsxs("section", {
+        className: "pdp-finishes-section",
+        children: [
+          i.jsxs("div", {
+            className: "section-head-left",
+            children: [
+              i.jsx("span", { className: "eyebrow", children: "THREE TITANIUM FINISHES" }),
+              i.jsx("h2", { children: T("같아도, 서로 달라도 조화로운 세 가지 티타늄.", "Three brushed titanium finishes, worn your way.") }),
+              i.jsx("p", { children: T("헤어라인 브러시드 가공과 얇은 미러 챔퍼 엣지가 빛에 따라 절제된 금속 결을 드러냅니다.", "Fine hairline-brushed titanium meets thin mirror-chamfered rims for understated everyday elegance.") })
+            ]
+          }),
+          i.jsx("div", {
+            className: "pdp-finish-trio-grid",
+            children: ir.map((c) =>
+              i.jsxs(
+                "article",
+                {
+                  className: "pdp-finish-card",
                   children: [
-                    i.jsx("span", { className: "eyebrow", children: "I · WEIGHTLESS PROFILE" }),
-                    i.jsx("h3", { children: T("잠들 때부터 아침까지 가벼운 2.6g 티타늄.", "2.6g brushed titanium, effortless day through night.") })
+                    i.jsx("div", {
+                      className: "pdp-finish-img-wrap",
+                      children: i.jsx("img", { src: rr(c), alt: `SAI Ring ${ee(c)}`, loading: "lazy" })
+                    }),
+                    i.jsxs("div", {
+                      className: "pdp-finish-body",
+                      children: [
+                        i.jsxs("div", {
+                          children: [
+                            i.jsx("h3", { children: ee(c) }),
+                            i.jsx("p", { children: finishDesc(c) })
+                          ]
+                        }),
+                        i.jsx("button", {
+                          type: "button",
+                          className: "chip-btn",
+                          onClick: () => scrollToTopConfig(c),
+                          children: T("이 컬러 선택", "Select")
+                        })
+                      ]
+                    })
                   ]
-                })
-              ]
-            }),
-            i.jsxs("figure", {
-              className: "pdp-diptych-item",
-              children: [
-                i.jsx("div", {
-                  className: "pdp-diptych-frame",
-                  children: i.jsx("img", {
-                    src: `${Fe}pdp-maison-cradle-v5.webp?v=${ASSET_VER}`,
-                    alt: T("다크 바살트 스톤 위 두 개의 사이링과 전용 알루미늄 크래들 세트", "Two SAI Rings docked in anodized aluminum charging cradles on dark basalt"),
-                    loading: "lazy"
-                  })
-                }),
-                i.jsxs("figcaption", {
-                  children: [
-                    i.jsx("span", { className: "eyebrow", children: "II · COUPLE EDITION" }),
-                    i.jsx("h3", { children: T("전용 알루미늄 크래들 2세트 기본 포함.", "Two size-matched anodized charging cradles included.") })
-                  ]
-                })
-              ]
-            })
-          ]
-        })
+                },
+                c
+              )
+            )
+          })
+        ]
       }),
 
-      // 3. Borderless Obsidian Atelier Stage (Inner Sensor + App Screens + Hairline Metrics)
+      // Block 3: Pure Pitch-Black Sensor & Hardware Engineering Stage (#000000)
       i.jsx("section", {
-        className: "pdp-atelier-dark",
+        className: "pdp-sensor-black-stage",
         children: i.jsxs("div", {
-          className: "pdp-atelier-dark-inner",
+          className: "pdp-sensor-black-inner",
           children: [
             i.jsxs("div", {
-              className: "pdp-atelier-row",
+              className: "pdp-sensor-hero-grid",
               children: [
                 i.jsxs("div", {
-                  className: "pdp-atelier-copy",
+                  className: "pdp-sensor-copy",
                   children: [
-                    i.jsx("span", { className: "eyebrow", children: "THREE FINISHES · INNER SENSOR" }),
-                    i.jsxs("h2", { children: [T("화면 없이 기록하고,", "No screen."), i.jsx("br", {}), T("조용히 이어집니다.", "Quietly attuned.")] }),
-                    i.jsx("p", { children: T("로즈골드 · 실버 · 골드 / 광학 심박(PPG) · 3축 모션 · 피부 온도", "Rose Gold · Silver · Gold / Optical PPG · 3D Motion · Skin Temp") })
+                    i.jsx("span", { className: "eyebrow", children: "24/7 BIO-SENSING ARCHITECTURE" }),
+                    i.jsxs("h2", {
+                      children: [T("겉은 2.6g 파인 주얼리,", "2.6g fine jewelry outside,"), i.jsx("br", {}), T("안쪽은 24시간 정밀 센서.", "24/7 bio-sensors within.")]
+                    }),
+                    i.jsx("p", {
+                      children: T(
+                        "화면을 켜거나 알림에 방해받을 일 없이, 손가락 안쪽 혈류와 피부 온도·움직임을 하루 종일 고요하게 측정합니다.",
+                        "Zero screens, zero buzzing distractions — optical, thermal, and motion sensors quietly read your body day and night."
+                      )
+                    })
                   ]
                 }),
                 i.jsx("div", {
-                  className: "pdp-atelier-sensor-visual",
+                  className: "pdp-sensor-macro-frame",
                   children: i.jsx("img", {
-                    src: `${Fe}pdp-trio-sensor.webp?v=${ASSET_VER}`,
-                    alt: T("사이링 3가지 컬러와 내측 광학 센서", "SAI Ring three finishes and inner sensor"),
+                    src: `${Fe}pdp-bw-trio-dark.webp?v=${ASSET_VER}`,
+                    alt: T("블랙 스톤 위 세 가지 컬러의 SAI Ring과 내측 그린 광학 센서", "Three SAI Rings on black stone showing inner optical PPG bio-sensors"),
                     loading: "lazy"
                   })
                 })
               ]
             }),
-
-            i.jsxs("div", {
-              className: "pdp-atelier-row pdp-atelier-app-row",
-              children: [
-                i.jsxs("div", {
-                  className: "pdp-atelier-copy",
-                  children: [
-                    i.jsx("span", { className: "eyebrow", children: "SAI APP · LIFETIME ₩0" }),
-                    i.jsxs("h3", { children: [T("이 순간을 보내고,", "Send this moment,"), i.jsx("br", {}), T("같은 숨을 고릅니다.", "breathe as one.")] }),
-                    i.jsx("p", { children: T("20초 실시간 심박 전송 · 두 사람 같은 호흡 · 평생 무료", "20s Live BPM Moment · Shared Breathing · ₩0 Forever") })
-                  ]
-                }),
-                i.jsxs("div", {
-                  className: "pdp-atelier-phones",
-                  children: [
-                    i.jsx("img", { src: `${Fe}app-v4-send-moment.webp?v=${ASSET_VER}`, alt: T("이 순간 보내기 화면", "Send This Moment"), loading: "lazy" }),
-                    i.jsx("img", { src: `${Fe}app-v4-breathe-sync.webp?v=${ASSET_VER}`, alt: T("두 사람 같은 숨 화면", "Shared Breathing Sync"), loading: "lazy" })
-                  ]
-                })
-              ]
-            }),
-
             i.jsx("div", {
-              className: "pdp-hairline-metrics",
+              className: "pdp-sensor-pillars",
               children: [
-                ["2.6g", T("초경량 티타늄", "Featherlight Titanium")],
-                [T("최대 7일", "Up to 7 Days"), T("배터리 지속", "Battery Life")],
-                ["5ATM", T("일상 · 샤워 방수", "Water-Resistant")],
-                [T("평생 0원", "₩0 Forever"), T("앱 구독료 없음", "No Subscription")]
-              ].map(([val, lbl]) =>
-                i.jsxs("div", { className: "pdp-hairline-metric", children: [i.jsx("strong", { children: val }), i.jsx("span", { children: lbl })] }, val)
+                [
+                  "OPTICAL PPG",
+                  T("광학 심박 · 혈중산소 센서", "Heart Rate & SpO2"),
+                  T("20초 실시간 심박 파형 전송부터 안정시 심박, 심박변이도(HRV), 혈중산소(SpO2)까지 정밀 측정", "Powers 20s live heartbeat sharing, resting HR, HRV, and blood oxygen tracking.")
+                ],
+                [
+                  "SKIN TEMP",
+                  T("정밀 피부 온도 센서", "Skin Temperature"),
+                  T("수면 중 미세한 피부 온도 흐름을 읽어 컨디션 회복과 생리 주기 예측에 활용", "Tracks overnight skin temperature shifts for recovery and private cycle insights.")
+                ],
+                [
+                  "3D MOTION",
+                  T("3축 가속도 모션 센서", "3-Axis Accelerometer"),
+                  T("깊은 잠·수면 단계 분석과 일일 걸음 수, 걷기·달리기 운동 자동 감지 지원", "Analyzes sleep stages, daily steps, and automatically detects walks and runs.")
+                ],
+                [
+                  "5ATM · 7 DAYS",
+                  T("일상 방수 & 일주일 배터리", "5ATM & 7-Day Battery"),
+                  T("손 씻기·샤워·수영 시 그대로 착용하며 약 1시간 충전으로 최대 7일간 연속 기록", "Keep it on through showers and swims; charges in ~1 hour for up to 7 days.")
+                ]
+              ].map(([code, title, desc]) =>
+                i.jsxs(
+                  "div",
+                  {
+                    className: "pdp-sensor-pillar",
+                    children: [
+                      i.jsx("span", { className: "eyebrow", children: code }),
+                      i.jsx("strong", { children: title }),
+                      i.jsx("p", { children: desc })
+                    ]
+                  },
+                  code
+                )
               )
             })
           ]
         })
       }),
 
-      // 4. Compact 2-Column Hairline Specifications
+      // Block 4: Latest Live Figma App Features Showcase on PDP (#FFFFFF)
+      i.jsxs("section", {
+        className: "pdp-app-section",
+        children: [
+          i.jsxs("div", {
+            className: "section-head-left",
+            children: [
+              i.jsx("span", { className: "eyebrow", children: "LATEST APP EXPERIENCE · LIFETIME ₩0" }),
+              i.jsx("h2", { children: T("두 사람을 잇는 최신 앱 기능, 구독료는 평생 0원.", "Built for two in the app — ₩0 subscription forever.") }),
+              i.jsx("p", { children: T("실시간 영상 심박 전송부터 함께 호흡, 프라이버시 선택 공유, 개인 건강 추세까지 추가 비용 없이 평생 제공됩니다.", "Every couple connection and personal health feature is included for life with zero monthly fees.") })
+            ]
+          }),
+          i.jsx(KeyFeaturesShowcase, { compact: true })
+        ]
+      }),
+
+      // Block 5: Friendly 3-Step Free Sizing Kit Guide + 2-Person Box Contents (#F5F5F7)
+      i.jsx("section", {
+        className: "pdp-guide-box-section",
+        children: i.jsxs("div", {
+          className: "pdp-guide-box-inner",
+          children: [
+            i.jsxs("div", {
+              className: "pdp-sizing-steps-block",
+              children: [
+                i.jsxs("div", {
+                  className: "section-head-left",
+                  children: [
+                    i.jsx("span", { className: "eyebrow", children: "FREE SIZING KIT PROCESS" }),
+                    i.jsx("h2", { children: T("서프라이즈 선물도 안심, 무료 사이즈키트 3단계.", "Easy 3-step ordering with the Free Sizing Kit.") })
+                  ]
+                }),
+                i.jsx("div", {
+                  className: "sizing-steps-grid",
+                  children: [
+                    [
+                      "STEP 01",
+                      T("컬러만 고르고 주문", "Pick Finishes & Order"),
+                      T("각 링의 컬러를 고른 뒤 ‘무료 사이즈키트 먼저 받기’를 체크해 결제합니다.", "Choose finishes for both rings and check 'Receive Free Sizing Kit First'.")
+                    ],
+                    [
+                      "STEP 02",
+                      T("집에서 6–13호 착용 테스트", "Test Sizes 6–13 at Home"),
+                      T("먼저 도착한 측정 키트를 아침·저녁으로 껴보며 가장 편안한 손가락 호수를 찾습니다.", "Wear the sample sizers through the day to find the most comfortable fit for each hand.")
+                    ],
+                    [
+                      "STEP 03",
+                      T("마이페이지 확정 즉시 본품 발송", "Confirm & Immediate Dispatch"),
+                      T("마이페이지에서 두 링의 최종 호수를 클릭하면 새 본품 2개 세트가 바로 출고됩니다.", "Confirm both ring sizes in My Page and your brand-new 2-Ring Couple Set ships right out.")
+                    ]
+                  ].map(([st, title, desc]) =>
+                    i.jsxs(
+                      "div",
+                      {
+                        className: "sizing-step-card",
+                        children: [
+                          i.jsx("span", { className: "step-num-badge", children: st }),
+                          i.jsx("h3", { children: title }),
+                          i.jsx("p", { children: desc })
+                        ]
+                      },
+                      st
+                    )
+                  )
+                })
+              ]
+            }),
+
+            i.jsxs("div", {
+              className: "pdp-inthebox-card",
+              children: [
+                i.jsx("div", {
+                  className: "pdp-inthebox-media",
+                  children: i.jsx("img", {
+                    src: `${Fe}pdp-bw-package-v8.webp?v=${ASSET_VER}`,
+                    alt: T("전용 클리어 리드 충전 케이스 2세트에 도킹된 로즈골드와 실버 SAI Ring", "Silver and Rose Gold SAI Rings docked flat inside two clear-lid charging cases"),
+                    loading: "lazy"
+                  })
+                }),
+                i.jsxs("div", {
+                  className: "pdp-inthebox-copy",
+                  children: [
+                    i.jsx("span", { className: "eyebrow", children: "IN THE BOX · FOR TWO" }),
+                    i.jsx("h3", { children: T("두 사람을 위한 풀 패키지 기본 구성.", "Everything for both of you, in one box.") }),
+                    i.jsx("p", {
+                      children: T(
+                        "각자의 침대 협탁에서 편하게 충전할 수 있도록 전용 클리어 리드 충전 케이스와 케이블까지 모두 2세트씩 동봉됩니다.",
+                        "Includes two individual clear-lid charging cases and cables so each partner can charge effortlessly at home."
+                      )
+                    }),
+                    i.jsx("ul", {
+                      className: "box-checklist",
+                      children: [
+                        T("SAI Ring 티타늄 본품 × 2개 (선택 컬러 · 호수)", "SAI Ring × 2 (Selected finishes & sizes)"),
+                        T("호수 맞춤 클리어 리드 충전 케이스 × 2개", "Size-matched Clear-Lid Charging Case × 2"),
+                        T("전용 USB-C 충전 케이블 × 2개", "USB-C Charging Cable × 2"),
+                        T("무료 사이즈키트 6–13호 × 1세트 (키트 옵션 선택 시 선발송)", "Free 6–13 Sizing Kit (shipped first when selected)")
+                      ].map((line) =>
+                        i.jsxs("li", { children: [i.jsx(G2, { size: 15 }), i.jsx("span", { children: line })] }, line)
+                      )
+                    })
+                  ]
+                })
+              ]
+            })
+          ]
+        })
+      }),
+
+      // Block 6: Clean 2-Column Specifications (#FFFFFF)
       i.jsxs("section", {
         className: "pdp-specs-section compact-specs",
         children: [
           i.jsxs("div", {
-            className: "pdp-specs-head",
+            className: "section-head-left",
             children: [
               i.jsx("span", { className: "eyebrow", children: "SPECIFICATIONS" }),
-              i.jsx("h2", { children: T("상세 제원", "Specifications") })
+              i.jsx("h2", { children: T("상세 제원", "Technical Specifications") })
             ]
           }),
           i.jsx("dl", {
@@ -897,8 +1335,8 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
             children: i.jsxs("button", {
               type: "button",
               className: "btn dark",
-              onClick: scrollToTopConfig,
-              children: [T("두 사람의 사이링 구성하기", "Configure Couple Set"), i.jsx(Tl, { size: 17 })]
+              onClick: () => scrollToTopConfig(),
+              children: [T("상단에서 두 사람의 링 구성하기", "Configure Your Couple Set"), i.jsx(Tl, { size: 17 })]
             })
           })
         ]
@@ -918,7 +1356,7 @@ function bh({ cart, setCart, promotion, setPromotion, onClose }) {
     children: [
       i.jsxs("h2", {
         className: "drawer-title",
-        children: [T("장바구니", "Your Cart"), " ", i.jsxs("span", { children: ["(", totals.setCount, T("세트", " set"), ")"] })]
+        children: [T("장바구니", "Your Bag"), " ", i.jsxs("span", { children: ["(", totals.setCount, T("세트", " set"), ")"] })]
       }),
       cart.length
         ? i.jsxs(i.Fragment, {
@@ -940,9 +1378,9 @@ function bh({ cart, setCart, promotion, setPromotion, onClose }) {
                         }),
                         i.jsxs("div", {
                           children: [
-                            i.jsx("h3", { children: T("사이링 커플 세트 (2개)", "SAI Ring Couple Set (2)") }),
-                            i.jsxs("p", { children: [T("링 1 · ", "Ring 1 · "), formatRingOpt(item.ring1)] }),
-                            i.jsxs("p", { children: [T("링 2 · ", "Ring 2 · "), formatRingOpt(item.ring2)] }),
+                            i.jsx("h3", { children: T("SAI Ring 커플 세트 (2개)", "SAI Ring Couple Set (2)") }),
+                            i.jsxs("p", { children: [T("01 나의 링 · ", "Ring 01 · "), formatRingOpt(item.ring1)] }),
+                            i.jsxs("p", { children: [T("02 상대의 링 · ", "Ring 02 · "), formatRingOpt(item.ring2)] }),
                             i.jsx("strong", { children: Tt(unitSetPrice * item.qty) }),
                             i.jsxs("div", {
                               className: "quantity",
@@ -987,7 +1425,7 @@ function bh({ cart, setCart, promotion, setPromotion, onClose }) {
                   i.jsxs("div", { className: "total", children: [i.jsx("span", { children: T("결제 예정 금액", "Total") }), i.jsx("strong", { children: Tt(totals.subtotal) })] }),
                   i.jsxs("a", {
                     href: "#/checkout",
-                    className: "btn accent full cart-checkout-btn",
+                    className: "btn dark full cart-checkout-btn",
                     onClick: onClose,
                     children: [T("주문 및 결제하기", "Checkout"), i.jsx(Tl, { size: 18 })]
                   })
@@ -999,181 +1437,11 @@ function bh({ cart, setCart, promotion, setPromotion, onClose }) {
             className: "empty",
             children: [
               i.jsx(nr, { size: 44, weight: "thin" }),
-              i.jsx("h3", { children: T("장바구니가 비어 있습니다.", "Your cart is empty.") }),
-              i.jsx("p", { className: "muted", children: T("두 사람을 위한 사이링 2개 세트를 구성해 보세요.", "Configure your 2-Ring Couple Set.") }),
-              i.jsxs("a", { href: "#/shop", className: "btn accent", onClick: onClose, children: [T("사이링 세트 보기", "Configure Set"), i.jsx(Tl, {})] })
+              i.jsx("h3", { children: T("장바구니가 비어 있습니다.", "Your bag is empty.") }),
+              i.jsx("p", { className: "muted", children: T("두 사람을 위한 SAI Ring 2개 세트를 구성해 보세요.", "Configure your 2-Ring Couple Set.") }),
+              i.jsxs("a", { href: "#/shop", className: "btn dark", onClick: onClose, children: [T("세트 구성하러 가기", "Configure Set"), i.jsx(Tl, {})] })
             ]
           })
-    ]
-  });
-}
-
-// ============================================================================
-// Latest Figma 5-Screen App Showcase (`VsQkYe824GTnHJ5SBEgPuz` Dusk v8.2+)
-// ============================================================================
-function Ah() {
-  const screens = [
-    {
-      file: `app-v4-us-moment-bpm.webp?v=${ASSET_VER}`,
-      tag: "US · 우리",
-      title: T("우리 홈", "Us Home"),
-      desc: T("두 사람의 하루 걸음과 지금 기록 중인 20초 실시간 심박 순간을 한눈에 확인해요.", "See your shared day and a live 20-second heartbeat moment arriving in real time.")
-    },
-    {
-      file: `app-v4-send-moment.webp?v=${ASSET_VER}`,
-      tag: "MOMENT · 순간 전송",
-      title: T("이 순간 보내기", "Send This Moment"),
-      desc: T("퇴근길 문득 생각난 짧은 메모에 20초간의 현재 심박을 담아 연인에게 바로 전해요.", "Pair a quick note with 20 seconds of your live heartbeat and send it instantly.")
-    },
-    {
-      file: `app-v4-breathe-hub.webp?v=${ASSET_VER}`,
-      tag: "BREATHE · 호흡 초대",
-      title: T("함께 호흡", "Shared Breathing"),
-      desc: T("클래식·밸런스·바디 힐링 등 먼저 시작하면 연인에게 같은 호흡 초대가 전송돼요.", "Choose from 6 calming rhythms — starting a session invites your partner to breathe with you.")
-    },
-    {
-      file: `app-v4-breathe-sync.webp?v=${ASSET_VER}`,
-      tag: "IN SYNC · 같은 숨",
-      title: T("두 사람 같은 숨", "Breathe in Sync"),
-      desc: T("멀리 떨어져 있어도 들숨과 날숨, 두 사람의 실시간 심박 리듬을 나란히 맞춰요.", "Inhale and exhale to the exact same guide while viewing both live heart rates.")
-    },
-    {
-      file: `app-v4-day-overlap.webp?v=${ASSET_VER}`,
-      tag: "OVERLAP · 하루 겹쳐보기",
-      title: T("하루 겹쳐보기", "Day Overlap"),
-      desc: T("공유된 수면·활동 시간대와 함께 호흡한 공동 기록을 빈 구간 왜곡 없이 돌아봐요.", "Compare shared sleep, activity windows, and joint breathing sessions with honest non-interpolated timelines.")
-    }
-  ];
-
-  const [modalIdx, setModalIdx] = s.useState(null);
-  const [scrollLeft, setScrollLeft] = s.useState(0);
-  const [canNext, setCanNext] = s.useState(false);
-  const railRef = s.useRef(null);
-  const modalRef = s.useRef(null);
-
-  s.useEffect(() => {
-    const el = railRef.current;
-    const update = () => setCanNext(el.scrollLeft < el.scrollWidth - el.clientWidth - 5);
-    const ro = new ResizeObserver(update);
-    ro.observe(el);
-    el.addEventListener("scroll", update);
-    update();
-    return () => {
-      ro.disconnect();
-      el.removeEventListener("scroll", update);
-    };
-  }, []);
-
-  s.useEffect(() => {
-    const dialog = modalRef.current;
-    if (modalIdx !== null) {
-      if (!dialog.open) dialog.showModal();
-      document.body.style.overflow = "hidden";
-    } else if (dialog.open) {
-      dialog.close();
-      document.body.style.overflow = "";
-    }
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [modalIdx]);
-
-  function scrollRail(dir) {
-    const el = railRef.current;
-    const fig = el.querySelector("figure");
-    if (fig) el.scrollBy({ left: dir * (fig.offsetWidth + 20), behavior: "smooth" });
-  }
-
-  return i.jsxs("div", {
-    id: "app-screens",
-    className: "app-showcase",
-    children: [
-      i.jsx("div", {
-        className: "app-screen-rail",
-        ref: railRef,
-        onScroll: (e) => setScrollLeft(e.currentTarget.scrollLeft),
-        "aria-label": T("SAI 앱 핵심 화면", "SAI app screens"),
-        children: screens.map((scr, idx) =>
-          i.jsxs(
-            "figure",
-            {
-              className: "app-screen screen-" + idx,
-              children: [
-                i.jsxs("button", {
-                  type: "button",
-                  onClick: () => setModalIdx(idx),
-                  "aria-label": scr.title,
-                  children: [
-                    i.jsx("img", { src: Fe + scr.file, alt: scr.title, width: 900, height: 1949, loading: "lazy" }),
-                    i.jsx("span", { className: "screen-expand", children: i.jsx(sh, { size: 17 }) })
-                  ]
-                }),
-                i.jsxs("figcaption", {
-                  children: [
-                    i.jsxs("div", {
-                      className: "screen-cap-top",
-                      children: [
-                        i.jsx("span", { className: "screen-num", children: "0" + (idx + 1) }),
-                        i.jsx("span", { className: "screen-tag", children: scr.tag })
-                      ]
-                    }),
-                    i.jsx("strong", { children: scr.title })
-                  ]
-                })
-              ]
-            },
-            scr.file
-          )
-        )
-      }),
-      i.jsxs("div", {
-        className: "app-screen-controls",
-        children: [
-          i.jsx("span", { children: "SAI APP · 우리 · 순간 · 나" }),
-          i.jsxs("div", {
-            children: [
-              i.jsx("button", { type: "button", className: "icon", "aria-label": T("이전", "Prev"), disabled: scrollLeft < 5, onClick: () => scrollRail(-1), children: i.jsx(On, {}) }),
-              i.jsx("button", { type: "button", className: "icon dark", "aria-label": T("다음", "Next"), disabled: !canNext, onClick: () => scrollRail(1), children: i.jsx(Tl, {}) })
-            ]
-          })
-        ]
-      }),
-      i.jsxs("dialog", {
-        className: "app-screen-modal",
-        ref: modalRef,
-        "aria-label": T("화면 보기", "App screen"),
-        onCancel: (e) => {
-          e.preventDefault();
-          setModalIdx(null);
-        },
-        onClick: (e) => {
-          if (e.target === e.currentTarget) setModalIdx(null);
-        },
-        children: [
-          i.jsx("button", { type: "button", className: "icon screen-close", "aria-label": T("닫기", "Close"), onClick: () => setModalIdx(null), children: i.jsx(H0, {}) }),
-          modalIdx !== null &&
-            i.jsxs(i.Fragment, {
-              children: [
-                i.jsx("img", { src: Fe + screens[modalIdx].file, alt: screens[modalIdx].title }),
-                i.jsxs("div", {
-                  className: "screen-modal-controls",
-                  children: [
-                    i.jsx("button", { type: "button", className: "icon", disabled: modalIdx === 0, "aria-label": T("이전", "Prev"), onClick: () => setModalIdx(modalIdx - 1), children: i.jsx(On, {}) }),
-                    i.jsxs("div", {
-                      className: "screen-modal-caption",
-                      children: [
-                        i.jsx("small", { children: screens[modalIdx].tag + ` · ${modalIdx + 1} / ${screens.length}` }),
-                        i.jsx("strong", { children: screens[modalIdx].title }),
-                        i.jsx("p", { children: screens[modalIdx].desc })
-                      ]
-                    }),
-                    i.jsx("button", { type: "button", className: "icon", disabled: modalIdx === screens.length - 1, "aria-label": T("다음", "Next"), onClick: () => setModalIdx(modalIdx + 1), children: i.jsx(Tl, {}) })
-                  ]
-                })
-              ]
-            })
-        ]
-      })
     ]
   });
 }
@@ -1183,7 +1451,7 @@ function Ah() {
 // ============================================================================
 const SHIPPING_STEPS = [
   { key: "paid", ko: "결제완료", en: "Paid", placeKo: "SAI 온라인 스토어", placeEn: "SAI Store", descKo: "결제 승인이 완료되었습니다.", descEn: "Payment approved." },
-  { key: "preparing", ko: "상품준비중", en: "Preparing", placeKo: "SAI 성수 풀필먼트", placeEn: "Seongsu Hub", descKo: "사이링 커플 세트 검수 및 포장 중입니다.", descEn: "Preparing your Couple Set." },
+  { key: "preparing", ko: "상품준비중", en: "Preparing", placeKo: "성수 풀필먼트", placeEn: "Seongsu Hub", descKo: "커플 세트 검수 및 포장 중입니다.", descEn: "Preparing your Couple Set." },
   { key: "picked_up", ko: "집하완료", en: "Picked up", placeKo: "CJ대한통운 성수", placeEn: "CJ Seongsu", descKo: "택배사 인수가 완료되었습니다.", descEn: "Picked up by courier." },
   { key: "in_transit", ko: "배송중", en: "In transit", placeKo: "배송지역 캠프", placeEn: "Local Hub", descKo: "고객님 주소지로 이동 중입니다.", descEn: "Out for delivery." },
   { key: "delivered", ko: "배송완료", en: "Delivered", placeKo: "고객님 배송지", placeEn: "Destination", descKo: "배송이 완료되었습니다.", descEn: "Delivered." }
@@ -1271,13 +1539,13 @@ function CheckoutPage({ cart, setCart, promotion, setPromotion, user, onSaveUser
         className: "checkout-empty",
         children: [
           i.jsx("span", { className: "eyebrow", children: "CHECKOUT" }),
-          i.jsx("h1", { children: T("장바구니가 비어 있습니다.", "Your cart is empty.") }),
-          i.jsx("p", { children: T("두 사람을 위한 사이링 2개 세트를 먼저 구성해 주세요.", "Configure your 2-Ring Couple Set first.") }),
+          i.jsx("h1", { children: T("장바구니가 비어 있습니다.", "Your bag is empty.") }),
+          i.jsx("p", { children: T("두 사람을 위한 SAI Ring 2개 세트를 먼저 구성해 주세요.", "Configure your 2-Ring Couple Set first.") }),
           i.jsxs("div", {
             className: "checkout-empty-actions",
             children: [
-              i.jsxs("a", { href: "#/shop", className: "btn accent", children: [T("사이링 세트 구성하기", "Configure Set"), i.jsx(Tl, { size: 18 })] }),
-              i.jsx("a", { href: "#/mypage", className: "btn dark", children: T("주문 조회", "Orders") })
+              i.jsxs("a", { href: "#/shop", className: "btn dark", children: [T("세트 구성하기", "Configure Set"), i.jsx(Tl, { size: 18 })] }),
+              i.jsx("a", { href: "#/mypage", className: "btn outline-ink", children: T("주문 조회", "Orders") })
             ]
           })
         ]
@@ -1335,13 +1603,12 @@ function CheckoutPage({ cart, setCart, promotion, setPromotion, user, onSaveUser
       if (password.trim() || user) onSaveUser(memberProfile, password.trim() || undefined);
 
       const cardDigits = cardNumber.replace(/\D/g, "");
-      // Expand each 2-Ring Couple Set into Ring 1 (나) & Ring 2 (상대) rows for independent MyPage sizing kit confirmation
       const orderRings = [];
       for (const pair of cart) {
         for (let sIdx = 0; sIdx < pair.qty; sIdx++) {
           orderRings.push({
-            slotLabelKo: "사이링 1 (나)",
-            slotLabelEn: "Ring 1 (Yours)",
+            slotLabelKo: "RING 01 (나의 링)",
+            slotLabelEn: "Ring 01 (Yours)",
             color: pair.ring1.color,
             size: pair.ring1.kit ? null : pair.ring1.size,
             kit: !!pair.ring1.kit,
@@ -1349,8 +1616,8 @@ function CheckoutPage({ cart, setCart, promotion, setPromotion, user, onSaveUser
             unitPrice: unitRingPrice
           });
           orderRings.push({
-            slotLabelKo: "사이링 2 (상대)",
-            slotLabelEn: "Ring 2 (Partner)",
+            slotLabelKo: "RING 02 (상대의 링)",
+            slotLabelEn: "Ring 02 (Partner)",
             color: pair.ring2.color,
             size: pair.ring2.kit ? null : pair.ring2.size,
             kit: !!pair.ring2.kit,
@@ -1633,7 +1900,7 @@ function CheckoutPage({ cart, setCart, promotion, setPromotion, user, onSaveUser
                     className: "agree-row",
                     children: [
                       i.jsx("input", { type: "checkbox", checked: agree, onChange: (e) => setAgree(e.target.checked) }),
-                      i.jsx("span", { children: T("사이링 2개 세트 구성 및 결제 진행에 동의합니다.", "I confirm the 2-Ring Couple Set order and payment.") })
+                      i.jsx("span", { children: T("SAI Ring 2개 세트 구성 및 결제 진행에 동의합니다.", "I confirm the 2-Ring Couple Set order and payment.") })
                     ]
                   })
                 ]
@@ -1656,9 +1923,9 @@ function CheckoutPage({ cart, setCart, promotion, setPromotion, user, onSaveUser
                         i.jsxs("div", {
                           className: "checkout-item-info",
                           children: [
-                            i.jsx("strong", { children: T("사이링 2개 세트", "SAI Ring Couple Set") }),
-                            i.jsxs("span", { children: [T("링 1: ", "R1: "), formatRingOpt(item.ring1)] }),
-                            i.jsxs("span", { children: [T("링 2: ", "R2: "), formatRingOpt(item.ring2)] }),
+                            i.jsx("strong", { children: T("SAI Ring 2개 세트", "SAI Ring Couple Set") }),
+                            i.jsxs("span", { children: ["01: ", formatRingOpt(item.ring1)] }),
+                            i.jsxs("span", { children: ["02: ", formatRingOpt(item.ring2)] }),
                             i.jsx("small", { children: T(item.qty + "세트 (총 " + item.qty * 2 + "개)", item.qty + " set") })
                           ]
                         }),
@@ -1682,7 +1949,7 @@ function CheckoutPage({ cart, setCart, promotion, setPromotion, user, onSaveUser
               error && i.jsx("p", { className: "selection-error", role: "alert", children: error }),
               i.jsxs("button", {
                 type: "submit",
-                className: "btn " + (payMethod === "naverpay" ? "npay-submit" : "accent") + " full",
+                className: "btn " + (payMethod === "naverpay" ? "npay-submit" : "dark") + " full",
                 disabled: processing,
                 children: [
                   Tt(totals.subtotal) + " " + (payMethod === "naverpay" ? T("네이버페이 결제", "Naver Pay") : T("결제하기", "Pay Now")),
@@ -1797,7 +2064,7 @@ function MyPage({ user, onLogin, onSignup, onLogout, onUpdateUser, orders, onUpd
         children: [
           i.jsxs("div", {
             children: [
-              i.jsx("span", { className: "eyebrow", children: "MY SAI" }),
+              i.jsx("span", { className: "eyebrow", children: "MY ORDERS & SIZING" }),
               i.jsx("h1", { children: T("마이페이지", "My Page") }),
               i.jsx("p", {
                 className: "mypage-sub",
@@ -1845,8 +2112,8 @@ function MyPage({ user, onLogin, onSignup, onLogout, onUpdateUser, orders, onUpd
                     className: "checkout-empty",
                     children: [
                       i.jsx("h3", { children: T("주문 내역이 없습니다.", "No orders yet.") }),
-                      i.jsx("p", { children: T("사이링 2개 세트를 구성하고 이곳에서 배송과 호수 확정을 관리하세요.", "Configure your 2-Ring Couple Set to track orders here.") }),
-                      i.jsxs("a", { href: "#/shop", className: "btn accent", children: [T("사이링 세트 구성하기", "Configure Set"), i.jsx(Tl, { size: 18 })] })
+                      i.jsx("p", { children: T("SAI Ring 2개 세트를 구성하고 이곳에서 배송과 호수 확정을 관리하세요.", "Configure your 2-Ring Couple Set to track orders here.") }),
+                      i.jsxs("a", { href: "#/shop", className: "btn dark", children: [T("세트 구성하기", "Configure Set"), i.jsx(Tl, { size: 18 })] })
                     ]
                   })
                 : i.jsx("div", {
@@ -1922,7 +2189,7 @@ function MyPage({ user, onLogin, onSignup, onLogout, onUpdateUser, orders, onUpd
                                               children: [T("다음 단계 (" + SHIPPING_STEPS[step + 1].ko + ")", "Advance"), i.jsx(Tl, { size: 13 })]
                                             }),
                                           i.jsx("button", { type: "button", className: "chip-btn", onClick: () => setExpandedTrackingId(isExpanded ? null : ord.id), children: isExpanded ? T("접기", "Hide") : T("상세 조회", "Details") }),
-                                          step < 4 && i.jsx("button", { type: "button", className: "chip-btn", onClick: () => setEditingShippingOrder({ ...ord.shipping, orderId: ord.id }), children: T("배송지 변경", "Edit address") })
+                                          step < 4 && i.jsx("button", { type: "button", className: "chip-btn", onClick: () => setEditingShippingOrder({ orderId: ord.id, ...ord.shipping }), children: T("배송지 변경", "Edit") })
                                         ]
                                       })
                                     ]
@@ -1933,13 +2200,19 @@ function MyPage({ user, onLogin, onSignup, onLogout, onUpdateUser, orders, onUpd
                                       children: i.jsxs("table", {
                                         className: "tracking-table",
                                         children: [
-                                          i.jsx("thead", { children: i.jsxs("tr", { children: [i.jsx("th", { children: T("단계", "Stage") }), i.jsx("th", { children: T("장소", "Location") }), i.jsx("th", { children: T("현황", "Status") })] }) }),
+                                          i.jsx("thead", {
+                                            children: i.jsxs("tr", {
+                                              children: [
+                                                i.jsx("th", { children: T("단계", "Status") }),
+                                                i.jsx("th", { children: T("위치", "Location") }),
+                                                i.jsx("th", { children: T("안내", "Note") })
+                                              ]
+                                            })
+                                          }),
                                           i.jsx("tbody", {
-                                            children: SHIPPING_STEPS.slice(0, step + 1)
-                                              .reverse()
-                                              .map((st) =>
-                                                i.jsxs("tr", { children: [i.jsx("td", { children: i.jsx("strong", { children: T(st.ko, st.en) }) }), i.jsx("td", { children: T(st.placeKo, st.placeEn) }), i.jsx("td", { children: T(st.descKo, st.descEn) })] }, st.key)
-                                              )
+                                            children: SHIPPING_STEPS.slice(0, step + 1).reverse().map((st) =>
+                                              i.jsxs("tr", { children: [i.jsx("td", { children: T(st.ko, st.en) }), i.jsx("td", { children: T(st.placeKo, st.placeEn) }), i.jsx("td", { children: T(st.descKo, st.descEn) })] }, st.key)
+                                            )
                                           })
                                         ]
                                       })
@@ -1958,7 +2231,7 @@ function MyPage({ user, onLogin, onSignup, onLogout, onUpdateUser, orders, onUpd
                                       i.jsxs("div", {
                                         className: "order-item-detail",
                                         children: [
-                                          i.jsxs("strong", { children: [T(it.slotLabelKo || "사이링", it.slotLabelEn || "SAI Ring"), " · ", ee(it.color)] }),
+                                          i.jsxs("strong", { children: [T(it.slotLabelKo || "SAI Ring", it.slotLabelEn || "SAI Ring"), " · ", ee(it.color)] }),
                                           i.jsx("p", {
                                             children: it.kit
                                               ? it.confirmedSize
@@ -2099,7 +2372,7 @@ function MyPage({ user, onLogin, onSignup, onLogout, onUpdateUser, orders, onUpd
                         i.jsxs("label", { className: "field", children: [i.jsx("span", { children: T("이메일", "Email") }), i.jsx("input", { type: "email", value: authEmail, onChange: (e) => setAuthEmail(e.target.value), required: true })] }),
                         i.jsxs("label", { className: "field", children: [i.jsx("span", { children: T("비밀번호", "Password") }), i.jsx("input", { type: "password", value: authPassword, onChange: (e) => setAuthPassword(e.target.value), required: true })] }),
                         authMsg && i.jsx("p", { className: "selection-error", role: "alert", children: authMsg }),
-                        i.jsxs("button", { type: "submit", className: "btn accent full", children: [authMode === "login" ? T("로그인", "Sign in") : T("가입 완료", "Create account"), i.jsx(Tl, { size: 18 })] })
+                        i.jsxs("button", { type: "submit", className: "btn dark full", children: [authMode === "login" ? T("로그인", "Sign in") : T("가입 완료", "Create account"), i.jsx(Tl, { size: 18 })] })
                       ]
                     })
                   ]
@@ -2123,7 +2396,7 @@ function MyPage({ user, onLogin, onSignup, onLogout, onUpdateUser, orders, onUpd
               i.jsxs("label", { className: "field", children: [i.jsx("span", { children: T("상세 주소", "Detail") }), i.jsx("input", { type: "text", value: editingShippingOrder.addressDetail, onChange: (e) => setEditingShippingOrder({ ...editingShippingOrder, addressDetail: e.target.value }) })] }),
               i.jsx("button", {
                 type: "button",
-                className: "btn accent full",
+                className: "btn dark full",
                 onClick: () => {
                   const { orderId, ...shipData } = editingShippingOrder;
                   onUpdateOrder(orderId, { shipping: shipData });
@@ -2165,177 +2438,165 @@ function MyPage({ user, onLogin, onSignup, onLogout, onUpdateUser, orders, onUpd
 // ============================================================================
 // Main Landing Home (`Hh`), Concise FAQ (`Th`), Footer (`Nh`) & App Shell (`Mh`)
 // ============================================================================
-function Hh() {
-  const { stories } = lc();
-  const railRef = s.useRef(null);
-  const [scrollPos, setScrollPos] = s.useState(0);
-  const [storyModalIdx, setStoryModalIdx] = s.useState(null);
-
-  function scrollStories(dir) {
-    const el = railRef.current;
-    const card = el.querySelector("article");
-    if (card) el.scrollBy({ left: dir * (card.offsetWidth + 24), behavior: "smooth" });
-  }
-
+function Hh({ onNavigateSection }) {
   return i.jsxs(i.Fragment, {
     children: [
-      // Act 1: Aman × Hermès Architectural Horizon Still-Life Hero (Zero Hands, Converging Shadows)
+      // Act 1: Pure Black Obsidian Studio Hero (Zero Brown, Zero Faces/Hands, Real SAI Ring Duo)
       i.jsxs("section", {
         className: "hero",
         children: [
           i.jsx("img", {
             className: "hero-image",
-            src: `${Fe}hero-horizon-v6.webp?v=${ASSET_VER}`,
-            alt: T("노을 지는 수평선 앞 트래버틴 석재 위에 놓인 로즈골드와 실버 사이링", "Rose Gold and Satin Silver SAI Rings casting converging shadows on travertine at golden dusk"),
+            src: `${Fe}hero-bw-v8.webp?v=${ASSET_VER}`,
+            alt: T("블랙 스톤 위에 마주 놓인 두 개의 브러시드 티타늄 SAI Ring 커플 세트", "Two brushed titanium SAI Rings poised on matte black basalt"),
             fetchPriority: "high"
           }),
           i.jsx("div", { className: "hero-scrim", "aria-hidden": "true" }),
           i.jsxs("div", {
             className: "hero-copy",
             children: [
-              i.jsx("span", { className: "hero-eyebrow", children: "SAI RING · COUPLE EDITION" }),
+              i.jsx("span", { className: "hero-eyebrow", children: "SMART COUPLE RING · SET OF 2" }),
               i.jsxs("h1", {
                 children: [T("서로 다른 일상,", "Different days,"), i.jsx("br", {}), T("우리만의 사이.", "one space between us.")]
               }),
-              i.jsx("p", { children: T("둘을 잇는 티타늄 스마트 커플링.", "Sculpted titanium smart rings for two.") }),
-              i.jsx("div", {
+              i.jsx("p", {
+                children: T(
+                  "화면도 알림 소음도 없는 2.6g 티타늄 링 두 개로, 서로의 하루와 지금 이 순간의 심박을 조용히 나눕니다.",
+                  "Two screenless 2.6g brushed titanium rings that quietly connect your daily rhythms and live heartbeats."
+                )
+              }),
+              i.jsxs("div", {
                 className: "hero-actions",
-                children: i.jsxs("a", { className: "btn light", href: "#/shop", children: [T("컬렉션 보기", "Explore Couple Set"), i.jsx(Tl, { size: 15 })] })
+                children: [
+                  i.jsxs("a", { className: "btn light", href: "#/shop", children: [T("세트 구매하기", "Shop Couple Set"), i.jsx(Tl, { size: 15 })] }),
+                  i.jsx("button", {
+                    type: "button",
+                    className: "btn hero-ghost",
+                    onClick: () => onNavigateSection("features"),
+                    children: T("주요 기능 보기", "Explore Features")
+                  })
+                ]
               })
             ]
           })
         ]
       }),
 
-      // Act 2: Maison Campaign Triptych (Untouched Plates + Museum Captions Below — Zero App-Store Card Overlays)
+      // Act 2: Pure White Hardware Essence & 3 Finishes Strip
       i.jsxs("section", {
-        id: "story",
-        className: "story-section maison-triptych-section",
+        id: "hardware",
+        className: "bw-essence-section",
         children: [
           i.jsxs("div", {
-            className: "section-intro minimal-intro",
+            className: "bw-essence-top",
             children: [
-              i.jsx("span", { className: "eyebrow", children: "THE CAMPAIGN · FOR TWO" }),
-              i.jsxs("h2", { children: [T("같아지지 않아도", "Together,"), i.jsx("br", {}), T("함께일 수 있도록.", "each at your own pace.")] })
+              i.jsxs("div", {
+                className: "bw-essence-copy",
+                children: [
+                  i.jsx("span", { className: "eyebrow", children: "HARDWARE · 2.6G BRUSHED TITANIUM" }),
+                  i.jsxs("h2", {
+                    children: [T("매일 끼는 커플링의 감각 그대로,", "Worn like fine couple rings,"), i.jsx("br", {}), T("안쪽엔 24시간 바이오 센서.", "engineered with 24/7 sensors.")]
+                  }),
+                  i.jsx("p", {
+                    children: T(
+                      "기본 2개 세트로만 완성되는 SAI Ring은 두 사람의 손가락과 취향에 맞춰 로즈골드·실버·골드 컬러와 6–13호 사이즈를 각각 자유롭게 고를 수 있습니다.",
+                      "Offered exclusively as a 2-Ring Couple Set — mix and match Rose Gold, Silver, and Gold finishes across sizes 6–13."
+                    )
+                  }),
+                  i.jsxs("a", { href: "#/shop", className: "text-link", children: [T("세 가지 컬러와 상세 스펙 보기", "Explore finishes & specs"), i.jsx(Tl, { size: 16 })] })
+                ]
+              }),
+              i.jsxs("div", {
+                className: "bw-essence-pedestal",
+                children: [
+                  i.jsx("img", {
+                    src: `${Fe}pdp-bw-trio-main.webp?v=${ASSET_VER}`,
+                    alt: T("로즈골드, 실버, 골드 세 가지 마감의 SAI Ring", "SAI Ring in Rose Gold, Silver, and Gold"),
+                    loading: "lazy"
+                  }),
+                  i.jsx("span", { className: "pedestal-caption", children: T("로즈골드 · 실버 · 골드 (브러시드 티타늄)", "Rose Gold · Silver · Gold") })
+                ]
+              })
             ]
           }),
           i.jsx("div", {
-            ref: railRef,
-            className: "maison-triptych",
-            onScroll: (e) => setScrollPos(e.currentTarget.scrollLeft),
-            children: stories.map((st, idx) =>
-              i.jsx(
-                "article",
-                {
-                  className: "maison-plate",
-                  children: i.jsxs("button", {
-                    type: "button",
-                    className: "maison-plate-trigger",
-                    onClick: () => setStoryModalIdx(idx),
-                    "aria-label": st.tag,
-                    children: [
-                      i.jsx("div", {
-                        className: "maison-plate-media",
-                        children: i.jsx("img", { src: `${Fe}${st.image}.webp?v=${ASSET_VER}`, alt: st.tag, loading: "lazy" })
-                      }),
-                      i.jsxs("div", {
-                        className: "maison-plate-caption",
-                        children: [
-                          i.jsxs("span", { className: "eyebrow", children: [st.num, " · ", st.enTag] }),
-                          i.jsx("h3", { children: st.title })
-                        ]
-                      })
-                    ]
-                  })
-                },
-                st.image
-              )
+            className: "bw-stat-strip",
+            children: [
+              [T("기본 2개 세트", "Set of 2 Rings"), T("컬러 · 호수 개별 선택 가능한 커플 전용 구성", "Independent finish & size per partner")],
+              ["2.6g · 2.5mm", T("잠들 때도 이물감 없는 초경량 슬림 프로파일", "Featherlight comfort day through night")],
+              [T("최대 7일 · 5ATM", "7 Days · 5ATM"), T("약 1시간 충전 · 손 씻기와 샤워 그대로 착용", "~1h fast charge · Everyday & shower water-resistant")],
+              [T("평생 0원", "₩0 Forever"), T("커플 연결 · 개인 건강 분석 앱 구독료 없음", "Full iOS & Android app with zero monthly fees")]
+            ].map(([val, desc]) =>
+              i.jsxs("div", { className: "bw-stat-item", children: [i.jsx("strong", { children: val }), i.jsx("span", { children: desc })] }, val)
             )
           })
         ]
       }),
 
-      i.jsx(Wu, {
-        wide: true,
-        open: storyModalIdx !== null,
-        onClose: () => setStoryModalIdx(null),
-        label: storyModalIdx === null ? "SAI" : stories[storyModalIdx].tag,
-        children:
-          storyModalIdx !== null &&
-          i.jsxs("div", {
-            className: "story-modal-grid",
-            children: [
-              i.jsx("img", { src: `${Fe}${stories[storyModalIdx].image}.webp?v=${ASSET_VER}`, alt: stories[storyModalIdx].tag }),
-              i.jsxs("div", {
-                className: "story-modal-copy",
-                children: [
-                  i.jsx("span", { className: "eyebrow", children: stories[storyModalIdx].enTag }),
-                  i.jsx("h2", { children: stories[storyModalIdx].modalTitle }),
-                  i.jsx("p", { children: stories[storyModalIdx].body }),
-                  i.jsxs("a", {
-                    href: "#/shop",
-                    className: "btn light",
-                    onClick: () => setStoryModalIdx(null),
-                    children: [T("사이링 세트 보기", "Explore Set"), i.jsx(Tl, { size: 16 })]
-                  })
-                ]
-              })
-            ]
-          })
-      }),
-
-      // Act 3: App Experience (App Emblem + 1-line Heading + 5 Dusk Screens)
+      // Act 3: Core Key Features Showcase (100% Latest Live Figma Screens)
       i.jsxs("section", {
-        id: "experience",
-        className: "experience",
+        id: "features",
+        className: "key-features-section",
         children: [
           i.jsxs("div", {
-            className: "section-intro minimal-intro",
+            className: "section-intro bw-section-intro",
             children: [
-              i.jsxs("div", {
-                className: "app-identity-badge",
-                children: [
-                  i.jsx(SaiAppEmblem, { variant: "dark", size: 36 }),
-                  i.jsxs("div", {
-                    children: [
-                      i.jsx("span", { className: "eyebrow", children: "SAI APP" }),
-                      i.jsx("strong", { children: T("우리 · 순간 · 나", "Us · Moments · Me") })
-                    ]
-                  })
-                ]
-              }),
+              i.jsx("span", { className: "eyebrow", children: "KEY FEATURES · 우리 · 순간 · 나" }),
               i.jsxs("h2", {
-                children: [T("내 하루를 살피고,", "Care for your day,"), i.jsx("br", {}), T("원하는 순간만 나눠요.", "share what you choose.")]
+                children: [T("떨어져 있는 시간마저", "Four quiet ways"), i.jsx("br", {}), T("가깝게 이어주는 네 가지 핵심 기능.", "two rings keep you close.")]
+              }),
+              i.jsx("p", {
+                children: T(
+                  "실시간 라이브 심박 전송부터 함께 호흡, 선택적 기록 공유, 24시간 건강 추세까지 — 각 화면을 누르면 크게 살펴볼 수 있습니다.",
+                  "From live video heartbeats and shared breathing to selective privacy and 24/7 wellness — tap any screen to inspect up close."
+                )
               })
             ]
           }),
-          i.jsx(Ah, {})
+          i.jsx(KeyFeaturesShowcase, { compact: false })
         ]
       }),
 
-      // Act 4: Couple Set Sculptural Duo Feature Section
-      i.jsxs("section", {
+      // Act 4: Monochrome Silver-Gelatin Editorial + Free Sizing Kit Reassurance
+      i.jsx("section", {
         id: "ring",
-        className: "feature maison-duo-feature",
-        children: [
-          i.jsxs("div", {
-            className: "feature-copy",
-            children: [
-              i.jsx("span", { className: "eyebrow", children: "COUPLE SET · 2 RINGS" }),
-              i.jsxs("h2", { children: [T("둘이 함께 고르는", "Chosen by two,"), i.jsx("br", {}), T("작은 시작.", "worn every day.")] }),
-              i.jsx("p", {
-                className: "feature-quiet-meta",
-                children: T("기본 2개 세트 · 로즈골드 / 실버 / 골드 · 무료 사이즈키트", "2-Ring Couple Set · 3 Titanium Finishes · Free Sizing Kit")
-              }),
-              i.jsxs("a", { href: "#/shop", className: "btn dark", children: [T("사이링 세트 구성하기", "Configure Couple Set"), i.jsx(Tl, { size: 15 })] })
-            ]
-          }),
-          i.jsx("img", {
-            src: `${Fe}pair-maison-duo-v5.webp?v=${ASSET_VER}`,
-            alt: T("트래버틴 스톤 위 로즈골드와 실버 사이링 커플 세트", "Rose Gold and Satin Silver SAI Ring Couple Set on travertine plinth"),
-            loading: "lazy"
-          })
-        ]
+        className: "bw-couple-editorial-section",
+        children: i.jsxs("div", {
+          className: "bw-couple-editorial-grid",
+          children: [
+            i.jsx("div", {
+              className: "bw-editorial-photo-wrap",
+              children: i.jsx("img", {
+                src: `${Fe}editorial-bw-cuffs-v8.webp?v=${ASSET_VER}`,
+                alt: T("대리석 테이블 위 나란히 놓인 두 사람의 손과 티타늄 커플링", "Monochrome black-and-white photograph of two hands wearing brushed titanium rings at a marble table"),
+                loading: "lazy"
+              })
+            }),
+            i.jsxs("div", {
+              className: "bw-editorial-copy",
+              children: [
+                i.jsx("span", { className: "eyebrow", children: "COUPLE SET · FREE SIZING KIT" }),
+                i.jsxs("h2", {
+                  children: [T("상대방 호수를 몰라도,", "Don't know their size?"), i.jsx("br", {}), T("무료 사이즈키트로 시작하세요.", "Start with the free sizing kit.")]
+                }),
+                i.jsx("p", {
+                  children: T(
+                    "두 링의 컬러만 먼저 고르고 ‘무료 사이즈키트’를 선택해 주세요. 6–13호 측정 키트를 먼저 받아 함께 껴본 뒤 마이페이지에서 확정하면 새 본품 2개 세트가 즉시 발송됩니다.",
+                    "Pick your finishes first and request the complimentary 6–13 sizing kit. Try them together at home, confirm in My Page, and your 2-Ring Set ships right away."
+                  )
+                }),
+                i.jsxs("div", {
+                  className: "bw-editorial-meta",
+                  children: [
+                    i.jsx("span", { children: T("2개 세트 698,000원 (프로모션 코드 적용 시 558,000원)", "2-Ring Set ₩698,000 (₩558,000 with promo code)") }),
+                    i.jsx("span", { children: T("충전 케이스 2세트 · 무료 사이즈키트 · 무료 배송 포함", "Includes 2 charging cases · Free sizing kit · Free shipping") })
+                  ]
+                }),
+                i.jsxs("a", { href: "#/shop", className: "btn light", children: [T("두 사람의 SAI Ring 구성하기", "Configure Couple Set"), i.jsx(Tl, { size: 15 })] })
+              ]
+            })
+          ]
+        })
       }),
 
       i.jsx(Th, {})
@@ -2344,7 +2605,7 @@ function Hh() {
 }
 
 function Th() {
-  const { faqs } = lc();
+  const faqs = getFaqs();
   return i.jsxs("section", {
     id: "faq",
     className: "faq",
@@ -2353,7 +2614,8 @@ function Th() {
         className: "faq-intro",
         children: [
           i.jsx("span", { className: "eyebrow", children: "FAQ" }),
-          i.jsx("h2", { children: T("자주 묻는 질문", "Questions") })
+          i.jsx("h2", { children: T("자주 묻는 질문", "Questions & Answers") }),
+          i.jsx("p", { children: T("구매 전 가장 많이 궁금해하시는 내용을 간결하게 정리했습니다.", "Clear answers before configuring your pair.") })
         ]
       }),
       i.jsx("div", {
@@ -2374,20 +2636,15 @@ function Th() {
   });
 }
 
+// Standalone SAI Logo Only in Footer (Zero Emblem / Zero Korean Pairing)
 function Nh({ home, showInfo }) {
-  const { faqs } = lc();
+  const faqs = getFaqs();
   return i.jsxs("footer", {
     children: [
       i.jsxs("div", {
         className: "footer-top",
         children: [
-          i.jsxs("div", {
-            className: "footer-brand-row",
-            children: [
-              i.jsx("a", { className: "logo", href: "#/", onClick: () => home(), "aria-label": "SAI", children: i.jsx(z0, {}) }),
-              i.jsx(SaiAppEmblem, { variant: "light", size: 30 })
-            ]
-          }),
+          i.jsx("a", { className: "logo", href: "#/", onClick: () => home(), "aria-label": "SAI", children: i.jsx(z0, {}) }),
           i.jsx("span", { children: "FOR ALL THE SPACE BETWEEN US." })
         ]
       }),
@@ -2397,23 +2654,23 @@ function Nh({ home, showInfo }) {
           i.jsxs("div", {
             children: [
               i.jsxs("h2", { children: [T("서로 다른 일상,", "Different days,"), i.jsx("br", {}), T("우리만의 사이.", "one space between us.")] }),
-              i.jsxs("a", { className: "text-link", href: "#/shop", children: [T("사이링 세트 구성하기", "Configure Couple Set"), i.jsx(Tl, {})] })
+              i.jsxs("a", { className: "text-link", href: "#/shop", children: [T("커플 세트 구성하기", "Configure Couple Set"), i.jsx(Tl, {})] })
             ]
           }),
           i.jsxs("div", {
             children: [
-              i.jsx("h3", { children: "SAI" }),
-              i.jsx("button", { type: "button", onClick: () => home("story"), children: T("스토리", "Story") }),
-              i.jsx("button", { type: "button", onClick: () => home("experience"), children: T("SAI 앱", "SAI App") }),
+              i.jsx("h3", { children: T("살펴보기", "Explore") }),
+              i.jsx("button", { type: "button", onClick: () => home("hardware"), children: T("하드웨어", "Hardware") }),
+              i.jsx("button", { type: "button", onClick: () => home("features"), children: T("주요 기능", "Key Features") }),
               i.jsx("button", { type: "button", onClick: () => home("faq"), children: "FAQ" })
             ]
           }),
           i.jsxs("div", {
             children: [
               i.jsx("h3", { children: T("스토어", "Store") }),
-              i.jsx("a", { href: "#/shop", children: T("사이링 2개 세트", "SAI Ring Couple Set") }),
+              i.jsx("a", { href: "#/shop", children: T("SAI Ring 2개 세트", "SAI Ring Couple Set") }),
               i.jsx("a", { href: "#/mypage", children: T("주문/배송 조회", "Orders & Shipping") }),
-              i.jsx("button", { type: "button", onClick: () => showInfo(T("무료 사이즈키트", "Free Sizing Kit"), faqs[1][1]), children: T("사이즈 안내", "Sizing Guide") })
+              i.jsx("button", { type: "button", onClick: () => showInfo(T("무료 사이즈키트 안내", "Free Sizing Kit"), faqs[1][1]), children: T("무료 사이즈키트", "Free Sizing Kit") })
             ]
           }),
           i.jsxs("div", {
@@ -2609,9 +2866,9 @@ function Mh() {
             className: "desktop-nav",
             "aria-label": T("주 메뉴", "Navigation"),
             children: [
-              i.jsx("a", { href: "#/shop", children: T("사이링 세트", "SAI Ring Set") }),
-              i.jsx("button", { type: "button", onClick: () => goHome("story"), children: T("스토리", "Story") }),
-              i.jsx("button", { type: "button", onClick: () => goHome("experience"), children: T("앱", "App") }),
+              i.jsx("a", { href: "#/shop", children: T("스토어 · 2개 세트", "Shop Couple Set") }),
+              i.jsx("button", { type: "button", onClick: () => goHome("hardware"), children: T("하드웨어", "Hardware") }),
+              i.jsx("button", { type: "button", onClick: () => goHome("features"), children: T("주요 기능", "Key Features") }),
               i.jsx("button", { type: "button", onClick: () => goHome("faq"), children: "FAQ" }),
               i.jsx("a", { href: "#/mypage", children: T("주문조회", "Orders") })
             ]
@@ -2642,7 +2899,7 @@ function Mh() {
               i.jsxs("button", {
                 type: "button",
                 className: "icon cart-toggle",
-                "aria-label": T("장바구니", "Cart"),
+                "aria-label": T("장바구니", "Bag"),
                 onClick: () => setCartOpen(true),
                 children: [i.jsx(nr, { size: 22, weight: "light" }), cartSets > 0 && i.jsx("span", { className: "badge", children: cartSets })]
               }),
@@ -2667,7 +2924,7 @@ function Mh() {
               ? i.jsx(MyPage, { user, onLogin: loginMember, onSignup: saveMember, onLogout: () => setUser(null), onUpdateUser: (u) => saveMember(u), orders, onUpdateOrder: updateOrder })
               : legalKind
                 ? i.jsx(zh, { kind: legalKind })
-                : i.jsx(Hh, {})
+                : i.jsx(Hh, { onNavigateSection: goHome })
       }),
       i.jsx(Nh, { home: goHome, showInfo }),
       i.jsx(Wu, {
@@ -2678,9 +2935,9 @@ function Mh() {
           className: "mobile-menu",
           children: [
             i.jsx("a", { className: "logo", href: "#/", onClick: () => setMenuOpen(false), children: i.jsx(z0, {}) }),
-            i.jsxs("a", { href: "#/shop", onClick: () => setMenuOpen(false), children: [T("사이링 세트", "SAI Ring Set"), i.jsx(Tl, {})] }),
-            i.jsxs("button", { type: "button", onClick: () => goHome("experience"), children: [T("SAI 앱", "SAI App"), i.jsx(Tl, {})] }),
-            i.jsxs("button", { type: "button", onClick: () => goHome("story"), children: [T("스토리", "Story"), i.jsx(Tl, {})] }),
+            i.jsxs("a", { href: "#/shop", onClick: () => setMenuOpen(false), children: [T("스토어 · 2개 세트", "Shop Couple Set"), i.jsx(Tl, {})] }),
+            i.jsxs("button", { type: "button", onClick: () => goHome("hardware"), children: [T("하드웨어", "Hardware"), i.jsx(Tl, {})] }),
+            i.jsxs("button", { type: "button", onClick: () => goHome("features"), children: [T("주요 기능", "Key Features"), i.jsx(Tl, {})] }),
             i.jsxs("a", { href: "#/mypage", onClick: () => setMenuOpen(false), children: [T("주문/배송 조회", "Orders"), i.jsx(Tl, {})] }),
             i.jsx("button", { type: "button", className: "small", onClick: () => goHome("faq"), children: "FAQ" }),
             i.jsx("button", {
@@ -2696,7 +2953,7 @@ function Mh() {
         open: cartOpen,
         onClose: () => setCartOpen(false),
         side: true,
-        label: T("장바구니", "Cart"),
+        label: T("장바구니", "Bag"),
         children: i.jsx(bh, { cart, setCart, promotion, setPromotion, onClose: () => setCartOpen(false) })
       }),
       i.jsx(Wu, {
@@ -2706,7 +2963,7 @@ function Mh() {
         children: i.jsxs("div", {
           className: "info-content",
           children: [
-            i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI GUIDE" }),
+            i.jsx("span", { className: "eyebrow", children: "GUIDE" }),
             i.jsx("h2", { children: infoModal && infoModal.title }),
             i.jsx("p", { children: infoModal && infoModal.text }),
             i.jsx("button", { type: "button", className: "btn dark", onClick: () => setInfoModal(null), children: T("확인", "Close") })
