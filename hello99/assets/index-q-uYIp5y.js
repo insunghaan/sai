@@ -58,7 +58,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261203b";
+const ASSET_VER = "20261203c";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -709,7 +709,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
 
   const specs = [
     [T("구성", "Set"), T("기본 2개 커플 세트 (단품 구매 불가)", "2-Ring Couple Set Only")],
-    [T("소재", "Material"), T("브러시드 티타늄 · 저자극 내측 몰딩", "Brushed Titanium · Hypoallergenic Inner")],
+    [T("마감 · 내측", "Finish · Inner"), T("새틴 브러시드 메탈 · 저자극 내측 몰딩", "Satin-Brushed Metal · Hypoallergenic Inner")],
     [T("컬러 · 호수", "Finishes · Sizes"), T("로즈골드 · 실버 · 골드 / 6–13호 개별 선택", "Rose Gold · Silver · Gold / Sizes 6–13")],
     [T("규격 · 무게", "Dimensions"), T("폭 7.5mm · 두께 2.5mm · 2.6–3.2g", "7.5mm × 2.5mm · 2.6–3.2g")],
     [T("내장 센서", "Sensors"), T("광학 심박·SpO2(PPG) · 피부 온도 · 3축 모션", "Optical HR & SpO2 · Skin Temp · 3D Motion")],
@@ -989,7 +989,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
             children: [
               i.jsx("span", { className: "eyebrow accent-eyebrow", children: "DESIGN" }),
               i.jsx("h2", { children: T("하루 종일 잊게 되는 2.6g.", "2.6g you forget you're wearing.") }),
-              i.jsx("p", { children: T("브러시드 티타늄 외장과 매끄러운 저자극 내측 몰딩.", "Hairline-brushed titanium meets a smooth hypoallergenic interior.") })
+              i.jsx("p", { children: T("은은한 브러시드 메탈 외장과 매끄러운 저자극 내측 몰딩.", "Hairline-brushed metal exterior meets a smooth hypoallergenic interior.") })
             ]
           }),
           i.jsxs("div", {
@@ -1056,7 +1056,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
           i.jsx("div", {
             className: "apple-metric-row",
             children: [
-              ["2.6g", T("초경량 티타늄", "Featherlight")],
+              ["2.6g", T("초경량 설계", "Featherlight")],
               ["2.5mm", T("슬림 프로파일", "Ultra-Slim")],
               ["5ATM", T("일상 · 샤워 방수", "Water-Resistant")],
               [T("최대 7일", "Up to 7 Days"), T("약 1시간 충전", "~1h Fast Charge")]
@@ -2340,12 +2340,12 @@ function Hh({ onNavigateSection }) {
     },
     {
       id: "breath",
-      src: `${Fe}hero-breath-b-v10.webp?v=${ASSET_VER}`,
+      src: `${Fe}hero-breath-b-v11.webp?v=${ASSET_VER}`,
       posClass: "slide-breath",
       label: "02",
       alt: T(
-        "노을빛 골든아워 실루엣과 프리즘 플레어 속에서 함께 호흡하며 로즈골드와 실버 SAI Ring을 착용한 커플",
-        "Couple breathing in sync at golden dusk wearing Brushed Rose Gold and Satin Silver SAI Rings"
+        "노을빛 골든아워 역광 속에서 손을 포갠 채 로즈골드와 실버 SAI Ring을 착용한 두 사람",
+        "Close-up of a couple's hands wearing Brushed Rose Gold and Satin Silver SAI Rings at golden dusk"
       )
     }
   ];
@@ -2390,7 +2390,7 @@ function Hh({ onNavigateSection }) {
                 children: [T("서로 다른 일상,", "Different days,"), i.jsx("br", {}), T("우리만의 사이.", "one space between us.")]
               }),
               i.jsx("p", {
-                children: T("두 사람을 잇는 2.6g 티타늄 스마트 커플링.", "Featherlight 2.6g brushed titanium smart rings for two.")
+                children: T("두 사람을 잇는 2.6g 초경량 스마트 커플링.", "Featherlight 2.6g smart couple rings for two.")
               }),
               i.jsxs("div", {
                 className: "hero-actions",
@@ -2469,7 +2469,7 @@ function Hh({ onNavigateSection }) {
                   })
                 ]
               }),
-              // Tile 2: 3 Full-Color Titanium Finishes
+              // Tile 2: 3 Full-Color Brushed Finishes
               i.jsxs("div", {
                 className: "hb-tile hb-trio-light",
                 children: [
@@ -2482,7 +2482,7 @@ function Hh({ onNavigateSection }) {
                   }),
                   i.jsx("img", {
                     src: `${Fe}pdp-bw-trio-main.webp?v=${ASSET_VER}`,
-                    alt: T("세 가지 브러시드 티타늄 마감", "Three brushed titanium finishes"),
+                    alt: T("세 가지 브러시드 메탈 마감", "Three brushed metal finishes"),
                     loading: "lazy"
                   })
                 ]
@@ -2511,7 +2511,7 @@ function Hh({ onNavigateSection }) {
                 children: [
                   i.jsx("span", { className: "eyebrow", children: "WEIGHTLESS" }),
                   i.jsx("strong", { className: "big-stat", children: "2.6g" }),
-                  i.jsx("p", { children: T("2.5mm 초슬림 티타늄", "2.5mm slim titanium") })
+                  i.jsx("p", { children: T("2.5mm 초슬림 밴드", "2.5mm ultra-slim band") })
                 ]
               }),
               i.jsxs("div", {
