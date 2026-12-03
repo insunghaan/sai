@@ -841,7 +841,7 @@ section[id] {
 
 .looping-screen-frame.trans-breathe {
   transform: scale(1);
-  transition: opacity 1.85s cubic-bezier(0.42, 0, 0.58, 1);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .looping-screen-frame.trans-instant {

@@ -58,7 +58,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261203g";
+const ASSET_VER = "20261203i";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -149,7 +149,7 @@ function z0({ className = "" }) {
   });
 }
 
-// 4 Core App Features — Single-Screen Interactive Prototype Stage (1:1 Figma `0:1` Prototype Flows)
+// 4 Core App Features — Single-Screen Interactive Prototype Stage (Latest Live Figma Flows, Zero Day Clock)
 function getKeyFeatures() {
   return [
     {
@@ -157,49 +157,42 @@ function getKeyFeatures() {
       code: "SEND MOMENT",
       cardTitle: T("이 순간 보내기", "Send Moment"),
       mobileTab: T("이 순간", "Moment"),
-      cardSub: T("메모 선택 · 20초 심박 토스트", "Note · 20s BPM Toast"),
-      lead: T("상황과 한 줄 메모를 고르면, 우리 홈에서 20초 심박을 기록해 전합니다.", "Pick a moment and note — 20 seconds of live heartbeat are sent right from Us Home."),
-      bullets: [
-        T("상황 선택 · 한 줄 메모", "Situation & short note"),
-        T("20초 실시간 심박 토스트", "Live 20s BPM toast"),
-        T("보낸 심박 파형 보관", "Saved 20s BPM chart")
-      ],
+      lead: T(
+        "혼자 걷는 퇴근길 문득 생각날 때, 한 줄 메모와 라이브 풍경에 20초 실시간 심박 파형을 담아 전합니다.",
+        "Walking home on your own, send a short note and live sunset view paired with 20 seconds of your real-time pulse."
+      ),
       screens: [
         {
-          file: `proto-v14-moment-1-compose.webp?v=${ASSET_VER}`,
+          file: `proto-v16-moment-1-compose.webp?v=${ASSET_VER}`,
           tab: T("상황 · 메모", "Compose"),
-          caption: T("상황과 메모 선택 후 ‘연인에게 지금 보내기’ 탭", "Select moment & tap 'Send to Partner Now'"),
+          caption: T("상황과 한 줄 메모 입력 후 ‘연인에게 지금 보내기’ 탭", "Choose a situation and note, then tap 'Send to Partner Now'"),
           dwellMs: 2500,
           transType: "smart",
-          tapBox: { top: 71.6, left: 6.4, width: 87.2, height: 6.8, radius: 999 },
-          protoKind: "compose-cta"
+          tapBox: { top: 74.6, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
         },
         {
-          file: `proto-v14-moment-2-record.webp?v=${ASSET_VER}`,
-          tab: T("20초 기록 중", "20s Recording"),
-          caption: T("우리 홈 하단 토스트에서 20초간 실시간 심박 측정", "Floating toast records live BPM for 20 seconds"),
-          dwellMs: 2800,
-          transType: "toast",
-          tapBox: { top: 78.8, left: 4.0, width: 92.0, height: 8.4, radius: 18 },
-          protoKind: "moment-toast-progress"
-        },
-        {
-          file: `proto-v14-moment-3-sent.webp?v=${ASSET_VER}`,
-          tab: T("전송 완료", "Sent Toast"),
-          caption: T("전송 완료 토스트에서 ‘보기’를 눌러 기록 확인", "Measurement complete — tap 'View' on toast"),
-          dwellMs: 2200,
+          file: `proto-v16-moment-2-measure.webp?v=${ASSET_VER}`,
+          tab: T("20초 심박", "20s Pulse"),
+          caption: T("실시간 심박 파형(77 bpm) 측정 중 ‘라이브 배경’ 켜기", "Measuring live 20s pulse wave — tap 'Live Background'"),
+          dwellMs: 2600,
           transType: "smart",
-          tapBox: { top: 80.5, left: 81.5, width: 12.2, height: 3.8, radius: 999 },
-          protoKind: "toast-done"
+          tapBox: { top: 81.8, left: 31.5, width: 37.0, height: 4.5, radius: 999 }
         },
         {
-          file: `proto-v14-moment-4-detail.webp?v=${ASSET_VER}`,
-          tab: T("보낸 기록", "Sent Detail"),
-          caption: T("메모와 함께 전달된 20초 심박 파형 상세", "20-second heartbeat curve saved with your note"),
+          file: `proto-v16-moment-3-live.webp?v=${ASSET_VER}`,
+          tab: T("라이브 배경", "Live View"),
+          caption: T("눈앞의 노을 풍경 위에 실시간 심박 파형을 함께 기록", "Record live riverside sunset video overlaid with your real-time pulse"),
+          dwellMs: 2700,
+          transType: "smart",
+          tapBox: { top: 88.2, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
+        },
+        {
+          file: `proto-v16-moment-4-saved.webp?v=${ASSET_VER}`,
+          tab: T("전송 완료", "Sent"),
+          caption: T("라이브 영상과 20초 심박을 연인에게 전송하고 추억 달력에 보관", "Live video and 20s pulse sent to your partner and saved to Moments"),
           dwellMs: 2800,
           transType: "smart",
-          tapBox: { top: 48.0, left: 6.4, width: 87.2, height: 6.7, radius: 999 },
-          protoKind: "detail-return"
+          tapBox: { top: 88.2, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
         }
       ]
     },
@@ -208,49 +201,42 @@ function getKeyFeatures() {
       code: "BREATHE TOGETHER",
       cardTitle: T("함께 호흡", "Breathe Together"),
       mobileTab: T("함께 호흡", "Breathe"),
-      cardSub: T("두 사람 같은 숨 · 오라 공명", "Dual Breath · Aura Sync"),
-      lead: T("초대를 보내고 들숨·날숨 오라에 맞춰 두 사람이 같은 리듬으로 호흡합니다.", "Invite your partner and breathe together in sync with the expanding aura."),
-      bullets: [
-        T("시간 · 배경음 동시 공유", "Shared timer & ambient sound"),
-        T("들숨 4초 · 날숨 6초 오라", "4s inhale · 6s exhale aura"),
-        T("호흡 일치도 · 평균 심박", "94% sync & dual BPM")
-      ],
+      lead: T(
+        "각자의 방에서 하루를 마무리하는 밤, 멀리서도 두 사람의 실시간 심박 파형을 보며 같은 리듬으로 숨을 맞춥니다.",
+        "From each of your rooms at night, sync your breathing while watching both live heartbeat waves calm together."
+      ),
       screens: [
         {
-          file: `proto-v14-breathe-1-ready.webp?v=${ASSET_VER}`,
-          tab: T("호흡 준비", "Setup"),
-          caption: T("시간(5분)과 밤비 소리 설정 후 초대 전송", "Choose 5 min & rain sound, then send invite"),
+          file: `proto-v16-breathe-1-select.webp?v=${ASSET_VER}`,
+          tab: T("리듬 선택", "Rhythm"),
+          caption: T("클래식 호흡 리듬 선택 후 ‘이 리듬으로 함께 시작’ 탭", "Select Classic 4s/6s rhythm and tap 'Start Together'"),
           dwellMs: 2400,
           transType: "smart",
-          tapBox: { top: 36.8, left: 6.4, width: 87.2, height: 6.7, radius: 999 },
-          protoKind: "compose-cta"
+          tapBox: { top: 87.8, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
         },
         {
-          file: `proto-v14-breathe-2-inhale.webp?v=${ASSET_VER}`,
+          file: `proto-v16-breathe-2-inhale.webp?v=${ASSET_VER}`,
           tab: T("들숨 4초", "Inhale 4s"),
-          caption: T("Smart Animate · 오라가 넓어지며 4초 들숨 동기화", "Aura expands smoothly across 4s shared inhale"),
+          caption: T("두 사람의 실시간 심박 파형과 함께 편안하게 들이쉬기", "Inhale calmly as both real-time pulse waves flow in sync"),
           dwellMs: 2600,
           transType: "breathe",
-          tapBox: { top: 59.5, left: 51.5, width: 42.0, height: 6.4, radius: 999, targetStep: 3 },
-          protoKind: "breathe-inhale"
+          tapBox: { top: 87.8, left: 6.4, width: 87.2, height: 6.8, radius: 999, targetStep: 3 }
         },
         {
-          file: `proto-v14-breathe-3-exhale.webp?v=${ASSET_VER}`,
+          file: `proto-v16-breathe-3-exhale.webp?v=${ASSET_VER}`,
           tab: T("날숨 6초", "Exhale 6s"),
-          caption: T("Smart Animate · 오라가 차분히 줄어들며 6초 날숨", "Aura contracts gently across 6s shared exhale"),
+          caption: T("천천히 힘을 빼고 내쉬며 차분해지는 서로의 심박 확인", "Exhale gently and watch both heart rates settle"),
           dwellMs: 2700,
           transType: "breathe",
-          tapBox: { top: 59.5, left: 51.5, width: 42.0, height: 6.4, radius: 999 },
-          protoKind: "breathe-exhale"
+          tapBox: { top: 87.8, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
         },
         {
-          file: `proto-v14-breathe-4-done.webp?v=${ASSET_VER}`,
-          tab: T("94% 완료", "94% Synced"),
-          caption: T("호흡 일치도 94% · 두 사람 평균 심박 리포트", "94% breath resonance & calm average BPM summary"),
+          file: `proto-v16-breathe-4-done.webp?v=${ASSET_VER}`,
+          tab: T("함께한 숨", "Summary"),
+          caption: T("5분간 함께 나눈 호흡과 서로의 평균 심박수 기록", "5-minute shared breath summary with both average heart rates"),
           dwellMs: 2800,
           transType: "smart",
-          tapBox: { top: 36.8, left: 6.4, width: 87.2, height: 6.7, radius: 999 },
-          protoKind: "detail-return"
+          tapBox: { top: 87.8, left: 40.5, width: 53.0, height: 6.8, radius: 999 }
         }
       ]
     },
@@ -259,100 +245,86 @@ function getKeyFeatures() {
       code: "SELECTIVE SHARE",
       cardTitle: T("우리 홈 · 선택 공유", "Us & Privacy"),
       mobileTab: T("선택 공유", "Privacy"),
-      cardSub: T("항목별 공개 · 하루 시계", "Per-Item Share · Day Clock"),
-      lead: T("수면·걸음·심박 중 내가 고른 항목만 상대에게 공유되고 우리 홈에 모입니다.", "Only the metrics you check — sleep, steps, or heart — are visible to your partner."),
-      bullets: [
-        T("수면 · 걸음 · 심박 개별 선택", "Check sleep, steps, or HR"),
-        T("오늘의 상태 · 함께한 날", "Daily status & days together"),
-        T("우리의 하루 시계 리듬", "Shared 24h overlap clock")
-      ],
+      lead: T(
+        "수면·걸음·심박 중 내가 켠 항목만 연인에게 보이며, 따로 잠든 아침의 안부와 하루의 흐름이 우리 홈에 모입니다.",
+        "Only the toggles you turn on — sleep, steps, or heart — are shared in Us Home across mornings and evenings apart."
+      ),
       screens: [
         {
-          file: `proto-v14-share-1-none.webp?v=${ASSET_VER}`,
-          tab: T("공유 선택", "Choose"),
-          caption: T("공유할 기록 선택 — ‘수면’ 항목 탭", "Choose records to share — tap 'Sleep'"),
-          dwellMs: 1550,
+          file: `proto-v16-share-1-toggle.webp?v=${ASSET_VER}`,
+          tab: T("공유 설정", "Toggles"),
+          caption: T("수면·걸음·심박 중 연인에게 보여줄 항목만 개별 토글", "Toggle individual items — sleep, steps, or heart rate"),
+          dwellMs: 1800,
           transType: "instant",
-          tapBox: { top: 28.9, left: 6.4, width: 87.2, height: 6.9, radius: 16 },
-          protoKind: "row-tap"
+          tapBox: { top: 55.4, left: 6.4, width: 87.2, height: 9.0, radius: 18 }
         },
         {
-          file: `proto-v14-share-2-sleep.webp?v=${ASSET_VER}`,
-          tab: T("수면 ✓", "Sleep ✓"),
-          caption: T("수면 선택됨 (1) — ‘걸음’ 항목 추가 탭", "Sleep checked (1) — tap 'Steps'"),
-          dwellMs: 1400,
-          transType: "instant",
-          tapBox: { top: 36.9, left: 6.4, width: 87.2, height: 6.9, radius: 16 },
-          protoKind: "row-tap"
-        },
-        {
-          file: `proto-v14-share-4-all.webp?v=${ASSET_VER}`,
-          tab: T("3개 선택", "All 3 ✓"),
-          caption: T("수면 · 걸음 · 심박 선택 완료 — ‘선택 저장 (3)’ 탭", "All 3 checked — tap 'Save Selection (3)'"),
-          dwellMs: 1850,
+          file: `proto-v16-share-2-all.webp?v=${ASSET_VER}`,
+          tab: T("선택 저장", "Save (3)"),
+          caption: T("원하는 항목 선택 완료 후 ‘선택 저장 (3)’ 탭", "Confirm selected items and tap 'Save Selection (3)'"),
+          dwellMs: 1900,
           transType: "smart",
-          tapBox: { top: 72.1, left: 6.4, width: 87.2, height: 6.7, radius: 999 },
-          protoKind: "compose-cta"
+          tapBox: { top: 73.6, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
         },
         {
-          file: `proto-v14-us-home-evening.webp?v=${ASSET_VER}`,
-          tab: T("우리 홈", "Us Home"),
-          caption: T("선택한 기록과 오늘의 상태가 모인 저녁 우리 홈", "Evening Us Home showing shared BPM, status & steps"),
+          file: `proto-v16-us-3-morning.webp?v=${ASSET_VER}`,
+          tab: T("각자의 아침", "Morning"),
+          caption: T("따로 잠든 밤이 지나고 먼저 깬 아침에 확인하는 지난밤 수면", "Check how your partner is sleeping from your own home in the morning"),
           dwellMs: 2700,
           transType: "smart",
-          tapBox: { top: 57.0, left: 4.0, width: 92.0, height: 16.5, radius: 22 },
-          protoKind: "us-home"
+          tapBox: { top: 46.0, left: 4.5, width: 91.0, height: 26.0, radius: 22 }
         },
         {
-          file: `proto-v14-us-day-clock.webp?v=${ASSET_VER}`,
-          tab: T("하루 시계", "Day Clock"),
-          caption: T("두 사람의 평소 수면·활동 시간대가 겹치는 하루 시계", "24-hour clock highlighting overlapping sleep & active hours"),
+          file: `proto-v16-us-4-evening.webp?v=${ASSET_VER}`,
+          tab: T("저녁 우리 홈", "Evening"),
+          caption: T("각자의 하루 끝에 모인 두 사람의 심박 흐름과 오늘 활동", "Evening Us Home bringing together shared pulse trends and daily steps"),
           dwellMs: 2800,
           transType: "smart",
-          tapBox: { top: 13.0, left: 35.0, width: 29.0, height: 5.5, radius: 999 },
-          protoKind: "day-clock"
+          tapBox: { top: 46.0, left: 4.5, width: 91.0, height: 18.0, radius: 22 }
         }
       ]
     },
     {
       num: "04",
-      code: "PERSONAL & WORKOUT",
-      cardTitle: T("건강 추세 · 함께 운동", "Trends & Workouts"),
-      mobileTab: T("건강 · 운동", "Health"),
-      cardSub: T("7일·30일 추세 · 함께 운동", "7d/30d Trends · Couple Workout"),
-      lead: T("나만 보는 정밀 건강 추세부터 연인과 함께 시작하는 운동 기록까지 지원합니다.", "Review private 7- & 30-day bio-trends or start a live workout session together."),
-      bullets: [
-        T("활동 · 에너지 · 수면 추세", "Activity, energy & sleep"),
-        T("7일 · 30일 심박 정밀 차트", "7d & 30d precision HR chart"),
-        T("핫키 함께 운동 실시간 기록", "Live couple workout timer")
-      ],
+      code: "DATES, WORKOUTS & TRENDS",
+      cardTitle: T("데이트 · 함께 운동 · 추세", "Dates, Runs & Trends"),
+      mobileTab: T("데이트 · 운동", "Together"),
+      lead: T(
+        "만나서 함께 걷는 데이트와 야외 달리기의 심박·경로를 기록하고, 평소에는 나만 보는 건강 추세를 확인합니다.",
+        "Capture shared routes and live BPM during dates and runs together, alongside private 7- & 30-day health trends."
+      ),
       screens: [
         {
-          file: `proto-v14-health-1-overview.webp?v=${ASSET_VER}`,
-          tab: T("건강 추세", "Overview"),
-          caption: T("나만 볼 수 있는 활동 · 에너지 · 수면 주간 추세", "Private weekly trends for activity, energy & sleep"),
+          file: `proto-v16-together-1-date.webp?v=${ASSET_VER}`,
+          tab: T("데이트 기록", "Date Live"),
+          caption: T("만나서 함께 걷는 시간 동안 두 사람의 실시간 심박 기록", "Live dual BPM and distance while spending a date together"),
           dwellMs: 2600,
           transType: "smart",
-          tapBox: { top: 41.5, left: 4.0, width: 92.0, height: 18.0, radius: 22 },
-          protoKind: "row-tap"
+          tapBox: { top: 84.8, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
         },
         {
-          file: `proto-v14-health-2-hr.webp?v=${ASSET_VER}`,
-          tab: T("심박 추세", "HR Trend"),
-          caption: T("7일 · 30일 일별 심박 흐름과 기간 평균 비교", "7-day & 30-day heart rate curve with period mean"),
+          file: `proto-v16-together-2-card.webp?v=${ASSET_VER}`,
+          tab: T("함께한 카드", "Date Card"),
+          caption: T("함께 걸은 경로와 서로의 평균 심박을 한 장의 카드로 저장", "Save your date route, duration, and average BPM as a clean recap card"),
           dwellMs: 2600,
           transType: "smart",
-          tapBox: { top: 38.8, left: 51.5, width: 44.5, height: 5.8, radius: 999 },
-          protoKind: "row-tap"
+          tapBox: { top: 76.5, left: 38.0, width: 56.5, height: 6.4, radius: 999 }
         },
         {
-          file: `proto-v14-health-3-workout.webp?v=${ASSET_VER}`,
-          tab: T("함께 운동", "Workout"),
-          caption: T("하트 핫키로 시작하는 ‘함께 운동 기록 중’ 실시간 타이머", "Live elapsed session timer started from the Heart Hotkey"),
-          dwellMs: 3000,
+          file: `proto-v16-together-3-run.webp?v=${ASSET_VER}`,
+          tab: T("함께 달리기", "Run Together"),
+          caption: T("함께 달리는 동안 142 · 146 실시간 bpm 파형과 거리 동기화", "Live 142 · 146 bpm dual waveforms and distance during a couple run"),
+          dwellMs: 2800,
           transType: "smart",
-          tapBox: { top: 17.98, left: 11.2, width: 77.33, height: 5.05, radius: 14 },
-          protoKind: "workout-timer"
+          tapBox: { top: 84.8, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
+        },
+        {
+          file: `proto-v16-together-4-trends.webp?v=${ASSET_VER}`,
+          tab: T("건강 추세", "My Trends"),
+          caption: T("나만 볼 수 있는 7일 · 30일 활동·에너지·수면 개인 추세", "Private 7- & 30-day personal trends for activity, energy, and sleep"),
+          dwellMs: 2800,
+          transType: "smart",
+          tapBox: { top: 41.0, left: 4.0, width: 92.0, height: 18.0, radius: 22 }
         }
       ]
     }
@@ -393,96 +365,27 @@ function getFaqs() {
 }
 
 // ============================================================================
-// Prototype-Accurate Live Layer (1:1 Figma `VsQkYe824GTnHJ5SBEgPuz` Smart Animate)
+// Prototype-Accurate Live Hotspot Layer (Pure Figma UI — Zero Synthetic Overlays)
 // ============================================================================
 function PrototypeLiveLayer({ screen, pressing, onHotspotClick }) {
-  const [tickCount, setTickCount] = s.useState(0);
-
-  s.useEffect(() => {
-    setTickCount(0);
-    if (screen.protoKind === "moment-toast-progress") {
-      const iv = window.setInterval(() => {
-        setTickCount((c) => Math.min(14, c + 1));
-      }, 165);
-      return () => window.clearInterval(iv);
-    }
-    if (screen.protoKind === "workout-timer") {
-      const iv = window.setInterval(() => {
-        setTickCount((c) => c + 1);
-      }, 900);
-      return () => window.clearInterval(iv);
-    }
-    return undefined;
-  }, [screen.file, screen.protoKind]);
-
   const box = screen.tapBox;
-  const secVal = Math.min(20, 6 + tickCount);
-  const secLabel = `${String(secVal).padStart(2, "0")} / 20s`;
-  const toastPct = Math.min(100, (secVal / 20) * 100);
-  const workoutClock = `00:${String(Math.min(59, 1 + tickCount)).padStart(2, "0")}`;
+  if (!box) return null;
 
-  return i.jsxs("div", {
+  return i.jsx("div", {
     className: "proto-live-layer",
-    children: [
-      // Flow 01 Step 2: Exact Figma `Floating_Toast · 20초 심박 기록 중` live counter & bottom bar
-      screen.protoKind === "moment-toast-progress" &&
-        i.jsxs(i.Fragment, {
-          children: [
-            i.jsx("span", {
-              className: "proto-toast-pill",
-              "aria-hidden": "true",
-              children: secLabel
-            }),
-            i.jsx("span", {
-              className: "proto-toast-track",
-              "aria-hidden": "true",
-              children: i.jsx("span", {
-                className: "proto-toast-fill",
-                style: { width: `${toastPct}%` }
-              })
-            })
-          ]
-        }),
-
-      // Flow 02 Step 2 & 3: Exact Figma `Breath_Resonance_Stage` concentric Smart Animate rings
-      (screen.protoKind === "breathe-inhale" || screen.protoKind === "breathe-exhale") &&
-        i.jsxs("svg", {
-          className:
-            "proto-breathe-rings " +
-            (screen.protoKind === "breathe-inhale" ? "is-inhaling" : "is-exhaling"),
-          viewBox: "0 0 240 240",
-          "aria-hidden": "true",
-          children: [
-            i.jsx("circle", { cx: "120", cy: "120", r: "106", fill: "none", stroke: "rgba(255,238,214,0.22)", strokeWidth: "1.2" }),
-            i.jsx("circle", { cx: "120", cy: "120", r: "94", fill: "none", stroke: "rgba(255,238,214,0.34)", strokeWidth: "1.3" }),
-            i.jsx("circle", { cx: "120", cy: "120", r: "82", fill: "rgba(255,236,208,0.06)", stroke: "rgba(255,242,224,0.44)", strokeWidth: "1.4" })
-          ]
-        }),
-
-      // Flow 04 Step 3: Exact Figma `함께 운동 기록 중` live elapsed timer pill
-      screen.protoKind === "workout-timer" &&
-        i.jsxs("span", {
-          className: "proto-workout-pill",
-          "aria-hidden": "true",
-          children: [T("경과 시간 ", "Elapsed "), workoutClock]
-        }),
-
-      // Real Figma Prototype Interactive Hotspot (`ON_CLICK` target — zero decorative border)
-      box &&
-        i.jsx("button", {
-          type: "button",
-          className: "proto-tap-hotspot" + (pressing ? " is-pressing" : ""),
-          style: {
-            top: `${box.top}%`,
-            left: `${box.left}%`,
-            width: `${box.width}%`,
-            height: `${box.height}%`,
-            borderRadius: `${box.radius || 16}px`
-          },
-          onClick: onHotspotClick,
-          "aria-label": screen.caption
-        })
-    ]
+    children: i.jsx("button", {
+      type: "button",
+      className: "proto-tap-hotspot" + (pressing ? " is-pressing" : ""),
+      style: {
+        top: `${box.top}%`,
+        left: `${box.left}%`,
+        width: `${box.width}%`,
+        height: `${box.height}%`,
+        borderRadius: `${box.radius || 16}px`
+      },
+      onClick: onHotspotClick,
+      "aria-label": screen.caption
+    })
   });
 }
 
@@ -526,10 +429,7 @@ function AppFeatureCards() {
 
   s.useEffect(() => {
     const dwell = currentScreen.dwellMs || 2500;
-    const shouldPress =
-      currentScreen.protoKind !== "moment-toast-progress" &&
-      currentScreen.protoKind !== "breathe-inhale" &&
-      currentScreen.protoKind !== "breathe-exhale";
+    const shouldPress = currentScreen.transType !== "breathe" && !!currentScreen.tapBox;
 
     let pressTimer = null;
     if (shouldPress) {
@@ -554,7 +454,7 @@ function AppFeatureCards() {
       if (pressTimer) window.clearTimeout(pressTimer);
       window.clearTimeout(nextTimer);
     };
-  }, [featIdx, safeStep, userPinnedFeat, screens.length, features.length, currentScreen.dwellMs, currentScreen.protoKind]);
+  }, [featIdx, safeStep, userPinnedFeat, screens.length, features.length, currentScreen.dwellMs, currentScreen.transType]);
 
   return i.jsxs("div", {
     className: "editorial-proto-layout",
@@ -1293,22 +1193,22 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
               i.jsxs("figure", {
                 className: "pdp-wear-figure",
                 children: [
-                  i.jsx("div", {
-                    className: "pwf-img",
-                    children: i.jsx("img", {
-                      src: `${Fe}pdp-color-wear-v9.webp?v=${ASSET_VER}`,
-                      alt: T("자연광 아래 착용한 로즈골드 SAI Ring", "Sunlit hand wearing the Brushed Rose Gold SAI Ring"),
-                      loading: "lazy"
+                    i.jsx("div", {
+                      className: "pwf-img",
+                      children: i.jsx("img", {
+                        src: `${Fe}pdp-color-wear-v9.webp?v=${ASSET_VER}`,
+                        alt: T("자연광 아래 착용한 로즈골드 SAI Ring", "Sunlit hand wearing the Brushed Rose Gold SAI Ring"),
+                        loading: "lazy"
+                      })
+                    }),
+                    i.jsxs("figcaption", {
+                      children: [
+                        i.jsx("strong", { children: T("2.5mm 슬림 프로파일", "2.5mm Ultra-Slim Profile") }),
+                        i.jsx("span", { children: T("혼자 보내는 일상과 수면 내내 걸림 없이 밀착되는 곡면 비례", "Contoured proportions with zero bulk through solo workdays and sleep") })
+                      ]
                     })
-                  }),
-                  i.jsxs("figcaption", {
-                    children: [
-                      i.jsx("strong", { children: T("2.5mm 슬림 프로파일", "2.5mm Ultra-Slim Profile") }),
-                      i.jsx("span", { children: T("손가락 사이 걸림 없이 매끄럽게 이어지는 곡면 비례", "Contoured proportions with zero bulk between fingers") })
-                    ]
-                  })
-                ]
-              }),
+                  ]
+                }),
               i.jsxs("figure", {
                 className: "pdp-wear-figure",
                 children: [
@@ -1316,14 +1216,14 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                     className: "pwf-img",
                     children: i.jsx("img", {
                       src: `${Fe}bento-color-couple-v9.webp?v=${ASSET_VER}`,
-                      alt: T("실버와 로즈골드 SAI Ring을 각각 착용한 두 사람의 손", "Couple wearing Satin Silver and Brushed Rose Gold SAI Rings"),
+                      alt: T("카페 테이블에서 실버와 로즈골드 SAI Ring을 각각 착용한 두 사람의 손", "Couple at a sunlit cafe table wearing Satin Silver and Brushed Rose Gold SAI Rings"),
                       loading: "lazy"
                     })
                   }),
                   i.jsxs("figcaption", {
                     children: [
                       i.jsx("strong", { children: T("3가지 메탈 마감 개별 선택", "3 Independent Finishes") }),
-                      i.jsx("span", { children: T("로즈골드 · 실버 · 골드 중 각자의 손에 어울리는 조합", "Mix or match Rose Gold, Silver, and Gold for each partner") })
+                      i.jsx("span", { children: T("데이트 자리에서 자연스럽게 어우러지는 로즈골드 · 실버 · 골드 조합", "Mix or match Rose Gold, Silver, and Gold for each partner") })
                     ]
                   })
                 ]
@@ -2632,7 +2532,7 @@ function Hh({ onNavigateSection }) {
             children: [
               i.jsx("span", { className: "hero-eyebrow", children: "SAI RING · COUPLE EDITION" }),
               i.jsxs("h1", {
-                children: [T("서로 다른 일상,", "Different days,"), i.jsx("br", {}), T("우리만의 사이.", "one space between us.")]
+                children: [T("서로를 알아가는", "Getting to know each other,"), i.jsx("br", {}), T("가장 가까운 기록", "the closest record between us")]
               }),
               i.jsx("p", {
                 children: T("두 사람을 잇는 2.6g 초경량 스마트 커플링.", "Featherlight 2.6g smart couple rings for two.")
@@ -2654,7 +2554,7 @@ function Hh({ onNavigateSection }) {
         ]
       }),
 
-      // Act 2: Editorial Lifestyle Campaign Trio (#FFFFFF — ZERO Bare-Ring Renders, 100% Concept Story)
+      // Act 2: Pre-Marriage Couple Lifestyle Campaign Trio (#FFFFFF — Apart in Daily Life, Together on Dates)
       i.jsxs("section", {
         id: "story",
         className: "apple-section white-section",
@@ -2662,19 +2562,19 @@ function Hh({ onNavigateSection }) {
           i.jsxs("div", {
             className: "apple-head left-align",
             children: [
-              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "EVERYDAY MOMENTS" }),
+              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "APART & TOGETHER" }),
               i.jsxs("h2", {
                 children: [
-                  T("각자의 하루가 흐르고,", "Separate rhythms by day,"),
+                  T("떨어져 지내는 평일도,", "Weekdays in our own spaces,"),
                   i.jsx("br", {}),
-                  T("그 사이가 이어집니다.", "quietly linked between us.")
+                  T("함께 걷는 주말도.", "weekends side by side.")
                 ]
               }),
               i.jsxs("p", {
                 children: [
-                  T("화면도 알림 소음도 없이 손가락 위에서 조용히 머물며, ", "With zero screens and zero notification noise, "),
+                  T("각자의 집에서 하루를 열고 닫는 시간부터, ", "From waking up and winding down in your own rooms "),
                   i.jsx("br", { className: "desktop-br" }),
-                  T("떨어져 있는 낮과 함께 쉬는 밤의 리듬을 나눕니다.", "SAI stays quietly with you through busy afternoons and restful nights.")
+                  T("오랜만에 만나 걷고 달리는 데이트의 순간까지 자연스럽게 이어집니다.", "to meeting up for walks, dates, and runs together.")
                 ]
               })
             ]
@@ -2688,16 +2588,16 @@ function Hh({ onNavigateSection }) {
                   i.jsx("div", {
                     className: "het-photo",
                     children: i.jsx("img", {
-                      src: `${Fe}bento-warm-couple-v10.webp?v=${ASSET_VER}`,
-                      alt: T("따뜻한 아침 햇살과 에스프레소 잔 옆 SAI Ring을 착용한 두 사람의 손", "Warm morning sunlight over linen daybed with a couple wearing SAI Rings"),
+                      src: `${Fe}concept-morning-apart-v16.webp?v=${ASSET_VER}`,
+                      alt: T("아침 햇살이 드는 자신의 방 창가 테이블에서 혼자 커피잔을 든 손과 로즈골드 SAI Ring", "Woman alone at her sunlit morning apartment table holding a ceramic coffee mug wearing a Rose Gold SAI Ring"),
                       loading: "lazy"
                     })
                   }),
                   i.jsxs("figcaption", {
                     children: [
-                      i.jsx("span", { className: "het-num", children: "01 · MORNING" }),
-                      i.jsx("strong", { children: T("아침의 온도와 어젯밤의 안부", "Morning warmth, last night's rest") }),
-                      i.jsx("p", { children: T("밤사이 기록된 수면과 회복 흐름으로 서로의 아침 컨디션을 조용히 확인합니다.", "Wake up and quietly see how peacefully each of you rested overnight.") })
+                      i.jsx("span", { className: "het-num", children: "01 · MORNING APART" }),
+                      i.jsx("strong", { children: T("각자의 방에서 여는 아침", "Waking up in your own space") }),
+                      i.jsx("p", { children: T("따로 잠든 밤이 지나고, 눈을 뜨면 지난밤 상대가 얼마나 편안히 잤는지 조용히 확인합니다.", "After sleeping in your own homes, wake up and quietly see how peacefully your partner rested.") })
                     ]
                   })
                 ]
@@ -2709,15 +2609,15 @@ function Hh({ onNavigateSection }) {
                     className: "het-photo",
                     children: i.jsx("img", {
                       src: `${Fe}touch.webp?v=${ASSET_VER}`,
-                      alt: T("오후 산책길에서 나란히 걷는 두 사람의 손", "Two hands brushing gently on a sunlit afternoon walk"),
+                      alt: T("햇살 좋은 오후 데이트 산책길에서 손을 맞잡고 걷는 두 사람", "Couple brushing hands on a sunlit afternoon walk date"),
                       loading: "lazy"
                     })
                   }),
                   i.jsxs("figcaption", {
                     children: [
-                      i.jsx("span", { className: "het-num", children: "02 · DAYTIME" }),
-                      i.jsx("strong", { children: T("문득 떠오른 순간의 심박", "A heartbeat sent in the middle of the day") }),
-                      i.jsx("p", { children: T("떨어져 걷는 오후에도 짧은 한 줄 메모에 지금의 20초 심박을 실어 전합니다.", "Send a short note paired with 20 seconds of your live pulse whenever they cross your mind.") })
+                      i.jsx("span", { className: "het-num", children: "02 · DATE & WORKOUT" }),
+                      i.jsx("strong", { children: T("만나서 함께 걷고 달리는 날", "Meeting up for dates and runs") }),
+                      i.jsx("p", { children: T("오랜만에 만난 데이트와 함께 뛰는 야외 러닝에서는 두 사람의 경로와 심박 리듬이 나란히 남습니다.", "When you meet for a walk date or an outdoor run together, your shared route and pulse stay side by side.") })
                     ]
                   })
                 ]
@@ -2728,16 +2628,16 @@ function Hh({ onNavigateSection }) {
                   i.jsx("div", {
                     className: "het-photo",
                     children: i.jsx("img", {
-                      src: `${Fe}concept-evening-couple-v15.webp?v=${ASSET_VER}`,
-                      alt: T("저녁 스탠드 조명 아래 나란히 기대어 쉬는 두 사람", "Couple resting beside a warm bedside lamp with a paperback book"),
+                      src: `${Fe}concept-night-apart-v16.webp?v=${ASSET_VER}`,
+                      alt: T("저녁 스탠드 조명 켜진 자신의 방 책상에서 혼자 차를 마시며 실버 SAI Ring을 착용한 모습", "Man alone at his warm lamp-lit desk by an evening city window wearing a Satin Silver SAI Ring"),
                       loading: "lazy"
                     })
                   }),
                   i.jsxs("figcaption", {
                     children: [
-                      i.jsx("span", { className: "het-num", children: "03 · NIGHT" }),
-                      i.jsx("strong", { children: T("같은 숨으로 마무리하는 밤", "Ending the night on the same breath") }),
-                      i.jsx("p", { children: T("잠들기 전 들숨과 날숨의 리듬을 맞추며 차분하게 하루를 닫습니다.", "Slow down together before sleep by syncing your inhale and exhale in real time.") })
+                      i.jsx("span", { className: "het-num", children: "03 · NIGHT APART" }),
+                      i.jsx("strong", { children: T("집으로 돌아온 뒤의 밤", "Winding down in separate rooms") }),
+                      i.jsx("p", { children: T("헤어져 각자의 집에 머무는 밤에도 퇴근길 심박을 전하고, 잠들기 전 같은 리듬으로 호흡을 맞춥니다.", "Back in your own rooms at night, send 20 seconds of your pulse or breathe together in sync from afar.") })
                     ]
                   })
                 ]
@@ -2848,7 +2748,7 @@ function Nh({ home, showInfo }) {
         children: [
           i.jsxs("div", {
             children: [
-              i.jsxs("h2", { children: [T("서로 다른 일상,", "Different days,"), i.jsx("br", {}), T("우리만의 사이.", "one space between us.")] }),
+              i.jsxs("h2", { children: [T("서로를 알아가는", "Getting to know each other,"), i.jsx("br", {}), T("가장 가까운 기록", "the closest record between us")] }),
               i.jsxs("a", { className: "text-link", href: "#/shop", children: [T("세트 구매하기", "Shop Couple Set"), i.jsx(Tl, {})] })
             ]
           }),
