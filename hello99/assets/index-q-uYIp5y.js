@@ -58,7 +58,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261203f";
+const ASSET_VER = "20261203g";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -378,8 +378,8 @@ function getFaqs() {
     [
       T("기본 패키지에는 무엇이 포함되어 있나요?", "What is included in the box?"),
       T(
-        "SAI Ring 본품 2개, 클리어 리드 충전 케이스 2개, USB-C 케이블 2개가 2인 기본 세트로 포함됩니다.",
-        "Includes 2 SAI Rings, 2 clear-lid charging cases, and 2 USB-C cables in every couple set."
+        "SAI Ring 본품 2개, 전용 충전 케이스 2개, USB-C 케이블 2개가 2인 기본 세트로 포함됩니다.",
+        "Includes 2 SAI Rings, 2 dedicated charging cases, and 2 USB-C cables in every couple set."
       )
     ],
     [
@@ -467,7 +467,7 @@ function PrototypeLiveLayer({ screen, pressing, onHotspotClick }) {
           children: [T("경과 시간 ", "Elapsed "), workoutClock]
         }),
 
-      // Real Figma Prototype Interactive Hotspot (`ON_CLICK` target)
+      // Real Figma Prototype Interactive Hotspot (`ON_CLICK` target — zero decorative border)
       box &&
         i.jsx("button", {
           type: "button",
@@ -487,14 +487,13 @@ function PrototypeLiveLayer({ screen, pressing, onHotspotClick }) {
 }
 
 // ============================================================================
-// Single-Phone Interactive Prototype Stage (Replaces Cluttered 4-Screen Grid)
+// Borderless Minimalist Single-Phone Prototype Showcase (Main Landing `#/` Only)
 // ============================================================================
 function AppFeatureCards() {
   const features = getKeyFeatures();
   const [featIdx, setFeatIdx] = s.useState(0);
   const [stepIdx, setStepIdx] = s.useState(0);
   const [userPinnedFeat, setUserPinnedFeat] = s.useState(false);
-  const [paused, setPaused] = s.useState(false);
   const [pressing, setPressing] = s.useState(false);
 
   const currentFeat = features[featIdx] || features[0];
@@ -526,7 +525,6 @@ function AppFeatureCards() {
   };
 
   s.useEffect(() => {
-    if (paused) return undefined;
     const dwell = currentScreen.dwellMs || 2500;
     const shouldPress =
       currentScreen.protoKind !== "moment-toast-progress" &&
@@ -537,7 +535,7 @@ function AppFeatureCards() {
     if (shouldPress) {
       pressTimer = window.setTimeout(() => {
         setPressing(true);
-      }, Math.max(300, dwell - 340));
+      }, Math.max(300, dwell - 320));
     }
 
     const nextTimer = window.setTimeout(() => {
@@ -556,200 +554,175 @@ function AppFeatureCards() {
       if (pressTimer) window.clearTimeout(pressTimer);
       window.clearTimeout(nextTimer);
     };
-  }, [featIdx, safeStep, paused, userPinnedFeat, screens.length, features.length, currentScreen.dwellMs, currentScreen.protoKind]);
+  }, [featIdx, safeStep, userPinnedFeat, screens.length, features.length, currentScreen.dwellMs, currentScreen.protoKind]);
 
   return i.jsxs("div", {
-    className: "proto-stage-shell",
+    className: "editorial-proto-layout",
     children: [
-      // Mobile compact 4-tab switcher (visible <= 899px)
-      i.jsx("div", {
-        className: "proto-mobile-tabs",
-        role: "tablist",
-        "aria-label": T("주요 기능 선택", "Select feature"),
-        children: features.map((feat, idx) =>
-          i.jsxs(
-            "button",
-            {
-              type: "button",
-              role: "tab",
-              "aria-selected": featIdx === idx,
-              className: "proto-mobile-tab" + (featIdx === idx ? " active" : ""),
-              onClick: () => selectFeature(idx),
-              children: [
-                i.jsx("span", { className: "pmt-num", children: feat.num }),
-                i.jsx("span", { children: feat.mobileTab || feat.cardTitle })
-              ]
-            },
-            feat.num
-          )
-        )
-      }),
-
-      // Left Column: Minimalist 4-Feature Interactive Selector (Desktop Accordion + Mobile Caption)
-      i.jsx("div", {
-        className: "proto-feature-rail",
-        role: "tablist",
-        "aria-label": T("앱 프로토타입 플로우", "App prototype flows"),
-        children: features.map((feat, idx) => {
-          const isActive = featIdx === idx;
-          return i.jsxs(
-            "div",
-            {
-              className: "proto-rail-item" + (isActive ? " is-active" : ""),
-              children: [
-                i.jsxs("button", {
-                  type: "button",
-                  role: "tab",
-                  "aria-selected": isActive,
-                  className: "proto-rail-trigger",
-                  onClick: () => selectFeature(idx),
-                  children: [
-                    i.jsx("span", { className: "pri-num", children: feat.num }),
-                    i.jsxs("span", {
-                      className: "pri-titles",
-                      children: [
-                        i.jsx("strong", { children: feat.cardTitle }),
-                        !isActive && i.jsx("small", { children: feat.cardSub })
-                      ]
-                    }),
-                    i.jsx("span", {
-                      className: "pri-code",
-                      children: feat.code
-                    })
-                  ]
-                }),
-                isActive &&
-                  i.jsxs("div", {
-                    className: "proto-rail-body",
-                    children: [
-                      i.jsx("p", { className: "pri-lead", children: feat.lead }),
-                      i.jsx("ul", {
-                        className: "pri-chips",
-                        children: feat.bullets.map((b) =>
-                          i.jsxs("li", { children: [i.jsx(G2, { size: 13 }), i.jsx("span", { children: b })] }, b)
-                        )
-                      }),
-                      i.jsx("div", {
-                        className: "pri-step-pills",
-                        role: "group",
-                        "aria-label": T("화면 단계", "Prototype steps"),
-                        children: feat.screens.map((sc, sIdx) =>
-                          i.jsxs(
-                            "button",
-                            {
-                              type: "button",
-                              className: "pri-step-pill" + (safeStep === sIdx ? " on" : ""),
-                              onClick: () => selectStep(sIdx),
-                              children: [
-                                i.jsx("em", { children: `0${sIdx + 1}` }),
-                                sc.tab
-                              ]
-                            },
-                            sc.file
-                          )
-                        )
-                      })
-                    ]
-                  })
-              ]
-            },
-            feat.num
-          );
-        })
-      }),
-
-      // Right Column: SINGLE Crisp iPhone Prototype Stage (NEVER 4 screens at once!)
+      // Left Column: Editorial Heading + Pure Hairline Feature Index (Zero Boxes / Zero Borders)
       i.jsxs("div", {
-        className: "proto-device-stage",
+        className: "editorial-proto-copy",
         children: [
           i.jsxs("div", {
-            className: "iphone-bezel single-proto-bezel",
+            className: "editorial-proto-head",
             children: [
-              i.jsx("div", {
-                className: "looping-screen-viewport proto-viewport",
-                children: screens.map((sc, sIdx) => {
-                  const active = sIdx === safeStep;
-                  const transCls =
-                    sc.transType === "breathe"
-                      ? " trans-breathe"
-                      : sc.transType === "toast"
-                        ? " trans-toast"
-                        : sc.transType === "instant"
-                          ? " trans-instant"
-                          : " trans-smart";
-                  return i.jsxs(
-                    "div",
-                    {
-                      className:
-                        "looping-screen-frame" +
-                        transCls +
-                        (active ? " is-active" : ""),
-                      children: [
-                        i.jsx("img", {
-                          src: Fe + sc.file,
-                          alt: `${currentFeat.cardTitle} — ${sc.tab}`,
-                          width: 750,
-                          height: 1624,
-                          loading: sIdx === 0 && featIdx === 0 ? "eager" : "lazy"
-                        }),
-                        active &&
-                          i.jsx(PrototypeLiveLayer, {
-                            screen: sc,
-                            pressing,
-                            onHotspotClick: handleHotspotClick
-                          })
-                      ]
-                    },
-                    sc.file
-                  );
-                })
-              }),
-              i.jsx("div", {
-                className: "bezel-loop-bars",
-                "aria-hidden": "true",
-                children: screens.map((sc, sIdx) =>
-                  i.jsx("span", { className: sIdx === safeStep ? "on" : "" }, sc.file)
-                )
-              })
-            ]
-          }),
-
-          // Minimal Prototype Status & Step Bar underneath the single phone
-          i.jsxs("div", {
-            className: "proto-stage-caption-bar",
-            children: [
-              i.jsxs("div", {
-                className: "pscb-status",
+              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI APP" }),
+              i.jsxs("h2", {
                 children: [
-                  i.jsx("span", { className: "pscb-dot" + (paused ? " paused" : "") }),
-                  i.jsx("span", { className: "pscb-text", children: currentScreen.caption })
+                  T("멀리 있어도,", "Close to each other,"),
+                  i.jsx("br", {}),
+                  T("이어지는 순간.", "even when apart.")
                 ]
-              }),
-              i.jsx("button", {
-                type: "button",
-                className: "pscb-play-btn",
-                onClick: () => setPaused((p) => !p),
-                "aria-label": paused ? T("모션 재생", "Play prototype") : T("모션 일시정지", "Pause prototype"),
-                children: paused ? T("재생 ▶", "Play ▶") : T("일시정지 ❚❚", "Pause ❚❚")
               })
             ]
           }),
 
-          // Mobile-only concise summary + step pills under phone
+          // Mobile understated hairline tabs
+          i.jsx("div", {
+            className: "editorial-mobile-tabs",
+            role: "tablist",
+            "aria-label": T("주요 기능 선택", "Select feature"),
+            children: features.map((feat, idx) =>
+              i.jsx(
+                "button",
+                {
+                  type: "button",
+                  role: "tab",
+                  "aria-selected": featIdx === idx,
+                  className: featIdx === idx ? "active" : "",
+                  onClick: () => selectFeature(idx),
+                  children: feat.mobileTab || feat.cardTitle
+                },
+                feat.num
+              )
+            )
+          }),
+
+          // Desktop pure hairline accordion list
+          i.jsx("div", {
+            className: "editorial-hairline-list",
+            role: "tablist",
+            "aria-label": T("앱 프로토타입 흐름", "App prototype flows"),
+            children: features.map((feat, idx) => {
+              const isActive = featIdx === idx;
+              return i.jsxs(
+                "div",
+                {
+                  className: "ehl-row" + (isActive ? " is-active" : ""),
+                  children: [
+                    i.jsxs("button", {
+                      type: "button",
+                      role: "tab",
+                      "aria-selected": isActive,
+                      className: "ehl-trigger",
+                      onClick: () => selectFeature(idx),
+                      children: [
+                        i.jsx("span", { className: "ehl-num", children: feat.num }),
+                        i.jsx("strong", { className: "ehl-title", children: feat.cardTitle })
+                      ]
+                    }),
+                    isActive &&
+                      i.jsxs("div", {
+                        className: "ehl-detail",
+                        children: [
+                          i.jsx("p", { children: feat.lead }),
+                          i.jsx("div", {
+                            className: "ehl-steps",
+                            role: "group",
+                            "aria-label": T("화면 단계", "Steps"),
+                            children: feat.screens.map((sc, sIdx) =>
+                              i.jsxs(
+                                s.Fragment,
+                                {
+                                  children: [
+                                    sIdx > 0 && i.jsx("span", { className: "ehl-dot", "aria-hidden": "true", children: "·" }),
+                                    i.jsx("button", {
+                                      type: "button",
+                                      className: "ehl-step-link" + (safeStep === sIdx ? " on" : ""),
+                                      onClick: () => selectStep(sIdx),
+                                      children: sc.tab
+                                    })
+                                  ]
+                                },
+                                sc.file
+                              )
+                            )
+                          })
+                        ]
+                      })
+                  ]
+                },
+                feat.num
+              );
+            })
+          })
+        ]
+      }),
+
+      // Right Column: Pure Floating Screen in Open Space (Zero Pedestal Box / Zero Pill Clutter)
+      i.jsxs("div", {
+        className: "editorial-proto-device",
+        children: [
+          i.jsx("div", {
+            className: "minimal-phone-frame single-proto-bezel",
+            children: i.jsx("div", {
+              className: "looping-screen-viewport proto-viewport",
+              children: screens.map((sc, sIdx) => {
+                const active = sIdx === safeStep;
+                const transCls =
+                  sc.transType === "breathe"
+                    ? " trans-breathe"
+                    : sc.transType === "toast"
+                      ? " trans-toast"
+                      : sc.transType === "instant"
+                        ? " trans-instant"
+                        : " trans-smart";
+                return i.jsxs(
+                  "div",
+                  {
+                    className: "looping-screen-frame" + transCls + (active ? " is-active" : ""),
+                    children: [
+                      i.jsx("img", {
+                        src: Fe + sc.file,
+                        alt: `${currentFeat.cardTitle} — ${sc.tab}`,
+                        width: 750,
+                        height: 1624,
+                        loading: sIdx === 0 && featIdx === 0 ? "eager" : "lazy"
+                      }),
+                      active &&
+                        i.jsx(PrototypeLiveLayer, {
+                          screen: sc,
+                          pressing,
+                          onHotspotClick: handleHotspotClick
+                        })
+                    ]
+                  },
+                  sc.file
+                );
+              })
+            })
+          }),
+
+          // Mobile concise caption underneath phone
           i.jsxs("div", {
-            className: "proto-mobile-summary",
+            className: "editorial-mobile-caption",
             children: [
               i.jsx("p", { children: currentFeat.lead }),
               i.jsx("div", {
-                className: "pri-step-pills mobile-pills",
+                className: "ehl-steps mobile-center",
                 children: screens.map((sc, sIdx) =>
-                  i.jsx(
-                    "button",
+                  i.jsxs(
+                    s.Fragment,
                     {
-                      type: "button",
-                      className: "pri-step-pill" + (safeStep === sIdx ? " on" : ""),
-                      onClick: () => selectStep(sIdx),
-                      children: sc.tab
+                      children: [
+                        sIdx > 0 && i.jsx("span", { className: "ehl-dot", "aria-hidden": "true", children: "·" }),
+                        i.jsx("button", {
+                          type: "button",
+                          className: "ehl-step-link" + (safeStep === sIdx ? " on" : ""),
+                          onClick: () => selectStep(sIdx),
+                          children: sc.tab
+                        })
+                      ]
                     },
                     sc.file
                   )
@@ -986,7 +959,6 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
   ]);
   const [activeSlot, setActiveSlot] = s.useState(0);
   const [imgIdx, setImgIdx] = s.useState(0);
-  const [bentoColor, setBentoColor] = s.useState("rosegold");
   const [showError, setShowError] = s.useState(false);
 
   const currentRing = rings[activeSlot] || rings[0];
@@ -1291,73 +1263,67 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
         ]
       }),
 
-      // Block 2: Apple-Style Design & Interactive Finish Bento (#FFFFFF)
+      // Block 2: Craftsmanship & 24/7 Comfort Editorial Wear Gallery (#FFFFFF — Distinct Hardware Focus)
       i.jsxs("section", {
         className: "apple-section white-section",
         children: [
           i.jsxs("div", {
             className: "apple-head",
             children: [
-              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "DESIGN" }),
-              i.jsx("h2", { children: T("하루 종일 잊게 되는 2.6g.", "2.6g you forget you're wearing.") }),
-              i.jsx("p", { children: T("은은한 브러시드 메탈 외장과 매끄러운 저자극 내측 몰딩.", "Hairline-brushed metal exterior meets a smooth hypoallergenic interior.") })
+              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "CRAFT & COMFORT" }),
+              i.jsxs("h2", {
+                children: [
+                  T("하루 종일 잊게 되는", "Featherlight 2.6g"),
+                  i.jsx("br", {}),
+                  T("2.6g의 가벼움.", "you forget you're wearing.")
+                ]
+              }),
+              i.jsxs("p", {
+                children: [
+                  T("오목하게 다듬은 브러시드 메탈 외장과 매끄러운 내측 몰딩으로, ", "A concave brushed-metal silhouette and smooth inner molding "),
+                  i.jsx("br", { className: "desktop-br" }),
+                  T("낮의 활동부터 잠드는 순간까지 이물감 없이 밀착됩니다.", "rest effortlessly from active days through deep sleep.")
+                ]
+              })
             ]
           }),
           i.jsxs("div", {
-            className: "pdp-design-bento",
+            className: "pdp-editorial-wear-pair",
             children: [
               i.jsxs("figure", {
-                className: "bento-photo-card",
+                className: "pdp-wear-figure",
                 children: [
-                  i.jsx("img", {
-                    src: `${Fe}pdp-color-wear-v9.webp?v=${ASSET_VER}`,
-                    alt: T("자연광 아래 착용한 로즈골드 SAI Ring", "Sunlit hand wearing the Brushed Rose Gold SAI Ring"),
-                    loading: "lazy"
+                  i.jsx("div", {
+                    className: "pwf-img",
+                    children: i.jsx("img", {
+                      src: `${Fe}pdp-color-wear-v9.webp?v=${ASSET_VER}`,
+                      alt: T("자연광 아래 착용한 로즈골드 SAI Ring", "Sunlit hand wearing the Brushed Rose Gold SAI Ring"),
+                      loading: "lazy"
+                    })
                   }),
                   i.jsxs("figcaption", {
                     children: [
-                      i.jsx("span", { children: "SLIM PROFILE" }),
-                      i.jsx("strong", { children: T("잠들 때도 걸림 없는 2.5mm 두께", "2.5mm slim day through night") })
+                      i.jsx("strong", { children: T("2.5mm 슬림 프로파일", "2.5mm Ultra-Slim Profile") }),
+                      i.jsx("span", { children: T("손가락 사이 걸림 없이 매끄럽게 이어지는 곡면 비례", "Contoured proportions with zero bulk between fingers") })
                     ]
                   })
                 ]
               }),
-              i.jsxs("div", {
-                className: "bento-interactive-finish",
+              i.jsxs("figure", {
+                className: "pdp-wear-figure",
                 children: [
                   i.jsx("div", {
-                    className: "bif-img-stage",
+                    className: "pwf-img",
                     children: i.jsx("img", {
-                      key: bentoColor,
-                      src: rr(bentoColor),
-                      alt: `SAI Ring ${ee(bentoColor)}`,
+                      src: `${Fe}bento-color-couple-v9.webp?v=${ASSET_VER}`,
+                      alt: T("실버와 로즈골드 SAI Ring을 각각 착용한 두 사람의 손", "Couple wearing Satin Silver and Brushed Rose Gold SAI Rings"),
                       loading: "lazy"
                     })
                   }),
-                  i.jsxs("div", {
-                    className: "bif-controls",
+                  i.jsxs("figcaption", {
                     children: [
-                      i.jsx("div", {
-                        className: "bif-pills",
-                        children: ir.map((c) =>
-                          i.jsxs(
-                            "button",
-                            {
-                              type: "button",
-                              className: bentoColor === c ? "active" : "",
-                              onClick: () => setBentoColor(c),
-                              children: [i.jsx("i", { className: "swatch-dot " + c }), ee(c)]
-                            },
-                            c
-                          )
-                        )
-                      }),
-                      i.jsx("button", {
-                        type: "button",
-                        className: "bif-apply-link",
-                        onClick: () => scrollToTopConfig(bentoColor),
-                        children: T("옵션에 적용 ↑", "Select finish ↑")
-                      })
+                      i.jsx("strong", { children: T("3가지 메탈 마감 개별 선택", "3 Independent Finishes") }),
+                      i.jsx("span", { children: T("로즈골드 · 실버 · 골드 중 각자의 손에 어울리는 조합", "Mix or match Rose Gold, Silver, and Gold for each partner") })
                     ]
                   })
                 ]
@@ -1365,20 +1331,20 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
             ]
           }),
           i.jsx("div", {
-            className: "apple-metric-row",
+            className: "pdp-hairline-metrics",
             children: [
               ["2.6g", T("초경량 설계", "Featherlight")],
-              ["2.5mm", T("슬림 프로파일", "Ultra-Slim")],
+              ["2.5mm", T("슬림 두께", "Ultra-Slim")],
               ["5ATM", T("일상 · 샤워 방수", "Water-Resistant")],
               [T("최대 7일", "Up to 7 Days"), T("약 1시간 충전", "~1h Fast Charge")]
             ].map(([val, lbl]) =>
-              i.jsxs("div", { className: "apple-metric-cell", children: [i.jsx("strong", { children: val }), i.jsx("span", { children: lbl })] }, val)
+              i.jsxs("div", { className: "phm-cell", children: [i.jsx("strong", { children: val }), i.jsx("span", { children: lbl })] }, val)
             )
           })
         ]
       }),
 
-      // Block 3: Dark Keynote Bio-Sensor Stage (#000000)
+      // Block 3: Dark Keynote Bio-Sensor Stage (#0A0A0C — Hardware Engineering)
       i.jsx("section", {
         className: "apple-dark-stage",
         children: i.jsxs("div", {
@@ -1388,15 +1354,27 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
               className: "apple-head dark-head",
               children: [
                 i.jsx("span", { className: "eyebrow accent-eyebrow", children: "24/7 BIO-SENSORS" }),
-                i.jsx("h2", { children: T("화면 없이, 밤낮으로 정밀하게.", "No screen. Precision 24/7.") }),
-                i.jsx("p", { children: T("광학 심박·혈중산소(PPG), 피부 온도, 3축 모션 센서를 내장했습니다.", "Optical HR & SpO2, skin temperature, and 3-axis motion inside 2.5mm.") })
+                i.jsxs("h2", {
+                  children: [
+                    T("화면 없이,", "Zero screens."),
+                    i.jsx("br", {}),
+                    T("밤낮으로 정밀하게.", "Precision day and night.")
+                  ]
+                }),
+                i.jsxs("p", {
+                  children: [
+                    T("얇은 링 내측에 광학 심박·혈중산소(PPG), 피부 온도, ", "Optical heart rate & SpO2, skin temperature, and "),
+                    i.jsx("br", { className: "desktop-br" }),
+                    T("3축 모션 센서를 정교하게 집약했습니다.", "3-axis motion sensors engineered seamlessly inside.")
+                  ]
+                })
               ]
             }),
             i.jsx("div", {
               className: "dark-sensor-showcase",
               children: i.jsx("img", {
                 src: `${Fe}pdp-bw-trio-dark.webp?v=${ASSET_VER}`,
-                alt: T("세 가지 컬러의 SAI Ring과 내측 그린 광학 센서", "Three SAI Rings showing inner green optical PPG bio-sensors"),
+                alt: T("세 가지 컬러의 SAI Ring과 내측 광학 바이오 센서", "Three SAI Rings showing inner optical PPG bio-sensors"),
                 loading: "lazy"
               })
             }),
@@ -1405,8 +1383,8 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
               children: [
                 [T("심박 · HRV", "HR & HRV"), T("20초 실시간 파형 · 안정시 심박", "20s live wave & resting HR")],
                 [T("혈중산소 SpO2", "Blood Oxygen"), T("수면 및 일상 산소 포화도", "Overnight & daily SpO2")],
-                [T("피부 온도", "Skin Temp"), T("수면 중 변화 및 주기 예측", "Overnight shifts & cycle")],
-                [T("수면 · 자동 운동", "Sleep & Motion"), T("수면 단계 및 걷기·러닝 감지", "Sleep stages & auto-workout")]
+                [T("피부 온도", "Skin Temp"), T("수면 중 미세 온도 변화 추이", "Overnight temperature trends")],
+                [T("수면 · 활동", "Sleep & Activity"), T("수면 단계 및 일일 걸음·운동 기록", "Sleep stages & daily activity")]
               ].map(([t, sTxt]) =>
                 i.jsxs("div", { className: "dark-sensor-cell", children: [i.jsx("strong", { children: t }), i.jsx("span", { children: sTxt })] }, t)
               )
@@ -1415,100 +1393,85 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
         })
       }),
 
-      // Block 4: Single-Screen Tap-to-Open App Features (#F5F5F7)
+      // Block 4: Clean Architectural Free Sizing Kit & Package Summary (#F7F7F8 — Zero Charger Image)
       i.jsx("section", {
         className: "apple-gray-band",
         children: i.jsxs("div", {
           className: "apple-section",
           children: [
             i.jsxs("div", {
-              className: "apple-head",
+              className: "apple-head left-align",
               children: [
-                i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI APP" }),
-                i.jsx("h2", { children: T("두 사람을 잇는 핵심 경험.", "Made for the two of you.") }),
-                i.jsx("p", { children: T("항목을 고르거나 화면 속 버튼을 눌러 실제 프로토타입 흐름을 살펴보세요.", "Select a flow or tap directly inside the live prototype screen.") })
+                i.jsx("span", { className: "eyebrow accent-eyebrow", children: "FREE SIZING KIT & IN THE BOX" }),
+                i.jsxs("h2", {
+                  children: [
+                    T("둘을 위한 풀 패키지,", "Complete for two,"),
+                    i.jsx("br", {}),
+                    T("사이즈도 걱정 없이.", "zero sizing guesswork.")
+                  ]
+                }),
+                i.jsxs("p", {
+                  children: [
+                    T("상대방의 호수를 몰라도 괜찮습니다. ", "Unsure of your partner's size? "),
+                    i.jsx("br", { className: "desktop-br" }),
+                    T("무료 사이즈키트로 집에서 먼저 착용해 본 뒤 본품 호수를 확정하세요.", "Try the complimentary 6–13 sizing kit at home before confirming your rings.")
+                  ]
+                })
               ]
             }),
-            i.jsx(AppFeatureCards, {})
+            i.jsx("div", {
+              className: "sizing-architectural-steps",
+              children: [
+                [
+                  "01",
+                  T("컬러 선택 후 키트 신청", "Choose Finishes & Order"),
+                  T("결제 전 옵션에서 ‘무료 사이즈키트 먼저 받기’를 선택해 주문합니다.", "Check 'Receive Free Sizing Kit First' for either or both rings at checkout.")
+                ],
+                [
+                  "02",
+                  T("집에서 6–13호 직접 착용", "Try Sizes 6–13 at Home"),
+                  T("먼저 도착한 측정 키트를 낀 채 일상과 수면 중 가장 편안한 호수를 확인합니다.", "Wear the sample sizers comfortably at home to find your exact fit.")
+                ],
+                [
+                  "03",
+                  T("호수 입력 즉시 새 본품 출고", "Confirm & Immediate Dispatch"),
+                  T("마이페이지에서 두 링의 호수를 확정하면 새 본품 2개 세트가 바로 발송됩니다.", "Enter both final sizes in My Page for immediate Couple Set shipment.")
+                ]
+              ].map(([num, stTitle, stSub]) =>
+                i.jsxs(
+                  "div",
+                  {
+                    className: "sas-col",
+                    children: [
+                      i.jsx("span", { className: "sas-num", children: num }),
+                      i.jsx("strong", { children: stTitle }),
+                      i.jsx("p", { children: stSub })
+                    ]
+                  },
+                  num
+                )
+              )
+            }),
+            i.jsxs("div", {
+              className: "package-inline-bar",
+              children: [
+                i.jsx("span", { className: "pib-label", children: T("2인 기본 동봉 구성", "Included in Every Set") }),
+                i.jsx("div", {
+                  className: "pib-items",
+                  children: [
+                    T("SAI Ring 본품 × 2", "SAI Ring × 2"),
+                    T("전용 충전 케이스 × 2", "Charging Case × 2"),
+                    T("USB-C 케이블 × 2", "USB-C Cable × 2"),
+                    T("사이징 가이드", "Sizing Guide")
+                  ].map((itemTxt) => i.jsx("span", { children: itemTxt }, itemTxt))
+                })
+              ]
+            })
           ]
         })
       }),
 
-      // Block 5: Friendly Package & Free Sizing Kit Bento (#FFFFFF)
-      i.jsxs("section", {
-        className: "apple-section white-section",
-        children: [
-          i.jsxs("div", {
-            className: "apple-head",
-            children: [
-              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "IN THE BOX & SIZING KIT" }),
-              i.jsx("h2", { children: T("둘을 위한 풀 패키지. 사이즈도 걱정 없이.", "Complete for two. Zero sizing guesswork.") }),
-              i.jsx("p", { children: T("애노다이징 실버 충전 크래들 2세트 기본 동봉, 무료 사이즈키트로 먼저 껴보고 결정하세요.", "Two anodized-silver charging cradles included, plus a free home sizing kit.") })
-            ]
-          }),
-          i.jsxs("div", {
-            className: "pdp-package-bento",
-            children: [
-              i.jsxs("div", {
-                className: "pkg-bento-left",
-                children: [
-                  i.jsx("div", {
-                    className: "pkg-photo-wrap",
-                    children: i.jsx("img", {
-                      src: `${Fe}charger-light-v14.webp?v=${ASSET_VER}`,
-                      alt: T("애노다이징 실버 클리어 리드 충전 크래들 2세트에 안착된 로즈골드와 실버 SAI Ring", "Rose Gold and Satin Silver SAI Rings docked horizontally in two anodized silver clear-lid charging cradles"),
-                      loading: "lazy"
-                    })
-                  }),
-                  i.jsxs("div", {
-                    className: "pkg-chips-wrap",
-                    children: [
-                      i.jsx("strong", { children: T("2인 기본 패키지 구성", "What's in the Box") }),
-                      i.jsx("div", {
-                        className: "pkg-chips",
-                        children: [
-                          T("SAI Ring × 2", "SAI Ring × 2"),
-                          T("실버 충전 크래들 × 2", "Silver Charging Cradle × 2"),
-                          T("USB-C 케이블 × 2", "USB-C Cable × 2")
-                        ].map((ch) => i.jsxs("span", { children: [i.jsx(G2, { size: 13 }), ch] }, ch))
-                      })
-                    ]
-                  })
-                ]
-              }),
-              i.jsxs("div", {
-                className: "pkg-bento-right",
-                children: [
-                  i.jsx("span", { className: "eyebrow accent-eyebrow", children: "FREE SIZING KIT" }),
-                  i.jsx("h3", { children: T("무료 사이즈키트 3단계", "3-Step Free Sizing Kit") }),
-                  i.jsx("div", {
-                    className: "mini-steps-list",
-                    children: [
-                      ["01", T("컬러 고르고 주문", "Pick Finishes"), T("옵션에서 ‘무료 사이즈키트’ 체크 후 결제", "Check Free Sizing Kit at checkout")],
-                      ["02", T("집에서 6–13호 착용", "Try Sizes 6–13"), T("먼저 도착한 키트로 편안한 호수 확인", "Test sample sizers comfortably at home")],
-                      ["03", T("확정 즉시 본품 출고", "Confirm & Ship"), T("마이페이지 호수 입력 후 새 2개 세트 발송", "Enter sizes in My Page for immediate dispatch")]
-                    ].map(([num, stTitle, stSub]) =>
-                      i.jsxs(
-                        "div",
-                        {
-                          className: "mini-step-row",
-                          children: [
-                            i.jsx("span", { className: "mini-step-num", children: num }),
-                            i.jsxs("div", { children: [i.jsx("strong", { children: stTitle }), i.jsx("span", { children: stSub })] })
-                          ]
-                        },
-                        num
-                      )
-                    )
-                  })
-                ]
-              })
-            ]
-          })
-        ]
-      }),
-
-      // Block 6: Compact 2-Column Specifications (#FFFFFF)
+      // Block 5: Compact 2-Column Specifications (#FFFFFF)
       i.jsxs("section", {
         className: "apple-section compact-specs",
         children: [
@@ -1524,17 +1487,21 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
             children: specs.map(([dt, dd]) =>
               i.jsxs("div", { className: "pdp-spec-row", children: [i.jsx("dt", { children: dt }), i.jsx("dd", { children: dd })] }, dt)
             )
-          }),
-          i.jsx("div", {
-            className: "pdp-bottom-cta",
-            children: i.jsxs("button", {
-              type: "button",
-              className: "btn accent",
-              onClick: () => scrollToTopConfig(),
-              children: [T("두 사람의 SAI Ring 구성하기", "Configure Couple Set"), i.jsx(Tl, { size: 17 })]
-            })
           })
         ]
+      }),
+
+      // Block 6: Purchase & Sizing FAQ (#FFFFFF)
+      i.jsx(Th, {}),
+
+      i.jsx("div", {
+        className: "pdp-bottom-cta-band",
+        children: i.jsxs("button", {
+          type: "button",
+          className: "btn accent",
+          onClick: () => scrollToTopConfig(),
+          children: [T("두 사람의 SAI Ring 구성하기", "Configure Couple Set"), i.jsx(Tl, { size: 17 })]
+        })
       })
     ]
   });
@@ -2687,94 +2654,92 @@ function Hh({ onNavigateSection }) {
         ]
       }),
 
-      // Act 2: Apple-Style Asymmetric Visual Bento Grid (#FFFFFF, Warm Film Couple + Full-Color Finishes)
+      // Act 2: Editorial Lifestyle Campaign Trio (#FFFFFF — ZERO Bare-Ring Renders, 100% Concept Story)
       i.jsxs("section", {
-        id: "hardware",
+        id: "story",
         className: "apple-section white-section",
         children: [
           i.jsxs("div", {
-            className: "apple-head",
+            className: "apple-head left-align",
             children: [
-              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "DESIGN & SENSORS" }),
+              i.jsx("span", { className: "eyebrow accent-eyebrow", children: "EVERYDAY MOMENTS" }),
               i.jsxs("h2", {
-                children: [T("반지의 감각 그대로.", "Worn like fine rings."), i.jsx("br", {}), T("안쪽엔 24시간 바이오 센서.", "Engineered with 24/7 sensors.")]
+                children: [
+                  T("각자의 하루가 흐르고,", "Separate rhythms by day,"),
+                  i.jsx("br", {}),
+                  T("그 사이가 이어집니다.", "quietly linked between us.")
+                ]
               }),
-              i.jsx("p", {
-                children: T("화면도 알림 소음도 없이, 낮의 움직임과 밤의 깊은 잠을 기록합니다.", "Zero screens, zero noise — tracking active days and restful nights.")
+              i.jsxs("p", {
+                children: [
+                  T("화면도 알림 소음도 없이 손가락 위에서 조용히 머물며, ", "With zero screens and zero notification noise, "),
+                  i.jsx("br", { className: "desktop-br" }),
+                  T("떨어져 있는 낮과 함께 쉬는 밤의 리듬을 나눕니다.", "SAI stays quietly with you through busy afternoons and restful nights.")
+                ]
               })
             ]
           }),
           i.jsxs("div", {
-            className: "home-apple-bento",
+            className: "home-editorial-trio",
             children: [
-              // Tile 1: Wide Warm Analog Film Couple Lifestyle
               i.jsxs("figure", {
-                className: "hb-tile hb-couple-photo",
+                className: "het-card het-wide",
                 children: [
-                  i.jsx("img", {
-                    src: `${Fe}bento-warm-couple-v10.webp?v=${ASSET_VER}`,
-                    alt: T("따뜻한 아침 햇살과 에스프레소 잔 옆 로즈골드·실버 SAI Ring을 착용한 두 사람의 손", "Warm morning sunlight over linen daybed with a couple wearing Rose Gold and Satin Silver SAI Rings"),
-                    loading: "lazy"
+                  i.jsx("div", {
+                    className: "het-photo",
+                    children: i.jsx("img", {
+                      src: `${Fe}bento-warm-couple-v10.webp?v=${ASSET_VER}`,
+                      alt: T("따뜻한 아침 햇살과 에스프레소 잔 옆 SAI Ring을 착용한 두 사람의 손", "Warm morning sunlight over linen daybed with a couple wearing SAI Rings"),
+                      loading: "lazy"
+                    })
                   }),
                   i.jsxs("figcaption", {
                     children: [
-                      i.jsx("span", { children: "COUPLE SET ONLY" }),
-                      i.jsx("strong", { children: T("기본 2개 세트 · 컬러와 호수 자유 조합", "Set of 2 · Independent Finish & Size") })
+                      i.jsx("span", { className: "het-num", children: "01 · MORNING" }),
+                      i.jsx("strong", { children: T("아침의 온도와 어젯밤의 안부", "Morning warmth, last night's rest") }),
+                      i.jsx("p", { children: T("밤사이 기록된 수면과 회복 흐름으로 서로의 아침 컨디션을 조용히 확인합니다.", "Wake up and quietly see how peacefully each of you rested overnight.") })
                     ]
                   })
                 ]
               }),
-              // Tile 2: 3 Full-Color Brushed Finishes
-              i.jsxs("div", {
-                className: "hb-tile hb-trio-light",
+              i.jsxs("figure", {
+                className: "het-card",
                 children: [
-                  i.jsxs("div", {
-                    className: "hb-tile-head",
-                    children: [
-                      i.jsx("span", { className: "eyebrow", children: "3 FINISHES" }),
-                      i.jsx("strong", { children: T("로즈골드 · 실버 · 골드", "Rose Gold · Silver · Gold") })
-                    ]
+                  i.jsx("div", {
+                    className: "het-photo",
+                    children: i.jsx("img", {
+                      src: `${Fe}touch.webp?v=${ASSET_VER}`,
+                      alt: T("오후 산책길에서 나란히 걷는 두 사람의 손", "Two hands brushing gently on a sunlit afternoon walk"),
+                      loading: "lazy"
+                    })
                   }),
-                  i.jsx("img", {
-                    src: `${Fe}pdp-bw-trio-main.webp?v=${ASSET_VER}`,
-                    alt: T("세 가지 브러시드 메탈 마감", "Three brushed metal finishes"),
-                    loading: "lazy"
-                  })
-                ]
-              }),
-              // Tile 3: Dark Inner Sensor Macro
-              i.jsxs("div", {
-                className: "hb-tile hb-sensor-dark",
-                children: [
-                  i.jsx("img", {
-                    src: `${Fe}pdp-bw-trio-dark.webp?v=${ASSET_VER}`,
-                    alt: T("내측 광학 바이오 센서", "Inner optical PPG bio-sensors"),
-                    loading: "lazy"
-                  }),
-                  i.jsxs("div", {
-                    className: "hb-dark-caption",
+                  i.jsxs("figcaption", {
                     children: [
-                      i.jsx("span", { className: "eyebrow accent-eyebrow", children: "INNER SENSORS" }),
-                      i.jsx("strong", { children: T("심박 · 혈중산소 · 피부 온도 · 3축 모션", "HR · SpO2 · Skin Temp · 3D Motion") })
+                      i.jsx("span", { className: "het-num", children: "02 · DAYTIME" }),
+                      i.jsx("strong", { children: T("문득 떠오른 순간의 심박", "A heartbeat sent in the middle of the day") }),
+                      i.jsx("p", { children: T("떨어져 걷는 오후에도 짧은 한 줄 메모에 지금의 20초 심박을 실어 전합니다.", "Send a short note paired with 20 seconds of your live pulse whenever they cross your mind.") })
                     ]
                   })
                 ]
               }),
-              // Tile 4 & 5: Bold Apple Big Numbers
-              i.jsxs("div", {
-                className: "hb-tile hb-stat-card",
+              i.jsxs("figure", {
+                className: "het-card",
                 children: [
-                  i.jsx("span", { className: "eyebrow", children: "WEIGHTLESS" }),
-                  i.jsx("strong", { className: "big-stat", children: "2.6g" }),
-                  i.jsx("p", { children: T("2.5mm 초슬림 밴드", "2.5mm ultra-slim band") })
-                ]
-              }),
-              i.jsxs("div", {
-                className: "hb-tile hb-stat-card",
-                children: [
-                  i.jsx("span", { className: "eyebrow", children: "ENDURANCE" }),
-                  i.jsx("strong", { className: "big-stat", children: T("7일", "7d") }),
-                  i.jsx("p", { children: T("5ATM 일상 · 샤워 방수", "5ATM water-resistant") })
+                  i.jsx("div", {
+                    className: "het-photo",
+                    children: i.jsx("img", {
+                      src: `${Fe}concept-evening-couple-v15.webp?v=${ASSET_VER}`,
+                      alt: T("저녁 스탠드 조명 아래 나란히 기대어 쉬는 두 사람", "Couple resting beside a warm bedside lamp with a paperback book"),
+                      loading: "lazy"
+                    })
+                  }),
+                  i.jsxs("figcaption", {
+                    children: [
+                      i.jsx("span", { className: "het-num", children: "03 · NIGHT" }),
+                      i.jsx("strong", { children: T("같은 숨으로 마무리하는 밤", "Ending the night on the same breath") }),
+                      i.jsx("p", { children: T("잠들기 전 들숨과 날숨의 리듬을 맞추며 차분하게 하루를 닫습니다.", "Slow down together before sleep by syncing your inhale and exhale in real time.") })
+                    ]
+                  })
                 ]
               })
             ]
@@ -2782,62 +2747,55 @@ function Hh({ onNavigateSection }) {
         ]
       }),
 
-      // Act 3: Single-Phone Interactive Prototype Stage (#F5F5F7)
+      // Act 3: Borderless Minimalist Single-Phone Prototype Showcase (#F7F7F8)
       i.jsx("section", {
         id: "features",
         className: "apple-gray-band",
-        children: i.jsxs("div", {
+        children: i.jsx("div", {
           className: "apple-section",
-          children: [
-            i.jsxs("div", {
-              className: "apple-head",
-              children: [
-                i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI APP" }),
-                i.jsx("h2", { children: T("멀리 있어도 이어지는 순간.", "Close, even when apart.") }),
-                i.jsx("p", { children: T("항목을 고르거나 화면 속 버튼을 눌러 실제 프로토타입 흐름을 살펴보세요.", "Select a flow or tap directly inside the live prototype screen.") })
-              ]
-            }),
-            i.jsx(AppFeatureCards, {})
-          ]
+          children: i.jsx(AppFeatureCards, {})
         })
       }),
 
-      // Act 4: Full-Color Package & Free Sizing Kit Split Banner (#000000)
+      // Act 4: Sunset Horizon Editorial Closing Invitation (#0A0A0C — ZERO Charger Image)
       i.jsx("section", {
-        id: "ring",
+        id: "edition",
         className: "home-dark-package-band",
         children: i.jsxs("div", {
           className: "home-dark-package-grid",
           children: [
             i.jsx("div", {
-              className: "hdp-media",
+              className: "hdp-media editorial-closing-media",
               children: i.jsx("img", {
-                src: `${Fe}charger-dark-v14.webp?v=${ASSET_VER}`,
-                alt: T("애노다이징 실버 충전 크래들 2세트에 도킹된 로즈골드와 실버 SAI Ring", "Rose Gold and Satin Silver SAI Rings docked inside two anodized-silver clear-lid charging cradles"),
+                src: `${Fe}together.webp?v=${ASSET_VER}`,
+                alt: T("노을 지는 바다를 바라보며 나란히 앉아 있는 두 사람", "Couple in linen shirts sitting side by side overlooking the dusk sea"),
                 loading: "lazy"
               })
             }),
             i.jsxs("div", {
               className: "hdp-copy",
               children: [
-                i.jsx("span", { className: "eyebrow accent-eyebrow", children: "COUPLE SET · FREE SIZING KIT" }),
+                i.jsx("span", { className: "eyebrow accent-eyebrow", children: "COUPLE SET ONLY" }),
                 i.jsxs("h2", {
-                  children: [T("둘을 위한 모든 구성.", "Complete for two."), i.jsx("br", {}), T("사이즈도 걱정 없이.", "Zero sizing guesswork.")]
+                  children: [
+                    T("두 사람만을 위한", "Crafted exclusively"),
+                    i.jsx("br", {}),
+                    T("커플 에디션.", "as a pair for two.")
+                  ]
                 }),
-                i.jsx("p", {
-                  children: T(
-                    "링 2개와 전용 충전 케이스 2세트가 기본 포함됩니다. 호수를 몰라도 무료 사이즈키트로 집에서 먼저 껴보고 결정하세요.",
-                    "Includes 2 rings and 2 charging cases. Try the complimentary 6–13 sizing kit at home before confirming."
-                  )
+                i.jsxs("p", {
+                  children: [
+                    T("SAI Ring은 기본 2개 세트로만 선보입니다. ", "Offered exclusively as a 2-Ring Couple Set. "),
+                    i.jsx("br", { className: "desktop-br" }),
+                    T("각자의 손에 어울리는 컬러와 호수를 스토어에서 자유롭게 조합해 보세요.", "Choose each partner's finish and size independently in the Store.")
+                  ]
                 }),
-                i.jsxs("a", { href: "#/shop", className: "btn accent", children: [T("2개 세트 구성하기", "Configure Couple Set"), i.jsx(Tl, { size: 15 })] })
+                i.jsxs("a", { href: "#/shop", className: "btn accent", children: [T("스토어에서 구성하기", "Configure in Store"), i.jsx(Tl, { size: 15 })] })
               ]
             })
           ]
         })
-      }),
-
-      i.jsx(Th, {})
+      })
     ]
   });
 }
@@ -2896,10 +2854,10 @@ function Nh({ home, showInfo }) {
           }),
           i.jsxs("div", {
             children: [
-              i.jsx("h3", { children: T("제품", "Product") }),
-              i.jsx("button", { type: "button", onClick: () => home("hardware"), children: T("디자인 · 센서", "Design & Sensors") }),
-              i.jsx("button", { type: "button", onClick: () => home("features"), children: T("주요 기능", "Key Features") }),
-              i.jsx("button", { type: "button", onClick: () => home("faq"), children: "FAQ" })
+              i.jsx("h3", { children: T("브랜드", "Brand") }),
+              i.jsx("button", { type: "button", onClick: () => home("story"), children: T("일상의 순간", "Everyday Story") }),
+              i.jsx("button", { type: "button", onClick: () => home("features"), children: T("앱 경험", "App Experience") }),
+              i.jsx("a", { href: "#/shop", children: T("제품 상세 · 제원", "Product & Specs") })
             ]
           }),
           i.jsxs("div", {
@@ -3103,10 +3061,9 @@ function Mh() {
             className: "desktop-nav",
             "aria-label": T("주 메뉴", "Navigation"),
             children: [
+              i.jsx("button", { type: "button", onClick: () => goHome("story"), children: T("스토리", "Story") }),
+              i.jsx("button", { type: "button", onClick: () => goHome("features"), children: T("앱 경험", "App") }),
               i.jsx("a", { href: "#/shop", children: T("스토어", "Store") }),
-              i.jsx("button", { type: "button", onClick: () => goHome("hardware"), children: T("디자인 · 센서", "Design") }),
-              i.jsx("button", { type: "button", onClick: () => goHome("features"), children: T("주요 기능", "Features") }),
-              i.jsx("button", { type: "button", onClick: () => goHome("faq"), children: "FAQ" }),
               i.jsx("a", { href: "#/mypage", children: T("주문조회", "Orders") })
             ]
           }),
@@ -3172,11 +3129,10 @@ function Mh() {
           className: "mobile-menu",
           children: [
             i.jsx("a", { className: "logo", href: "#/", onClick: () => setMenuOpen(false), children: i.jsx(z0, {}) }),
+            i.jsxs("button", { type: "button", onClick: () => goHome("story"), children: [T("스토리", "Story"), i.jsx(Tl, {})] }),
+            i.jsxs("button", { type: "button", onClick: () => goHome("features"), children: [T("앱 경험", "App Experience"), i.jsx(Tl, {})] }),
             i.jsxs("a", { href: "#/shop", onClick: () => setMenuOpen(false), children: [T("스토어 · 2개 세트", "Store · Couple Set"), i.jsx(Tl, {})] }),
-            i.jsxs("button", { type: "button", onClick: () => goHome("hardware"), children: [T("디자인 · 센서", "Design & Sensors"), i.jsx(Tl, {})] }),
-            i.jsxs("button", { type: "button", onClick: () => goHome("features"), children: [T("주요 기능", "Key Features"), i.jsx(Tl, {})] }),
             i.jsxs("a", { href: "#/mypage", onClick: () => setMenuOpen(false), children: [T("주문/배송 조회", "Orders"), i.jsx(Tl, {})] }),
-            i.jsx("button", { type: "button", className: "small", onClick: () => goHome("faq"), children: "FAQ" }),
             i.jsx("button", {
               type: "button",
               className: "language-menu small",
