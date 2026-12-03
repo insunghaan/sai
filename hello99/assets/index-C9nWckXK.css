@@ -925,14 +925,30 @@ fieldset {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 28px 0;
+  padding: 24px 0;
+}
+.atelier-cad-canvas.is-pair-still {
+  padding: 20px 0;
+}
+.atelier-pair-still-img {
+  width: min(540px, 92%);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 1px solid rgba(20, 19, 18, 0.07);
+  box-shadow: 0 24px 60px rgba(20, 19, 18, 0.08);
 }
 .atelier-cad-main {
-  width: min(460px, 74%);
+  width: min(440px, 72%);
   aspect-ratio: 1 / 1;
   object-fit: contain;
-  filter: drop-shadow(0 28px 38px rgba(20, 19, 18, 0.18));
+  filter: drop-shadow(0 28px 34px rgba(20, 19, 18, 0.22));
   transition: transform 0.35s ease;
+}
+.atelier-thumb.thumb-pair {
+  padding: 0;
+}
+.atelier-thumb.thumb-pair img {
+  object-fit: cover;
 }
 
 .atelier-stage-bottom {
@@ -1363,14 +1379,14 @@ fieldset {
 
 .horology-spec-strip {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   border-top: 1px solid var(--hairline-dark);
 }
 .hss-col {
-  padding: 28px 22px 0 0;
+  padding: 32px 32px 0 0;
 }
 .hss-col + .hss-col {
-  padding-left: 24px;
+  padding-left: 36px;
   border-left: 1px solid var(--hairline-dark);
 }
 .hss-col em {
@@ -2499,16 +2515,27 @@ fieldset {
     margin-top: 12px;
   }
   .object-pillars,
-  .horology-spec-strip,
   .maison-metrics-row,
   .mbl-items {
     grid-template-columns: 1fr 1fr;
     row-gap: 28px;
   }
-  .op-col + .op-col,
+  .op-col + .op-col {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .horology-spec-strip {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+  }
+  .hss-col {
+    padding: 24px 0 0;
+  }
   .hss-col + .hss-col {
     border-left: 0;
     padding-left: 0;
+    margin-top: 24px;
+    border-top: 1px solid var(--hairline-dark);
   }
   .maison-roman-steps,
   .maison-dossier-grid {
@@ -2597,6 +2624,29 @@ fieldset {
     font-size: 13.5px;
     line-height: 1.68;
     color: var(--light-muted);
+  }
+  .atelier-stage-top {
+    align-items: flex-end;
+    gap: 8px;
+  }
+  .atelier-ring-tabs {
+    gap: 14px;
+  }
+  .art-tab {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    padding-bottom: 8px;
+  }
+  .art-tab em {
+    font-size: 13px;
+  }
+  .art-tab span {
+    font-size: 11px;
+  }
+  .atelier-pair-still-img {
+    width: 100%;
+    max-width: 350px;
   }
   .atelier-stage-bottom {
     flex-direction: column;

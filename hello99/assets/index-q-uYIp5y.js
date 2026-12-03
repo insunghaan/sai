@@ -58,7 +58,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261203m";
+const ASSET_VER = "20261203p";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -120,16 +120,30 @@ const eeShort = (color) => ({
   gold: T("골드", "Gold")
 })[color];
 
-// Authentic Official 3D CAD RGBA Transparent Studio Cutouts
-const rr = (color) => `${Fe}ring-bw-${color}-1.webp?v=${ASSET_VER}`;
-const rrList = (color) => [1, 2, 3, 4, 5, 6].map((idx) => `${Fe}ring-bw-${color}-${idx}.webp?v=${ASSET_VER}`);
+// Authentic Official 3D CAD Studio Cutouts & Live Bespoke Pair Still-Lifes
+const PAIR_CODE = { rosegold: "rg", silver: "sv", gold: "gd" };
+const pairKeySlug = (c1, c2) => {
+  const order = { rosegold: 0, silver: 1, gold: 2 };
+  const [a, b] = order[c1] <= order[c2] ? [c1, c2] : [c2, c1];
+  return `${PAIR_CODE[a]}-${PAIR_CODE[b]}`;
+};
+const pairImg = (c1, c2) => `${Fe}pdp-pair-${pairKeySlug(c1, c2)}.webp?v=${ASSET_VER}`;
+
+// Use sleek horizontal 3/4 jewelry packshot (`-5`) instead of PCB-exposed `-1`
+const rr = (color) => `${Fe}ring-bw-${color}-5.webp?v=${ASSET_VER}`;
+const rrGalleryList = (r1Color, r2Color, activeColor) => [
+  { src: pairImg(r1Color, r2Color), isPair: true },
+  { src: `${Fe}ring-bw-${activeColor}-5.webp?v=${ASSET_VER}`, isPair: false },
+  { src: `${Fe}ring-bw-${activeColor}-4.webp?v=${ASSET_VER}`, isPair: false },
+  { src: `${Fe}ring-bw-${activeColor}-3.webp?v=${ASSET_VER}`, isPair: false },
+  { src: `${Fe}ring-bw-${activeColor}-6.webp?v=${ASSET_VER}`, isPair: false }
+];
 const viewLabels = () => [
-  T("3/4 아틀리에 뷰", "3/4 Atelier View"),
-  T("내측 광학 센서", "Inner Optical Sensor"),
-  T("프론트 실루엣", "Front Silhouette"),
-  T("2.5mm 슬림 측면", "2.5mm Slim Profile"),
-  T("새틴 브러시드 결", "Satin-Brushed Grain"),
-  T("인너 몰딩 디테일", "Inner Molding Detail")
+  T("페어 스틸라이프", "Bespoke Pair View"),
+  T("3/4 주얼리 뷰", "3/4 Jewelry View"),
+  T("오목 브러시드 단면", "Concave Satin Profile"),
+  T("2.5mm 슬림 실루엣", "2.5mm Slim Silhouette"),
+  T("스모크 인너 몰딩", "Smoked Inner Liner")
 ];
 
 const formatRingOpt = (r) =>
@@ -649,13 +663,15 @@ function Sh({ add, promotion, showInfo }) {
   const [showError, setShowError] = s.useState(false);
 
   const currentRing = rings[activeSlot] || rings[0];
-  const imgs = rrList(currentRing.color);
+  const galleryItems = rrGalleryList(rings[0].color, rings[1].color, currentRing.color);
   const labels = viewLabels();
+  const currentView = galleryItems[imgIdx] || galleryItems[0];
   const setPrice = promotion ? SET_PROMO : SET_REGULAR;
 
   const updateCurrent = (patch) => {
     setRings((prev) => prev.map((r, idx) => (idx === activeSlot ? { ...r, ...patch } : r)));
     setShowError(false);
+    // When changing metal finish, keep Pair View (0) if on Pair View so user sees their live pair update, or keep individual angle!
   };
 
   const handleAction = (goCheckout = false) => {
@@ -682,7 +698,7 @@ function Sh({ add, promotion, showInfo }) {
     [T("메탈 피니시", "Metal Finishes"), T("브러시드 로즈골드 · 새틴 실버 · 샴페인 골드", "Brushed Rose Gold · Satin Silver · Champagne Gold")],
     [T("사이즈 범위", "Ring Sizes"), T("6호 – 13호 (두 링 개별 선택 · 무료 사이징 키트 지원)", "Sizes 6–13 (Independent per ring · Free Sizing Kit)")],
     [T("비례 · 무게", "Proportions"), T("폭 7.5 mm · 두께 2.5 mm · 무게 2.6 – 3.2 g", "7.5 mm width · 2.5 mm profile · 2.6–3.2 g")],
-    [T("내장 바이오 센서", "Inner Horology"), T("광학 심박 · 혈중산소(PPG) · 피부 온도 · 3축 모션", "Optical HR & SpO2 (PPG) · Skin Temp · 3-Axis Motion")],
+    [T("내장 바이오 센서", "Inner Horology"), T("광학 심박 · 혈중산소(PPG) · 3축 모션", "Optical HR & SpO2 (PPG) · 3-Axis Motion")],
     [T("방수 · 배터리", "Water & Power"), T("5 ATM 방수 · 최대 7일 지속 (약 1시간 충전)", "5 ATM Water-Resistant · Up to 7 Days (~1h charge)")],
     [T("패키지 동봉품", "Presentation Box"), T("SAI Ring × 2 · 전용 충전 케이스 × 2 · USB-C 케이블 × 2", "2 SAI Rings · 2 Charging Cases · 2 USB-C Cables")],
     [T("전용 앱 호환", "Companion App"), T("SAI App (iOS · Android)", "SAI App for iOS & Android")]
@@ -706,38 +722,56 @@ function Sh({ add, promotion, showInfo }) {
                   i.jsx("div", {
                     className: "atelier-ring-tabs",
                     role: "tablist",
-                    children: rings.map((r, idx) =>
-                      i.jsxs(
-                        "button",
-                        {
-                          type: "button",
-                          role: "tab",
-                          "aria-selected": activeSlot === idx,
-                          className: "art-tab " + (activeSlot === idx ? "active" : ""),
-                          onClick: () => setActiveSlot(idx),
-                          children: [
-                            i.jsx("em", { children: idx === 0 ? "RING I" : "RING II" }),
-                            i.jsx("span", { children: idx === 0 ? T("나의 링", "Yours") : T("연인의 링", "Partner's") })
-                          ]
-                        },
-                        idx
+                    children: [
+                      i.jsxs("button", {
+                        type: "button",
+                        role: "tab",
+                        "aria-selected": imgIdx === 0,
+                        className: "art-tab " + (imgIdx === 0 ? "active" : ""),
+                        onClick: () => setImgIdx(0),
+                        children: [
+                          i.jsx("em", { children: "THE PAIR" }),
+                          i.jsx("span", { children: `${eeShort(rings[0].color)} × ${eeShort(rings[1].color)}` })
+                        ]
+                      }),
+                      ...rings.map((r, idx) =>
+                        i.jsxs(
+                          "button",
+                          {
+                            type: "button",
+                            role: "tab",
+                            "aria-selected": imgIdx !== 0 && activeSlot === idx,
+                            className: "art-tab " + (imgIdx !== 0 && activeSlot === idx ? "active" : ""),
+                            onClick: () => {
+                              setActiveSlot(idx);
+                              if (imgIdx === 0) setImgIdx(1);
+                            },
+                            children: [
+                              i.jsx("em", { children: idx === 0 ? "RING I" : "RING II" }),
+                              i.jsx("span", { children: idx === 0 ? T("나의 링", "Yours") : T("연인의 링", "Partner's") })
+                            ]
+                          },
+                          idx
+                        )
                       )
-                    )
+                    ]
                   }),
                   i.jsxs("span", {
                     className: "atelier-angle-index",
-                    children: ["0" + (imgIdx + 1), " / 06"]
+                    children: ["0" + (imgIdx + 1), " / 05"]
                   })
                 ]
               }),
 
               i.jsx("div", {
-                className: "atelier-cad-canvas",
+                className: "atelier-cad-canvas" + (currentView.isPair ? " is-pair-still" : ""),
                 children: i.jsx("img", {
-                  key: currentRing.color + "-" + imgIdx,
-                  className: "atelier-cad-main",
-                  src: imgs[imgIdx] || imgs[0],
-                  alt: `SAI Ring ${ee(currentRing.color)} ${labels[imgIdx]}`
+                  key: (currentView.isPair ? pairKeySlug(rings[0].color, rings[1].color) : currentRing.color) + "-" + imgIdx,
+                  className: currentView.isPair ? "atelier-pair-still-img" : "atelier-cad-main",
+                  src: currentView.src,
+                  alt: currentView.isPair
+                    ? `SAI Ring Pair — ${ee(rings[0].color)} & ${ee(rings[1].color)}`
+                    : `SAI Ring ${ee(currentRing.color)} ${labels[imgIdx]}`
                 })
               }),
 
@@ -746,16 +780,16 @@ function Sh({ add, promotion, showInfo }) {
                 children: [
                   i.jsx("div", {
                     className: "atelier-thumbs",
-                    children: imgs.map((src, idx) =>
+                    children: galleryItems.map((item, idx) =>
                       i.jsx(
                         "button",
                         {
                           type: "button",
-                          className: "atelier-thumb " + (imgIdx === idx ? "active" : ""),
+                          className: "atelier-thumb " + (imgIdx === idx ? "active" : "") + (item.isPair ? " thumb-pair" : ""),
                           "aria-label": labels[idx],
                           "aria-pressed": imgIdx === idx,
                           onClick: () => setImgIdx(idx),
-                          children: i.jsx("img", { src, alt: labels[idx] })
+                          children: i.jsx("img", { src: item.src, alt: labels[idx] })
                         },
                         idx
                       )
@@ -763,7 +797,9 @@ function Sh({ add, promotion, showInfo }) {
                   }),
                   i.jsxs("span", {
                     className: "atelier-angle-caption",
-                    children: [ee(currentRing.color), " — ", labels[imgIdx]]
+                    children: currentView.isPair
+                      ? [ee(rings[0].color), " × ", ee(rings[1].color), " — ", labels[0]]
+                      : [ee(currentRing.color), " — ", labels[imgIdx]]
                   })
                 ]
               })
@@ -1084,8 +1120,8 @@ function Sh({ add, promotion, showInfo }) {
                 i.jsx("p", {
                   className: "maison-lead light-muted",
                   children: T(
-                    "외면에는 그 어떤 화면이나 불빛도 드러내지 않고, 손가락 안쪽과 맞닿는 내측에 광학 심박·혈중산소(PPG), 피부 온도, 3축 모션 센서를 정교하게 수납했습니다.",
-                    "With zero outward screens or distracting lights, optical PPG pulse, SpO2, skin temperature, and 3-axis motion sensors work silently inside."
+                    "외면에는 그 어떤 화면이나 불빛도 드러내지 않고, 손가락 안쪽과 맞닿는 내측에 광학 심박·혈중산소(PPG)와 3축 모션 센서를 정교하게 수납했습니다.",
+                    "With zero outward screens or distracting lights, optical PPG pulse, SpO2, and 3-axis motion sensors work silently inside."
                   )
                 })
               ]
@@ -1105,7 +1141,6 @@ function Sh({ add, promotion, showInfo }) {
               children: [
                 ["PPG · HRV", T("심박 및 심박변이도", "Live Pulse & HRV"), T("20초 실시간 파형 전송 및 안정시 리듬 기록", "20s live pulse wave & resting rhythm")],
                 ["SpO2", T("혈중산소 포화도", "Blood Oxygen"), T("수면 중 호흡과 혈중산소 농도 정밀 측정", "Overnight respiratory & oxygen tracking")],
-                ["TEMP", T("피부 온도 추이", "Skin Temperature"), T("밤사이 미세한 체온 변화와 컨디션 흐름 감지", "Subtle overnight skin temperature baseline shifts")],
                 ["7 DAYS", T("최대 7일 배터리", "Up to 7-Day Power"), T("약 1시간 충전으로 일주일간 끊김 없는 기록", "Up to a full week on a ~1-hour charge")]
               ].map(([code, title, desc]) =>
                 i.jsxs(
