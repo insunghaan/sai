@@ -58,7 +58,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261203d";
+const ASSET_VER = "20261203e";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -149,91 +149,75 @@ function z0({ className = "" }) {
   });
 }
 
-// 4 Core App Features — Single Screen on Card, Clean Explanation Sheet on Tap
+// 4 Core App Features — Live Looping Real App Flows + Ultra-Minimal Sheet on Tap
 function getKeyFeatures() {
   return [
     {
       num: "01",
       code: "LIVE MOMENT",
-      cardTitle: T("이 순간 보내기", "Send This Moment"),
-      cardSub: T("LIVE 영상 · 20초 심박", "Live Video · 20s BPM"),
-      lead: T("눈앞의 장면에 지금 뛰는 20초의 심박을 담아 보냅니다.", "Send what you see with 20 seconds of your live heartbeat."),
-      desc: T(
-        "퇴근길 풍경을 실시간 LIVE 배경으로 촬영하거나 짧은 한 줄 메모를 남기면, 현재 심박 파형(bpm)이 영상 위에 함께 기록되어 연인에게 바로 전해집니다.",
-        "Film a live camera backdrop or write a short note — your real-time heartbeat waveform is overlaid and sent instantly."
-      ),
+      cardTitle: T("이 순간 보내기", "Send Moment"),
+      cardSub: T("LIVE 배경 · 20초 심박", "Live View · 20s BPM"),
+      lead: T("눈앞의 풍경에 20초의 실시간 심박을 담아 보냅니다.", "Send what you see with 20 seconds of live heartbeat."),
       bullets: [
-        T("실시간 LIVE 카메라 배경 촬영", "Live camera video background"),
-        T("20초 실시간 심박수 · 파형 오버레이", "20-second live BPM waveform overlay"),
-        T("영상 카드 앨범 저장 및 외부 공유", "Save & share as a keepsake video card")
+        T("LIVE 배경 · 한 줄 메모", "Live backdrop & short note"),
+        T("20초 실시간 심박 파형", "20s live BPM waveform"),
+        T("영상 카드 저장 · 공유", "Save & share keepsake card")
       ],
-      coverFile: `app-v5-moment-live.webp?v=${ASSET_VER}`,
       screens: [
-        { file: `app-v5-moment-live.webp?v=${ASSET_VER}`, tab: T("LIVE 심박 촬영", "Live BPM Video") },
-        { file: `app-v5-moment-compose.webp?v=${ASSET_VER}`, tab: T("상황 · 메모 선택", "Compose Note") }
+        { file: `app-v5-moment-compose.webp?v=${ASSET_VER}`, tab: T("메모 선택", "Compose"), motion: "tap-bottom" },
+        { file: `app-v5-moment-live.webp?v=${ASSET_VER}`, tab: T("LIVE 심박", "Live BPM"), motion: "moment-wave" },
+        { file: `app-v5-moment-card.webp?v=${ASSET_VER}`, tab: T("전송 완료", "Sent Card"), motion: "card-dot" }
       ]
     },
     {
       num: "02",
-      code: "SHARED BREATHING",
-      cardTitle: T("함께 호흡", "Shared Breathing"),
-      cardSub: T("실시간 심박 · 호흡 동기화", "Live Dual BPM & Breath"),
-      lead: T("멀리 떨어져 있어도 같은 리듬으로 숨을 고릅니다.", "Breathe in the exact same rhythm, miles apart."),
-      desc: T(
-        "잠금화면 초대로 동시에 시작해 클래식·밸런스·바디힐링 가이드를 따라 호흡하며, 두 사람의 실시간 심박 파동과 호흡 동조율(94%)을 확인합니다.",
-        "Start together from a lock-screen invite, follow calming breath guides, and watch both live heart rates converge."
-      ),
+      code: "BREATHE SYNC",
+      cardTitle: T("함께 호흡", "Breathe Sync"),
+      cardSub: T("실시간 심박 · 호흡 공명", "Live Dual BPM & Breath"),
+      lead: T("멀리 있어도 같은 리듬으로 숨과 심박을 맞춥니다.", "Sync your breath and heartbeat in real time."),
       bullets: [
-        T("클래식 · 밸런스 · 바디힐링 3가지 리듬", "Classic, Balance & Body-Healing modes"),
-        T("두 사람의 실시간 심박 파동 동기화", "Real-time dual heartbeat waves"),
-        T("세션 완료 후 호흡 동조율 리포트", "Post-session resonance sync score")
+        T("3가지 호흡 리듬 가이드", "3 guided breath rhythms"),
+        T("두 사람 실시간 심박 파동", "Live dual BPM waves"),
+        T("호흡 동조율 리포트", "Resonance sync score")
       ],
-      coverFile: `app-v5-breathe-sync.webp?v=${ASSET_VER}`,
       screens: [
-        { file: `app-v5-breathe-sync.webp?v=${ASSET_VER}`, tab: T("실시간 호흡 공명", "Live Sync") },
-        { file: `app-v5-breathe-done.webp?v=${ASSET_VER}`, tab: T("동조율 94% 결과", "94% Summary") }
+        { file: `app-v5-breathe-select.webp?v=${ASSET_VER}`, tab: T("리듬 선택", "Rhythm"), motion: "tap-bottom" },
+        { file: `app-v5-breathe-sync.webp?v=${ASSET_VER}`, tab: T("실시간 호흡", "Syncing"), motion: "breathe-orb" },
+        { file: `app-v5-breathe-done.webp?v=${ASSET_VER}`, tab: T("94% 완료", "94% Done"), motion: "subtle-glow" }
       ]
     },
     {
       num: "03",
       code: "US & PRIVACY",
-      cardTitle: T("우리 홈 & 선택 공유", "Us Home & Privacy"),
-      cardSub: T("함께 있음 · 프라이버시", "Together Chip · Privacy"),
-      lead: T("서로의 하루는 가깝게, 공개 범위는 내가 원하는 만큼만.", "Stay close to each other's day while keeping control."),
-      desc: T(
-        "만나면 ‘함께 있음’으로 자동 전환되는 프로필 칩과 심박·걸음 흐름을 나란히 보되, 수면·걸음·심박 중 내가 허용한 항목만 연인에게 공개됩니다.",
-        "See paired status, heart rate, and steps at a glance — sharing only the exact metrics you toggle on."
-      ),
+      cardTitle: T("우리 홈 · 선택 공유", "Us & Privacy"),
+      cardSub: T("함께 있음 · 공개 설정", "Together · Privacy"),
+      lead: T("서로의 하루는 가깝게, 공개 범위는 원하는 만큼만.", "Stay close while sharing only what you choose."),
       bullets: [
-        T("만나면 자동 전환되는 ‘함께 있음’ 배지", "Automatic 'Together' status chip"),
-        T("두 사람의 최근 심박 · 오늘 걸음 비교", "Side-by-side heart rate & steps"),
-        T("수면 · 걸음 · 심박 항목별 공개 토글", "Granular per-metric privacy toggles")
+        T("‘함께 있음’ 자동 상태 전환", "Auto 'Together' status"),
+        T("두 사람의 심박 · 걸음 흐름", "Dual BPM & daily steps"),
+        T("항목별 공개 범위 토글", "Per-metric privacy toggles")
       ],
-      coverFile: `app-v5-us-together.webp?v=${ASSET_VER}`,
       screens: [
-        { file: `app-v5-us-together.webp?v=${ASSET_VER}`, tab: T("우리 홈", "Us Home") },
-        { file: `app-v5-share-select.webp?v=${ASSET_VER}`, tab: T("공유 항목 설정", "Privacy Toggles") }
+        { file: `app-v5-us-together.webp?v=${ASSET_VER}`, tab: T("우리 홈", "Us Home"), motion: "together-chip" },
+        { file: `app-v5-us-bpm-recording.webp?v=${ASSET_VER}`, tab: T("심박 측정", "20s Record"), motion: "toast-bar" },
+        { file: `app-v5-share-select.webp?v=${ASSET_VER}`, tab: T("공개 토글", "Privacy"), motion: "tap-save" }
       ]
     },
     {
       num: "04",
-      code: "HEALTH & WORKOUT",
-      cardTitle: T("24시간 건강 & 운동", "24/7 Health & Runs"),
-      cardSub: T("SpO2 · HRV · 함께 달리기", "SpO2 · HRV · Joint GPS"),
-      lead: T("함께 달리는 심박부터 나만의 정밀 건강 추세까지.", "From joint outdoor runs to private 24/7 health insights."),
-      desc: T(
-        "둘이 함께 뛰는 러닝 경로·심박과 반지 자동 운동 감지는 물론, 혈중산소(98%)·심박변이도(HRV)·수면·피부 온도·생리 주기를 24시간 관리합니다.",
-        "Record shared GPS workouts with dual BPM, plus private 7/30-day SpO2, HRV, sleep, skin temperature, and cycle trends."
-      ),
+      code: "24/7 HEALTH",
+      cardTitle: T("건강 · 함께 운동", "Health & Runs"),
+      cardSub: T("SpO2 · 수면 · 러닝", "SpO2 · Sleep · GPS"),
+      lead: T("함께 달리는 코스부터 수면·혈중산소까지 기록합니다.", "From shared runs to 24/7 sleep and SpO2 trends."),
       bullets: [
-        T("혈중산소 · HRV · 수면 · 피부 온도 추세", "7/30-day SpO2, HRV, sleep & skin temp"),
-        T("함께 달리기 경로 및 반지 자동 운동 감지", "Joint GPS runs & auto workout detection"),
-        T("생리 주기 예측 및 비공개 보호", "Private cycle tracking & predictions")
+        T("혈중산소 · HRV · 수면 · 체온", "SpO2, HRV, sleep & temp"),
+        T("함께 달리기 심박 · 경로", "Shared GPS run & BPM"),
+        T("반지 자동 운동 감지", "Auto workout detection")
       ],
-      coverFile: `app-v5-health-trend.webp?v=${ASSET_VER}`,
       screens: [
-        { file: `app-v5-health-trend.webp?v=${ASSET_VER}`, tab: T("개인 건강 추세", "Health Trends") },
-        { file: `app-v5-run-together.webp?v=${ASSET_VER}`, tab: T("함께 달리기", "Joint Run") }
+        { file: `app-v5-health-trend.webp?v=${ASSET_VER}`, tab: T("건강 추세", "Trends"), motion: "trend-scan" },
+        { file: `app-v5-run-together.webp?v=${ASSET_VER}`, tab: T("함께 러닝", "Joint Run"), motion: "gps-radar" },
+        { file: `app-v5-auto-workout.webp?v=${ASSET_VER}`, tab: T("자동 감지", "Auto Log"), motion: "tap-bottom" }
       ]
     }
   ];
@@ -256,10 +240,10 @@ function getFaqs() {
       )
     ],
     [
-      T("패키지 구성과 앱 구독료는 어떻게 되나요?", "What's in the box and is there an app fee?"),
+      T("기본 패키지에는 무엇이 포함되어 있나요?", "What is included in the box?"),
       T(
-        "SAI Ring 본품 2개, 클리어 리드 충전 케이스 2개, USB-C 케이블 2개가 포함되며, 전용 iOS · Android 앱의 모든 기능은 평생 0원입니다.",
-        "Includes 2 SAI Rings, 2 clear-lid charging cases, and 2 USB-C cables, with ₩0 lifetime iOS & Android app access."
+        "SAI Ring 본품 2개, 클리어 리드 충전 케이스 2개, USB-C 케이블 2개가 2인 기본 세트로 포함됩니다.",
+        "Includes 2 SAI Rings, 2 clear-lid charging cases, and 2 USB-C cables in every couple set."
       )
     ],
     [
@@ -272,24 +256,151 @@ function getFaqs() {
   ];
 }
 
+// Live 60fps UI Motion Overlay tailored to each real Figma screen
+function ScreenLiveMotionOverlay({ kind }) {
+  if (kind === "moment-wave") {
+    return i.jsxs("div", {
+      className: "app-motion-layer",
+      "aria-hidden": "true",
+      children: [
+        i.jsx("span", { className: "am-live-dot" }),
+        i.jsx("span", { className: "am-wave-sweep" }),
+        i.jsx("span", { className: "am-wave-node" })
+      ]
+    });
+  }
+  if (kind === "breathe-orb") {
+    return i.jsxs("div", {
+      className: "app-motion-layer",
+      "aria-hidden": "true",
+      children: [
+        i.jsx("span", { className: "am-breathe-aura" }),
+        i.jsx("span", { className: "am-breathe-orb" })
+      ]
+    });
+  }
+  if (kind === "gps-radar") {
+    return i.jsxs("div", {
+      className: "app-motion-layer",
+      "aria-hidden": "true",
+      children: [
+        i.jsx("span", { className: "am-gps-ring" }),
+        i.jsx("span", { className: "am-gps-core" })
+      ]
+    });
+  }
+  if (kind === "toast-bar") {
+    return i.jsx("div", {
+      className: "app-motion-layer",
+      "aria-hidden": "true",
+      children: i.jsx("span", { className: "am-toast-progress" })
+    });
+  }
+  if (kind === "together-chip") {
+    return i.jsx("div", {
+      className: "app-motion-layer",
+      "aria-hidden": "true",
+      children: i.jsx("span", { className: "am-together-halo" })
+    });
+  }
+  if (kind === "tap-bottom" || kind === "tap-save") {
+    return i.jsx("div", {
+      className: "app-motion-layer",
+      "aria-hidden": "true",
+      children: i.jsx("span", { className: kind === "tap-save" ? "am-tap-ripple save-pos" : "am-tap-ripple" })
+    });
+  }
+  return i.jsx("div", {
+    className: "app-motion-layer",
+    "aria-hidden": "true",
+    children: i.jsx("span", { className: "am-subtle-shimmer" })
+  });
+}
+
+// Auto-looping multi-screen phone stage (used on both cards & modal)
+function LoopingPhoneBezel({ screens, title, staggerMs = 0, activeOverride = null, extraClass = "" }) {
+  const [step, setStep] = s.useState(0);
+
+  s.useEffect(() => {
+    if (activeOverride !== null) {
+      setStep(activeOverride);
+      return undefined;
+    }
+    let intervalId = null;
+    const startTimer = window.setTimeout(() => {
+      setStep((p) => (p + 1) % screens.length);
+      intervalId = window.setInterval(() => {
+        setStep((p) => (p + 1) % screens.length);
+      }, 2700);
+    }, 2200 + staggerMs);
+    return () => {
+      window.clearTimeout(startTimer);
+      if (intervalId) window.clearInterval(intervalId);
+    };
+  }, [screens.length, staggerMs, activeOverride]);
+
+  const currentIdx = activeOverride !== null ? activeOverride : step;
+
+  return i.jsxs("div", {
+    className: ("iphone-bezel looping-bezel " + extraClass).trim(),
+    children: [
+      i.jsx("div", {
+        className: "looping-screen-viewport",
+        children: screens.map((sc, idx) =>
+          i.jsxs(
+            "div",
+            {
+              className: "looping-screen-frame" + (idx === currentIdx ? " is-active" : ""),
+              children: [
+                i.jsx("img", {
+                  src: Fe + sc.file,
+                  alt: `${title} - ${sc.tab}`,
+                  width: 750,
+                  height: 1624,
+                  loading: "lazy"
+                }),
+                idx === currentIdx && i.jsx(ScreenLiveMotionOverlay, { kind: sc.motion })
+              ]
+            },
+            sc.file
+          )
+        )
+      }),
+      i.jsx("div", {
+        className: "bezel-loop-bars",
+        "aria-hidden": "true",
+        children: screens.map((sc, idx) =>
+          i.jsx("span", { className: idx === currentIdx ? "on" : "" }, sc.file)
+        )
+      })
+    ]
+  });
+}
+
 // ============================================================================
-// Single-Screen Tap-to-Open Feature Cards + Clean Apple Sheet Modal
+// Single-Screen Live-Motion Cards + Minimalist Sheet Modal
 // ============================================================================
 function AppFeatureCards() {
   const features = getKeyFeatures();
   const [activeFeatIdx, setActiveFeatIdx] = s.useState(null);
-  const [subScreenIdx, setSubScreenIdx] = s.useState(0);
+  const [pinnedTab, setPinnedTab] = s.useState(null); // null = auto-looping!
   const dialogRef = s.useRef(null);
 
   const openFeature = (idx) => {
-    setSubScreenIdx(0);
+    setPinnedTab(null);
     setActiveFeatIdx(idx);
   };
 
   const switchFeature = (nextIdx) => {
-    setSubScreenIdx(0);
+    setPinnedTab(null);
     setActiveFeatIdx(nextIdx);
   };
+
+  s.useEffect(() => {
+    if (pinnedTab === null) return undefined;
+    const resume = window.setTimeout(() => setPinnedTab(null), 5000);
+    return () => window.clearTimeout(resume);
+  }, [pinnedTab]);
 
   s.useEffect(() => {
     const el = dialogRef.current;
@@ -306,7 +417,6 @@ function AppFeatureCards() {
   }, [activeFeatIdx]);
 
   const currentFeat = activeFeatIdx !== null ? features[activeFeatIdx] : null;
-  const currentScreen = currentFeat ? currentFeat.screens[subScreenIdx] || currentFeat.screens[0] : null;
 
   return i.jsxs(i.Fragment, {
     children: [
@@ -331,15 +441,10 @@ function AppFeatureCards() {
                 }),
                 i.jsx("div", {
                   className: "asc-phone-wrap",
-                  children: i.jsx("div", {
-                    className: "iphone-bezel",
-                    children: i.jsx("img", {
-                      src: Fe + feat.coverFile,
-                      alt: feat.cardTitle,
-                      width: 750,
-                      height: 1624,
-                      loading: "lazy"
-                    })
+                  children: i.jsx(LoopingPhoneBezel, {
+                    screens: feat.screens,
+                    title: feat.cardTitle,
+                    staggerMs: idx * 650
                   })
                 }),
                 i.jsx("span", {
@@ -380,33 +485,30 @@ function AppFeatureCards() {
                 i.jsxs("div", {
                   className: "feature-sheet-visual",
                   children: [
-                    i.jsx("div", {
-                      className: "iphone-bezel sheet-bezel",
-                      children: i.jsx("img", {
-                        key: currentScreen.file,
-                        src: Fe + currentScreen.file,
-                        alt: currentFeat.cardTitle
-                      })
+                    i.jsx(LoopingPhoneBezel, {
+                      screens: currentFeat.screens,
+                      title: currentFeat.cardTitle,
+                      activeOverride: pinnedTab,
+                      extraClass: "sheet-bezel"
                     }),
-                    currentFeat.screens.length > 1 &&
-                      i.jsx("div", {
-                        className: "sheet-screen-tabs",
-                        role: "tablist",
-                        children: currentFeat.screens.map((sc, sIdx) =>
-                          i.jsx(
-                            "button",
-                            {
-                              type: "button",
-                              role: "tab",
-                              "aria-selected": subScreenIdx === sIdx,
-                              className: subScreenIdx === sIdx ? "active" : "",
-                              onClick: () => setSubScreenIdx(sIdx),
-                              children: sc.tab
-                            },
-                            sc.file
-                          )
+                    i.jsx("div", {
+                      className: "sheet-screen-tabs",
+                      role: "tablist",
+                      children: currentFeat.screens.map((sc, sIdx) =>
+                        i.jsx(
+                          "button",
+                          {
+                            type: "button",
+                            role: "tab",
+                            "aria-selected": pinnedTab === sIdx,
+                            className: pinnedTab === sIdx ? "active" : "",
+                            onClick: () => setPinnedTab(sIdx),
+                            children: sc.tab
+                          },
+                          sc.file
                         )
-                      })
+                      )
+                    })
                   ]
                 }),
                 i.jsxs("div", {
@@ -415,7 +517,6 @@ function AppFeatureCards() {
                     i.jsxs("span", { className: "eyebrow accent-eyebrow", children: [currentFeat.num, " · ", currentFeat.code] }),
                     i.jsx("h3", { children: currentFeat.cardTitle }),
                     i.jsx("p", { className: "sheet-lead", children: currentFeat.lead }),
-                    i.jsx("p", { className: "sheet-desc", children: currentFeat.desc }),
                     i.jsx("ul", {
                       className: "sheet-bullets",
                       children: currentFeat.bullets.map((b) =>
@@ -715,7 +816,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
     [T("내장 센서", "Sensors"), T("광학 심박·SpO2(PPG) · 피부 온도 · 3축 모션", "Optical HR & SpO2 · Skin Temp · 3D Motion")],
     [T("방수 · 배터리", "Water · Battery"), T("5ATM 방수 · 최대 7일 (약 1시간 충전)", "5ATM · Up to 7 Days (~1h charge)")],
     [T("기본 동봉품", "In the Box"), T("SAI Ring × 2 · 충전 케이스 × 2 · USB-C 케이블 × 2", "2 Rings · 2 Cases · 2 USB-C Cables")],
-    [T("전용 앱", "Companion App"), T("iOS · Android (구독료 평생 0원)", "iOS & Android (₩0 Forever)")]
+    [T("전용 앱", "Companion App"), T("iOS · Android 지원", "iOS & Android")]
   ];
 
   return i.jsxs("div", {
@@ -789,7 +890,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
               i.jsx("h1", { children: "SAI Ring" }),
               i.jsx("p", {
                 className: "product-subtitle",
-                children: T("기본 2개 세트 · 충전 케이스 2세트 포함 · 구독료 평생 0원", "2-Ring Couple Set · 2 Charging Cases · ₩0 Lifetime App")
+                children: T("기본 2개 커플 세트 · 전용 충전 케이스 2세트 포함", "2-Ring Couple Set · Includes 2 Charging Cases")
               }),
               i.jsxs("div", {
                 className: "price-block",
@@ -1113,9 +1214,9 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
             i.jsxs("div", {
               className: "apple-head",
               children: [
-                i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI APP · LIFETIME ₩0" }),
-                i.jsx("h2", { children: T("두 사람만을 위한 핵심 기능.", "Made for two. ₩0 forever.") }),
-                i.jsx("p", { children: T("화면을 눌러 각 기능의 설명을 확인해 보세요.", "Tap any screen to see how it works.") })
+                i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI APP" }),
+                i.jsx("h2", { children: T("두 사람을 잇는 핵심 경험.", "Made for the two of you.") }),
+                i.jsx("p", { children: T("실제 화면 모션입니다. 카드를 눌러 살펴보세요.", "Live app flows in motion. Tap any card to explore.") })
               ]
             }),
             i.jsx(AppFeatureCards, {})
@@ -1158,8 +1259,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                         children: [
                           T("SAI Ring × 2", "SAI Ring × 2"),
                           T("클리어 리드 충전 케이스 × 2", "Charging Case × 2"),
-                          T("USB-C 케이블 × 2", "USB-C Cable × 2"),
-                          T("평생 무료 앱", "Lifetime ₩0 App")
+                          T("USB-C 케이블 × 2", "USB-C Cable × 2")
                         ].map((ch) => i.jsxs("span", { children: [i.jsx(G2, { size: 13 }), ch] }, ch))
                       })
                     ]
@@ -2335,12 +2435,12 @@ function Hh({ onNavigateSection }) {
             children: [
               i.jsx("source", {
                 media: "(max-width: 767px)",
-                srcSet: `${Fe}hero-mobile-v12.webp?v=${ASSET_VER}`,
+                srcSet: `${Fe}hero-mobile-v13.webp?v=${ASSET_VER}`,
                 type: "image/webp"
               }),
               i.jsx("img", {
                 className: "hero-image active",
-                src: `${Fe}hero-desktop-v12.webp?v=${ASSET_VER}`,
+                src: `${Fe}hero-desktop-v13.webp?v=${ASSET_VER}`,
                 alt: T(
                   "따뜻한 골든아워 노을 역광 속에서 미소 지으며 로즈골드와 실버 SAI Ring을 착용한 두 사람",
                   "Close-up of a smiling couple wearing Brushed Rose Gold and Satin Silver SAI Rings in warm golden backlight"
@@ -2482,9 +2582,9 @@ function Hh({ onNavigateSection }) {
             i.jsxs("div", {
               className: "apple-head",
               children: [
-                i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI APP · LIFETIME ₩0" }),
+                i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI APP" }),
                 i.jsx("h2", { children: T("멀리 있어도 이어지는 순간.", "Close, even when apart.") }),
-                i.jsx("p", { children: T("화면을 눌러 주요 기능을 살펴보세요. 앱 구독료 평생 0원.", "Tap any screen to explore. ₩0 subscription forever.") })
+                i.jsx("p", { children: T("실제 화면 모션입니다. 카드를 눌러 살펴보세요.", "Live app flows in motion. Tap any card to explore.") })
               ]
             }),
             i.jsx(AppFeatureCards, {})
