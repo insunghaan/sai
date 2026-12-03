@@ -661,8 +661,24 @@ section[id] {
 }
 
 /* ============================================================================
-   Act 3 (`#/`): Borderless Minimalist Single-Phone Prototype Stage
+   Act 3 (`#/`): Dark Borderless Single-Phone Prototype Video Stage (#0A0A0C)
    ============================================================================ */
+.editorial-dark-app-band {
+  background: #0a0a0c;
+  color: #ffffff;
+}
+
+.sai-app-squircle-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: block;
+  margin-bottom: 18px;
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
 .editorial-proto-layout {
   max-width: 1080px;
   margin: 0 auto;
@@ -687,19 +703,24 @@ section[id] {
 
 .editorial-proto-head h2 {
   margin: 0;
+  color: #ffffff;
+  font-size: clamp(30px, 3.3vw, 46px);
+  line-height: 1.16;
+  letter-spacing: -0.032em;
+  word-break: keep-all;
 }
 
 .editorial-hairline-list {
-  border-top: 1px solid rgba(17, 17, 19, 0.11);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .ehl-row {
-  border-bottom: 1px solid rgba(17, 17, 19, 0.11);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   transition: border-color 0.24s ease;
 }
 
 .ehl-row.is-active {
-  border-bottom-color: rgba(17, 17, 19, 0.42);
+  border-bottom-color: rgba(255, 255, 255, 0.42);
 }
 
 .ehl-trigger {
@@ -709,16 +730,16 @@ section[id] {
   gap: 20px;
   padding: 22px 0;
   text-align: left;
-  color: #8e8e93;
+  color: rgba(255, 255, 255, 0.42);
   transition: color 0.2s ease;
 }
 
 .ehl-trigger:hover {
-  color: var(--ink-soft);
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .ehl-row.is-active .ehl-trigger {
-  color: var(--ink);
+  color: #ffffff;
   padding-bottom: 10px;
 }
 
@@ -754,45 +775,13 @@ section[id] {
 .ehl-detail p {
   font-size: 15px;
   line-height: 1.65;
-  color: var(--muted);
-  margin: 0 0 14px;
+  color: rgba(255, 255, 255, 0.68);
+  margin: 0;
   max-width: 440px;
   word-break: keep-all;
 }
 
-.ehl-steps {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-}
-
-.ehl-dot {
-  color: rgba(17, 17, 19, 0.24);
-  font-size: 12px;
-  user-select: none;
-}
-
-.ehl-step-link {
-  padding: 2px 0;
-  font-size: 12.5px;
-  font-weight: 500;
-  color: #8e8e93;
-  border-bottom: 1px solid transparent;
-  transition: color 0.18s ease, border-color 0.18s ease;
-}
-
-.ehl-step-link:hover {
-  color: var(--ink);
-}
-
-.ehl-step-link.on {
-  color: var(--ink);
-  font-weight: 600;
-  border-bottom-color: var(--ink);
-}
-
-/* Pure Floating Screen — Zero Pedestal Card */
+/* Pure Floating Screen — Sleek Space-Titanium Bezel on Dark Stage */
 .editorial-proto-device {
   display: flex;
   flex-direction: column;
@@ -802,67 +791,33 @@ section[id] {
 
 .minimal-phone-frame {
   position: relative;
-  width: 288px;
+  width: 294px;
   max-width: 100%;
-  border-radius: 40px;
-  padding: 5px;
-  background: #161618;
-  box-shadow: 0 32px 68px -18px rgba(0, 0, 0, 0.22);
+  border-radius: 42px;
+  padding: 6px;
+  background: linear-gradient(180deg, #27282d 0%, #191a1e 100%);
+  box-shadow:
+    0 36px 80px -16px rgba(0, 0, 0, 0.78),
+    0 0 0 1px rgba(255, 255, 255, 0.14);
 }
 
 .looping-screen-viewport {
   position: relative;
   width: 100%;
   aspect-ratio: 375 / 812;
-  border-radius: 35px;
+  border-radius: 36px;
   overflow: hidden;
-  background: #0d0c0e;
+  background: #0c0d10;
 }
 
-.looping-screen-frame {
-  position: absolute;
-  inset: 0;
-  opacity: 0;
-  pointer-events: none;
-}
-
-/* 1:1 Figma Prototype Transition Curves */
-.looping-screen-frame.trans-smart {
-  transform: scale(1.012);
-  transition:
-    opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.looping-screen-frame.trans-toast {
-  transform: scale(1);
-  transition: opacity 0.85s ease-in-out;
-}
-
-.looping-screen-frame.trans-breathe {
-  transform: scale(1);
-  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.looping-screen-frame.trans-instant {
-  transform: scale(1);
-  transition: opacity 0.16s ease-out;
-}
-
-.looping-screen-frame.is-active {
-  opacity: 1;
-  transform: scale(1);
-  pointer-events: auto;
-  z-index: 2;
-}
-
+.minimal-phone-frame video.proto-flow-video,
 .minimal-phone-frame img {
   width: 100%;
   height: 100%;
-  border-radius: 35px;
+  border-radius: 36px;
   object-fit: cover;
   display: block;
-  background: #0a0a0c;
+  background: #0c0d10;
   user-select: none;
   -webkit-user-drag: none;
 }
@@ -992,7 +947,8 @@ section[id] {
    Act 4 (`#/`): Sunset Horizon Editorial Closing Band (#0A0A0C)
    ============================================================================ */
 .home-dark-package-band {
-  background: var(--obsidian);
+  background: #121216;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
   color: #ffffff;
   padding: 116px 56px;
 }
@@ -1007,17 +963,17 @@ section[id] {
 }
 
 .hdp-media {
-  border-radius: 10px;
+  border-radius: 8px;
   overflow: hidden;
-  background: #141416;
+  background: #0e0e10;
 }
 
 .hdp-media img {
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 3.4;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
-  object-position: center 62%;
+  object-position: center center;
 }
 
 .hdp-copy .eyebrow {
@@ -3024,7 +2980,7 @@ footer {
   .editorial-mobile-tabs {
     display: flex;
     gap: 20px;
-    border-bottom: 1px solid rgba(17, 17, 19, 0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
     overflow-x: auto;
     scrollbar-width: none;
   }
@@ -3035,15 +2991,15 @@ footer {
     padding: 12px 2px;
     font-size: 14.5px;
     font-weight: 500;
-    color: #8e8e93;
+    color: rgba(255, 255, 255, 0.46);
     border-bottom: 1.5px solid transparent;
     margin-bottom: -1px;
     white-space: nowrap;
   }
   .editorial-mobile-tabs button.active {
-    color: var(--ink);
+    color: #ffffff;
     font-weight: 600;
-    border-bottom-color: var(--ink);
+    border-bottom-color: #ffffff;
   }
   .editorial-mobile-caption {
     display: flex;
@@ -3056,7 +3012,7 @@ footer {
   .editorial-mobile-caption p {
     font-size: 14.5px;
     line-height: 1.62;
-    color: var(--muted);
+    color: rgba(255, 255, 255, 0.72);
     margin: 0;
     max-width: 400px;
     word-break: keep-all;

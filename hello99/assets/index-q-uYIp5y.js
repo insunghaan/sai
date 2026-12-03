@@ -58,7 +58,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261203i";
+const ASSET_VER = "20261203k";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -149,7 +149,7 @@ function z0({ className = "" }) {
   });
 }
 
-// 4 Core App Features — Single-Screen Interactive Prototype Stage (Latest Live Figma Flows, Zero Day Clock)
+// 4 Core App Features — Prototype Video Stage (Send Moment · Breathe Together · Us Home · Date Together)
 function getKeyFeatures() {
   return [
     {
@@ -158,175 +158,47 @@ function getKeyFeatures() {
       cardTitle: T("이 순간 보내기", "Send Moment"),
       mobileTab: T("이 순간", "Moment"),
       lead: T(
-        "혼자 걷는 퇴근길 문득 생각날 때, 한 줄 메모와 라이브 풍경에 20초 실시간 심박 파형을 담아 전합니다.",
+        "혼자 걷는 퇴근길 문득 생각날 때, 한 줄 메모와 라이브 노을 풍경에 20초 실시간 심박 파형을 담아 전합니다.",
         "Walking home on your own, send a short note and live sunset view paired with 20 seconds of your real-time pulse."
       ),
-      screens: [
-        {
-          file: `proto-v16-moment-1-compose.webp?v=${ASSET_VER}`,
-          tab: T("상황 · 메모", "Compose"),
-          caption: T("상황과 한 줄 메모 입력 후 ‘연인에게 지금 보내기’ 탭", "Choose a situation and note, then tap 'Send to Partner Now'"),
-          dwellMs: 2500,
-          transType: "smart",
-          tapBox: { top: 74.6, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
-        },
-        {
-          file: `proto-v16-moment-2-measure.webp?v=${ASSET_VER}`,
-          tab: T("20초 심박", "20s Pulse"),
-          caption: T("실시간 심박 파형(77 bpm) 측정 중 ‘라이브 배경’ 켜기", "Measuring live 20s pulse wave — tap 'Live Background'"),
-          dwellMs: 2600,
-          transType: "smart",
-          tapBox: { top: 81.8, left: 31.5, width: 37.0, height: 4.5, radius: 999 }
-        },
-        {
-          file: `proto-v16-moment-3-live.webp?v=${ASSET_VER}`,
-          tab: T("라이브 배경", "Live View"),
-          caption: T("눈앞의 노을 풍경 위에 실시간 심박 파형을 함께 기록", "Record live riverside sunset video overlaid with your real-time pulse"),
-          dwellMs: 2700,
-          transType: "smart",
-          tapBox: { top: 88.2, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
-        },
-        {
-          file: `proto-v16-moment-4-saved.webp?v=${ASSET_VER}`,
-          tab: T("전송 완료", "Sent"),
-          caption: T("라이브 영상과 20초 심박을 연인에게 전송하고 추억 달력에 보관", "Live video and 20s pulse sent to your partner and saved to Moments"),
-          dwellMs: 2800,
-          transType: "smart",
-          tapBox: { top: 88.2, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
-        }
-      ]
+      video: `proto-v17-01-moment.mp4?v=${ASSET_VER}`,
+      poster: `proto-v17-01-poster.webp?v=${ASSET_VER}`
     },
     {
       num: "02",
       code: "BREATHE TOGETHER",
-      cardTitle: T("함께 호흡", "Breathe Together"),
+      cardTitle: T("함께 호흡하기", "Breathe Together"),
       mobileTab: T("함께 호흡", "Breathe"),
       lead: T(
         "각자의 방에서 하루를 마무리하는 밤, 멀리서도 두 사람의 실시간 심박 파형을 보며 같은 리듬으로 숨을 맞춥니다.",
         "From each of your rooms at night, sync your breathing while watching both live heartbeat waves calm together."
       ),
-      screens: [
-        {
-          file: `proto-v16-breathe-1-select.webp?v=${ASSET_VER}`,
-          tab: T("리듬 선택", "Rhythm"),
-          caption: T("클래식 호흡 리듬 선택 후 ‘이 리듬으로 함께 시작’ 탭", "Select Classic 4s/6s rhythm and tap 'Start Together'"),
-          dwellMs: 2400,
-          transType: "smart",
-          tapBox: { top: 87.8, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
-        },
-        {
-          file: `proto-v16-breathe-2-inhale.webp?v=${ASSET_VER}`,
-          tab: T("들숨 4초", "Inhale 4s"),
-          caption: T("두 사람의 실시간 심박 파형과 함께 편안하게 들이쉬기", "Inhale calmly as both real-time pulse waves flow in sync"),
-          dwellMs: 2600,
-          transType: "breathe",
-          tapBox: { top: 87.8, left: 6.4, width: 87.2, height: 6.8, radius: 999, targetStep: 3 }
-        },
-        {
-          file: `proto-v16-breathe-3-exhale.webp?v=${ASSET_VER}`,
-          tab: T("날숨 6초", "Exhale 6s"),
-          caption: T("천천히 힘을 빼고 내쉬며 차분해지는 서로의 심박 확인", "Exhale gently and watch both heart rates settle"),
-          dwellMs: 2700,
-          transType: "breathe",
-          tapBox: { top: 87.8, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
-        },
-        {
-          file: `proto-v16-breathe-4-done.webp?v=${ASSET_VER}`,
-          tab: T("함께한 숨", "Summary"),
-          caption: T("5분간 함께 나눈 호흡과 서로의 평균 심박수 기록", "5-minute shared breath summary with both average heart rates"),
-          dwellMs: 2800,
-          transType: "smart",
-          tapBox: { top: 87.8, left: 40.5, width: 53.0, height: 6.8, radius: 999 }
-        }
-      ]
+      video: `proto-v17-02-breathe.mp4?v=${ASSET_VER}`,
+      poster: `proto-v17-02-poster.webp?v=${ASSET_VER}`
     },
     {
       num: "03",
-      code: "SELECTIVE SHARE",
-      cardTitle: T("우리 홈 · 선택 공유", "Us & Privacy"),
-      mobileTab: T("선택 공유", "Privacy"),
+      code: "US HOME",
+      cardTitle: T("우리 홈", "Us Home"),
+      mobileTab: T("우리 홈", "Us Home"),
       lead: T(
-        "수면·걸음·심박 중 내가 켠 항목만 연인에게 보이며, 따로 잠든 아침의 안부와 하루의 흐름이 우리 홈에 모입니다.",
-        "Only the toggles you turn on — sleep, steps, or heart — are shared in Us Home across mornings and evenings apart."
+        "내가 켠 기록만 연인에게 공유되며, 따로 잠든 아침의 수면부터 저녁의 심박·걸음까지 한눈에 이어집니다.",
+        "Only the metrics you turn on are shared, bringing together overnight rest, live pulse trends, and daily steps."
       ),
-      screens: [
-        {
-          file: `proto-v16-share-1-toggle.webp?v=${ASSET_VER}`,
-          tab: T("공유 설정", "Toggles"),
-          caption: T("수면·걸음·심박 중 연인에게 보여줄 항목만 개별 토글", "Toggle individual items — sleep, steps, or heart rate"),
-          dwellMs: 1800,
-          transType: "instant",
-          tapBox: { top: 55.4, left: 6.4, width: 87.2, height: 9.0, radius: 18 }
-        },
-        {
-          file: `proto-v16-share-2-all.webp?v=${ASSET_VER}`,
-          tab: T("선택 저장", "Save (3)"),
-          caption: T("원하는 항목 선택 완료 후 ‘선택 저장 (3)’ 탭", "Confirm selected items and tap 'Save Selection (3)'"),
-          dwellMs: 1900,
-          transType: "smart",
-          tapBox: { top: 73.6, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
-        },
-        {
-          file: `proto-v16-us-3-morning.webp?v=${ASSET_VER}`,
-          tab: T("각자의 아침", "Morning"),
-          caption: T("따로 잠든 밤이 지나고 먼저 깬 아침에 확인하는 지난밤 수면", "Check how your partner is sleeping from your own home in the morning"),
-          dwellMs: 2700,
-          transType: "smart",
-          tapBox: { top: 46.0, left: 4.5, width: 91.0, height: 26.0, radius: 22 }
-        },
-        {
-          file: `proto-v16-us-4-evening.webp?v=${ASSET_VER}`,
-          tab: T("저녁 우리 홈", "Evening"),
-          caption: T("각자의 하루 끝에 모인 두 사람의 심박 흐름과 오늘 활동", "Evening Us Home bringing together shared pulse trends and daily steps"),
-          dwellMs: 2800,
-          transType: "smart",
-          tapBox: { top: 46.0, left: 4.5, width: 91.0, height: 18.0, radius: 22 }
-        }
-      ]
+      video: `proto-v17-03-ushome.mp4?v=${ASSET_VER}`,
+      poster: `proto-v17-03-poster.webp?v=${ASSET_VER}`
     },
     {
       num: "04",
-      code: "DATES, WORKOUTS & TRENDS",
-      cardTitle: T("데이트 · 함께 운동 · 추세", "Dates, Runs & Trends"),
-      mobileTab: T("데이트 · 운동", "Together"),
+      code: "DATE TOGETHER",
+      cardTitle: T("함께 데이트하기", "Date Together"),
+      mobileTab: T("함께 데이트", "Dates"),
       lead: T(
-        "만나서 함께 걷는 데이트와 야외 달리기의 심박·경로를 기록하고, 평소에는 나만 보는 건강 추세를 확인합니다.",
-        "Capture shared routes and live BPM during dates and runs together, alongside private 7- & 30-day health trends."
+        "만나서 가까워지면 두 프로필이 하나로 이어지고, 함께 걸은 경로와 두 사람의 심박이 추억 카드로 남습니다.",
+        "When you meet up, your profile chips dock together and capture your shared walk route and pulse as a recap card."
       ),
-      screens: [
-        {
-          file: `proto-v16-together-1-date.webp?v=${ASSET_VER}`,
-          tab: T("데이트 기록", "Date Live"),
-          caption: T("만나서 함께 걷는 시간 동안 두 사람의 실시간 심박 기록", "Live dual BPM and distance while spending a date together"),
-          dwellMs: 2600,
-          transType: "smart",
-          tapBox: { top: 84.8, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
-        },
-        {
-          file: `proto-v16-together-2-card.webp?v=${ASSET_VER}`,
-          tab: T("함께한 카드", "Date Card"),
-          caption: T("함께 걸은 경로와 서로의 평균 심박을 한 장의 카드로 저장", "Save your date route, duration, and average BPM as a clean recap card"),
-          dwellMs: 2600,
-          transType: "smart",
-          tapBox: { top: 76.5, left: 38.0, width: 56.5, height: 6.4, radius: 999 }
-        },
-        {
-          file: `proto-v16-together-3-run.webp?v=${ASSET_VER}`,
-          tab: T("함께 달리기", "Run Together"),
-          caption: T("함께 달리는 동안 142 · 146 실시간 bpm 파형과 거리 동기화", "Live 142 · 146 bpm dual waveforms and distance during a couple run"),
-          dwellMs: 2800,
-          transType: "smart",
-          tapBox: { top: 84.8, left: 6.4, width: 87.2, height: 6.8, radius: 999 }
-        },
-        {
-          file: `proto-v16-together-4-trends.webp?v=${ASSET_VER}`,
-          tab: T("건강 추세", "My Trends"),
-          caption: T("나만 볼 수 있는 7일 · 30일 활동·에너지·수면 개인 추세", "Private 7- & 30-day personal trends for activity, energy, and sleep"),
-          dwellMs: 2800,
-          transType: "smart",
-          tapBox: { top: 41.0, left: 4.0, width: 92.0, height: 18.0, radius: 22 }
-        }
-      ]
+      video: `proto-v17-04-date.mp4?v=${ASSET_VER}`,
+      poster: `proto-v17-04-poster.webp?v=${ASSET_VER}`
     }
   ];
 }
@@ -365,107 +237,55 @@ function getFaqs() {
 }
 
 // ============================================================================
-// Prototype-Accurate Live Hotspot Layer (Pure Figma UI — Zero Synthetic Overlays)
-// ============================================================================
-function PrototypeLiveLayer({ screen, pressing, onHotspotClick }) {
-  const box = screen.tapBox;
-  if (!box) return null;
-
-  return i.jsx("div", {
-    className: "proto-live-layer",
-    children: i.jsx("button", {
-      type: "button",
-      className: "proto-tap-hotspot" + (pressing ? " is-pressing" : ""),
-      style: {
-        top: `${box.top}%`,
-        left: `${box.left}%`,
-        width: `${box.width}%`,
-        height: `${box.height}%`,
-        borderRadius: `${box.radius || 16}px`
-      },
-      onClick: onHotspotClick,
-      "aria-label": screen.caption
-    })
-  });
-}
-
-// ============================================================================
-// Borderless Minimalist Single-Phone Prototype Showcase (Main Landing `#/` Only)
+// Dark Borderless Single-Phone Prototype Video Showcase (Main Landing `#/` Only)
 // ============================================================================
 function AppFeatureCards() {
   const features = getKeyFeatures();
   const [featIdx, setFeatIdx] = s.useState(0);
-  const [stepIdx, setStepIdx] = s.useState(0);
   const [userPinnedFeat, setUserPinnedFeat] = s.useState(false);
-  const [pressing, setPressing] = s.useState(false);
+  const videoRef = s.useRef(null);
 
   const currentFeat = features[featIdx] || features[0];
-  const screens = currentFeat.screens;
-  const safeStep = stepIdx < screens.length ? stepIdx : 0;
-  const currentScreen = screens[safeStep];
 
   const selectFeature = (idx) => {
-    setPressing(false);
     setFeatIdx(idx);
-    setStepIdx(0);
     setUserPinnedFeat(true);
-  };
-
-  const selectStep = (sIdx) => {
-    setPressing(false);
-    setStepIdx(sIdx);
-    setUserPinnedFeat(true);
-  };
-
-  const handleHotspotClick = () => {
-    setPressing(false);
-    setUserPinnedFeat(true);
-    const nextTarget =
-      typeof currentScreen.tapBox?.targetStep === "number"
-        ? currentScreen.tapBox.targetStep
-        : (safeStep + 1) % screens.length;
-    setStepIdx(nextTarget);
   };
 
   s.useEffect(() => {
-    const dwell = currentScreen.dwellMs || 2500;
-    const shouldPress = currentScreen.transType !== "breathe" && !!currentScreen.tapBox;
+    const vid = videoRef.current;
+    if (!vid) return;
+    vid.currentTime = 0;
+    const p = vid.play();
+    if (p && typeof p.catch === "function") p.catch(() => {});
+  }, [featIdx]);
 
-    let pressTimer = null;
-    if (shouldPress) {
-      pressTimer = window.setTimeout(() => {
-        setPressing(true);
-      }, Math.max(300, dwell - 320));
+  const handleVideoEnded = () => {
+    if (!userPinnedFeat) {
+      setFeatIdx((f) => (f + 1) % features.length);
+    } else if (videoRef.current) {
+      videoRef.current.currentTime = 0;
+      videoRef.current.play().catch(() => {});
     }
-
-    const nextTimer = window.setTimeout(() => {
-      setPressing(false);
-      if (safeStep + 1 < screens.length) {
-        setStepIdx(safeStep + 1);
-      } else if (!userPinnedFeat) {
-        setFeatIdx((f) => (f + 1) % features.length);
-        setStepIdx(0);
-      } else {
-        setStepIdx(0);
-      }
-    }, dwell);
-
-    return () => {
-      if (pressTimer) window.clearTimeout(pressTimer);
-      window.clearTimeout(nextTimer);
-    };
-  }, [featIdx, safeStep, userPinnedFeat, screens.length, features.length, currentScreen.dwellMs, currentScreen.transType]);
+  };
 
   return i.jsxs("div", {
     className: "editorial-proto-layout",
     children: [
-      // Left Column: Editorial Heading + Pure Hairline Feature Index (Zero Boxes / Zero Borders)
+      // Left Column: SAI App Icon + Eyebrow + Heading + Clean Hairline Feature List
       i.jsxs("div", {
         className: "editorial-proto-copy",
         children: [
           i.jsxs("div", {
             className: "editorial-proto-head",
             children: [
+              i.jsx("img", {
+                className: "sai-app-squircle-icon",
+                src: `${Fe}sai-app-icon.svg?v=${ASSET_VER}`,
+                alt: "SAI App",
+                width: 48,
+                height: 48
+              }),
               i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI APP" }),
               i.jsxs("h2", {
                 children: [
@@ -498,7 +318,7 @@ function AppFeatureCards() {
             )
           }),
 
-          // Desktop pure hairline accordion list
+          // Desktop pure hairline accordion list (Zero bottom sub-step links)
           i.jsx("div", {
             className: "editorial-hairline-list",
             role: "tablist",
@@ -522,33 +342,9 @@ function AppFeatureCards() {
                       ]
                     }),
                     isActive &&
-                      i.jsxs("div", {
+                      i.jsx("div", {
                         className: "ehl-detail",
-                        children: [
-                          i.jsx("p", { children: feat.lead }),
-                          i.jsx("div", {
-                            className: "ehl-steps",
-                            role: "group",
-                            "aria-label": T("화면 단계", "Steps"),
-                            children: feat.screens.map((sc, sIdx) =>
-                              i.jsxs(
-                                s.Fragment,
-                                {
-                                  children: [
-                                    sIdx > 0 && i.jsx("span", { className: "ehl-dot", "aria-hidden": "true", children: "·" }),
-                                    i.jsx("button", {
-                                      type: "button",
-                                      className: "ehl-step-link" + (safeStep === sIdx ? " on" : ""),
-                                      onClick: () => selectStep(sIdx),
-                                      children: sc.tab
-                                    })
-                                  ]
-                                },
-                                sc.file
-                              )
-                            )
-                          })
-                        ]
+                        children: i.jsx("p", { children: feat.lead })
                       })
                   ]
                 },
@@ -559,7 +355,7 @@ function AppFeatureCards() {
         ]
       }),
 
-      // Right Column: Pure Floating Screen in Open Space (Zero Pedestal Box / Zero Pill Clutter)
+      // Right Column: Single Floating Phone Playing Real 60fps Prototype Video
       i.jsxs("div", {
         className: "editorial-proto-device",
         children: [
@@ -567,68 +363,30 @@ function AppFeatureCards() {
             className: "minimal-phone-frame single-proto-bezel",
             children: i.jsx("div", {
               className: "looping-screen-viewport proto-viewport",
-              children: screens.map((sc, sIdx) => {
-                const active = sIdx === safeStep;
-                const transCls =
-                  sc.transType === "breathe"
-                    ? " trans-breathe"
-                    : sc.transType === "toast"
-                      ? " trans-toast"
-                      : sc.transType === "instant"
-                        ? " trans-instant"
-                        : " trans-smart";
-                return i.jsxs(
-                  "div",
-                  {
-                    className: "looping-screen-frame" + transCls + (active ? " is-active" : ""),
-                    children: [
-                      i.jsx("img", {
-                        src: Fe + sc.file,
-                        alt: `${currentFeat.cardTitle} — ${sc.tab}`,
-                        width: 750,
-                        height: 1624,
-                        loading: sIdx === 0 && featIdx === 0 ? "eager" : "lazy"
-                      }),
-                      active &&
-                        i.jsx(PrototypeLiveLayer, {
-                          screen: sc,
-                          pressing,
-                          onHotspotClick: handleHotspotClick
-                        })
-                    ]
-                  },
-                  sc.file
-                );
-              })
+              children: i.jsx(
+                "video",
+                {
+                  ref: videoRef,
+                  className: "proto-flow-video",
+                  src: Fe + currentFeat.video,
+                  poster: Fe + currentFeat.poster,
+                  muted: true,
+                  autoPlay: true,
+                  playsInline: true,
+                  preload: "auto",
+                  loop: userPinnedFeat,
+                  onEnded: handleVideoEnded,
+                  "aria-label": currentFeat.cardTitle
+                },
+                currentFeat.num
+              )
             })
           }),
 
-          // Mobile concise caption underneath phone
-          i.jsxs("div", {
+          // Mobile concise caption underneath phone (Zero sub-step clutter)
+          i.jsx("div", {
             className: "editorial-mobile-caption",
-            children: [
-              i.jsx("p", { children: currentFeat.lead }),
-              i.jsx("div", {
-                className: "ehl-steps mobile-center",
-                children: screens.map((sc, sIdx) =>
-                  i.jsxs(
-                    s.Fragment,
-                    {
-                      children: [
-                        sIdx > 0 && i.jsx("span", { className: "ehl-dot", "aria-hidden": "true", children: "·" }),
-                        i.jsx("button", {
-                          type: "button",
-                          className: "ehl-step-link" + (safeStep === sIdx ? " on" : ""),
-                          onClick: () => selectStep(sIdx),
-                          children: sc.tab
-                        })
-                      ]
-                    },
-                    sc.file
-                  )
-                )
-              })
-            ]
+            children: i.jsx("p", { children: currentFeat.lead })
           })
         ]
       })
@@ -2647,17 +2405,17 @@ function Hh({ onNavigateSection }) {
         ]
       }),
 
-      // Act 3: Borderless Minimalist Single-Phone Prototype Showcase (#F7F7F8)
+      // Act 3: Dark Borderless Single-Phone Prototype Video Showcase (#0A0A0C)
       i.jsx("section", {
         id: "features",
-        className: "apple-gray-band",
+        className: "editorial-dark-app-band",
         children: i.jsx("div", {
           className: "apple-section",
           children: i.jsx(AppFeatureCards, {})
         })
       }),
 
-      // Act 4: Sunset Horizon Editorial Closing Invitation (#0A0A0C — ZERO Charger Image)
+      // Act 4: Moody Evening Date Editorial Closing Invitation (#0A0A0C — Zero Charger, Zero Cliché Stock)
       i.jsx("section", {
         id: "edition",
         className: "home-dark-package-band",
@@ -2667,8 +2425,8 @@ function Hh({ onNavigateSection }) {
             i.jsx("div", {
               className: "hdp-media editorial-closing-media",
               children: i.jsx("img", {
-                src: `${Fe}together.webp?v=${ASSET_VER}`,
-                alt: T("노을 지는 바다를 바라보며 나란히 앉아 있는 두 사람", "Couple in linen shirts sitting side by side overlooking the dusk sea"),
+                src: `${Fe}concept-edition-evening-v17.webp?v=${ASSET_VER}`,
+                alt: T("은은한 촛불이 켜진 저녁 데이트 테이블 위 로즈골드와 실버 SAI Ring을 각각 착용한 두 사람의 손", "Close-up of a couple's hands wearing Brushed Rose Gold and Satin Silver SAI Rings on a candlelit evening date table"),
                 loading: "lazy"
               })
             }),
