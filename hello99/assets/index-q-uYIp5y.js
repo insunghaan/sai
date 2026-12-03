@@ -58,7 +58,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261203e";
+const ASSET_VER = "20261203f";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Never sold individually)
 const RING_REGULAR = 349000;
@@ -149,75 +149,211 @@ function z0({ className = "" }) {
   });
 }
 
-// 4 Core App Features — Live Looping Real App Flows + Ultra-Minimal Sheet on Tap
+// 4 Core App Features — Single-Screen Interactive Prototype Stage (1:1 Figma `0:1` Prototype Flows)
 function getKeyFeatures() {
   return [
     {
       num: "01",
-      code: "LIVE MOMENT",
+      code: "SEND MOMENT",
       cardTitle: T("이 순간 보내기", "Send Moment"),
-      cardSub: T("LIVE 배경 · 20초 심박", "Live View · 20s BPM"),
-      lead: T("눈앞의 풍경에 20초의 실시간 심박을 담아 보냅니다.", "Send what you see with 20 seconds of live heartbeat."),
+      mobileTab: T("이 순간", "Moment"),
+      cardSub: T("메모 선택 · 20초 심박 토스트", "Note · 20s BPM Toast"),
+      lead: T("상황과 한 줄 메모를 고르면, 우리 홈에서 20초 심박을 기록해 전합니다.", "Pick a moment and note — 20 seconds of live heartbeat are sent right from Us Home."),
       bullets: [
-        T("LIVE 배경 · 한 줄 메모", "Live backdrop & short note"),
-        T("20초 실시간 심박 파형", "20s live BPM waveform"),
-        T("영상 카드 저장 · 공유", "Save & share keepsake card")
+        T("상황 선택 · 한 줄 메모", "Situation & short note"),
+        T("20초 실시간 심박 토스트", "Live 20s BPM toast"),
+        T("보낸 심박 파형 보관", "Saved 20s BPM chart")
       ],
       screens: [
-        { file: `app-v5-moment-compose.webp?v=${ASSET_VER}`, tab: T("메모 선택", "Compose"), motion: "tap-bottom" },
-        { file: `app-v5-moment-live.webp?v=${ASSET_VER}`, tab: T("LIVE 심박", "Live BPM"), motion: "moment-wave" },
-        { file: `app-v5-moment-card.webp?v=${ASSET_VER}`, tab: T("전송 완료", "Sent Card"), motion: "card-dot" }
+        {
+          file: `proto-v14-moment-1-compose.webp?v=${ASSET_VER}`,
+          tab: T("상황 · 메모", "Compose"),
+          caption: T("상황과 메모 선택 후 ‘연인에게 지금 보내기’ 탭", "Select moment & tap 'Send to Partner Now'"),
+          dwellMs: 2500,
+          transType: "smart",
+          tapBox: { top: 71.6, left: 6.4, width: 87.2, height: 6.8, radius: 999 },
+          protoKind: "compose-cta"
+        },
+        {
+          file: `proto-v14-moment-2-record.webp?v=${ASSET_VER}`,
+          tab: T("20초 기록 중", "20s Recording"),
+          caption: T("우리 홈 하단 토스트에서 20초간 실시간 심박 측정", "Floating toast records live BPM for 20 seconds"),
+          dwellMs: 2800,
+          transType: "toast",
+          tapBox: { top: 78.8, left: 4.0, width: 92.0, height: 8.4, radius: 18 },
+          protoKind: "moment-toast-progress"
+        },
+        {
+          file: `proto-v14-moment-3-sent.webp?v=${ASSET_VER}`,
+          tab: T("전송 완료", "Sent Toast"),
+          caption: T("전송 완료 토스트에서 ‘보기’를 눌러 기록 확인", "Measurement complete — tap 'View' on toast"),
+          dwellMs: 2200,
+          transType: "smart",
+          tapBox: { top: 80.5, left: 81.5, width: 12.2, height: 3.8, radius: 999 },
+          protoKind: "toast-done"
+        },
+        {
+          file: `proto-v14-moment-4-detail.webp?v=${ASSET_VER}`,
+          tab: T("보낸 기록", "Sent Detail"),
+          caption: T("메모와 함께 전달된 20초 심박 파형 상세", "20-second heartbeat curve saved with your note"),
+          dwellMs: 2800,
+          transType: "smart",
+          tapBox: { top: 48.0, left: 6.4, width: 87.2, height: 6.7, radius: 999 },
+          protoKind: "detail-return"
+        }
       ]
     },
     {
       num: "02",
-      code: "BREATHE SYNC",
-      cardTitle: T("함께 호흡", "Breathe Sync"),
-      cardSub: T("실시간 심박 · 호흡 공명", "Live Dual BPM & Breath"),
-      lead: T("멀리 있어도 같은 리듬으로 숨과 심박을 맞춥니다.", "Sync your breath and heartbeat in real time."),
+      code: "BREATHE TOGETHER",
+      cardTitle: T("함께 호흡", "Breathe Together"),
+      mobileTab: T("함께 호흡", "Breathe"),
+      cardSub: T("두 사람 같은 숨 · 오라 공명", "Dual Breath · Aura Sync"),
+      lead: T("초대를 보내고 들숨·날숨 오라에 맞춰 두 사람이 같은 리듬으로 호흡합니다.", "Invite your partner and breathe together in sync with the expanding aura."),
       bullets: [
-        T("3가지 호흡 리듬 가이드", "3 guided breath rhythms"),
-        T("두 사람 실시간 심박 파동", "Live dual BPM waves"),
-        T("호흡 동조율 리포트", "Resonance sync score")
+        T("시간 · 배경음 동시 공유", "Shared timer & ambient sound"),
+        T("들숨 4초 · 날숨 6초 오라", "4s inhale · 6s exhale aura"),
+        T("호흡 일치도 · 평균 심박", "94% sync & dual BPM")
       ],
       screens: [
-        { file: `app-v5-breathe-select.webp?v=${ASSET_VER}`, tab: T("리듬 선택", "Rhythm"), motion: "tap-bottom" },
-        { file: `app-v5-breathe-sync.webp?v=${ASSET_VER}`, tab: T("실시간 호흡", "Syncing"), motion: "breathe-orb" },
-        { file: `app-v5-breathe-done.webp?v=${ASSET_VER}`, tab: T("94% 완료", "94% Done"), motion: "subtle-glow" }
+        {
+          file: `proto-v14-breathe-1-ready.webp?v=${ASSET_VER}`,
+          tab: T("호흡 준비", "Setup"),
+          caption: T("시간(5분)과 밤비 소리 설정 후 초대 전송", "Choose 5 min & rain sound, then send invite"),
+          dwellMs: 2400,
+          transType: "smart",
+          tapBox: { top: 36.8, left: 6.4, width: 87.2, height: 6.7, radius: 999 },
+          protoKind: "compose-cta"
+        },
+        {
+          file: `proto-v14-breathe-2-inhale.webp?v=${ASSET_VER}`,
+          tab: T("들숨 4초", "Inhale 4s"),
+          caption: T("Smart Animate · 오라가 넓어지며 4초 들숨 동기화", "Aura expands smoothly across 4s shared inhale"),
+          dwellMs: 2600,
+          transType: "breathe",
+          tapBox: { top: 59.5, left: 51.5, width: 42.0, height: 6.4, radius: 999, targetStep: 3 },
+          protoKind: "breathe-inhale"
+        },
+        {
+          file: `proto-v14-breathe-3-exhale.webp?v=${ASSET_VER}`,
+          tab: T("날숨 6초", "Exhale 6s"),
+          caption: T("Smart Animate · 오라가 차분히 줄어들며 6초 날숨", "Aura contracts gently across 6s shared exhale"),
+          dwellMs: 2700,
+          transType: "breathe",
+          tapBox: { top: 59.5, left: 51.5, width: 42.0, height: 6.4, radius: 999 },
+          protoKind: "breathe-exhale"
+        },
+        {
+          file: `proto-v14-breathe-4-done.webp?v=${ASSET_VER}`,
+          tab: T("94% 완료", "94% Synced"),
+          caption: T("호흡 일치도 94% · 두 사람 평균 심박 리포트", "94% breath resonance & calm average BPM summary"),
+          dwellMs: 2800,
+          transType: "smart",
+          tapBox: { top: 36.8, left: 6.4, width: 87.2, height: 6.7, radius: 999 },
+          protoKind: "detail-return"
+        }
       ]
     },
     {
       num: "03",
-      code: "US & PRIVACY",
+      code: "SELECTIVE SHARE",
       cardTitle: T("우리 홈 · 선택 공유", "Us & Privacy"),
-      cardSub: T("함께 있음 · 공개 설정", "Together · Privacy"),
-      lead: T("서로의 하루는 가깝게, 공개 범위는 원하는 만큼만.", "Stay close while sharing only what you choose."),
+      mobileTab: T("선택 공유", "Privacy"),
+      cardSub: T("항목별 공개 · 하루 시계", "Per-Item Share · Day Clock"),
+      lead: T("수면·걸음·심박 중 내가 고른 항목만 상대에게 공유되고 우리 홈에 모입니다.", "Only the metrics you check — sleep, steps, or heart — are visible to your partner."),
       bullets: [
-        T("‘함께 있음’ 자동 상태 전환", "Auto 'Together' status"),
-        T("두 사람의 심박 · 걸음 흐름", "Dual BPM & daily steps"),
-        T("항목별 공개 범위 토글", "Per-metric privacy toggles")
+        T("수면 · 걸음 · 심박 개별 선택", "Check sleep, steps, or HR"),
+        T("오늘의 상태 · 함께한 날", "Daily status & days together"),
+        T("우리의 하루 시계 리듬", "Shared 24h overlap clock")
       ],
       screens: [
-        { file: `app-v5-us-together.webp?v=${ASSET_VER}`, tab: T("우리 홈", "Us Home"), motion: "together-chip" },
-        { file: `app-v5-us-bpm-recording.webp?v=${ASSET_VER}`, tab: T("심박 측정", "20s Record"), motion: "toast-bar" },
-        { file: `app-v5-share-select.webp?v=${ASSET_VER}`, tab: T("공개 토글", "Privacy"), motion: "tap-save" }
+        {
+          file: `proto-v14-share-1-none.webp?v=${ASSET_VER}`,
+          tab: T("공유 선택", "Choose"),
+          caption: T("공유할 기록 선택 — ‘수면’ 항목 탭", "Choose records to share — tap 'Sleep'"),
+          dwellMs: 1550,
+          transType: "instant",
+          tapBox: { top: 28.9, left: 6.4, width: 87.2, height: 6.9, radius: 16 },
+          protoKind: "row-tap"
+        },
+        {
+          file: `proto-v14-share-2-sleep.webp?v=${ASSET_VER}`,
+          tab: T("수면 ✓", "Sleep ✓"),
+          caption: T("수면 선택됨 (1) — ‘걸음’ 항목 추가 탭", "Sleep checked (1) — tap 'Steps'"),
+          dwellMs: 1400,
+          transType: "instant",
+          tapBox: { top: 36.9, left: 6.4, width: 87.2, height: 6.9, radius: 16 },
+          protoKind: "row-tap"
+        },
+        {
+          file: `proto-v14-share-4-all.webp?v=${ASSET_VER}`,
+          tab: T("3개 선택", "All 3 ✓"),
+          caption: T("수면 · 걸음 · 심박 선택 완료 — ‘선택 저장 (3)’ 탭", "All 3 checked — tap 'Save Selection (3)'"),
+          dwellMs: 1850,
+          transType: "smart",
+          tapBox: { top: 72.1, left: 6.4, width: 87.2, height: 6.7, radius: 999 },
+          protoKind: "compose-cta"
+        },
+        {
+          file: `proto-v14-us-home-evening.webp?v=${ASSET_VER}`,
+          tab: T("우리 홈", "Us Home"),
+          caption: T("선택한 기록과 오늘의 상태가 모인 저녁 우리 홈", "Evening Us Home showing shared BPM, status & steps"),
+          dwellMs: 2700,
+          transType: "smart",
+          tapBox: { top: 57.0, left: 4.0, width: 92.0, height: 16.5, radius: 22 },
+          protoKind: "us-home"
+        },
+        {
+          file: `proto-v14-us-day-clock.webp?v=${ASSET_VER}`,
+          tab: T("하루 시계", "Day Clock"),
+          caption: T("두 사람의 평소 수면·활동 시간대가 겹치는 하루 시계", "24-hour clock highlighting overlapping sleep & active hours"),
+          dwellMs: 2800,
+          transType: "smart",
+          tapBox: { top: 13.0, left: 35.0, width: 29.0, height: 5.5, radius: 999 },
+          protoKind: "day-clock"
+        }
       ]
     },
     {
       num: "04",
-      code: "24/7 HEALTH",
-      cardTitle: T("건강 · 함께 운동", "Health & Runs"),
-      cardSub: T("SpO2 · 수면 · 러닝", "SpO2 · Sleep · GPS"),
-      lead: T("함께 달리는 코스부터 수면·혈중산소까지 기록합니다.", "From shared runs to 24/7 sleep and SpO2 trends."),
+      code: "PERSONAL & WORKOUT",
+      cardTitle: T("건강 추세 · 함께 운동", "Trends & Workouts"),
+      mobileTab: T("건강 · 운동", "Health"),
+      cardSub: T("7일·30일 추세 · 함께 운동", "7d/30d Trends · Couple Workout"),
+      lead: T("나만 보는 정밀 건강 추세부터 연인과 함께 시작하는 운동 기록까지 지원합니다.", "Review private 7- & 30-day bio-trends or start a live workout session together."),
       bullets: [
-        T("혈중산소 · HRV · 수면 · 체온", "SpO2, HRV, sleep & temp"),
-        T("함께 달리기 심박 · 경로", "Shared GPS run & BPM"),
-        T("반지 자동 운동 감지", "Auto workout detection")
+        T("활동 · 에너지 · 수면 추세", "Activity, energy & sleep"),
+        T("7일 · 30일 심박 정밀 차트", "7d & 30d precision HR chart"),
+        T("핫키 함께 운동 실시간 기록", "Live couple workout timer")
       ],
       screens: [
-        { file: `app-v5-health-trend.webp?v=${ASSET_VER}`, tab: T("건강 추세", "Trends"), motion: "trend-scan" },
-        { file: `app-v5-run-together.webp?v=${ASSET_VER}`, tab: T("함께 러닝", "Joint Run"), motion: "gps-radar" },
-        { file: `app-v5-auto-workout.webp?v=${ASSET_VER}`, tab: T("자동 감지", "Auto Log"), motion: "tap-bottom" }
+        {
+          file: `proto-v14-health-1-overview.webp?v=${ASSET_VER}`,
+          tab: T("건강 추세", "Overview"),
+          caption: T("나만 볼 수 있는 활동 · 에너지 · 수면 주간 추세", "Private weekly trends for activity, energy & sleep"),
+          dwellMs: 2600,
+          transType: "smart",
+          tapBox: { top: 41.5, left: 4.0, width: 92.0, height: 18.0, radius: 22 },
+          protoKind: "row-tap"
+        },
+        {
+          file: `proto-v14-health-2-hr.webp?v=${ASSET_VER}`,
+          tab: T("심박 추세", "HR Trend"),
+          caption: T("7일 · 30일 일별 심박 흐름과 기간 평균 비교", "7-day & 30-day heart rate curve with period mean"),
+          dwellMs: 2600,
+          transType: "smart",
+          tapBox: { top: 38.8, left: 51.5, width: 44.5, height: 5.8, radius: 999 },
+          protoKind: "row-tap"
+        },
+        {
+          file: `proto-v14-health-3-workout.webp?v=${ASSET_VER}`,
+          tab: T("함께 운동", "Workout"),
+          caption: T("하트 핫키로 시작하는 ‘함께 운동 기록 중’ 실시간 타이머", "Live elapsed session timer started from the Heart Hotkey"),
+          dwellMs: 3000,
+          transType: "smart",
+          tapBox: { top: 17.98, left: 11.2, width: 77.33, height: 5.05, radius: 14 },
+          protoKind: "workout-timer"
+        }
       ]
     }
   ];
@@ -256,202 +392,192 @@ function getFaqs() {
   ];
 }
 
-// Live 60fps UI Motion Overlay tailored to each real Figma screen
-function ScreenLiveMotionOverlay({ kind }) {
-  if (kind === "moment-wave") {
-    return i.jsxs("div", {
-      className: "app-motion-layer",
-      "aria-hidden": "true",
-      children: [
-        i.jsx("span", { className: "am-live-dot" }),
-        i.jsx("span", { className: "am-wave-sweep" }),
-        i.jsx("span", { className: "am-wave-node" })
-      ]
-    });
-  }
-  if (kind === "breathe-orb") {
-    return i.jsxs("div", {
-      className: "app-motion-layer",
-      "aria-hidden": "true",
-      children: [
-        i.jsx("span", { className: "am-breathe-aura" }),
-        i.jsx("span", { className: "am-breathe-orb" })
-      ]
-    });
-  }
-  if (kind === "gps-radar") {
-    return i.jsxs("div", {
-      className: "app-motion-layer",
-      "aria-hidden": "true",
-      children: [
-        i.jsx("span", { className: "am-gps-ring" }),
-        i.jsx("span", { className: "am-gps-core" })
-      ]
-    });
-  }
-  if (kind === "toast-bar") {
-    return i.jsx("div", {
-      className: "app-motion-layer",
-      "aria-hidden": "true",
-      children: i.jsx("span", { className: "am-toast-progress" })
-    });
-  }
-  if (kind === "together-chip") {
-    return i.jsx("div", {
-      className: "app-motion-layer",
-      "aria-hidden": "true",
-      children: i.jsx("span", { className: "am-together-halo" })
-    });
-  }
-  if (kind === "tap-bottom" || kind === "tap-save") {
-    return i.jsx("div", {
-      className: "app-motion-layer",
-      "aria-hidden": "true",
-      children: i.jsx("span", { className: kind === "tap-save" ? "am-tap-ripple save-pos" : "am-tap-ripple" })
-    });
-  }
-  return i.jsx("div", {
-    className: "app-motion-layer",
-    "aria-hidden": "true",
-    children: i.jsx("span", { className: "am-subtle-shimmer" })
-  });
-}
-
-// Auto-looping multi-screen phone stage (used on both cards & modal)
-function LoopingPhoneBezel({ screens, title, staggerMs = 0, activeOverride = null, extraClass = "" }) {
-  const [step, setStep] = s.useState(0);
+// ============================================================================
+// Prototype-Accurate Live Layer (1:1 Figma `VsQkYe824GTnHJ5SBEgPuz` Smart Animate)
+// ============================================================================
+function PrototypeLiveLayer({ screen, pressing, onHotspotClick }) {
+  const [tickCount, setTickCount] = s.useState(0);
 
   s.useEffect(() => {
-    if (activeOverride !== null) {
-      setStep(activeOverride);
-      return undefined;
+    setTickCount(0);
+    if (screen.protoKind === "moment-toast-progress") {
+      const iv = window.setInterval(() => {
+        setTickCount((c) => Math.min(14, c + 1));
+      }, 165);
+      return () => window.clearInterval(iv);
     }
-    let intervalId = null;
-    const startTimer = window.setTimeout(() => {
-      setStep((p) => (p + 1) % screens.length);
-      intervalId = window.setInterval(() => {
-        setStep((p) => (p + 1) % screens.length);
-      }, 2700);
-    }, 2200 + staggerMs);
-    return () => {
-      window.clearTimeout(startTimer);
-      if (intervalId) window.clearInterval(intervalId);
-    };
-  }, [screens.length, staggerMs, activeOverride]);
+    if (screen.protoKind === "workout-timer") {
+      const iv = window.setInterval(() => {
+        setTickCount((c) => c + 1);
+      }, 900);
+      return () => window.clearInterval(iv);
+    }
+    return undefined;
+  }, [screen.file, screen.protoKind]);
 
-  const currentIdx = activeOverride !== null ? activeOverride : step;
+  const box = screen.tapBox;
+  const secVal = Math.min(20, 6 + tickCount);
+  const secLabel = `${String(secVal).padStart(2, "0")} / 20s`;
+  const toastPct = Math.min(100, (secVal / 20) * 100);
+  const workoutClock = `00:${String(Math.min(59, 1 + tickCount)).padStart(2, "0")}`;
 
   return i.jsxs("div", {
-    className: ("iphone-bezel looping-bezel " + extraClass).trim(),
+    className: "proto-live-layer",
     children: [
-      i.jsx("div", {
-        className: "looping-screen-viewport",
-        children: screens.map((sc, idx) =>
-          i.jsxs(
-            "div",
-            {
-              className: "looping-screen-frame" + (idx === currentIdx ? " is-active" : ""),
-              children: [
-                i.jsx("img", {
-                  src: Fe + sc.file,
-                  alt: `${title} - ${sc.tab}`,
-                  width: 750,
-                  height: 1624,
-                  loading: "lazy"
-                }),
-                idx === currentIdx && i.jsx(ScreenLiveMotionOverlay, { kind: sc.motion })
-              ]
-            },
-            sc.file
-          )
-        )
-      }),
-      i.jsx("div", {
-        className: "bezel-loop-bars",
-        "aria-hidden": "true",
-        children: screens.map((sc, idx) =>
-          i.jsx("span", { className: idx === currentIdx ? "on" : "" }, sc.file)
-        )
-      })
+      // Flow 01 Step 2: Exact Figma `Floating_Toast · 20초 심박 기록 중` live counter & bottom bar
+      screen.protoKind === "moment-toast-progress" &&
+        i.jsxs(i.Fragment, {
+          children: [
+            i.jsx("span", {
+              className: "proto-toast-pill",
+              "aria-hidden": "true",
+              children: secLabel
+            }),
+            i.jsx("span", {
+              className: "proto-toast-track",
+              "aria-hidden": "true",
+              children: i.jsx("span", {
+                className: "proto-toast-fill",
+                style: { width: `${toastPct}%` }
+              })
+            })
+          ]
+        }),
+
+      // Flow 02 Step 2 & 3: Exact Figma `Breath_Resonance_Stage` concentric Smart Animate rings
+      (screen.protoKind === "breathe-inhale" || screen.protoKind === "breathe-exhale") &&
+        i.jsxs("svg", {
+          className:
+            "proto-breathe-rings " +
+            (screen.protoKind === "breathe-inhale" ? "is-inhaling" : "is-exhaling"),
+          viewBox: "0 0 240 240",
+          "aria-hidden": "true",
+          children: [
+            i.jsx("circle", { cx: "120", cy: "120", r: "106", fill: "none", stroke: "rgba(255,238,214,0.22)", strokeWidth: "1.2" }),
+            i.jsx("circle", { cx: "120", cy: "120", r: "94", fill: "none", stroke: "rgba(255,238,214,0.34)", strokeWidth: "1.3" }),
+            i.jsx("circle", { cx: "120", cy: "120", r: "82", fill: "rgba(255,236,208,0.06)", stroke: "rgba(255,242,224,0.44)", strokeWidth: "1.4" })
+          ]
+        }),
+
+      // Flow 04 Step 3: Exact Figma `함께 운동 기록 중` live elapsed timer pill
+      screen.protoKind === "workout-timer" &&
+        i.jsxs("span", {
+          className: "proto-workout-pill",
+          "aria-hidden": "true",
+          children: [T("경과 시간 ", "Elapsed "), workoutClock]
+        }),
+
+      // Real Figma Prototype Interactive Hotspot (`ON_CLICK` target)
+      box &&
+        i.jsx("button", {
+          type: "button",
+          className: "proto-tap-hotspot" + (pressing ? " is-pressing" : ""),
+          style: {
+            top: `${box.top}%`,
+            left: `${box.left}%`,
+            width: `${box.width}%`,
+            height: `${box.height}%`,
+            borderRadius: `${box.radius || 16}px`
+          },
+          onClick: onHotspotClick,
+          "aria-label": screen.caption
+        })
     ]
   });
 }
 
 // ============================================================================
-// Single-Screen Live-Motion Cards + Minimalist Sheet Modal
+// Single-Phone Interactive Prototype Stage (Replaces Cluttered 4-Screen Grid)
 // ============================================================================
 function AppFeatureCards() {
   const features = getKeyFeatures();
-  const [activeFeatIdx, setActiveFeatIdx] = s.useState(null);
-  const [pinnedTab, setPinnedTab] = s.useState(null); // null = auto-looping!
-  const dialogRef = s.useRef(null);
+  const [featIdx, setFeatIdx] = s.useState(0);
+  const [stepIdx, setStepIdx] = s.useState(0);
+  const [userPinnedFeat, setUserPinnedFeat] = s.useState(false);
+  const [paused, setPaused] = s.useState(false);
+  const [pressing, setPressing] = s.useState(false);
 
-  const openFeature = (idx) => {
-    setPinnedTab(null);
-    setActiveFeatIdx(idx);
+  const currentFeat = features[featIdx] || features[0];
+  const screens = currentFeat.screens;
+  const safeStep = stepIdx < screens.length ? stepIdx : 0;
+  const currentScreen = screens[safeStep];
+
+  const selectFeature = (idx) => {
+    setPressing(false);
+    setFeatIdx(idx);
+    setStepIdx(0);
+    setUserPinnedFeat(true);
   };
 
-  const switchFeature = (nextIdx) => {
-    setPinnedTab(null);
-    setActiveFeatIdx(nextIdx);
+  const selectStep = (sIdx) => {
+    setPressing(false);
+    setStepIdx(sIdx);
+    setUserPinnedFeat(true);
+  };
+
+  const handleHotspotClick = () => {
+    setPressing(false);
+    setUserPinnedFeat(true);
+    const nextTarget =
+      typeof currentScreen.tapBox?.targetStep === "number"
+        ? currentScreen.tapBox.targetStep
+        : (safeStep + 1) % screens.length;
+    setStepIdx(nextTarget);
   };
 
   s.useEffect(() => {
-    if (pinnedTab === null) return undefined;
-    const resume = window.setTimeout(() => setPinnedTab(null), 5000);
-    return () => window.clearTimeout(resume);
-  }, [pinnedTab]);
+    if (paused) return undefined;
+    const dwell = currentScreen.dwellMs || 2500;
+    const shouldPress =
+      currentScreen.protoKind !== "moment-toast-progress" &&
+      currentScreen.protoKind !== "breathe-inhale" &&
+      currentScreen.protoKind !== "breathe-exhale";
 
-  s.useEffect(() => {
-    const el = dialogRef.current;
-    if (activeFeatIdx !== null) {
-      if (!el.open) el.showModal();
-      document.body.style.overflow = "hidden";
-    } else if (el.open) {
-      el.close();
-      document.body.style.overflow = "";
+    let pressTimer = null;
+    if (shouldPress) {
+      pressTimer = window.setTimeout(() => {
+        setPressing(true);
+      }, Math.max(300, dwell - 340));
     }
+
+    const nextTimer = window.setTimeout(() => {
+      setPressing(false);
+      if (safeStep + 1 < screens.length) {
+        setStepIdx(safeStep + 1);
+      } else if (!userPinnedFeat) {
+        setFeatIdx((f) => (f + 1) % features.length);
+        setStepIdx(0);
+      } else {
+        setStepIdx(0);
+      }
+    }, dwell);
+
     return () => {
-      document.body.style.overflow = "";
+      if (pressTimer) window.clearTimeout(pressTimer);
+      window.clearTimeout(nextTimer);
     };
-  }, [activeFeatIdx]);
+  }, [featIdx, safeStep, paused, userPinnedFeat, screens.length, features.length, currentScreen.dwellMs, currentScreen.protoKind]);
 
-  const currentFeat = activeFeatIdx !== null ? features[activeFeatIdx] : null;
-
-  return i.jsxs(i.Fragment, {
+  return i.jsxs("div", {
+    className: "proto-stage-shell",
     children: [
+      // Mobile compact 4-tab switcher (visible <= 899px)
       i.jsx("div", {
-        className: "apple-screen-cards",
+        className: "proto-mobile-tabs",
+        role: "tablist",
+        "aria-label": T("주요 기능 선택", "Select feature"),
         children: features.map((feat, idx) =>
           i.jsxs(
             "button",
             {
               type: "button",
-              className: "apple-screen-card",
-              onClick: () => openFeature(idx),
-              "aria-label": `${feat.cardTitle} ${T("설명 보기", "details")}`,
+              role: "tab",
+              "aria-selected": featIdx === idx,
+              className: "proto-mobile-tab" + (featIdx === idx ? " active" : ""),
+              onClick: () => selectFeature(idx),
               children: [
-                i.jsxs("div", {
-                  className: "asc-head",
-                  children: [
-                    i.jsxs("span", { className: "asc-code", children: [feat.num, " · ", feat.code] }),
-                    i.jsx("strong", { className: "asc-title", children: feat.cardTitle }),
-                    i.jsx("span", { className: "asc-sub", children: feat.cardSub })
-                  ]
-                }),
-                i.jsx("div", {
-                  className: "asc-phone-wrap",
-                  children: i.jsx(LoopingPhoneBezel, {
-                    screens: feat.screens,
-                    title: feat.cardTitle,
-                    staggerMs: idx * 650
-                  })
-                }),
-                i.jsx("span", {
-                  className: "asc-plus-btn",
-                  "aria-hidden": "true",
-                  children: i.jsx(Pu, { size: 17 })
-                })
+                i.jsx("span", { className: "pmt-num", children: feat.num }),
+                i.jsx("span", { children: feat.mobileTab || feat.cardTitle })
               ]
             },
             feat.num
@@ -459,94 +585,178 @@ function AppFeatureCards() {
         )
       }),
 
-      i.jsxs("dialog", {
-        ref: dialogRef,
-        className: "feature-sheet-modal",
-        "aria-label": currentFeat ? currentFeat.cardTitle : "SAI Feature",
-        onCancel: (e) => {
-          e.preventDefault();
-          setActiveFeatIdx(null);
-        },
-        onClick: (e) => {
-          if (e.target === e.currentTarget) setActiveFeatIdx(null);
-        },
-        children: [
-          i.jsx("button", {
-            type: "button",
-            className: "icon sheet-close",
-            "aria-label": T("닫기", "Close"),
-            onClick: () => setActiveFeatIdx(null),
-            children: i.jsx(H0, {})
-          }),
-          currentFeat &&
-            i.jsxs("div", {
-              className: "feature-sheet-grid",
+      // Left Column: Minimalist 4-Feature Interactive Selector (Desktop Accordion + Mobile Caption)
+      i.jsx("div", {
+        className: "proto-feature-rail",
+        role: "tablist",
+        "aria-label": T("앱 프로토타입 플로우", "App prototype flows"),
+        children: features.map((feat, idx) => {
+          const isActive = featIdx === idx;
+          return i.jsxs(
+            "div",
+            {
+              className: "proto-rail-item" + (isActive ? " is-active" : ""),
               children: [
-                i.jsxs("div", {
-                  className: "feature-sheet-visual",
+                i.jsxs("button", {
+                  type: "button",
+                  role: "tab",
+                  "aria-selected": isActive,
+                  className: "proto-rail-trigger",
+                  onClick: () => selectFeature(idx),
                   children: [
-                    i.jsx(LoopingPhoneBezel, {
-                      screens: currentFeat.screens,
-                      title: currentFeat.cardTitle,
-                      activeOverride: pinnedTab,
-                      extraClass: "sheet-bezel"
+                    i.jsx("span", { className: "pri-num", children: feat.num }),
+                    i.jsxs("span", {
+                      className: "pri-titles",
+                      children: [
+                        i.jsx("strong", { children: feat.cardTitle }),
+                        !isActive && i.jsx("small", { children: feat.cardSub })
+                      ]
                     }),
-                    i.jsx("div", {
-                      className: "sheet-screen-tabs",
-                      role: "tablist",
-                      children: currentFeat.screens.map((sc, sIdx) =>
-                        i.jsx(
-                          "button",
-                          {
-                            type: "button",
-                            role: "tab",
-                            "aria-selected": pinnedTab === sIdx,
-                            className: pinnedTab === sIdx ? "active" : "",
-                            onClick: () => setPinnedTab(sIdx),
-                            children: sc.tab
-                          },
-                          sc.file
-                        )
-                      )
+                    i.jsx("span", {
+                      className: "pri-code",
+                      children: feat.code
                     })
                   ]
                 }),
-                i.jsxs("div", {
-                  className: "feature-sheet-copy",
-                  children: [
-                    i.jsxs("span", { className: "eyebrow accent-eyebrow", children: [currentFeat.num, " · ", currentFeat.code] }),
-                    i.jsx("h3", { children: currentFeat.cardTitle }),
-                    i.jsx("p", { className: "sheet-lead", children: currentFeat.lead }),
-                    i.jsx("ul", {
-                      className: "sheet-bullets",
-                      children: currentFeat.bullets.map((b) =>
-                        i.jsxs("li", { children: [i.jsx(G2, { size: 15 }), i.jsx("span", { children: b })] }, b)
-                      )
-                    }),
-                    i.jsxs("div", {
-                      className: "sheet-nav-bar",
-                      children: [
-                        i.jsxs("button", {
-                          type: "button",
-                          className: "sheet-nav-btn",
-                          disabled: activeFeatIdx === 0,
-                          onClick: () => switchFeature(activeFeatIdx - 1),
-                          children: [i.jsx(On, { size: 15 }), T("이전", "Prev")]
-                        }),
-                        i.jsx("span", { children: `${activeFeatIdx + 1} / ${features.length}` }),
-                        i.jsxs("button", {
-                          type: "button",
-                          className: "sheet-nav-btn",
-                          disabled: activeFeatIdx === features.length - 1,
-                          onClick: () => switchFeature(activeFeatIdx + 1),
-                          children: [T("다음", "Next"), i.jsx(Tl, { size: 15 })]
-                        })
-                      ]
-                    })
-                  ]
-                })
+                isActive &&
+                  i.jsxs("div", {
+                    className: "proto-rail-body",
+                    children: [
+                      i.jsx("p", { className: "pri-lead", children: feat.lead }),
+                      i.jsx("ul", {
+                        className: "pri-chips",
+                        children: feat.bullets.map((b) =>
+                          i.jsxs("li", { children: [i.jsx(G2, { size: 13 }), i.jsx("span", { children: b })] }, b)
+                        )
+                      }),
+                      i.jsx("div", {
+                        className: "pri-step-pills",
+                        role: "group",
+                        "aria-label": T("화면 단계", "Prototype steps"),
+                        children: feat.screens.map((sc, sIdx) =>
+                          i.jsxs(
+                            "button",
+                            {
+                              type: "button",
+                              className: "pri-step-pill" + (safeStep === sIdx ? " on" : ""),
+                              onClick: () => selectStep(sIdx),
+                              children: [
+                                i.jsx("em", { children: `0${sIdx + 1}` }),
+                                sc.tab
+                              ]
+                            },
+                            sc.file
+                          )
+                        )
+                      })
+                    ]
+                  })
               ]
-            })
+            },
+            feat.num
+          );
+        })
+      }),
+
+      // Right Column: SINGLE Crisp iPhone Prototype Stage (NEVER 4 screens at once!)
+      i.jsxs("div", {
+        className: "proto-device-stage",
+        children: [
+          i.jsxs("div", {
+            className: "iphone-bezel single-proto-bezel",
+            children: [
+              i.jsx("div", {
+                className: "looping-screen-viewport proto-viewport",
+                children: screens.map((sc, sIdx) => {
+                  const active = sIdx === safeStep;
+                  const transCls =
+                    sc.transType === "breathe"
+                      ? " trans-breathe"
+                      : sc.transType === "toast"
+                        ? " trans-toast"
+                        : sc.transType === "instant"
+                          ? " trans-instant"
+                          : " trans-smart";
+                  return i.jsxs(
+                    "div",
+                    {
+                      className:
+                        "looping-screen-frame" +
+                        transCls +
+                        (active ? " is-active" : ""),
+                      children: [
+                        i.jsx("img", {
+                          src: Fe + sc.file,
+                          alt: `${currentFeat.cardTitle} — ${sc.tab}`,
+                          width: 750,
+                          height: 1624,
+                          loading: sIdx === 0 && featIdx === 0 ? "eager" : "lazy"
+                        }),
+                        active &&
+                          i.jsx(PrototypeLiveLayer, {
+                            screen: sc,
+                            pressing,
+                            onHotspotClick: handleHotspotClick
+                          })
+                      ]
+                    },
+                    sc.file
+                  );
+                })
+              }),
+              i.jsx("div", {
+                className: "bezel-loop-bars",
+                "aria-hidden": "true",
+                children: screens.map((sc, sIdx) =>
+                  i.jsx("span", { className: sIdx === safeStep ? "on" : "" }, sc.file)
+                )
+              })
+            ]
+          }),
+
+          // Minimal Prototype Status & Step Bar underneath the single phone
+          i.jsxs("div", {
+            className: "proto-stage-caption-bar",
+            children: [
+              i.jsxs("div", {
+                className: "pscb-status",
+                children: [
+                  i.jsx("span", { className: "pscb-dot" + (paused ? " paused" : "") }),
+                  i.jsx("span", { className: "pscb-text", children: currentScreen.caption })
+                ]
+              }),
+              i.jsx("button", {
+                type: "button",
+                className: "pscb-play-btn",
+                onClick: () => setPaused((p) => !p),
+                "aria-label": paused ? T("모션 재생", "Play prototype") : T("모션 일시정지", "Pause prototype"),
+                children: paused ? T("재생 ▶", "Play ▶") : T("일시정지 ❚❚", "Pause ❚❚")
+              })
+            ]
+          }),
+
+          // Mobile-only concise summary + step pills under phone
+          i.jsxs("div", {
+            className: "proto-mobile-summary",
+            children: [
+              i.jsx("p", { children: currentFeat.lead }),
+              i.jsx("div", {
+                className: "pri-step-pills mobile-pills",
+                children: screens.map((sc, sIdx) =>
+                  i.jsx(
+                    "button",
+                    {
+                      type: "button",
+                      className: "pri-step-pill" + (safeStep === sIdx ? " on" : ""),
+                      onClick: () => selectStep(sIdx),
+                      children: sc.tab
+                    },
+                    sc.file
+                  )
+                )
+              })
+            ]
+          })
         ]
       })
     ]
@@ -1216,7 +1426,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
               children: [
                 i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI APP" }),
                 i.jsx("h2", { children: T("두 사람을 잇는 핵심 경험.", "Made for the two of you.") }),
-                i.jsx("p", { children: T("실제 화면 모션입니다. 카드를 눌러 살펴보세요.", "Live app flows in motion. Tap any card to explore.") })
+                i.jsx("p", { children: T("항목을 고르거나 화면 속 버튼을 눌러 실제 프로토타입 흐름을 살펴보세요.", "Select a flow or tap directly inside the live prototype screen.") })
               ]
             }),
             i.jsx(AppFeatureCards, {})
@@ -1233,7 +1443,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
             children: [
               i.jsx("span", { className: "eyebrow accent-eyebrow", children: "IN THE BOX & SIZING KIT" }),
               i.jsx("h2", { children: T("둘을 위한 풀 패키지. 사이즈도 걱정 없이.", "Complete for two. Zero sizing guesswork.") }),
-              i.jsx("p", { children: T("충전 케이스 2세트 기본 동봉, 무료 사이즈키트로 먼저 껴보고 결정하세요.", "Two charging cases included, plus a free home sizing kit.") })
+              i.jsx("p", { children: T("애노다이징 실버 충전 크래들 2세트 기본 동봉, 무료 사이즈키트로 먼저 껴보고 결정하세요.", "Two anodized-silver charging cradles included, plus a free home sizing kit.") })
             ]
           }),
           i.jsxs("div", {
@@ -1245,8 +1455,8 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                   i.jsx("div", {
                     className: "pkg-photo-wrap",
                     children: i.jsx("img", {
-                      src: `${Fe}pdp-bw-package-v8.webp?v=${ASSET_VER}`,
-                      alt: T("전용 클리어 리드 충전 케이스 2세트에 도킹된 실버와 로즈골드 SAI Ring", "Silver and Rose Gold SAI Rings docked flat inside two clear-lid charging cases"),
+                      src: `${Fe}charger-light-v14.webp?v=${ASSET_VER}`,
+                      alt: T("애노다이징 실버 클리어 리드 충전 크래들 2세트에 안착된 로즈골드와 실버 SAI Ring", "Rose Gold and Satin Silver SAI Rings docked horizontally in two anodized silver clear-lid charging cradles"),
                       loading: "lazy"
                     })
                   }),
@@ -1258,7 +1468,7 @@ function Sh({ add, promotion, setPromotion, showInfo }) {
                         className: "pkg-chips",
                         children: [
                           T("SAI Ring × 2", "SAI Ring × 2"),
-                          T("클리어 리드 충전 케이스 × 2", "Charging Case × 2"),
+                          T("실버 충전 크래들 × 2", "Silver Charging Cradle × 2"),
                           T("USB-C 케이블 × 2", "USB-C Cable × 2")
                         ].map((ch) => i.jsxs("span", { children: [i.jsx(G2, { size: 13 }), ch] }, ch))
                       })
@@ -2435,12 +2645,12 @@ function Hh({ onNavigateSection }) {
             children: [
               i.jsx("source", {
                 media: "(max-width: 767px)",
-                srcSet: `${Fe}hero-mobile-v13.webp?v=${ASSET_VER}`,
+                srcSet: `${Fe}hero-mobile-v14.webp?v=${ASSET_VER}`,
                 type: "image/webp"
               }),
               i.jsx("img", {
                 className: "hero-image active",
-                src: `${Fe}hero-desktop-v13.webp?v=${ASSET_VER}`,
+                src: `${Fe}hero-desktop-v14.webp?v=${ASSET_VER}`,
                 alt: T(
                   "따뜻한 골든아워 노을 역광 속에서 미소 지으며 로즈골드와 실버 SAI Ring을 착용한 두 사람",
                   "Close-up of a smiling couple wearing Brushed Rose Gold and Satin Silver SAI Rings in warm golden backlight"
@@ -2572,7 +2782,7 @@ function Hh({ onNavigateSection }) {
         ]
       }),
 
-      // Act 3: Single-Screen Tap-to-Explain App Features (#F5F5F7)
+      // Act 3: Single-Phone Interactive Prototype Stage (#F5F5F7)
       i.jsx("section", {
         id: "features",
         className: "apple-gray-band",
@@ -2584,7 +2794,7 @@ function Hh({ onNavigateSection }) {
               children: [
                 i.jsx("span", { className: "eyebrow accent-eyebrow", children: "SAI APP" }),
                 i.jsx("h2", { children: T("멀리 있어도 이어지는 순간.", "Close, even when apart.") }),
-                i.jsx("p", { children: T("실제 화면 모션입니다. 카드를 눌러 살펴보세요.", "Live app flows in motion. Tap any card to explore.") })
+                i.jsx("p", { children: T("항목을 고르거나 화면 속 버튼을 눌러 실제 프로토타입 흐름을 살펴보세요.", "Select a flow or tap directly inside the live prototype screen.") })
               ]
             }),
             i.jsx(AppFeatureCards, {})
@@ -2602,8 +2812,8 @@ function Hh({ onNavigateSection }) {
             i.jsx("div", {
               className: "hdp-media",
               children: i.jsx("img", {
-                src: `${Fe}pdp-bw-package-v8.webp?v=${ASSET_VER}`,
-                alt: T("전용 충전 케이스 2세트에 담긴 실버와 로즈골드 SAI Ring", "Silver and Rose Gold SAI Rings docked inside two clear-lid charging cases"),
+                src: `${Fe}charger-dark-v14.webp?v=${ASSET_VER}`,
+                alt: T("애노다이징 실버 충전 크래들 2세트에 도킹된 로즈골드와 실버 SAI Ring", "Rose Gold and Satin Silver SAI Rings docked inside two anodized-silver clear-lid charging cradles"),
                 loading: "lazy"
               })
             }),
