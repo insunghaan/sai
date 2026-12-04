@@ -4780,3 +4780,7 @@ fieldset {
   color: #131316;
   font-weight: 500;
 }
+
+
+/* === MAISON SAI V24 ZERO IMAGE CAPTION === */
+.jr-fig-caption { display: none !important; }

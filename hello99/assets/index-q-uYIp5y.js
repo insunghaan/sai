@@ -60,7 +60,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261204v23";
+const ASSET_VER = "20261204v24";
 
 const RING_REGULAR = 349000;
 const RING_PROMO = 279000;
@@ -1591,8 +1591,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 7,
     "date": "2026. 12",
     "img": "maison-iso-01.webp",
-    "heroCaptionKo": "답장 부담 없이 20초 동안의 실제 맥박 파형을 건네는 사이 앱 ‘이 순간 보내기’ 화면.",
-    "heroCaptionEn": "SAI App 'Send This Moment' component — sharing twenty live seconds of pulse without reply pressure.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "featured": true,
     "titleKo": "연락 문제로 다투는 커플이 진짜 원하는 것",
     "titleEn": "What Couples Who Argue About Texting Really Want",
@@ -1610,7 +1610,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-31.webp",
-          "caption": "비 내리는 저녁 아케이드 기둥 아래 잠시 걸음을 멈추고 서 있는 한 사람."
+          "caption": ""
         }
       },
       {
@@ -1622,7 +1622,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-61.webp",
-          "caption": "메시지 한 줄 쓰기 버거운 저녁에도 서로의 평온한 기척을 전해 주는 우리 홈 안부 카드."
+          "caption": ""
         }
       },
       {
@@ -1643,7 +1643,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-31.webp",
-          "caption": "Pausing beneath a stone colonnade on a rainy weekday evening."
+          "caption": ""
         }
       },
       {
@@ -1655,7 +1655,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-61.webp",
-          "caption": "Our Home status duet — conveying quiet reassurance even on busy evenings."
+          "caption": ""
         }
       },
       {
@@ -1676,8 +1676,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 12",
     "img": "maison-iso-02.webp",
-    "heroCaptionKo": "어스름한 저녁 식탁 위 나란히 놓인 두 개의 백자 찻잔과 따뜻한 온기.",
-    "heroCaptionEn": "Two white porcelain teacups resting side by side in quiet evening light.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "‘나 오늘 좀 지쳤어’라는 말을 꺼내기 어려운 이유",
     "titleEn": "Why It Is So Hard to Tell Your Partner ‘I’m Exhausted Tonight’",
     "deckKo": "사랑하는 사람에게 좋은 모습만 보이고 싶어서 삼킨 피로가, 때로는 두 사람 사이에 보이지 않는 벽을 만듭니다.",
@@ -1694,7 +1694,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-32.webp",
-          "caption": "말로는 괜찮다고 해도 평소보다 높게 유지되는 저녁 심박이 하루의 피로를 먼저 알려줍니다."
+          "caption": ""
         }
       },
       {
@@ -1706,7 +1706,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-62.webp",
-          "caption": "불 켜진 현관 앞 골목 보도를 따라 집으로 천천히 걸어 들어가는 저녁."
+          "caption": ""
         }
       },
       {
@@ -1727,7 +1727,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-32.webp",
-          "caption": "Elevated evening resting pulse quietly signaling accumulated weekday fatigue."
+          "caption": ""
         }
       },
       {
@@ -1739,7 +1739,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-62.webp",
-          "caption": "Walking home along a quiet lit sidewalk at the end of a long day."
+          "caption": ""
         }
       },
       {
@@ -1760,8 +1760,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 7,
     "date": "2026. 12",
     "img": "maison-iso-03.webp",
-    "heroCaptionKo": "비 내리는 평일 저녁 돌기둥 회랑 아래, 바쁜 걸음들 사이로 흐르는 차분한 시간.",
-    "heroCaptionEn": "Weekday evening rain along a stone arcade amid unhurried footsteps.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "기념일 레스토랑보다 오래 남는 평일 저녁의 20초",
     "titleEn": "Twenty Seconds on a Tuesday Outlasts Any Anniversary Dinner",
     "deckKo": "100일과 1주년의 특별한 이벤트보다 두 사람을 오래 지켜 주는 건, 아무 날도 아닌 평일에 건네는 작은 관심입니다.",
@@ -1778,7 +1778,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-33.webp",
-          "caption": "특별한 기념일이 아닌 평범한 화요일 밤 9시 15분에 건네는 20초의 맥박 기록."
+          "caption": ""
         }
       },
       {
@@ -1790,7 +1790,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-63.webp",
-          "caption": "촛불이 잔잔히 비치는 저녁 식탁 위 두 개의 물잔과 고요한 여백."
+          "caption": ""
         }
       },
       {
@@ -1812,7 +1812,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-33.webp",
-          "caption": "Twenty seconds of calm pulse shared on an ordinary Tuesday night."
+          "caption": ""
         }
       },
       {
@@ -1824,7 +1824,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-63.webp",
-          "caption": "Two water glasses catching soft candlelight on an unhurried evening table."
+          "caption": ""
         }
       },
       {
@@ -1846,8 +1846,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 7,
     "date": "2026. 12",
     "img": "maison-iso-04.webp",
-    "heroCaptionKo": "빗방울 맺힌 저녁 창유리 너머로 아스라이 번지는 도시의 불빛.",
-    "heroCaptionEn": "City lights softly diffusing beyond a rain-streaked evening window.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "사소한 말투 하나에 서운해지는 날의 비밀",
     "titleEn": "The Secret Behind Days When a Tiny Shift in Tone Hurts",
     "deckKo": "평소라면 웃어넘겼을 농담이나 짧은 대답에 유독 마음이 다치는 날, 문제는 우리의 성격이 아니라 바닥난 마음의 체력일지 모릅니다.",
@@ -1864,7 +1864,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-34.webp",
-          "caption": "심야 피로가 깊어지는 밤 11시 이후, 긴 대화 대신 호흡과 휴식으로 전환하는 리듬."
+          "caption": ""
         }
       },
       {
@@ -1877,7 +1877,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-64.webp",
-          "caption": "밤공기가 차분히 내려앉은 주택가 모퉁이 가로등 아래 나란히 서 있는 두 사람."
+          "caption": ""
         }
       },
       {
@@ -1899,7 +1899,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-34.webp",
-          "caption": "Shifting from tense late-night talk toward calm rest after 11 PM."
+          "caption": ""
         }
       },
       {
@@ -1911,7 +1911,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-64.webp",
-          "caption": "Standing quietly beneath a warm corner streetlamp on a calm night."
+          "caption": ""
         }
       },
       {
@@ -1933,8 +1933,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 7,
     "date": "2026. 11",
     "img": "maison-iso-05.webp",
-    "heroCaptionKo": "수면과 걸음, 실시간 심박 중 내가 허락한 기록만 조용히 여는 선택 공유 스위치.",
-    "heroCaptionEn": "Selective sharing switches in Our Home — opening only the records you choose.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "가까운 사이일수록 모든 것을 공유하지 않아야 하는 이유",
     "titleEn": "Why the Closest Couples Choose Not to Share Everything",
     "deckKo": "투명함이 곧 사랑의 증거라는 오해를 내려놓을 때, 연인 사이에는 감시 대신 자발적인 다정함이 자라납니다.",
@@ -1951,7 +1951,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-35.webp",
-          "caption": "한낮의 선큰 가든 벤치에 홀로 앉아 조용히 책을 읽으며 숨을 고르는 시간."
+          "caption": ""
         }
       },
       {
@@ -1964,7 +1964,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-65.webp",
-          "caption": "언제든 스스로 켜고 닫을 수 있기에 감시가 아닌 다정한 안부가 되는 연결 구조."
+          "caption": ""
         }
       },
       {
@@ -1986,7 +1986,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-35.webp",
-          "caption": "Reading alone on a sunlit sunken courtyard bench at midday."
+          "caption": ""
         }
       },
       {
@@ -1998,7 +1998,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-65.webp",
-          "caption": "Privacy by design — autonomous toggles that keep connection gentle and unforced."
+          "caption": ""
         }
       },
       {
@@ -2020,8 +2020,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 11",
     "img": "maison-iso-06.webp",
-    "heroCaptionKo": "미술관 중정 긴 돌 벤치에 나란히 앉아 말없이 각자의 책을 읽는 오후.",
-    "heroCaptionEn": "Sitting side by side on a stone courtyard bench in comfortable silence.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "말을 잘하는 사람보다 옆에서 호흡이 편안한 사람",
     "titleEn": "More Than Clever Words, Someone Whose Breath Feels Calm Beside You",
     "deckKo": "연애 초반의 화려한 대화보다 오래 남는 건, 나란히 앉아 침묵할 때 두 사람의 숨과 맥박이 조용히 닮아가는 감각입니다.",
@@ -2038,7 +2038,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-36.webp",
-          "caption": "창가 시어 커튼 너머 오후의 햇살을 향해 나란히 놓인 두 개의 라운지 체어."
+          "caption": ""
         }
       },
       {
@@ -2050,7 +2050,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-66.webp",
-          "caption": "별다른 말 없이 같은 공간에 머무는 동안 비슷한 속도로 차분해지는 두 사람의 맥박 파동."
+          "caption": ""
         }
       },
       {
@@ -2072,7 +2072,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-36.webp",
-          "caption": "Two oak lounge chairs angled side by side toward warm afternoon light."
+          "caption": ""
         }
       },
       {
@@ -2084,7 +2084,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-66.webp",
-          "caption": "Two pulse waveforms settling into a shared, unhurried rhythm side by side."
+          "caption": ""
         }
       },
       {
@@ -2105,8 +2105,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 7,
     "date": "2026. 11",
     "img": "maison-iso-07.webp",
-    "heroCaptionKo": "감정이 격해진 104 bpm에서 차분한 대화가 가능한 68 bpm으로 가라앉기까지의 20분.",
-    "heroCaptionEn": "Twenty minutes of autonomic recovery from 104 bpm back to a calm 68 bpm.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "다툰 뒤 ‘생각할 시간’이 필요한 사람과 바로 풀고 싶은 사람",
     "titleEn": "One Wants Space to Think, the Other Wants to Talk Right Now",
     "deckKo": "싸운 뒤의 태도가 달라서 더 크게 다투는 커플들을 위하여. 침묵하는 사람의 심장 안에서는 어떤 일이 일어나고 있을까요.",
@@ -2123,7 +2123,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-37.webp",
-          "caption": "넓고 고요한 석조 광장 위에서 서두르지 않고 발걸음을 맞추어 걷는 두 사람."
+          "caption": ""
         }
       },
       {
@@ -2136,7 +2136,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-67.webp",
-          "caption": "어스름한 저녁 창가에 맺힌 빗방울과 차분하게 가라앉는 밤의 공기."
+          "caption": ""
         }
       },
       {
@@ -2158,7 +2158,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-37.webp",
-          "caption": "Walking unhurriedly across an open sunlit travertine plaza."
+          "caption": ""
         }
       },
       {
@@ -2170,7 +2170,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-67.webp",
-          "caption": "Evening raindrops on dark window framing warm distant bokeh."
+          "caption": ""
         }
       },
       {
@@ -2192,8 +2192,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 11",
     "img": "maison-iso-08.webp",
-    "heroCaptionKo": "노트북을 덮어 둔 저녁 책상 위 따뜻한 조명과 카모마일 차 한 잔.",
-    "heroCaptionEn": "A closed laptop and warm chamomile tea on a quiet desk at dusk.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "‘괜찮아’라는 습관 뒤에 숨은 마음 읽기",
     "titleEn": "Reading the Quiet Truth Behind a Habitual ‘I’m Fine’",
     "deckKo": "배려심이 깊은 사람일수록 자신의 힘듦을 가장 마지막에 말합니다. 씩씩한 연인의 안부를 조금 더 섬세하게 살피는 법.",
@@ -2211,7 +2211,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-38.webp",
-          "caption": "하루의 우연이 아니라 나흘간 이어진 심박 기준선 변화로 먼저 알아차리는 연인의 피로."
+          "caption": ""
         }
       },
       {
@@ -2223,7 +2223,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-68.webp",
-          "caption": "하루 일과를 마치고 불 켜진 오피스 로비 문을 나서며 저녁 공기 속으로 걸어 나오는 길."
+          "caption": ""
         }
       },
       {
@@ -2245,7 +2245,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-38.webp",
-          "caption": "Noticing four consecutive days of elevated baseline fatigue without a word."
+          "caption": ""
         }
       },
       {
@@ -2256,7 +2256,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-68.webp",
-          "caption": "Stepping out from a warm office lobby into the calm evening plaza."
+          "caption": ""
         }
       },
       {
@@ -2278,8 +2278,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 7,
     "date": "2026. 11",
     "img": "maison-iso-09.webp",
-    "heroCaptionKo": "이른 아침 얇은 커튼 사이로 부드럽게 스며드는 첫 햇살과 고요한 침실 벽면.",
-    "heroCaptionEn": "Soft early-morning sunlight filtering through sheer curtains onto a calm wall.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "어젯밤 잠을 설친 연인에게 아침 첫 카톡을 보내는 법",
     "titleEn": "How to Send the First Morning Message After a Restless Night",
     "deckKo": "각자의 집에서 눈을 뜨는 커플은 서로의 새벽을 볼 수 없습니다. 간밤의 잠을 알면 아침 첫마디의 온도가 달라집니다.",
@@ -2296,7 +2296,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-39.webp",
-          "caption": "어젯밤 뒤척임이 많았던 연인의 아침을 배려해 다정한 첫 인사를 건네도록 돕는 브리핑."
+          "caption": ""
         }
       },
       {
@@ -2309,7 +2309,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-69.webp",
-          "caption": "맑은 아침 빛이 내려앉은 트래버틴 세면대와 정갈하게 접힌 면 타월."
+          "caption": ""
         }
       },
       {
@@ -2331,7 +2331,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-39.webp",
-          "caption": "Morning sleep brief — inspiring a gentler first message after a restless night."
+          "caption": ""
         }
       },
       {
@@ -2342,7 +2342,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-69.webp",
-          "caption": "Crisp morning daylight across honed travertine stone and folded cotton."
+          "caption": ""
         }
       },
       {
@@ -2364,8 +2364,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 11",
     "img": "maison-iso-10.webp",
-    "heroCaptionKo": "자정 무렵 은은한 한지 스탠드 불빛 아래 화면을 덮어 둔 휴대폰과 리넨 침구.",
-    "heroCaptionEn": "A face-down phone beside a warm hanji bedside lamp and soft linen bedding.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "잠들기 직전까지 이어지는 밤 통화가 다음 날을 망치는 이유",
     "titleEn": "When Late-Night Calls Quietly Steal Tomorrow’s Energy",
     "deckKo": "전화를 끊기 아쉬워 새벽까지 이어가는 대화보다, 제시간에 서로를 깊은 잠으로 보내주는 일이 더 깊은 사랑일 때가 있습니다.",
@@ -2382,7 +2382,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-40.webp",
-          "caption": "도시의 밤불빛이 아스라이 내려다보이는 침실 창가와 잠들기 전의 고요."
+          "caption": ""
         }
       },
       {
@@ -2395,7 +2395,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-70.webp",
-          "caption": "끊기 아쉬운 자정의 긴 통화 대신 1분간 같은 호흡을 맞추며 잠자리에 드는 밤의 의식."
+          "caption": ""
         }
       },
       {
@@ -2417,7 +2417,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-40.webp",
-          "caption": "Quiet dark bedroom overlooking distant city lights before sleep."
+          "caption": ""
         }
       },
       {
@@ -2428,7 +2428,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-70.webp",
-          "caption": "Trading late-night phone fatigue for one shared minute of calm breathing."
+          "caption": ""
         }
       },
       {
@@ -2449,8 +2449,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 11",
     "img": "maison-iso-11.webp",
-    "heroCaptionKo": "들숨 4초, 날숨 6초의 리듬에 맞춰 두 개의 빛 오라가 포개졌다 퍼지는 ‘함께 호흡하기’.",
-    "heroCaptionEn": "SAI App 'Breathe Together' — twin light halos converging on a 4s inhale, 6s exhale.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "숨을 길게 내쉬는 것만으로 마음이 가라앉는 원리",
     "titleEn": "How Simply Lengthening Your Exhale Settles the Mind",
     "deckKo": "복잡한 명상법이 아니어도 괜찮습니다. 코로 4초 들이마시고 6초 동안 천천히 내쉬는 숨 안에 우리 몸의 브레이크가 숨어 있습니다.",
@@ -2467,7 +2467,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-41.webp",
-          "caption": "맑은 아침 햇살이 길게 드리운 중정을 홀로 또박또박 걸어가는 차분한 걸음."
+          "caption": ""
         }
       },
       {
@@ -2480,7 +2480,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-71.webp",
-          "caption": "바람 한 점 없이 잔잔하게 노을빛을 머금은 저녁 강물의 수평선."
+          "caption": ""
         }
       },
       {
@@ -2501,7 +2501,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-41.webp",
-          "caption": "Crossing a sunlit stone courtyard in crisp morning stillness."
+          "caption": ""
         }
       },
       {
@@ -2513,7 +2513,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-71.webp",
-          "caption": "Still twilight water reflecting a calm gradient horizon at dusk."
+          "caption": ""
         }
       },
       {
@@ -2534,8 +2534,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 11",
     "img": "maison-iso-12.webp",
-    "heroCaptionKo": "토요일 오전 나무 그늘이 드리운 산책로를 가벼운 발걸음으로 나란히 걷는 두 사람.",
-    "heroCaptionEn": "An unhurried Saturday morning stroll along a sunlit tree-lined promenade.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "주말에 몰아서 자도 월요일 아침이 무거운 이유",
     "titleEn": "Why Sleeping Until Noon on Sunday Still Leaves Monday Heavy",
     "deckKo": "평일 내내 아껴 둔 잠을 토요일과 일요일에 몰아서 보충했는데도 몸이 찌뿌둥하다면, 수면의 양이 아니라 ‘시차’를 살펴볼 차례입니다.",
@@ -2553,7 +2553,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-42.webp",
-          "caption": "일요일 아침 블라인드 그림자가 부드럽게 내려앉은 리넨 베개와 침구."
+          "caption": ""
         }
       },
       {
@@ -2565,7 +2565,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-72.webp",
-          "caption": "평일과 주말의 기상 시각 차이를 두 시간 안쪽으로 지킬 때 한결 가벼워지는 월요일 리듬."
+          "caption": ""
         }
       },
       {
@@ -2586,7 +2586,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-42.webp",
-          "caption": "Slatted morning sunlight across washed linen pillows on a quiet weekend."
+          "caption": ""
         }
       },
       {
@@ -2596,7 +2596,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-72.webp",
-          "caption": "Keeping weekend wake times within two hours of weekdays for gentler Mondays."
+          "caption": ""
         }
       },
       {
@@ -2617,8 +2617,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 10",
     "img": "maison-iso-13.webp",
-    "heroCaptionKo": "초저녁의 깊은 잠과 새벽녘의 꿈수면이 번갈아 흐르며 몸과 마음을 회복시키는 수면 구조.",
-    "heroCaptionEn": "Nightly sleep architecture balancing early deep sleep and dawn REM cycles.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "깊은 잠과 꿈꾸는 잠, 아침의 개운함은 어디에서 올까",
     "titleEn": "Deep Sleep, Dreaming Sleep, and Where Morning Clarity Comes From",
     "deckKo": "분명 7시간 넘게 잤는데도 눈꺼풀이 무거운 날이 있습니다. 밤사이 우리 몸과 마음을 나누어 돌보는 두 가지 잠 이야기.",
@@ -2636,7 +2636,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-43.webp",
-          "caption": "낮은 정원등이 켜진 밤의 단지 산책로를 따라 차분히 걸으며 하루를 마무리하는 시간."
+          "caption": ""
         }
       },
       {
@@ -2648,7 +2648,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-73.webp",
-          "caption": "따뜻한 가로등 불빛이 내려앉은 고즈넉한 한옥 골목길의 밤 공기."
+          "caption": ""
         }
       },
       {
@@ -2669,7 +2669,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-43.webp",
-          "caption": "Walking along a softly lit garden path as night settles in."
+          "caption": ""
         }
       },
       {
@@ -2681,7 +2681,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-73.webp",
-          "caption": "A quiet stone-walled alley bathed in warm lamplight at night."
+          "caption": ""
         }
       },
       {
@@ -2702,8 +2702,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 10",
     "img": "maison-iso-14.webp",
-    "heroCaptionKo": "오후의 긴 햇살이 머무는 트래버틴 테이블 위 비워진 에스프레소 잔과 물 한 잔.",
-    "heroCaptionEn": "An espresso cup and sunlit water glass casting afternoon shadows on travertine.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "커피 세 잔으로 버틴 평일 오후, 심장이 보내는 작은 신호",
     "titleEn": "Three Iced Coffees In: The Quiet Signal Your Heart Sends by Evening",
     "deckKo": "출근길에 한 잔, 점심 먹고 한 잔, 오후 회의 전에 또 한 잔. 바쁜 한국 직장인 커플의 저녁 맥박이 쉬지 못하는 이유.",
@@ -2721,7 +2721,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-44.webp",
-          "caption": "커피 세 잔을 마신 오후 4시, 가만히 앉아 있어도 평소보다 빠르게 뛰는 심박 기록."
+          "caption": ""
         }
       },
       {
@@ -2733,7 +2733,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-74.webp",
-          "caption": "비 오는 날 건물 유리 캐노피 아래 나란히 서서 따뜻한 음료로 숨을 돌리는 두 사람."
+          "caption": ""
         }
       },
       {
@@ -2754,7 +2754,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-44.webp",
-          "caption": "Afternoon resting heart rate lingering at 84 bpm after three cups of coffee."
+          "caption": ""
         }
       },
       {
@@ -2765,7 +2765,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-74.webp",
-          "caption": "Pausing beneath a dry glass canopy with warm drinks on a rainy afternoon."
+          "caption": ""
         }
       },
       {
@@ -2786,8 +2786,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 10",
     "img": "maison-iso-15.webp",
-    "heroCaptionKo": "노란 가을빛이 내려앉은 고궁 돌담길을 따라 나란히 발맞춰 걷는 두 사람.",
-    "heroCaptionEn": "Walking arm in arm beside a historic stone wall in golden autumn light.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "계절이 바뀔 때 유독 둘 다 예민하고 피곤해지는 까닭",
     "titleEn": "Why Changing Seasons Quietly Tire Both of You Out",
     "deckKo": "봄이 오거나 가을이 깊어질 무렵 이유 없이 쏟아지는 졸음과 가라앉는 기분. 계절의 문턱을 부드럽게 함께 건너는 방법.",
@@ -2805,7 +2805,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-45.webp",
-          "caption": "계절을 건너는 마른 나뭇가지 하나와 도자기 화병이 회벽 위에 남긴 그림자."
+          "caption": ""
         }
       },
       {
@@ -2818,7 +2818,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-75.webp",
-          "caption": "일조량이 줄어드는 환절기마다 자연스럽게 늘어나는 수면 필요량과 컨디션 흐름."
+          "caption": ""
         }
       },
       {
@@ -2838,7 +2838,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-45.webp",
-          "caption": "A stoneware vessel and autumn branch casting quiet shadows on lime plaster."
+          "caption": ""
         }
       },
       {
@@ -2849,7 +2849,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-75.webp",
-          "caption": "Seasonal shifts in daylight and sleep need recorded across autumn and winter."
+          "caption": ""
         }
       },
       {
@@ -2870,8 +2870,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 7,
     "date": "2026. 10",
     "img": "maison-iso-16.webp",
-    "heroCaptionKo": "금요일 저녁 노을 지는 산 능선을 스쳐 달리는 열차 창가의 풍경.",
-    "heroCaptionEn": "Twilight mountain ridges passing outside a Friday evening train window.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "금요일 저녁 KTX 창가에서 시작되는 장거리 연애의 시간",
     "titleEn": "Friday Sunset Through a Train Window: On Loving Across Distance",
     "deckKo": "서울과 지방, 혹은 왕복 세 시간의 거리를 오가는 커플들에게 평일 닷새의 그리움을 가장 다정하게 건너는 법을 묻습니다.",
@@ -2888,7 +2888,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-46.webp",
-          "caption": "금요일 해 질 무렵 캐리어를 끌며 역 광장 보행로를 바삐 오가는 발걸음."
+          "caption": ""
         }
       },
       {
@@ -2901,7 +2901,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-76.webp",
-          "caption": "만나기 두 시간 전 열차 안에서부터 조금씩 빨라지는 금요일 저녁의 설레는 맥박."
+          "caption": ""
         }
       },
       {
@@ -2922,7 +2922,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-46.webp",
-          "caption": "Crossing the station pedestrian ramp with a carry-on bag at Friday dusk."
+          "caption": ""
         }
       },
       {
@@ -2933,7 +2933,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-76.webp",
-          "caption": "Rising Friday evening pulse captured two hours before reunion."
+          "caption": ""
         }
       },
       {
@@ -2954,8 +2954,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 10",
     "img": "maison-iso-17.webp",
-    "heroCaptionKo": "노을 지는 강변 억새 나무 데크 산책로를 따라 나란히 걸으며 이야기를 나누는 두 사람.",
-    "heroCaptionEn": "Walking side by side along a riverside reed boardwalk at dusk.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "마주 앉은 카페보다 나란히 걷는 한강 산책에서 속마음이 나오는 이유",
     "titleEn": "Why Walking Side by Side Opens Conversations Cafés Never Reach",
     "deckKo": "테이블을 사이에 두고 눈을 마주칠 때는 나오지 않던 진심이, 강변을 따라 나란히 걸을 때 술술 흘러나오는 까닭.",
@@ -2973,7 +2973,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-47.webp",
-          "caption": "마주 앉아 있을 때보다 강변을 나란히 걸은 52분 동안 한결 편안해진 두 사람의 심박."
+          "caption": ""
         }
       },
       {
@@ -2985,7 +2985,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-77.webp",
-          "caption": "저녁 햇살이 스며드는 조각공원 돌 벤치에 나란히 앉아 먼 풍경을 바라보는 시간."
+          "caption": ""
         }
       },
       {
@@ -3006,7 +3006,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-47.webp",
-          "caption": "Fifty-two minutes of riverside walking settling both pulses into calm ease."
+          "caption": ""
         }
       },
       {
@@ -3017,7 +3017,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-77.webp",
-          "caption": "Sitting side by side on a sunlit stone bench in a quiet park."
+          "caption": ""
         }
       },
       {
@@ -3038,8 +3038,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 10",
     "img": "maison-iso-18.webp",
-    "heroCaptionKo": "리넨 식탁보 위 화면을 아래로 뒤집어 둔 스마트폰과 온전히 마주한 식탁.",
-    "heroCaptionEn": "A smartphone placed face-down on natural linen to protect table conversation.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "식탁 위 스마트폰을 뒤집어 두기만 해도 대화가 달라진다",
     "titleEn": "Simply Turning Your Phone Face-Down Changes Dinner",
     "deckKo": "알림이 울리지 않아도 테이블 위에 놓인 검은 화면 하나가 우리의 대화를 얼마나 얕게 만드는지 알고 계신가요.",
@@ -3056,7 +3056,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-48.webp",
-          "caption": "따스한 불빛이 새어 나오는 저녁 동네 서점 창가에서 나란히 책을 고르는 두 사람."
+          "caption": ""
         }
       },
       {
@@ -3069,7 +3069,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-78.webp",
-          "caption": "외부 화면 0개, 불빛 0칸, 알림 0회로 두 사람의 대화를 방해하지 않는 무화면 설계."
+          "caption": ""
         }
       },
       {
@@ -3090,7 +3090,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-48.webp",
-          "caption": "Browsing side by side inside a warmly lit neighborhood bookshop at dusk."
+          "caption": ""
         }
       },
       {
@@ -3101,7 +3101,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-78.webp",
-          "caption": "Zero screens, zero LEDs, zero notifications — built never to interrupt eye contact."
+          "caption": ""
         }
       },
       {
@@ -3122,8 +3122,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 09",
     "img": "maison-iso-19.webp",
-    "heroCaptionKo": "나란히 걸은 성수-서울숲 산책 경로와 1시간 42분간의 동행 심박이 담긴 데이트 기록 카드.",
-    "heroCaptionEn": "Together walk keepsake card — preserving route, time, and shared 76–81 bpm pulse.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "사진첩 속 수천 장의 사진보다 선명한 그날의 맥박 기록",
     "titleEn": "Clearer Than Thousands of Photos: Remembering How Your Heart Beat That Day",
     "deckKo": "휴대폰 용량이 가득 차도록 사진을 찍어도 정작 그때 우리의 떨림은 잊히곤 합니다. 풍경 너머의 감정을 간직하는 방식.",
@@ -3141,7 +3141,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-49.webp",
-          "caption": "나무 책상 위 펼쳐진 여백의 기록장과 노란 은행잎 하나가 간직한 계절의 기억."
+          "caption": ""
         }
       },
       {
@@ -3153,7 +3153,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-79.webp",
-          "caption": "햇살이 스며드는 성수동 붉은 벽돌 중정 골목에서 잠시 마주 서서 웃음 짓는 순간."
+          "caption": ""
         }
       },
       {
@@ -3174,7 +3174,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-49.webp",
-          "caption": "A pressed golden ginkgo leaf resting on an unprinted cotton-rag journal."
+          "caption": ""
         }
       },
       {
@@ -3185,7 +3185,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-79.webp",
-          "caption": "Pausing together in a sunlit patch of a red-brick courtyard lane."
+          "caption": ""
         }
       },
       {
@@ -3206,8 +3206,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 09",
     "img": "maison-iso-20.webp",
-    "heroCaptionKo": "나무 그늘이 길게 드리운 공원 산책로를 같은 보폭으로 나란히 걷는 두 사람.",
-    "heroCaptionEn": "Matching strides along a sunlit tree-lined park path.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "함께 뛰거나 걸을 때 두 사람의 발걸음이 자연스레 맞춰지는 순간",
     "titleEn": "When Two Strides Naturally Fall Into Step Together",
     "deckKo": "키도 보폭도 다른 두 사람이 나란히 걷고 달리다 보면 어느새 같은 박자로 땅을 딛고 있습니다. 몸을 움직이는 데이트가 주는 건강한 유대감.",
@@ -3224,7 +3224,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-50.webp",
-          "caption": "따뜻한 저녁 빛이 드는 현관에 나란히 놓인 두 켤레의 산책용 스니커즈."
+          "caption": ""
         }
       },
       {
@@ -3237,7 +3237,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-80.webp",
-          "caption": "분당 112걸음, 서로의 보폭을 배려하며 걸을 때 자연스럽게 포개지는 리듬."
+          "caption": ""
         }
       },
       {
@@ -3258,7 +3258,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-50.webp",
-          "caption": "Two pairs of clean walking sneakers resting side by side in a sunlit entryway."
+          "caption": ""
         }
       },
       {
@@ -3269,7 +3269,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-80.webp",
-          "caption": "112 steps per minute — two walking cadences aligning naturally side by side."
+          "caption": ""
         }
       },
       {
@@ -3290,8 +3290,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 09",
     "img": "maison-iso-21.webp",
-    "heroCaptionKo": "체크리스트 노트를 잠시 덮어 둔 나무 테이블 위 두 잔의 따뜻한 차와 아침 햇살.",
-    "heroCaptionEn": "A closed notebook set aside beside two warm ceramic mugs in morning sun.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "결혼을 준비하며 가장 바빠진 두 사람에게 필요한 1분의 쉼표",
     "titleEn": "A One-Minute Pause for Couples Busy Planning Their Wedding",
     "deckKo": "예식장과 스튜디오, 가전과 예산을 비교하느라 주말마다 숙제를 해치우듯 만나는 예비부부에게 건네는 이야기.",
@@ -3308,7 +3308,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-51.webp",
-          "caption": "차분한 조명이 켜진 저녁 석조 포치 아래에서 하루를 마치고 나란히 서 있는 두 사람."
+          "caption": ""
         }
       },
       {
@@ -3321,7 +3321,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-81.webp",
-          "caption": "결혼 준비로 분주한 주말 오후, 두 사람을 다시 연인으로 돌려놓는 1분의 함께 호흡."
+          "caption": ""
         }
       },
       {
@@ -3342,7 +3342,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-51.webp",
-          "caption": "Standing quietly beneath a warm stone canopy at dusk."
+          "caption": ""
         }
       },
       {
@@ -3352,7 +3352,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-81.webp",
-          "caption": "One quiet minute of synchronized breath in the middle of a busy weekend."
+          "caption": ""
         }
       },
       {
@@ -3373,8 +3373,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 09",
     "img": "maison-iso-22.webp",
-    "heroCaptionKo": "따스한 오후 햇살이 내려앉은 한옥 중정 툇마루에 나란히 앉아 아무것도 하지 않는 여유.",
-    "heroCaptionEn": "Sitting unhurriedly together on a sunlit wooden hanok veranda.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "아무것도 하지 않고 같은 공간에 머무는 데이트의 가치",
     "titleEn": "The Value of Doing Nothing Together on a Sunday Afternoon",
     "deckKo": "새로 생긴 팝업스토어와 긴 대기 줄을 따라다니느라 주말이 더 피곤해진 커플들에게 권하는 ‘비워 둔 오후’의 즐거움.",
@@ -3392,7 +3392,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-52.webp",
-          "caption": "넓은 미술관 계단에 걸터앉아 흘러가는 오후의 빛을 바라보는 두 사람."
+          "caption": ""
         }
       },
       {
@@ -3405,7 +3405,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-82.webp",
-          "caption": "조용한 전시장에서 한 점의 수묵화를 나란히 바라보며 머무는 주말 오후."
+          "caption": ""
         }
       },
       {
@@ -3425,7 +3425,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-52.webp",
-          "caption": "Resting on wide travertine museum steps in late-afternoon light."
+          "caption": ""
         }
       },
       {
@@ -3436,7 +3436,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-82.webp",
-          "caption": "Standing side by side before an ink painting in a quiet gallery."
+          "caption": ""
         }
       },
       {
@@ -3457,8 +3457,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 08",
     "img": "maison-iso-23.webp",
-    "heroCaptionKo": "비 갠 저녁 지하철역 입구 계단 앞에서 손을 흔들며 다음 만남을 기약하는 인사.",
-    "heroCaptionEn": "Waving goodbye at glowing subway entrance steps after an evening together.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "헤어지고 집으로 돌아가는 지하철 안에서의 여운",
     "titleEn": "The Quiet Subway Ride Home Right After Saying Goodbye",
     "deckKo": "역 개찰구 앞에서 손을 흔들고 돌아선 뒤 각자의 집으로 향하는 30분. 만남과 일상 사이를 부드럽게 이어 주는 시간.",
@@ -3476,7 +3476,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-53.webp",
-          "caption": "한강 철교 위를 건너는 밤 지하철 창밖으로 고요히 흐르는 강물과 불빛."
+          "caption": ""
         }
       },
       {
@@ -3489,7 +3489,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-83.webp",
-          "caption": "헤어진 직후부터 집에 도착하기까지 34분간 따뜻한 여운 속에 차분해지는 귀갓길 심박."
+          "caption": ""
         }
       },
       {
@@ -3509,7 +3509,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-53.webp",
-          "caption": "Night river lights gliding past a quiet subway window across the bridge."
+          "caption": ""
         }
       },
       {
@@ -3520,7 +3520,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-83.webp",
-          "caption": "Thirty-four minutes of gentle heart-rate settling on the train ride home."
+          "caption": ""
         }
       },
       {
@@ -3541,8 +3541,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 08",
     "img": "maison-iso-24.webp",
-    "heroCaptionKo": "어두운 현무암 위에 화면도 불빛도 없이 고요히 자리한 플랫 브러시드 로즈골드·새틴 실버 사이 링.",
-    "heroCaptionEn": "Flat-surfaced Brushed Rose Gold and Satin Silver SAI Rings resting on dark basalt.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "우리가 반지 바깥에서 화면과 불빛을 모두 지운 이유",
     "titleEn": "Why We Removed Every Screen and Light From the Outside of the Ring",
     "deckKo": "더 밝게 반짝이고 더 자주 울리는 기기들 사이에서, 아무 소리도 빛도 내지 않는 금속 반지 하나가 지키는 일상의 고요함.",
@@ -3559,7 +3559,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-54.webp",
-          "caption": "비 내리는 밤 따뜻한 불빛이 켜진 정류장 부스 안에서 나란히 버스를 기다리는 두 사람."
+          "caption": ""
         }
       },
       {
@@ -3572,7 +3572,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-84.webp",
-          "caption": "비 내리는 오후 콘크리트 처마 아래 서서 빗소리를 들으며 잠시 쉬어 가는 시간."
+          "caption": ""
         }
       },
       {
@@ -3593,7 +3593,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-54.webp",
-          "caption": "Waiting side by side inside a warmly lit bus shelter on a rainy night."
+          "caption": ""
         }
       },
       {
@@ -3604,7 +3604,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-84.webp",
-          "caption": "Listening to afternoon rain beneath a quiet architectural overhang."
+          "caption": ""
         }
       },
       {
@@ -3625,8 +3625,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 08",
     "img": "maison-iso-25.webp",
-    "heroCaptionKo": "손목 바깥쪽보다 피부 가까이 지나는 손가락 안쪽 수장측 동맥에서 선명하게 읽히는 맥파 비교.",
-    "heroCaptionEn": "Clearer arterial pulse amplitude read from the inner finger versus the outer wrist.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "왜 손목이 아니라 손가락 안쪽일까",
     "titleEn": "Why the Inside of Your Finger Reads Clearer Than Your Wrist",
     "deckKo": "작은 반지 하나가 어떻게 큼직한 시계 못지않게 정교한 맥박을 읽어낼 수 있을까요. 우리 손가락 안에 숨어 있는 혈관의 비밀.",
@@ -3644,7 +3644,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-55.webp",
-          "caption": "긴 오후 그림자가 드리운 고궁 박석 마당을 손을 맞잡고 천천히 걷는 두 사람."
+          "caption": ""
         }
       },
       {
@@ -3657,7 +3657,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-85.webp",
-          "caption": "노란 은행잎이 내려앉은 산책길 위 나란히 맞춰 걷는 두 사람의 코트 자락."
+          "caption": ""
         }
       },
       {
@@ -3677,7 +3677,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-55.webp",
-          "caption": "Walking hand in hand across sunlit granite courtyard stones."
+          "caption": ""
         }
       },
       {
@@ -3688,7 +3688,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-85.webp",
-          "caption": "Two wool coats walking in step across golden autumn ginkgo leaves."
+          "caption": ""
         }
       },
       {
@@ -3709,8 +3709,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 08",
     "img": "maison-iso-26.webp",
-    "heroCaptionKo": "외장 곡률 0.0mm의 7.5mm 플랫 밴드와 2.5mm 슬림 단면 비례를 담은 정밀 단면도.",
-    "heroCaptionEn": "Horological cross-section — 7.5mm flat exterior band and 2.5mm slim wall profile.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "7.5mm의 평평한 면과 2.5mm 두께를 찾기까지",
     "titleEn": "Finding the Exact Balance of a 7.5mm Flat Band and 2.5mm Wall",
     "deckKo": "연인과 손을 맞잡았을 때 이물감이 느껴지지 않고, 키보드를 칠 때도 걸리지 않는 반지의 비례는 어떻게 완성되었을까요.",
@@ -3727,7 +3727,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-56.webp",
-          "caption": "석회암과 브러시드 메탈 블록 위로 정갈하게 떨어지는 건축적인 직선의 빛."
+          "caption": ""
         }
       },
       {
@@ -3740,7 +3740,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-86.webp",
-          "caption": "햇살이 비스듬히 스며드는 야외 원형 석조 계단에 나란히 앉아 이야기를 나누는 오후."
+          "caption": ""
         }
       },
       {
@@ -3760,7 +3760,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-56.webp",
-          "caption": "Clean architectural planes of limestone and brushed metal in natural light."
+          "caption": ""
         }
       },
       {
@@ -3771,7 +3771,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-86.webp",
-          "caption": "Sitting together along sunlit curved stone amphitheater steps."
+          "caption": ""
         }
       },
       {
@@ -3792,8 +3792,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 07",
     "img": "maison-iso-27.webp",
-    "heroCaptionKo": "크림색 실크와 석회암 위에 놓인 브러시드 로즈골드, 새틴 실버, 샴페인 골드 세 가지 플랫 마감.",
-    "heroCaptionEn": "Three flat brushed finishes — Rose Gold, Satin Silver, and Champagne Gold — on raw silk.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "똑같은 색 대신 각자의 손빛에 어울리는 반지를 고르는 일",
     "titleEn": "Choosing Finishes That Suit Two Different Hands",
     "deckKo": "커플링이라고 해서 반드시 같은 색일 필요는 없습니다. 같은 플랫 실루엣 안에서 각자의 피부 톤에 가장 예쁘게 스미는 조합 찾기.",
@@ -3811,7 +3811,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-57.webp",
-          "caption": "결이 살아 있는 한지와 돌 위에 나란히 놓여 조화를 이루는 서로 다른 두 빛깔의 사이 링."
+          "caption": ""
         }
       },
       {
@@ -3824,7 +3824,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-87.webp",
-          "caption": "과한 거울 광택 대신 미세한 직선 헤어라인 결을 입혀 각자의 피부 톤에 어우러지는 마감 기준."
+          "caption": ""
         }
       },
       {
@@ -3844,7 +3844,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-57.webp",
-          "caption": "Satin Silver and Brushed Rose Gold rings paired harmoniously on Korean hanji paper."
+          "caption": ""
         }
       },
       {
@@ -3854,7 +3854,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-87.webp",
-          "caption": "Fine linear hairline brushing engineered to blend naturally with distinct skin tones."
+          "caption": ""
         }
       },
       {
@@ -3875,8 +3875,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 07",
     "img": "maison-iso-28.webp",
-    "heroCaptionKo": "따뜻한 자연광이 드는 트래버틴 작업대 위 황동 버니어 캘리퍼스와 반지 사이징 트레이.",
-    "heroCaptionEn": "A brushed-brass caliper and suede sizing tray on a sunlit travertine workbench.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "반지 호수는 왜 아침과 저녁마다 조금씩 달라질까",
     "titleEn": "Why Your Ring Size Subtly Shifts Between Morning and Evening",
     "deckKo": "백화점 매장에서 30초 껴보고 고른 반지가 집에 와서 불편해지는 이유. 실패 없이 가장 편안한 호수를 찾는 하루의 실험.",
@@ -3893,7 +3893,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-58.webp",
-          "caption": "아침 기상 직후와 저녁 시간 사이 최대 0.3mm 달라지는 손가락 둘레 변화를 고려한 24시간 사이징."
+          "caption": ""
         }
       },
       {
@@ -3906,7 +3906,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-88.webp",
-          "caption": "맑은 아침 햇살이 골목 담장을 비추는 서촌 길을 가볍게 걸어 나가는 출근길."
+          "caption": ""
         }
       },
       {
@@ -3926,7 +3926,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-58.webp",
-          "caption": "Accounting for the natural 0.3mm morning-to-evening finger tide over 24 hours."
+          "caption": ""
         }
       },
       {
@@ -3936,7 +3936,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-88.webp",
-          "caption": "Stepping out along a sunlit Korean stone-walled alley in the morning."
+          "caption": ""
         }
       },
       {
@@ -3957,8 +3957,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 07",
     "img": "maison-iso-29.webp",
-    "heroCaptionKo": "반지를 잠시 빼둔 19:00–20:15 구간을 가짜 추정선으로 잇지 않고 비워 두는 정직한 여백 그래프.",
-    "heroCaptionEn": "Leaving unrecorded hours as honest open whitespace rather than guessed lines.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "반지를 빼둔 시간을 임의의 선으로 메우지 않는 정직함",
     "titleEn": "Why We Leave Unworn Hours as Honest Whitespace",
     "deckKo": "반지를 잠시 충전하거나 빼두었을 때 그래프가 끊어져 보이는 이유. 그럴듯한 추측 대신 여백을 택한 사이의 데이터 원칙.",
@@ -3976,7 +3976,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-59.webp",
-          "caption": "저녁 현관 석조 트레이 위에 잠시 빼어 올려둔 플랫 새틴 실버 링과 캐시미어 머플러."
+          "caption": ""
         }
       },
       {
@@ -3989,7 +3989,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-89.webp",
-          "caption": "노란 은행나무 가로수길을 따라 여유롭게 거닐며 저녁 시간을 보내는 두 사람."
+          "caption": ""
         }
       },
       {
@@ -4009,7 +4009,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-59.webp",
-          "caption": "A flat Satin Silver band resting on a carved limestone tray for the evening."
+          "caption": ""
         }
       },
       {
@@ -4020,7 +4020,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-89.webp",
-          "caption": "Strolling unhurriedly down a golden ginkgo promenade."
+          "caption": ""
         }
       },
       {
@@ -4041,8 +4041,8 @@ const JOURNAL_ARTICLES = [
     "readMin": 6,
     "date": "2026. 07",
     "img": "maison-iso-30.webp",
-    "heroCaptionKo": "고요한 석조 갤러리 바닥 위로 나란히 내려앉은 두 줄기 햇빛과 그 사이의 편안한 여백.",
-    "heroCaptionEn": "Two parallel shafts of afternoon sunlight separated by a calm band of shadow.",
+    "heroCaptionKo": "",
+    "heroCaptionEn": "",
     "titleKo": "‘사이’라는 이름에 담긴 뜻 — 가깝지만 서로를 삼키지 않는 거리",
     "titleEn": "On the Name ‘SAI’: Staying Close Without Losing Yourself",
     "deckKo": "두 사람의 ‘관계’를 뜻하면서도 두 존재 사이의 ‘간격’을 뜻하는 아름다운 우리말. 우리가 꿈꾸는 가장 이상적인 연인의 모습.",
@@ -4059,7 +4059,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-60.webp",
-          "caption": "서로를 삼키지 않으면서도 다정하게 이어지는 두 개의 원, ‘사이’의 기하학."
+          "caption": ""
         }
       },
       {
@@ -4072,7 +4072,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-90.webp",
-          "caption": "차분한 돌담 보행로를 따라 적당한 거리를 두고 나란히 걸어가는 두 사람의 오후."
+          "caption": ""
         }
       },
       {
@@ -4094,7 +4094,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-60.webp",
-          "caption": "Two distinct circles connected across respectful breathing room — the geometry of SAI."
+          "caption": ""
         }
       },
       {
@@ -4105,7 +4105,7 @@ const JOURNAL_ARTICLES = [
         ],
         "figure": {
           "img": "maison-iso-90.webp",
-          "caption": "Two people walking side by side in unhurried harmony along a quiet stone lane."
+          "caption": ""
         }
       },
       {
@@ -6364,18 +6364,12 @@ function JournalPage({ slug }) {
           ]
         }),
 
-        i.jsxs("figure", {
+        i.jsx("figure", {
           className: "jr-hero-plate",
-          children: [
-            i.jsx("img", {
-              src: `${Fe}${art.img}?v=${ASSET_VER}`,
-              alt: T(art.titleKo, art.titleEn)
-            }),
-            i.jsx("figcaption", {
-              className: "jr-fig-caption",
-              children: T(art.heroCaptionKo, art.heroCaptionEn)
-            })
-          ]
+          children: i.jsx("img", {
+            src: `${Fe}${art.img}?v=${ASSET_VER}`,
+            alt: T(art.titleKo, art.titleEn)
+          })
         }),
 
         i.jsxs("div", {
@@ -6397,19 +6391,13 @@ function JournalPage({ slug }) {
                           children: T(art.quoteKo, art.quoteEn)
                         }),
                       sec.figure &&
-                        i.jsxs("figure", {
+                        i.jsx("figure", {
                           className: "jr-inline-figure",
-                          children: [
-                            i.jsx("img", {
-                              src: `${Fe}${sec.figure.img}?v=${ASSET_VER}`,
-                              alt: sec.figure.caption,
-                              loading: "lazy"
-                            }),
-                            i.jsx("figcaption", {
-                              className: "jr-fig-caption",
-                              children: sec.figure.caption
-                            })
-                          ]
+                          children: i.jsx("img", {
+                            src: `${Fe}${sec.figure.img}?v=${ASSET_VER}`,
+                            alt: T(art.titleKo, art.titleEn),
+                            loading: "lazy"
+                          })
                         })
                     ]
                   },
