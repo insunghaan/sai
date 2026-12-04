@@ -60,7 +60,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261204v27";
+const ASSET_VER = "20261204v28";
 
 const RING_REGULAR = 349000;
 const RING_PROMO = 279000;
