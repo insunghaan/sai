@@ -59,7 +59,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261204v19";
+const ASSET_VER = "20261204v20";
 
 // Couple-Set-Only Pricing (2 Rings per Set — Conceived Exclusively for Two)
 const RING_REGULAR = 349000;
@@ -462,640 +462,2572 @@ function AppFeatureCards() {
 
 
 // ============================================================================
-// THE SAI JOURNAL — 20 Research-Backed Luxury Editorial Essays (KO / EN)
-// Grounded in empirical couple psychophysiology, relationship psychology,
-// palmar optical bio-sensing, and screenless high-jewelry craftsmanship.
+// THE SAI JOURNAL v20 — 30 Human-Authored Long-Form Editorial Essays
 // ============================================================================
 
 const JOURNAL_CATEGORIES = [
-  { key: "all", ko: "전체", en: "All" },
-  { key: "synchrony", ko: "생체 동조", en: "Synchrony" },
-  { key: "sleep", ko: "수면과 배려", en: "Rest & Care" },
-  { key: "distance", ko: "거리와 기척", en: "Presence" },
-  { key: "craft", ko: "조형과 침묵", en: "Craft & Silence" }
+  {
+    "key": "all",
+    "ko": "전체",
+    "en": "All"
+  },
+  {
+    "key": "talk",
+    "ko": "마음과 대화",
+    "en": "Heart & Talk"
+  },
+  {
+    "key": "sleep",
+    "ko": "잠과 컨디션",
+    "en": "Sleep & Rest"
+  },
+  {
+    "key": "date",
+    "ko": "평일과 데이트",
+    "en": "Weekdays & Dates"
+  },
+  {
+    "key": "craft",
+    "ko": "반지와 디자인",
+    "en": "Ring & Craft"
+  }
 ];
 
 const JOURNAL_ARTICLES = [
   {
-    slug: "autonomic-coregulation-between-partners",
-    num: "01",
-    category: "synchrony",
-    readMin: 5,
-    date: "2026. 12",
-    img: "maison-journal-01.webp",
-    featured: true,
-    titleKo: "두 사람의 심장과 호흡은 어떻게 서로를 닮아가는가",
-    titleEn: "How Two Hearts and Breaths Learn Each Other's Tempo",
-    deckKo: "연인이 마주하거나 같은 호흡 리듬에 머물 때 일어나는 자율신경계 공조(Coregulation) 현상과, 거리를 넘어선 생체 리듬의 조율에 대하여.",
-    deckEn: "On autonomic coregulation in romantic dyads, and how shared respiratory pacing calms two nervous systems across distance.",
-    citeKo: "Helm, J. L., Sbarra, D. A., & Ferrer, E. (2012). Assessing cross-partner associations in physiological responses via coupled oscillator models. Emotion (UC Davis).",
-    citeEn: "Helm, J. L., Sbarra, D. A., & Ferrer, E. (2012). Coupled oscillator models of respiration and heart rate in romantic partners. Emotion (UC Davis).",
-    quoteKo: "친밀한 연인은 서로의 감정을 위로할 뿐 아니라, 서로의 자율신경계가 돌아갈 가장 평온한 기준점이 됩니다.",
-    quoteEn: "Intimate partners do more than comfort one another in words — they serve as external anchors for each other's nervous systems.",
-    bodyKo: [
-      "캘리포니아 대학교 데이비스(UC Davis)의 심리생리학 연구진(Helm, Sbarra & Ferrer, 2012)은 실제 연인 커플과 임의로 짝지어진 타인 그룹의 심박수 및 호흡 파형을 정밀 비교했습니다. 결과는 흥미로웠습니다. 아무런 대화를 나누지 않고 조용히 서로에게 집중하는 것만으로도, 연인의 호흡 주기와 심박 리듬은 두 개의 진자가 공명하듯 서서히 같은 주기로 수렴했습니다.",
-      "주목할 점은 이러한 ‘생체 동조(Physiological Synchrony)’의 방향성입니다. 갈등 상황에서 감정이 격해질 때의 동조가 긴장을 증폭시킨다면, 반대로 의도적으로 호흡을 늦추고 고요한 리듬을 공유할 때의 동조는 가팔랐던 심박수를 낮추고 부교감신경을 깨우는 가장 자연스러운 안정 장치가 됩니다.",
-      "결혼 전 각자의 집에서 하루를 마무리하는 연인에게는 이 조용한 조율의 순간이 자주 비어 있습니다. 텍스트 메시지는 의미를 전달할 수 있어도 숨의 속도를 전달하지는 못하기 때문입니다. 말로 다 풀기 어려운 긴 하루의 끝일수록, 설명 대신 같은 템포의 호흡 하나가 두 사람 사이의 긴장을 훨씬 부드럽게 가라앉힙니다."
+    "slug": "what-couples-really-want-when-arguing-about-texts",
+    "num": "01",
+    "category": "talk",
+    "readMin": 7,
+    "date": "2026. 12",
+    "img": "maison-journal-09.webp",
+    "heroCaptionKo": "비 내리는 평일 저녁의 창가. 하루 중 가장 긴 침묵이 흐르는 시간이다.",
+    "heroCaptionEn": "A rainy weekday evening by the window, when the day falls quiet.",
+    "featured": true,
+    "titleKo": "연락 문제로 다투는 커플이 진짜 원하는 것",
+    "titleEn": "What Couples Who Argue About Texting Really Want",
+    "deckKo": "답장이 늦는 몇 시간보다 우리를 불안하게 만드는 건, 바쁜 하루 속에서 내가 잊힌 건 아닐까 하는 작은 마음입니다.",
+    "deckEn": "Behind arguments over reply times lies a simpler wish — knowing we still rest in a corner of each other's day.",
+    "quoteKo": "우리를 안심시키는 건 쉴 새 없이 울리는 메신저 알림이 아니라, 말없는 시간 속에서도 이어져 있다는 조용한 확신입니다.",
+    "quoteEn": "What steadies the heart is rarely constant notifications, but the quiet certainty of staying connected in silence.",
+    "sectionsKo": [
+      {
+        "heading": "사라지지 않는 숫자 ‘1’ 앞에서",
+        "paras": [
+          "연애 상담에서 빠지지 않고 등장하는 단골 주제가 있습니다. 바로 ‘연락 문제’입니다. 아침에 출근 잘했는지, 점심은 무엇을 먹었는지, 회의는 끝났는지 묻는 짧은 메시지 옆에 숫자 1이 몇 시간째 그대로 남아 있을 때 마음 한구석이 서늘해지는 경험은 누구에게나 익숙합니다. 머리로는 상대가 오늘 유독 바쁜 날이라는 걸 잘 알면서도, 막상 저녁이 되어 짧은 답장 하나가 도착하면 반가움보다 서운함이 먼저 고개를 듭니다.",
+          "반대로 하루 종일 숨 가쁘게 일하고 나온 사람에게도 나름의 고충이 있습니다. 눈앞의 급한 일들을 겨우 쳐내고 지하철에 몸을 실었는데, 밀린 연락에 제대로 답하지 못했다는 미안함이 또 하나의 숙제처럼 느껴지기 때문입니다. 성의 없이 한두 글자만 보내자니 상대가 서운해할 것 같고, 길게 다정한 말을 적자니 당장 눈꺼풀이 무거워 휴대폰을 쥔 채 한숨부터 나오곤 합니다.",
+          "흥미로운 점은 이렇게 연락 빈도로 다투는 두 사람 모두 서로를 덜 사랑해서가 아니라는 사실입니다. 한 사람은 연결을 확인하고 싶어서 메시지를 보내고, 다른 한 사람은 더 좋은 컨디션으로 다정하게 답하고 싶어서 답장을 미룹니다. 마음의 방향은 같은데, 텍스트라는 도구가 가진 한계 때문에 자꾸만 박자가 어긋나는 셈입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-15.webp",
+          "caption": "퇴근길 한강 다리를 건너는 지하철 안. 말로 다 적기 어려운 하루의 피로가 창밖 불빛과 함께 흘러간다."
+        }
+      },
+      {
+        "heading": "답장 속도가 아니라 ‘마음의 기척’이 필요한 이유",
+        "paras": [
+          "관계를 연구하는 심리학자들은 연인 사이의 안정감을 설명할 때 ‘정서적 응답성’이라는 표현을 씁니다. 조금 어렵게 들리지만 뜻은 아주 단순합니다. 내가 문을 두드렸을 때 저편에 내 사람이 깨어 있고, 나를 기억하고 있다는 느낌을 받을 수 있느냐는 것입니다. 즉 많은 연인이 진짜로 원하는 건 시시콜콜한 일과 보고서가 아니라, ‘바쁜 하루 한가운데서도 네 생각이 잠깐 났어’라는 작은 기척입니다.",
+          "문제는 스마트폰 메신저가 원래 업무와 용건을 빠르게 처리하기 위해 만들어진 도구라는 데 있습니다. 질문이 오면 대답을 해야 하고, 말을 걸면 문장으로 마무리를 지어야 대화가 끝납니다. 그러다 보니 퇴근길에 노을이 예뻐서 문득 연인이 떠올랐다가도, ‘지금 카톡 보내면 또 길게 대화 이어가야 하는데 상대도 피곤하지 않을까’ 싶어 조용히 화면을 끄게 됩니다.",
+          "사소한 망설임이 쌓이면 평일 닷새 동안 두 사람 사이에는 생각보다 긴 공백이 생깁니다. 주말에 만나 맛있는 저녁을 먹으며 밀린 이야기를 나누려 해도, 평일 내내 차곡차곡 쌓아 두었던 사소한 순간의 감정들은 이미 휘발된 뒤일 때가 많습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-03.webp",
+          "caption": "해 질 녘 강변 산책로. 긴 문장 대신 스무 초의 짧은 온기가 더 선명한 안부가 되기도 한다."
+        }
+      },
+      {
+        "heading": "답장 부담 없이 마음만 건네는 스무 초",
+        "paras": [
+          "사이가 ‘이 순간 보내기’를 만들며 가장 오래 고민한 지점도 바로 여기였습니다. 읽고 답장을 해야만 하는 메신저의 문법에서 벗어나, 손편지의 추신처럼 가볍고도 진실한 신호를 건넬 수는 없을까 하는 질문이었습니다. 거창한 문장을 지어낼 필요 없이 지금 걷고 있는 눈앞의 풍경과 짧은 한 줄, 그리고 내 손가락에서 실제로 뛰고 있는 스무 초 동안의 맥박을 그대로 실어 보내는 방식입니다.",
+          "받는 사람 역시 즉시 답장을 적어야 한다는 부담을 느끼지 않습니다. 화면 위로 조용히 그려지는 연인의 심박 곡선을 보며 ‘아, 지금 퇴근하면서 내 생각을 했구나’ 하고 미소 지을 수 있으면 그걸로 충분하기 때문입니다. 숫자 1이 사라졌는지 확인하느라 화면을 몇 번이고 켜보는 밤 대신, 꼭 필요한 만큼의 온기만 주고받고 각자의 저녁을 편안히 보내는 것. 그것이 사이가 생각하는 가장 다정한 연락의 모습입니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Psychophysiologists at UC Davis (Helm, Sbarra & Ferrer, 2012) compared respiratory and cardiac waveforms between romantic partners and randomly paired strangers. Even in complete silence, romantic partners exhibited coupled oscillator dynamics — their breathing cycles and heart rates gradually converged into shared cadence.",
-      "Crucially, context shapes what physiological linkage means. While reactivity during conflict escalates tension, intentional respiratory pacing in a calm setting acts as a biological anchor, activating parasympathetic recovery for both partners simultaneously.",
-      "For couples living in separate homes, bedtime often lacks this quiet somatic presence. Text messages carry syntax, never tempo. Sharing sixty unhurried seconds of synchronized breathing bridges physical distance without requiring a single polished sentence."
+    "sectionsEn": [
+      {
+        "heading": "When an Unread Message Lingers All Afternoon",
+        "paras": [
+          "Among couples in their twenties and thirties, few disagreements surface more often than texting pace. A brief morning check-in sits unread through lunch and late afternoon; even when you know your partner is buried in meetings, a quiet pang of distance creeps in before evening arrives.",
+          "On the other side of the screen sits someone equally worn out by the workday, staring at the phone on the subway ride home. Replying with two hurried words feels dismissive, yet composing a warm paragraph feels heavier than tired eyes can manage.",
+          "Neither person cares any less. Both simply rely on chat apps built for rapid office tasks rather than effortless emotional presence."
+        ],
+        "figure": {
+          "img": "maison-journal-15.webp",
+          "caption": "Crossing the Han River by train at night — when a long day leaves little energy for long sentences."
+        }
+      },
+      {
+        "heading": "Presence Matters More Than Punctual Replies",
+        "paras": [
+          "Relationship psychologists call the true need underneath these moments 'emotional responsiveness.' Put simply, it is the quiet reassurance that even in the middle of a crowded day, you crossed your partner's mind.",
+          "Because text messaging demands back-and-forth replies, many fleeting impulses of affection go unsent out of fear of interrupting or starting a long thread.",
+          "Across five busy weekdays, those swallowed moments quietly widen the space between two people living apart."
+        ],
+        "figure": {
+          "img": "maison-journal-03.webp",
+          "caption": "Evening light by the water, where a brief, wordless sign of warmth speaks louder than chat logs."
+        }
+      },
+      {
+        "heading": "Twenty Seconds Without Pressure to Reply",
+        "paras": [
+          "SAI's Send Moment was shaped around this exact pause. Instead of demanding a conversation, it lets you pair the view before you with a single line and twenty live seconds of your actual pulse.",
+          "Your partner feels your thoughtfulness right away without the obligation to type back immediately — leaving only warmth, never weight."
+        ]
+      }
     ],
-    saiTag: "SAI APP · 함께 호흡하기",
-    saiTitleKo: "리서치를 경험으로: 각자의 방에서 맞추는 들숨 4초 · 날숨 6초",
-    saiTitleEn: "Translated into SAI: Remote 4s Inhale · 6s Exhale Co-Breathing",
-    saiDescKo: "SAI 앱의 ‘함께 호흡하기’는 멀리 떨어진 두 사람이 서로의 실시간 심박 파형이 완만해지는 과정을 바라보며 같은 빛의 호흡 가이드를 따라 숨을 고르도록 설계되었습니다.",
-    saiDescEn: "Breathe Together lets apart partners watch both live pulse waves settle in real time as they follow one luminous 4s-inhale, 6s-exhale guide."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "micro-bids-and-twenty-second-pulse",
-    num: "02",
-    category: "synchrony",
-    readMin: 4,
-    date: "2026. 12",
-    img: "maison-journal-03.webp",
-    titleKo: "기념일보다 관계를 지키는 작은 신호의 힘",
-    titleEn: "Why Quiet Micro-Bids Matter More Than Grand Gestures",
-    deckKo: "관계 연구가 밝혀낸 일상 속 짧은 관심 표현의 결정적 가치와, 퇴근길 20초의 실시간 심박이 건네는 부담 없는 다정함.",
-    deckEn: "Relationship science shows lasting closeness is built on fleeting everyday bids for connection — not rare dramatic milestones.",
-    citeKo: "Gottman, J. M., & Driver, J. L. (2005). Everyday playful moments and 'bids for connection' in longitudinal relationship stability.",
-    citeEn: "Gottman, J. M., & Driver, J. L. (2005). Turning toward everyday bids for emotional connection in romantic dyads.",
-    quoteKo: "사랑의 밀도는 특별한 기념일이 아니라, 퇴근길 노을 앞에서 문득 떠올린 20초의 안부에서 결정됩니다.",
-    quoteEn: "Closeness is rarely forged on anniversaries; it accumulates in twenty-second moments when you see dusk and think of one person.",
-    bodyKo: [
-      "존 가트맨(John Gottman) 박사 연구팀이 오랜 기간 커플들의 일상을 관찰하며 발견한 가장 강력한 관계 지속 지표는 거창한 화해 기술이나 기념일 이벤트가 아니었습니다. 창밖의 풍경을 보며 건네는 짧은 한마디처럼, 일상 속 사소한 ‘연결의 신호(Bids for Connection)’를 얼마나 자주 건네고 또 다정하게 응답하는가였습니다.",
-      "하지만 바쁜 평일을 각자의 일터와 공간에서 보내는 현대의 연인들에게 메신저는 종종 또 다른 업무 창구처럼 피로하게 느껴집니다. 답장을 기다리게 만들까 봐, 혹은 지금 바쁠까 봐 스쳐 지나간 다정한 생각들을 삼켜버리는 일이 잦아집니다.",
-      "SAI는 바로 이 지점에서 질문을 던졌습니다. 상대에게 답장의 의무를 지우지 않으면서도, ‘지금 이 풍경 앞에서 네 생각이 났고 내 심장은 이렇게 뛰고 있어’라는 사실만큼은 가장 생생하게 건넬 수 없을까?"
+    "slug": "why-saying-im-tired-tonight-feels-so-hard",
+    "num": "02",
+    "category": "talk",
+    "readMin": 6,
+    "date": "2026. 12",
+    "img": "maison-look-03-night.webp",
+    "heroCaptionKo": "불을 낮춘 늦은 밤의 방. 괜찮다는 말 뒤에 하루의 무게가 조용히 내려앉는다.",
+    "heroCaptionEn": "A dim room late at night, where the weight of the day settles behind an 'I'm fine.'",
+    "titleKo": "‘나 오늘 좀 지쳤어’라는 말을 꺼내기 어려운 이유",
+    "titleEn": "Why It Is So Hard to Tell Your Partner ‘I’m Exhausted Tonight’",
+    "deckKo": "사랑하는 사람에게 좋은 모습만 보이고 싶어서 삼킨 피로가, 때로는 두 사람 사이에 보이지 않는 벽을 만듭니다.",
+    "deckEn": "Swallowing exhaustion to spare the person we love can quietly build an invisible wall between two hearts.",
+    "quoteKo": "가장 가까운 사이에서 필요한 건 늘 밝은 얼굴이 아니라, 지친 날에는 지쳤다고 말하지 않아도 먼저 알아주는 눈길입니다.",
+    "quoteEn": "True closeness asks not for constant cheer, but for someone who notices we are tired before we have to explain.",
+    "sectionsKo": [
+      {
+        "heading": "연인 앞이라서 더 아끼게 되는 투정",
+        "paras": [
+          "유난히 일이 꼬이고 사람들에게 치인 날일수록, 연인에게 걸려 온 전화 앞에서 목소리 톤을 한 옥타브 높여 받게 될 때가 있습니다. ‘오늘 어땠어?’라는 다정한 질문에 ‘응, 그냥 비슷했어. 너는?’ 하고 대답하며 하루의 고단함을 조용히 뒤로 숨깁니다. 혹시 내 피곤한 기색이 상대의 기분까지 가라앉히지는 않을까, 만날 때마다 힘든 이야기만 꺼내는 사람처럼 보이지는 않을까 걱정되기 때문입니다.",
+          "특히 각자의 직장과 일상을 치열하게 꾸려가는 한국의 젊은 커플들에게 이런 배려는 너무나 흔한 풍경입니다. 둘 다 바쁘고 피곤한 줄 뻔히 아니까, 내 몫의 피로쯤은 혼자 삭이는 편이 어른스러운 연애라고 믿는 것입니다. 하지만 그렇게 삼킨 말들이 며칠씩 쌓이면 이상한 일이 벌어집니다. 별것 아닌 약속 시간 변경이나 사소한 농담 하나에 갑자기 마음이 토라지고, 상대는 영문도 모른 채 당황하게 됩니다.",
+          "심리학에서는 가까운 사이일수록 감정이 자연스럽게 옮겨가는 현상을 ‘정서적 전이’라고 부릅니다. 쉽게 말해, 말로 표현하지 않아도 내 몸에 쌓인 긴장과 피로는 목소리의 미세한 떨림이나 짧아진 호흡, 늦어지는 반응 속도를 통해 상대에게 고스란히 전달된다는 뜻입니다. 이유를 설명해 주지 않으면 상대는 그 차가운 공기를 ‘나한테 마음이 식었나’ 하고 오해하기 쉽습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-18.webp",
+          "caption": "어스름이 내려앉은 침실 창가. 하루의 긴장이 미처 풀리지 않은 밤에는 말 한마디도 조심스러워진다."
+        }
+      },
+      {
+        "heading": "몸은 입보다 훨씬 정직하게 피로를 기록합니다",
+        "paras": [
+          "입으로는 습관처럼 괜찮다고 말해도 우리 몸의 심장 박동은 거짓말을 하지 못합니다. 하루 종일 긴장 상태로 에너지를 끌어다 쓴 날에는 집에 돌아와 소파에 누워 있어도 평소보다 기본 맥박이 조금 빠르게 뛰고, 심장이 박동 사이사이에 쉬어 가는 여유 간격도 눈에 띄게 줄어듭니다.",
+          "전문 용어로는 이를 ‘심박변이도’라고 부르는데, 어렵게 생각할 것 없이 우리 몸의 배터리 잔량이나 마음의 여유 공간이라고 이해하면 쉽습니다. 몸에 여유가 있을 때는 숨을 들이쉬고 내쉬는 흐름에 맞춰 심장도 부드럽게 속도를 조절하지만, 스트레스와 피로가 한계에 다다르면 심장이 긴장한 채 일정하고 빡빡한 박자로만 뛰게 됩니다.",
+          "만약 연인이 내가 굳이 구구절절 힘든 티를 내지 않아도 ‘오늘 하루 꽤 고단했구나’라는 걸 자연스럽게 알 수 있다면 어떨까요. 징징대는 사람이 될까 봐 눈치 볼 필요도 없고, 상대 역시 내 짧은 대답을 서운하게 오해할 일이 사라집니다."
+        ],
+        "figure": {
+          "img": "maison-pdp-comfort.webp",
+          "caption": "손가락 안쪽에서 하루의 리듬을 조용히 읽어내는 반지. 말보다 먼저 건네는 배려의 실마리가 된다."
+        }
+      },
+      {
+        "heading": "묻기 전에 먼저 건네는 따뜻한 배려",
+        "paras": [
+          "사이의 ‘우리 홈’이 점수를 매기거나 순위를 나누는 대신 두 사람의 컨디션 흐름을 차분한 문장으로 보여주는 이유가 여기에 있습니다. 오늘 연인의 회복 흐름이 평소보다 낮고 피로가 깊어 보인다면, 저녁 약속에서 무리하게 긴 대화를 이어가기보다 ‘오늘은 일찍 들어가서 푹 쉬자’고 먼저 말을 건넬 수 있습니다.",
+          "직접 말로 꺼내야만 아는 위로보다, 말하지 못한 피로까지 조용히 헤아려 주는 배려는 관계를 훨씬 단단하게 만듭니다. 늘 완벽하고 에너지 넘치는 연인이 아니어도 괜찮다는 안도감 속에서 두 사람은 비로소 가장 편안한 내 편이 되어 줍니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Longitudinal observational studies by John Gottman and colleagues revealed that enduring intimacy hinges less on grand gestures than on tiny, mundane 'bids for connection' — brief moments of noticing beauty and reaching out to share it.",
-      "Yet for busy couples apart during the workweek, chat apps often carry the cognitive weight of workplace messaging. Fleeting impulses of affection go unsent out of hesitation to interrupt or demand an immediate reply.",
-      "SAI designed an alternative: a way to send genuine presence — the view before your eyes and twenty live seconds of your actual pulse — with zero pressure for a lengthy text exchange."
+    "sectionsEn": [
+      {
+        "heading": "Hiding a Heavy Day Behind a Bright Voice",
+        "paras": [
+          "After a draining day at work, many of us instinctively lift our voice when our partner calls. Answering 'How was today?' with a cheerful 'Pretty normal, how about yours?' feels like an act of consideration — a way to avoid burdening someone who is just as busy.",
+          "Yet unspoken fatigue rarely disappears. When we hide exhaustion day after day, minor changes in plans or casual jokes suddenly sting, leaving our partner confused by the chill in the air.",
+          "Psychologists note that tension transfers through tone and silence anyway; without context, exhaustion is easily misread as distance."
+        ],
+        "figure": {
+          "img": "maison-journal-18.webp",
+          "caption": "Twilight across a quiet wall, when the body still holds the day's tension."
+        }
+      },
+      {
+        "heading": "How the Heart Speaks When Words Hold Back",
+        "paras": [
+          "Even when we say we are fine, our pulse tells an honest story. On days of heavy stress, resting heart rate stays elevated and heart rate variability — the natural, flexible pause between heartbeats that reflects our body's reserve of calm — narrows noticeably.",
+          "Think of that beat-to-beat flexibility as breathing room inside the nervous system. When reserves run low, the heart beats in a tighter, stiffer rhythm.",
+          "When partners can quietly sense that shift without forcing a confession, misunderstandings melt into care."
+        ],
+        "figure": {
+          "img": "maison-pdp-comfort.webp",
+          "caption": "Worn effortlessly on the hand, reading subtle recovery rhythms without a single alert."
+        }
+      },
+      {
+        "heading": "Kindness Offered Before You Have to Ask",
+        "paras": [
+          "Us Home translates daily rhythms into gentle context rather than competitive scores, making it easy to say 'Let's rest early tonight' before your partner even has to ask.",
+          "Being understood on tired days without having to perform brightness is one of the quietest luxuries of love."
+        ]
+      }
     ],
-    saiTag: "SAI APP · 이 순간 보내기",
-    saiTitleKo: "리서치를 경험으로: 한 줄 메모와 라이브 풍경 위의 20초 심박",
-    saiTitleEn: "Translated into SAI: A Live View Paired with 20 Seconds of Pulse",
-    saiDescKo: "‘이 순간 보내기’는 상황 선택과 짧은 메모, 라이브 카메라 풍경 위에 20초 동안 측정한 실제 심박 파형을 얹어 연인의 홈과 공유 달력에 조용히 남깁니다.",
-    saiDescEn: "Send Moment pairs a brief note and live camera view with 20 seconds of real-time pulse waveform,archived quietly on your shared calendar."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "sleep-empathy-when-living-apart",
-    num: "03",
-    category: "sleep",
-    readMin: 5,
-    date: "2026. 11",
-    img: "maison-journal-02.webp",
-    titleKo: "따로 잠드는 연인이 서로의 아침을 헤아리는 법",
-    titleEn: "Understanding How Your Partner Slept — Even from Separate Rooms",
-    deckKo: "수면의 질이 연인 간 공감 능력과 말투에 미치는 심리학적 영향, 그리고 묻지 않아도 먼저 배려하게 만드는 아침 데이터의 역할.",
-    deckEn: "How overnight rest shapes empathy between partners, and why gentle morning context prevents misunderstandings before they begin.",
-    citeKo: "Gordon, A. M., & Chen, S. (2014). The role of sleep in interpersonal conflict and empathic accuracy in romantic relationships. UC Berkeley.",
-    citeEn: "Gordon, A. M., & Chen, S. (2014). Sleep quality, empathic accuracy, and relationship harmony. UC Berkeley.",
-    quoteKo: "어젯밤 네가 설친 잠을 알고 나면, 오늘 아침의 짧은 답장이 서운함이 아닌 안쓰러움으로 읽힙니다.",
-    quoteEn: "Knowing your partner tossed through a restless night turns a brief morning reply from a slight into a reason for tenderness.",
-    bodyKo: [
-      "버클리 캘리포니아 대학교(UC Berkeley)의 아미 고든(Amie Gordon)과 세레나 첸(Serena Chen) 연구진은 수면 부족이 연인 관계에 미치는 미묘한 파장을 추적했습니다. 단 하룻밤만 잠을 설쳐도 상대방의 감정을 정확히 읽는 ‘공감 정확도(Empathic Accuracy)’가 눈에 띄게 낮아지고, 사소한 말투의 차이를 부정적으로 해석할 확률이 높아졌습니다.",
-      "특히 결혼 전 각자의 공간에서 잠드는 커플은 상대가 지난밤 새벽까지 뒤척였는지, 유난히 얕은 잠을 잤는지 알기 어렵습니다. 맥락을 모른 채 마주하는 아침의 피곤한 목소리는 불필요한 오해를 만들곤 합니다.",
-      "수면 기록을 연인과 나눈다는 것은 수면 점수를 경쟁하기 위함이 아닙니다. 묻지 않아도 ‘오늘은 조금 천천히 하루를 시작하게 해줘야겠다’는 다정한 배려의 실마리를 아침 첫 인사에 건네기 위함입니다."
+    "slug": "twenty-seconds-on-a-weekday-evening",
+    "num": "03",
+    "category": "talk",
+    "readMin": 7,
+    "date": "2026. 12",
+    "img": "maison-journal-01.webp",
+    "heroCaptionKo": "가을빛이 내려앉은 거리에서 맞잡은 두 손. 사랑의 밀도는 평범한 날들의 합으로 결정된다.",
+    "heroCaptionEn": "Two hands in warm autumn light — closeness grows through ordinary days.",
+    "titleKo": "기념일 레스토랑보다 오래 남는 평일 저녁의 스무 초",
+    "titleEn": "Twenty Seconds on a Tuesday Outlasts Any Anniversary Dinner",
+    "deckKo": "백일과 일주년의 특별한 이벤트보다 두 사람을 오래 지켜 주는 건, 아무 날도 아닌 평일에 건네는 작은 관심입니다.",
+    "deckEn": "Lasting intimacy relies far less on rare milestones than on tiny everyday moments of turning toward one another.",
+    "quoteKo": "오래가는 연인들의 비밀은 거창한 날의 완벽함이 아니라, 스쳐 지나가는 평일 저녁에 서로를 떠올리는 다정한 습관에 있습니다.",
+    "quoteEn": "Enduring couples are defined not by grand occasions, but by how gently they remember each other on ordinary evenings.",
+    "sectionsKo": [
+      {
+        "heading": "특별한 날의 노력만으로는 채워지지 않는 틈",
+        "paras": [
+          "기념일을 앞둔 몇 주 전부터 전망 좋은 레스토랑을 예약하고, 상대가 지나가듯 말했던 선물을 준비하는 설렘은 연애의 아름다운 즐거움 중 하나입니다. 하지만 일 년 삼백육십오일 가운데 그런 특별한 날은 손에 꼽을 만큼 적습니다. 나머지 삼백오십여 일은 늦잠 자고 허둥지둥 출근하는 아침, 비 오는 수요일의 만원 버스, 혼자 편의점 앞을 지나며 집으로 걸어가는 평범한 저녁들로 채워집니다.",
+          "연애가 길어질수록 많은 커플이 ‘예전만큼 설레지 않는다’고 고민하지만, 사실 설렘이 줄어든 진짜 이유는 거창한 이벤트가 부족해서가 아닙니다. 연애 초반에는 길가에 핀 꽃이나 웃긴 간판만 봐도 바로 찍어 보내던 사소한 마음의 주고받음이, 시간이 흐르며 ‘바쁘겠지’, ‘이따 주말에 만나서 얘기하지 뭐’ 하는 생략으로 바뀌었기 때문입니다.",
+          "사소한 생략이 반복되면 두 사람은 같은 시간을 살아가면서도 점점 서로의 일상 바깥에 머물게 됩니다. 한 달에 한 번 근사한 저녁 식사를 함께하더라도, 그사이를 메우는 평일의 조각들이 비어 있으면 관계는 쉽게 건조해지곤 합니다."
+        ],
+        "figure": {
+          "img": "maison-journal-14.webp",
+          "caption": "은행잎이 내려앉은 서울의 산책길. 계절이 바뀌는 순간을 가장 먼저 나누고 싶은 사람이 연인이다."
+        }
+      },
+      {
+        "heading": "일상 속 ‘작은 신호’가 만드는 관계의 내구력",
+        "paras": [
+          "미국의 심리학자 존 가트맨 박사는 수십 년 동안 수많은 커플의 일상 대화를 관찰하며 흥미로운 사실을 발견했습니다. 오랜 세월이 지나도 여전히 다정하고 단단한 커플들은 특별한 화해 기술이나 화려한 취미를 가진 사람들이 아니었습니다. 대신 그들은 일상 속에서 상대가 건네는 아주 사소한 관심 표현, 예컨대 ‘오늘 하늘 진짜 맑다’ 같은 짧은 말에 귀 기울이고 따뜻하게 반응하는 비율이 압도적으로 높았습니다.",
+          "연구진은 이런 사소한 손짓을 ‘연결을 향한 작은 신호’라고 불렀습니다. 별뜻 없어 보이는 한마디 같지만, 그 안에는 ‘내가 지금 보는 이 좋은 풍경을 너와 나누고 싶어’라는 마음이 담겨 있기 때문입니다. 이 작은 신호들이 주고받아질 때마다 두 사람의 마음 계좌에는 조금씩 깊은 신뢰가 쌓입니다.",
+          "어렵거나 거창할 필요가 전혀 없습니다. 오히려 너무 길고 진지한 표현보다, 일상 중간에 툭 건네는 스무 초짜리 가벼운 신호가 매일 반복될 때 관계의 근육은 가장 튼튼하게 자라납니다."
+        ],
+        "figure": {
+          "img": "maison-journal-08.webp",
+          "caption": "오후의 골목길 위로 길게 나란히 뻗은 두 사람의 그림자."
+        }
+      },
+      {
+        "heading": "아무 날도 아닌 오늘을 기록하는 법",
+        "paras": [
+          "사이가 기록하고 싶은 시간 역시 달력에 빨간 동그라미가 쳐진 기념일만이 아닙니다. 유독 노을이 붉게 물든 화요일 퇴근길, 문득 연인의 얼굴이 떠올라 걸음을 멈춘 스무 초의 순간을 그날의 심박 파형과 함께 달력에 남겨 두는 일입니다.",
+          "몇 달이 지나 두 사람의 공유 달력을 천천히 넘겨볼 때, 우리의 마음을 가장 뭉클하게 만드는 건 비싼 와인을 마셨던 날보다 ‘집 가는 길에 네 생각 나서’라고 적힌 평범한 수요일 저녁의 심박 기록 한 장일지도 모릅니다.",
+          "오늘 퇴근길 지하철 계단을 올라오다 유독 바람이 선선하게 느껴진다면, 주말까지 아껴 두지 말고 지금 바로 짧은 순간 하나를 건네 보면 좋겠습니다. 잘 쓴 편지가 아니어도 괜찮습니다. 아무 날도 아닌 화요일 저녁에 도착한 그 스무 초의 기척 하나가, 두 사람의 이번 일주일을 가장 따뜻하게 지탱해 줄 테니까요."
+        ]
+      }
     ],
-    bodyEn: [
-      "Researchers Amie Gordon and Serena Chen at UC Berkeley demonstrated that even a single night of poor sleep measurably reduces empathic accuracy between romantic partners, making minor tonal shifts far easier to misread.",
-      "Couples who live in separate apartments never witness each other's restless 3 a.m. awakenings. Without that quiet context, a tired morning voice or delayed message can easily trigger unnecessary friction.",
-      "Sharing overnight sleep rhythm in SAI is never about comparing scores; it is an effortless cue for morning kindness — knowing when to let your partner ease into the day slowly."
+    "sectionsEn": [
+      {
+        "heading": "The Three Hundred Ordinary Days Between Milestones",
+        "paras": [
+          "Booking a quiet table weeks ahead for an anniversary is one of romance's sweetest rituals. Yet celebrations account for only a handful of days a year; the rest of love is lived on rainy Wednesdays and quiet walks home.",
+          "When long-term couples feel a subtle drift, the cause is rarely a lack of grand gestures. More often, they have simply stopped sharing small passing sights they once sent without hesitation.",
+          "Without those tiny threads across the week, even the finest weekend dinner can feel strangely distant."
+        ],
+        "figure": {
+          "img": "maison-journal-14.webp",
+          "caption": "Golden ginkgo leaves along a quiet Seoul stone wall — noticing the season and thinking of one person."
+        }
+      },
+      {
+        "heading": "How Small Everyday Signals Build Trust",
+        "paras": [
+          "Decades of observational couple research by John Gottman showed that lasting partners thrive on small everyday 'bids for connection' — brief moments like pointing out a clear sky and receiving a warm response.",
+          "Beneath those casual words sits a tender message: 'I saw something lovely and thought of you first.'",
+          "Light, twenty-second moments repeated across ordinary weeks build far deeper resilience than rare dramatic displays."
+        ],
+        "figure": {
+          "img": "maison-journal-08.webp",
+          "caption": "Two long afternoon shadows side by side along a sunlit alley."
+        }
+      },
+      {
+        "heading": "Keeping Ordinary Tuesdays on Your Shared Calendar",
+        "paras": [
+          "SAI preserves not just red-letter dates, but the quiet Tuesday dusk when you paused for twenty seconds to send your live pulse.",
+          "Months later, those unremarkable evenings often become the memories you cherish most.",
+          "If a cool evening breeze catches your attention on the walk from the station tonight, send that small moment right away rather than saving it for Saturday."
+        ]
+      }
     ],
-    saiTag: "SAI APP · 우리 홈 아침 리듬",
-    saiTitleKo: "리서치를 경험으로: 혼자의 점수가 아닌 둘의 아침 맥락으로",
-    saiTitleEn: "Translated into SAI: Overnight Rest as a Cue for Morning Care",
-    saiDescKo: "‘우리 홈’은 각자의 공간에서 보낸 수면 시간과 회복 흐름을 차분한 아침 브리핑으로 엮어, 하루의 첫 대화가 배려에서 시작되도록 돕습니다.",
-    saiDescEn: "Us Home weaves each partner's overnight rest into a calm morning view, turning raw sleep metrics into effortless mutual consideration."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "screenless-presence-across-the-table",
-    num: "04",
-    category: "craft",
-    readMin: 4,
-    date: "2026. 11",
-    img: "maison-journal-05.webp",
-    titleKo: "식탁 위의 화면을 껐을 때 비로소 깊어지는 대화에 대하여",
-    titleEn: "What Happens to Conversation When Every Glowing Screen Disappears",
-    deckKo: "디지털 기기의 ‘단순 노출(Mere Presence)’만으로도 대면 친밀감이 낮아진다는 실험 결과와, SAI가 끝내 화면과 진동을 비워낸 이유.",
-    deckEn: "Empirical studies on the 'mere presence' effect of digital screens during face-to-face dates — and why SAI Ring has zero display.",
-    citeKo: "Przybylski, A. K., & Weinstein, N. (2013); Ward, A. F. et al. (2017). Can't Take My Eyes Off My Phone: Mere presence of digital devices and conversational quality.",
-    citeEn: "Przybylski & Weinstein (2013); Ward et al. (2017). Effects of visible digital devices on perceived empathy and conversational depth.",
-    quoteKo: "두 사람이 마주 앉은 저녁 식탁 위에, 대화를 끊고 빛나는 세 번째 화면은 필요하지 않습니다.",
-    quoteEn: "Across a dinner table for two, there should never be a third glowing screen competing for your eyes.",
-    bodyKo: [
-      "사회심리학자 앤드루 프지빌스키(Andrew Przybylski)의 실험에 따르면, 두 사람이 대화를 나눌 때 테이블 위에 꺼진 스마트폰이나 스마트 기기가 시야에 놓여 있는 것(‘Mere Presence’)만으로도 대화 상대에게 느끼는 공감도와 친밀감이 유의미하게 감소했습니다. 손목 위에서 불쑥 켜지는 스마트워치 화면 역시 마찬가지입니다. 상대가 알림을 슬쩍 확인하는 0.5초의 시선 이탈만으로도 깊은 대화의 흐름은 쉽게 끊어집니다.",
-      "연인을 더 가까이 이어주겠다는 웨어러블 기기가 정작 둘이 마주 앉은 자리에서 시선을 빼앗는다면 그것은 모순입니다. 그래서 SAI는 설계의 첫 단계에서 모든 외부 디스플레이, 버튼, 불필요한 발광 표시, 그리고 대화를 방해하는 물리적 알림 요소를 과감히 제거했습니다.",
-      "겉으로 보이는 것은 오직 정교하게 세공된 7.5mm 플랫 브러시드 커플링뿐입니다. 기술은 손가락 안쪽 보이지 않는 곳에서 조용히 기록을 이어가고, 식탁 위에는 오직 서로의 눈빛과 목소리만 남깁니다."
+    "slug": "when-a-tiny-change-in-tone-suddenly-hurts",
+    "num": "04",
+    "category": "talk",
+    "readMin": 7,
+    "date": "2026. 12",
+    "img": "maison-journal-02.webp",
+    "heroCaptionKo": "오후의 빛이 비스듬히 스미는 실내. 마음에도 쉬어 갈 그늘이 필요하다.",
+    "heroCaptionEn": "Slanted afternoon light in a quiet room — every mind needs shade to recover.",
+    "titleKo": "사소한 말투 하나에 서운해지는 날의 비밀",
+    "titleEn": "The Secret Behind Days When a Tiny Shift in Tone Hurts",
+    "deckKo": "평소라면 웃어넘겼을 농담이나 짧은 대답에 유독 마음이 다치는 날, 문제는 우리의 성격이 아니라 바닥난 마음의 체력일지 모릅니다.",
+    "deckEn": "When a harmless remark stings, the culprit is rarely character — it is an exhausted mind running low on margin.",
+    "quoteKo": "다정한 말투도 결국 몸과 마음의 체력에서 나옵니다. 서로의 여유가 바닥난 밤에는 결론을 내리기보다 숨을 먼저 골라야 합니다.",
+    "quoteEn": "Tenderness runs on physical margin; on depleted nights, pause the verdict and rest first.",
+    "sectionsKo": [
+      {
+        "heading": "어제는 괜찮았던 말이 오늘은 아픈 이유",
+        "paras": [
+          "연애를 하다 보면 스스로도 이해하기 어려운 순간을 마주합니다. 지난주에는 분명 웃으며 넘겼던 연인의 장난스러운 말투가 오늘은 유독 가시처럼 느껴지고, ‘응, 알겠어’라는 짧은 대답 하나에 온종일 기분이 가라앉는 날이 그렇습니다. 머릿속으로는 ‘내가 왜 이렇게 속이 좁아졌지’ 하고 자책하면서도, 서운한 감정은 쉽게 가라앉지 않아 결국 밤늦게 날 선 말을 꺼내게 됩니다.",
+          "우리가 흔히 성격 차이나 애정의 문제로 돌리는 이런 다툼의 상당수는 사실 아주 현실적인 생리 현상에서 비롯됩니다. 우리 뇌에서 감정을 조절하고 상대의 입장을 헤아리는 앞부분(전두엽)은 하루 동안 쓸 수 있는 에너지가 정해져 있기 때문입니다.",
+          "아침부터 까다로운 의사결정을 내리고, 상사나 고객의 눈치를 살피고, 시끄러운 출퇴근길을 견디느라 이 에너지를 모두 써버린 저녁에는 누구나 마음의 완충 장치가 얇아집니다. 심리학에서는 이를 ‘자아 고갈’, 쉽게 말해 마음의 근육이 방전된 상태라고 부릅니다."
+        ],
+        "figure": {
+          "img": "maison-journal-09.webp",
+          "caption": "창가에 맺힌 빗방울과 도시의 야경. 하루 종일 애쓴 뇌가 가장 피로해지는 밤 시간대."
+        }
+      },
+      {
+        "heading": "밤 열한 시의 진지한 대화가 위험한 까닭",
+        "paras": [
+          "마음의 배터리가 방전된 상태에서 시작하는 밤 열한 시의 ‘우리 얘기 좀 해’는 그래서 위험합니다. 서로를 이해하고 배려할 에너지가 남아 있지 않다 보니, 평소라면 부드럽게 걸러냈을 단어들이 날것 그대로 튀어나오고 상대의 표정 역시 실제보다 훨씬 공격적으로 읽히기 때문입니다.",
+          "오래 함께하며 지혜를 터득한 커플들에게는 공통된 약속이 하나 있습니다. 둘 중 한 사람이라도 몸이 유독 지쳐 있거나 밤이 너무 깊었을 때는, 관계에 대한 중요한 결론을 다음 날 아침 이후로 미룬다는 원칙입니다. 문제를 회피하는 것이 아니라, 서로를 다치게 하지 않을 최소한의 체력이 돌아올 때까지 대화를 아껴 두는 것입니다.",
+          "신기하게도 그날 밤에는 당장 끝장을 보지 않으면 큰일 날 것 같던 서운함도, 푹 자고 일어나 따뜻한 아침 햇살 아래서 다시 돌아보면 절반 이상 부드러워져 있는 경우가 많습니다.",
+          "특히 한국처럼 출퇴근 시간이 길고 하루 동안 주고받는 메신저 알림이 많은 환경에서는 저녁 여덟 시만 넘어도 누구나 마음의 여유분이 바닥나기 쉽습니다. 내 의지가 약해서도, 상대를 덜 아껴서도 아닙니다. 그저 오늘 하루를 성실하게 버텨낸 두 사람의 뇌가 이제는 잠시 전원을 낮추어 달라고 조용히 신호를 보내고 있는 것입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-13.webp",
+          "caption": "아침 바람에 흔들리는 얇은 커튼. 하룻밤의 깊은 휴식만으로도 어제의 서운함은 한결 가벼워진다."
+        }
+      },
+      {
+        "heading": "말 대신 숨을 고르며 밤을 건너는 법",
+        "paras": [
+          "서운한 마음이 올라오는 밤일수록 길게 메시지를 치거나 날 선 질문을 던지기 전에, 잠시 휴대폰 자판에서 손을 떼고 내 호흡과 맥박이 얼마나 가빠져 있는지 들여다보는 여유가 필요합니다.",
+          "사이가 밤 시간대의 경험으로 긴 채팅창 대신 ‘함께 호흡하기’를 제안하는 이유도 같습니다. 지친 밤에는 옳고 그름을 가리는 백 마디 말보다, 예순 초 동안 천천히 숨을 맞추며 서로의 긴장을 내려놓는 일이 두 사람을 훨씬 안전하게 지켜 주기 때문입니다.",
+          "혹시 오늘 밤 유독 상대의 짧은 말투가 서운하게 걸린다면, 서운함을 따져 묻는 대신 따뜻한 물로 샤워를 하고 불을 조금 일찍 낮추어 보세요. 내일 아침 맑아진 눈으로 다시 마주했을 때에도 여전히 하고 싶은 말이 남아 있다면, 그때 차분한 목소리로 꺼내도 결코 늦지 않습니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Controlled experiments by Przybylski & Weinstein (2013) revealed that the mere visibility of a personal digital device on a table measurably lowers perceived empathy and conversational depth — even when no notification arrives. A wrist screen lighting up mid-sentence breaks intimacy in half a second.",
-      "A wearable meant to bring two people closer should never interrupt them when they finally sit face to face. From day one, SAI removed every outward display, button, and distracting visual alert from the ring's exterior.",
-      "What remains on the hand is pure, understated flat-brushed couple jewelry — leaving your eyes entirely for the person across from you."
+    "sectionsEn": [
+      {
+        "heading": "Why Yesterday's Joke Feels Sharp Today",
+        "paras": [
+          "Every couple knows the bafflement of feeling wounded by a casual 'Got it' or playful tease that would have made them smile a week earlier.",
+          "Often what looks like a relationship flaw is simply mental depletion. The part of the brain that regulates emotion and reads generous intent runs on finite daily fuel.",
+          "After hours of decisions, commutes, and social friction, our emotional shock absorbers wear thin by late evening."
+        ],
+        "figure": {
+          "img": "maison-journal-09.webp",
+          "caption": "Raindrops against evening glass — late hours are rarely kind to tired minds."
+        }
+      },
+      {
+        "heading": "Why Midnight Debates Rarely Heal",
+        "paras": [
+          "Starting a heavy relationship talk at 11 p.m. on empty reserves turns small misunderstandings into lasting bruises.",
+          "Wise couples share a quiet rule: when either person is depleted late at night, serious conclusions wait until morning.",
+          "After genuine sleep, half of what felt urgent at midnight softens in daylight."
+        ],
+        "figure": {
+          "img": "maison-journal-13.webp",
+          "caption": "Morning light through sheer linen, when perspective quietly returns."
+        }
+      },
+      {
+        "heading": "Breathing Across a Fragile Night",
+        "paras": [
+          "Before typing a sharp paragraph, noticing a racing pulse offers a gentle chance to pause.",
+          "Sixty seconds of shared slow breathing protects two tired people far better than a late-night debate.",
+          "If a brief reply stings tonight, try a warm shower and dimmed lights first — whatever still matters tomorrow morning can be spoken with a far gentler voice."
+        ]
+      }
     ],
-    saiTag: "SAI RING · SCREENLESS DESIGN",
-    saiTitleKo: "리서치를 경험으로: 화면 0개, 알림 소음 0데시벨의 순수 주얼리",
-    saiTitleEn: "Translated into SAI: Zero Screens, Zero Interruptions",
-    saiDescKo: "SAI Ring의 외면에는 어떠한 화면이나 불빛도 드러나지 않습니다. 함께 있는 시간에는 온전히 서로에게만 집중할 수 있도록 침묵으로 설계했습니다.",
-    saiDescEn: "With zero outward displays or flashing LEDs, SAI Ring stays invisible to the moment whenever you are together."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "selective-sharing-and-healthy-autonomy",
-    num: "05",
-    category: "synchrony",
-    readMin: 5,
-    date: "2026. 11",
-    img: "maison-look-01-morning.webp",
-    titleKo: "친밀감은 왜 선택적 개방에서 자라는가",
-    titleEn: "Why Lasting Intimacy Grows from Chosen Openness, Never Surveillance",
-    deckKo: "자율성(Autonomy)과 연결성(Relatedness)이 공존할 때 관계 만족도가 가장 높아진다는 심리학 연구와 SAI의 선택 공유 원칙.",
-    deckEn: "Self-Determination Theory in romantic relationships explains why voluntary, granular sharing builds deeper trust than mandatory transparency.",
-    citeKo: "Knee, C. R., Lonsbary, C., Canevello, A., & Patrick, H. (2005); Reis, H. T., & Shaver, P. Interpersonal process model of intimacy & autonomy.",
-    citeEn: "Knee et al. (2005); Reis & Shaver. Autonomy support and voluntary self-disclosure in close relationships.",
-    quoteKo: "가까워진다는 것은 서로의 방 문고리를 없애는 일이 아니라, 기꺼이 열어두고 싶은 창문을 스스로 고르는 일입니다.",
-    quoteEn: "True closeness never removes the door to one's own room; it lets each person choose which window to open.",
-    bodyKo: [
-      "커플 앱이나 공유 서비스를 망설이게 만드는 가장 흔한 이유는 ‘모든 일거수일투족이 실시간으로 감시당하는 듯한 피로감’입니다. 관계 심리학의 자기결정이론(Self-Determination Theory)은 연인 사이에서 친밀감(Relatedness)만큼이나 개인의 자율성(Autonomy)이 존중받을 때 가장 안정적이고 깊은 애착이 형성된다고 설명합니다.",
-      "강제로 모든 데이터를 열어두는 구조는 결국 방어적인 태도를 낳지만, 내가 원하는 항목을 스스로 켜서 건네는 ‘자발적 개방(Voluntary Self-Disclosure)’은 오히려 상대에게 신뢰와 다정함의 표현으로 전달됩니다.",
-      "그래서 SAI는 처음 연결하는 순간부터 ‘수면’, ‘걸음’, ‘심박’ 각각의 공유 여부를 본인이 직접 선택하도록 설계했습니다. 컨디션이 유독 무거운 날에는 잠시 공유를 쉬어갈 수도 있습니다. 서로의 여백을 지켜줄 때, 이어지는 기록도 오래도록 편안할 수 있기 때문입니다."
+    "slug": "why-the-closest-couples-do-not-share-everything",
+    "num": "05",
+    "category": "talk",
+    "readMin": 7,
+    "date": "2026. 11",
+    "img": "maison-journal-06.webp",
+    "heroCaptionKo": "고요한 저녁의 독립된 공간. 각자의 방이 온전할 때 두 사람의 연결도 건강해진다.",
+    "heroCaptionEn": "A calm private room at dusk — healthy connection begins with unhurried personal space.",
+    "titleKo": "가까운 사이일수록 모든 것을 공유하지 않아야 하는 이유",
+    "titleEn": "Why the Closest Couples Choose Not to Share Everything",
+    "deckKo": "투명함이 곧 사랑의 증거라는 오해를 내려놓을 때, 연인 사이에는 감시 대신 자발적인 다정함이 자라납니다.",
+    "deckEn": "Letting go of the myth that total exposure equals love makes room for voluntary tenderness.",
+    "quoteKo": "내가 원할 때 문을 열 수 있고 원할 때 조용히 닫을 수 있다는 믿음이 있을 때, 우리는 가장 기꺼이 서로에게 다가갑니다.",
+    "quoteEn": "We step closest to one another when we know we are always free to close the door and rest alone.",
+    "sectionsKo": [
+      {
+        "heading": "모든 것을 보여줘야만 안심이 될까",
+        "paras": [
+          "실시간 위치를 공유하는 앱부터 서로의 일정표와 사진첩을 낱낱이 연동하는 서비스까지, 요즘 연인들을 위한 디지털 도구들은 하나같이 ‘더 투명하게, 더 남김없이 보여줄 것’을 권합니다. 처음에는 서로 숨기는 것이 없다는 믿음의 표현처럼 시작하지만, 시간이 지날수록 묘한 피로감을 호소하는 커플들이 적지 않습니다.",
+          "친구를 만나거나 혼자 조용히 산책을 할 때도 ‘왜 거기에 멈춰 있었어?’, ‘어제 몇 시에 잤길래 기록이 이래?’ 같은 질문이 뒤따르기 시작하면, 다정한 관심이 어느새 해명해야 하는 숙제로 변질되기 때문입니다. 사랑해서 연결한 도구가 역설적이게도 두 사람 사이의 숨통을 조이는 셈입니다.",
+          "아무리 깊이 사랑하는 연인이라 해도 두 사람은 서로 다른 속도와 생활 습관을 가진 독립된 개인입니다. 혼자 멍하니 음악을 듣고 싶은 밤도 있고, 아무에게도 컨디션을 들키지 않고 조용히 지나가고 싶은 날도 있게 마련입니다."
+        ],
+        "figure": {
+          "img": "maison-look-01-morning.webp",
+          "caption": "아침 빛이 머무는 혼자만의 침실 창가. 각자의 고요한 시간이 지켜질 때 만남은 더 반가워진다."
+        }
+      },
+      {
+        "heading": "자율성과 친밀감은 반대가 아니라 한 쌍입니다",
+        "paras": [
+          "심리학의 대표적인 연구 중 ‘자기결정이론’이라는 개념이 있습니다. 사람이 어떤 관계 안에서 진짜 행복을 느끼려면 두 가지 욕구가 동시에 채워져야 한다는 설명입니다. 하나는 사랑하는 사람과 깊이 연결되어 있다는 ‘친밀감’이고, 다른 하나는 내 삶과 선택을 내가 스스로 결정하고 있다는 ‘자율성’입니다.",
+          "많은 사람이 친밀해지려면 개인의 영역을 포기해야 한다고 생각하지만, 실제 커플들을 조사해 보면 결과는 정반대였습니다. 상대가 내 사적인 공간과 선택권을 존중해 줄 때, 사람들은 오히려 방어심을 내려놓고 자신의 속마음과 일상을 훨씬 더 기꺼이 공유했습니다. 억지로 열려 있는 창문보다 내가 직접 손잡이를 돌려 여는 창문으로 더 따뜻한 바람이 들어오는 것과 같습니다.",
+          "그래서 좋은 커플 서비스는 두 사람 사이의 벽을 무작정 허무는 도구가 아니라, 예의 바른 노크와 부드러운 커튼을 함께 마련해 주는 도구여야 합니다.",
+          "오래 함께하면서도 늘 서로에게 산뜻한 호기심을 잃지 않는 커플들을 가까이서 살펴보면 이 균형을 참 잘 지킵니다. 함께할 때는 누구보다 다정하게 눈을 맞추지만, 각자 친구를 만나거나 혼자 취미에 몰두하는 시간에는 굳이 시시콜콜 확인하려 들지 않습니다. 역설적이게도 그 믿음직한 여백 덕분에 다시 만났을 때 나눌 새로운 이야기들이 마르지 않고 샘솟습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-11.webp",
+          "caption": "미술관의 넓은 여백 속에서 나란히 작품을 바라보는 두 사람."
+        }
+      },
+      {
+        "heading": "내가 건네고 싶은 만큼만 여는 스위치",
+        "paras": [
+          "사이가 처음 설계될 때부터 가장 중요한 원칙으로 삼은 것도 ‘선택적 공유’였습니다. 수면, 걸음, 심박 세 가지 기록 모두 처음부터 강제로 묶여 있지 않고, 내가 공유하고 싶은 항목만 직접 켜고 끌 수 있도록 분리되어 있습니다.",
+          "혼자만의 차분한 휴식이 필요한 날에는 연인과의 연결을 끊지 않고도 잠시 공유만 쉬어 갈 수 있습니다. 모든 것을 24시간 들여다보지 않아도 괜찮다는 성숙한 여유, 그리고 내가 건네고 싶을 때 기쁜 마음으로 내어주는 기록이야말로 오래가는 연인들이 지키는 가장 품위 있는 거리입니다.",
+          "사랑은 상대의 모든 시간을 내 손안에 쥐고 확인하는 일이 아니라, 보이지 않는 시간 동안에도 상대가 자기만의 리듬으로 잘 지내고 있을 것이라 기꺼이 믿어 주는 일에 가깝습니다. 문을 잠글 권리가 보장된 방에서만 가장 솔직한 초대가 시작됩니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Many couples hesitate to adopt shared digital tools out of an instinctive resistance to 24/7 surveillance. Relationship research rooted in Self-Determination Theory confirms that intimacy thrives only alongside personal autonomy.",
-      "Mandatory, all-or-nothing transparency breeds fatigue, whereas voluntary self-disclosure — choosing what to open and when — strengthens felt security and mutual respect.",
-      "In SAI, sleep, daily steps, and heart rate each carry an independent sharing toggle under your control, with the freedom to pause anytime. Protecting personal breathing room is what makes shared data feel like a gift."
+    "sectionsEn": [
+      {
+        "heading": "When Constant Transparency Turns Into Fatigue",
+        "paras": [
+          "Many modern couple apps equate closeness with total visibility — live GPS pins, minute-by-minute logs, and uninterrupted exposure. What starts as trust can quietly turn into an obligation to explain every quiet detour.",
+          "Even deeply devoted partners remain two distinct individuals who sometimes need an unrecorded walk or an unexamined night alone.",
+          "When care begins to feel like inspection, warmth naturally retreats."
+        ],
+        "figure": {
+          "img": "maison-look-01-morning.webp",
+          "caption": "Morning sunlight in one's own room — solitude preserved makes reunion sweeter."
+        }
+      },
+      {
+        "heading": "Autonomy and Closeness Grow Together",
+        "paras": [
+          "In psychology, Self-Determination Theory shows that thriving relationships require both relatedness and personal autonomy at the same time.",
+          "Couples who respect each other's private boundaries end up sharing far more willingly than couples bound by mandatory openness.",
+          "A window opened by choice always lets in gentler air than a door taken off its hinges."
+        ],
+        "figure": {
+          "img": "maison-journal-11.webp",
+          "caption": "Standing side by side with generous room to breathe inside a quiet Seoul gallery."
+        }
+      },
+      {
+        "heading": "Switches Opened Only by Choice",
+        "paras": [
+          "Every rhythm in SAI — sleep, steps, and pulse — has its own independent switch, along with a gentle pause whenever quiet space is needed.",
+          "Sharing what you wish, out of affection rather than obligation, keeps love dignified and light.",
+          "Love is never about holding every hour of your partner's day in plain view; the truest invitation always comes from a room whose door you are free to close."
+        ]
+      }
     ],
-    saiTag: "SAI APP · 선택 공유 아키텍처",
-    saiTitleKo: "리서치를 경험으로: 수면 · 걸음 · 심박 항목별 독립 공유 스위치",
-    saiTitleEn: "Translated into SAI: Granular Per-Metric Sharing Controls",
-    saiDescKo: "내가 켠 기록만 연인의 ‘우리 홈’에 표시되며, 언제든 설정에서 개별 항목을 켜고 끄거나 일시 정지할 수 있습니다.",
-    saiDescEn: "Only the metrics you explicitly enable appear in your partner's Us Home, with instant per-metric toggles anytime."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "physiology-of-six-breaths-per-minute",
-    num: "06",
-    category: "sleep",
-    readMin: 4,
-    date: "2026. 10",
-    img: "maison-journal-06.webp",
-    titleKo: "백 마디 말보다 먼저 닿는 예순 초의 호흡",
-    titleEn: "The Cardiorespiratory Science of Slow 4–6 Second Paced Breathing",
-    deckKo: "들숨보다 날숨을 길게 가져가는 호흡 리듬이 미주신경과 심박변이도(HRV)에 일으키는 즉각적인 생리적 변화.",
-    deckEn: "How extending exhalation relative to inhalation stimulates vagal tone and gently lowers elevated evening heart rates.",
-    citeKo: "Russo, M. A., Santarelli, D. M., & O'Rourke, D. (2017); Laborde, S. et al. (2022). Slow-paced breathing, respiratory sinus arrhythmia, and vagal regulation.",
-    citeEn: "Russo et al. (2017); Laborde et al. (2022). Physiological effects of slow breathing at ~6 breaths per minute with prolonged exhalation.",
-    quoteKo: "네 초 동안 들이마시고 여섯 초 동안 천천히 비워내는 숨결 속에서, 가팔랐던 하루의 맥박은 제자리를 찾습니다.",
-    quoteEn: "In four seconds of gentle inhale and six seconds of unhurried exhale, an overworked pulse remembers how to rest.",
-    bodyKo: [
-      "우리의 심장은 시계추처럼 똑같은 간격으로 뛰지 않습니다. 숨을 들이마실 때는 심박이 미세하게 빨라지고, 숨을 길게 내쉴 때는 미주신경(Vagus Nerve)을 통해 아세틸콜린이 분비되며 심박이 차분히 느려집니다. 호흡성 동성 부정맥(RSA)이라 불리는 이 자연스러운 파동이 원활할수록 우리의 몸은 스트레스로부터 빠르게 회복합니다.",
-      "호흡 생리학 연구들은 분당 약 6회 호흡, 특히 들숨(4초)보다 날숨(6초)을 길게 유지하는 리듬이 교감신경의 과각성을 낮추고 심박 안정화를 유도하는 데 가장 효과적임을 보여줍니다.",
-      "유난히 지친 밤이나 사소한 일로 마음이 복잡해진 저녁, 긴 말로 감정을 해명하려 애쓰기보다 두 사람이 함께 4초 들숨·6초 날숨의 파동을 따라가 보세요. 몸의 긴장이 먼저 내려앉으면, 마음의 여유도 자연스레 뒤따라옵니다."
+    "slug": "someone-whose-breathing-feels-calm-beside-you",
+    "num": "06",
+    "category": "talk",
+    "readMin": 6,
+    "date": "2026. 11",
+    "img": "maison-journal-17.webp",
+    "heroCaptionKo": "나무 그늘 아래 나란히 앉은 오후. 아무 말을 하지 않아도 어색하지 않은 순간이 찾아온다.",
+    "heroCaptionEn": "Sitting side by side under afternoon trees, where silence needs no filling.",
+    "titleKo": "말을 잘하는 사람보다 옆에서 호흡이 편안한 사람",
+    "titleEn": "More Than Clever Words, Someone Whose Breath Feels Calm Beside You",
+    "deckKo": "연애 초반의 화려한 대화보다 오래 남는 건, 나란히 앉아 침묵할 때 두 사람의 숨과 맥박이 조용히 닮아가는 감각입니다.",
+    "deckEn": "After early sparks settle, love deepens when two people sit in silence and find their breathing quietly aligned.",
+    "quoteKo": "내 사람이라는 확신은 심장이 터질 듯 뛰는 순간보다, 그 사람 곁에 가면 유독 내 숨이 깊고 편안해지는 순간에 찾아옵니다.",
+    "quoteEn": "Certainty often arrives not when your heart races, but when your breathing grows noticeably deeper beside someone.",
+    "sectionsKo": [
+      {
+        "heading": "침묵이 어색하지 않아지는 계절",
+        "paras": [
+          "누군가를 처음 알아가는 시기에는 대화의 공백을 메우려 애쓰게 됩니다. 어색한 정적이 흐를까 봐 미리 재미있는 주제를 준비해 가고, 상대의 말에 재치 있게 대답하느라 집으로 돌아오는 길이면 입가와 어깨가 뻐근해지기도 합니다. 그 시절의 설렘은 반짝이고 아름답지만, 동시에 꽤 많은 긴장을 동반합니다.",
+          "그러다 계절이 한두 번 바뀌고 관계가 깊어지면 신기한 변화가 찾아옵니다. 카페 창가에 나란히 앉아 각자 창밖을 보거나, 차 안에서 음악만 틀어 둔 채 십여 분 동안 아무 말을 하지 않아도 전혀 불안하지 않은 순간입니다. ‘무슨 말이라도 해야 하나’ 싶던 긴장이 사라지고, 옆 사람의 숨소리가 마치 내 방의 익숙한 시계 소리처럼 편안하게 느껴집니다.",
+          "흔히 많은 사람이 ‘이 사람과 있으면 참 편하다’고 표현하는 이 감각은 단순한 기분 탓이 아닙니다. 실제로 두 사람의 몸속에서 일어나는 아주 정교한 생리적 변화의 결과입니다."
+        ],
+        "figure": {
+          "img": "maison-look-02-together.webp",
+          "caption": "가볍게 맞닿은 두 손. 말보다 먼저 서로의 온도와 박자를 알아차린다."
+        }
+      },
+      {
+        "heading": "두 개의 시계추가 같은 속도로 흔들릴 때",
+        "paras": [
+          "미국 데이비스 캘리포니아 대학교 연구진이 실제 연인 커플들을 조용한 방에 마주 앉히고 아무 대화도 나누지 않게 한 뒤 호흡과 심장 박동을 측정한 실험이 있습니다. 놀랍게도 연인들은 말을 한마디도 섞지 않았는데도, 몇 분이 지나자 숨을 들이쉬고 내쉬는 주기와 심박의 오르내림이 마치 약속이나 한 것처럼 비슷한 물결을 그리기 시작했습니다. 연구진이 임의로 짝지어 앉힌 낯선 남녀 사이에서는 나타나지 않은 현상이었습니다.",
+          "벽에 나란히 걸어 둔 두 개의 괘종시계가 미세한 진동을 주고받으며 결국 같은 박자로 움직이게 되는 것처럼, 깊이 신뢰하는 연인의 몸은 서로를 가장 안전한 기준점으로 삼아 리듬을 맞춥니다. 심리생리학에서는 이를 ‘생체 동조’, 풀어서 말하면 두 몸이 서로의 평온함을 닮아가는 현상이라고 부릅니다.",
+          "그래서 진짜 좋은 관계는 내 심장을 늘 불안하게 요동치게 만드는 관계가 아니라, 세상의 소음 속에서 가빠졌던 내 호흡이 그 사람 옆에만 가면 스르르 제 속도를 되찾는 관계에 가깝습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-04.webp",
+          "caption": "햇살 속을 같은 보폭으로 걷는 발걸음. 편안한 관계에는 고유의 속도가 있다."
+        }
+      },
+      {
+        "heading": "떨어져 있는 밤에도 서로의 기준점이 되어 주기",
+        "paras": [
+          "아쉬운 점은 결혼 전 각자의 집에서 지내는 커플들에게는 가장 피로가 깊은 평일 밤마다 이 편안한 공명이 비어 있다는 것입니다. 함께 있을 때처럼 옆 사람의 숨결을 바로 느낄 수 없기 때문입니다.",
+          "사이 앱의 ‘함께 호흡하기’는 멀리 떨어져 있는 두 사람의 화면 위에 서로의 실시간 심박 흐름과 부드러운 호흡 빛을 함께 띄웁니다. 각자의 침대 맡에서 들숨 네 초, 날숨 여섯 초의 속도에 몸을 맡기다 보면, 비록 방은 떨어져 있어도 나란히 앉아 쉬던 오후의 그 편안한 박자가 다시 두 사람 사이에 조용히 찾아옵니다.",
+          "화려한 말주변이나 매주 새로운 이벤트로 긴장을 늦추지 못하게 만드는 설렘은 계절이 바뀌면 조금씩 옅어지기 마련입니다. 하지만 그 사람 옆에 앉기만 해도 어깨에서 힘이 빠지고 숨이 고르게 깊어지는 감각은 해가 갈수록 더 단단한 위안이 되어 줍니다. 오늘 밤에도 각자의 자리에서 고른 숨을 나누며 하루를 편안히 내려놓으시기를 바랍니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "A healthy heart subtly accelerates on inhalation and slows during exhalation via vagal nerve pathways — a phenomenon known as respiratory sinus arrhythmia (RSA).",
-      "Clinical psychophysiology studies consistently show that breathing around six cycles per minute, particularly pairing a 4-second inhale with a longer 6-second exhale, maximizes vagal tone and eases sympathetic tension.",
-      "When an evening feels overwhelming, guiding two people through this exact 4s–6s cadence settles physiological arousal first, making space for gentler conversation afterward."
+    "sectionsEn": [
+      {
+        "heading": "When Silence Stops Feeling Awkward",
+        "paras": [
+          "On early dates, we work hard to fill every quiet second with clever stories. It is thrilling, yet subtly exhausting.",
+          "Months later, a gentler milestone arrives: sitting side by side in a café or car for ten quiet minutes without the slightest urge to force conversation.",
+          "That feeling of 'I can finally exhale around this person' is more than a metaphor — it is a measurable shift inside the body."
+        ],
+        "figure": {
+          "img": "maison-look-02-together.webp",
+          "caption": "Two hands resting close, sensing tempo without words."
+        }
+      },
+      {
+        "heading": "Two Pendulums Finding One Tempo",
+        "paras": [
+          "Researchers at UC Davis observed romantic partners sitting together in silence and found their breathing cycles and heart rates naturally converging into a shared wave — something strangers seated together never showed.",
+          "Like two wall clocks gradually swinging in unison, trusted partners act as steady anchors for each other's nervous systems.",
+          "Lasting love is less about a racing heart and more about finding the person beside whom your breath slows down."
+        ],
+        "figure": {
+          "img": "maison-journal-04.webp",
+          "caption": "Unrushed footsteps sharing the same afternoon cadence."
+        }
+      },
+      {
+        "heading": "Sharing That Calm From Separate Rooms",
+        "paras": [
+          "On weeknights apart, Breathe Together brings that quiet resonance onto one screen — letting two people follow a gentle four-second inhale and six-second exhale as their live pulses settle side by side.",
+          "Cleverness fades with passing seasons, while the quiet relief of breathing deeper beside one person only grows steadier with time."
+        ]
+      }
     ],
-    saiTag: "SAI APP · 클래식 & 밸런스 호흡",
-    saiTitleKo: "리서치를 경험으로: 들숨 4초 · 날숨 6초 과학적 호흡 가이드",
-    saiTitleEn: "Translated into SAI: Scientifically Paced 4s–6s Breath Guides",
-    saiDescKo: "SAI의 호흡 프로그램은 호흡 생리학에 기반한 들숨·날숨 비율과 두 사람의 실시간 심박 피드백을 결합해 짧고 깊은 이완을 돕습니다.",
-    saiDescEn: "SAI pairs evidence-based inhale/exhale ratios with dual live heart-rate feedback so calm becomes visibly tangible."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "ambient-presence-across-separate-weekdays",
-    num: "07",
-    category: "distance",
-    readMin: 5,
-    date: "2026. 10",
-    img: "maison-journal-03.webp",
-    titleKo: "떨어져 지내는 평일 닷새가 주말의 만남을 더 단단하게 만드는 조건",
-    titleEn: "Ambient Presence: Staying Gently Connected Across Five Busy Weekdays",
-    deckKo: "비동거 커플의 ‘배경적 현존감(Ambient Awareness)’이 관계 안정감에 미치는 역할과, 연락의 양보다 중요한 리듬의 공유.",
-    deckEn: "How subtle, non-intrusive awareness of a partner's daily rhythm sustains closeness without phone fatigue during separate workweeks.",
-    citeKo: "Levordashka, A., & Utz, S. (2016); Stafford, L., & Merolla, A. J. Ambient awareness and relational maintenance in non-cohabiting couples.",
-    citeEn: "Levordashka & Utz (2016); Stafford & Merolla. Ambient presence and relational maintenance across physical separation.",
-    quoteKo: "끊임없이 메시지를 주고받지 않아도, 네가 오늘 잘 자고 활기차게 걷고 있다는 조용한 기척만으로 충분할 때가 있습니다.",
-    quoteEn: "Sometimes you need no conversation at all — only the quiet reassurance that the person you love slept deeply and is moving well through their day.",
-    bodyKo: [
-      "미디어 심리학에서는 끊임없는 직접 대화 없이도 상대의 일상 기척을 은은하게 느끼는 상태를 ‘배경적 현존감(Ambient Presence)’이라 부릅니다. 같은 공간에 있을 때 말없이 각자의 책을 읽으면서도 평온한 연결감을 느끼는 감각과 닮아 있습니다.",
-      "각자의 집에서 출퇴근하며 평일 닷새를 치열하게 보내는 커플들에게는 이 조용한 기척이 큰 위로가 됩니다. 매시간 안부 문자를 보내지 못해도, 아침에 눈을 떴을 때 상대가 7시간 넘게 푹 잤다는 사실, 오후에 바쁘게 걸음을 옮기고 있다는 사실이 잔잔한 배경음처럼 전해지기 때문입니다.",
-      "평일의 각기 다른 속도를 있는 그대로 이해하고 나면, 금요일 저녁 마주 앉는 순간의 대화는 ‘오늘 뭐 했어?’라는 피상적인 확인을 넘어 훨씬 깊고 다정한 이야기로 곧장 이어집니다."
+    "slug": "needing-time-to-cool-down-versus-resolving-right-away",
+    "num": "07",
+    "category": "talk",
+    "readMin": 7,
+    "date": "2026. 11",
+    "img": "maison-journal-08.webp",
+    "heroCaptionKo": "조금의 간격을 두고 걷는 오후의 길. 갈등을 푸는 속도도 사람마다 다르다.",
+    "heroCaptionEn": "Walking with a gentle interval along a sunlit wall — every person cools down at a different pace.",
+    "titleKo": "다툰 뒤 ‘생각할 시간’이 필요한 사람과 바로 풀고 싶은 사람",
+    "titleEn": "One Wants Space to Think, the Other Wants to Talk Right Now",
+    "deckKo": "싸운 뒤의 태도가 달라서 더 크게 다투는 커플들을 위하여. 침묵하는 사람의 심장 안에서는 어떤 일이 일어나고 있을까요.",
+    "deckEn": "Why clashes over how fast to make up hurt more than the original disagreement — and what happens inside a racing heart.",
+    "quoteKo": "잠시 멈추자는 말은 대화를 포기하겠다는 뜻이 아니라, 너에게 상처 주는 말을 하지 않기 위해 내 심장을 먼저 식히겠다는 약속일 때가 많습니다.",
+    "quoteEn": "Asking for twenty minutes of quiet is often not withdrawal, but a promise to cool a racing heart before speaking carelessly.",
+    "sectionsKo": [
+      {
+        "heading": "원래 다퉜던 이유보다 더 아픈 ‘화해 방식의 차이’",
+        "paras": [
+          "많은 커플이 처음에는 아주 사소한 약속 문제나 말실수로 다툼을 시작합니다. 그런데 대화가 길어질수록 정작 원래 주제는 사라지고, ‘왜 자꾸 말을 피하고 입을 닫아?’라는 답답함과 ‘지금은 감정이 격해져서 말하기 힘드니까 조금만 이따가 얘기하자’는 호소가 정면으로 부딪히곤 합니다.",
+          "바로 풀어야 마음이 놓이는 사람 눈에는 입을 다문 연인이 무책임하거나 나를 외면하는 것처럼 보입니다. 반대로 생각할 시간이 필요한 사람 입장에서는 당장 대답을 재촉받는 상황이 숨 막히는 압박으로 다가옵니다. 흔히 연애 심리에서 불안형과 회피형의 차이라고 부르는 이 장면은 사실 애정의 크기보다 ‘몸이 흥분을 가라앉히는 속도 차이’와 깊은 관련이 있습니다.",
+          "다툼이 시작되어 감정이 격해지면 우리 몸은 순식간에 위기 대응 모드로 바뀝니다. 맥박이 평소의 분당 육칠십 회에서 구십 회, 백 회 이상으로 빠르게 치솟고 귀가 먹먹해지며 시야가 좁아집니다."
+        ],
+        "figure": {
+          "img": "maison-journal-05.webp",
+          "caption": "빛과 그림자가 또렷이 나뉘는 건축적 공간. 과열된 감정에도 잠시 식어 갈 그늘이 필요하다."
+        }
+      },
+      {
+        "heading": "심박수가 백을 넘을 때 귀가 닫히는 이유",
+        "paras": [
+          "관계 연구자들은 갈등 도중 맥박이 급격히 빨라져 머릿속이 하얘지는 현상을 ‘생리적 홍수 상태’라고 부릅니다. 쉽게 비유하자면 마음속에 갑자기 큰물이 들이닥쳐, 상대의 말을 이해하고 공감하는 다리가 잠시 물에 잠겨버린 상태입니다.",
+          "이 상태에서는 아무리 논리적이고 다정한 말을 들어도 뇌가 이를 방어적으로만 해석합니다. ‘생각할 시간이 필요해’라며 잠시 자리를 피하거나 입을 다무는 사람 중 상당수는 상대를 무시해서가 아니라, 내 안의 이 거센 물살이 빠져나가 실수하지 않을 수 있을 때까지 스스로 브레이크를 밟고 있는 것입니다.",
+          "중요한 건 잠시 멈출 때 지켜야 할 작은 예의입니다. 무조건 연락을 끊고 사라지면 기다리는 사람은 버려진 듯한 불안을 느낍니다. 대신 ‘내가 지금 마음이 너무 급해져서 그러니, 삼십 분만 숨 좀 고르고 다시 연락할게’처럼 돌아올 시간을 분명히 약속해 주면 두 사람 모두 훨씬 안전하게 열기를 식힐 수 있습니다.",
+          "반대로 바로 대화를 풀고 싶어 하는 사람의 마음도 충분히 이해할 만합니다. 침묵이 길어질수록 ‘이러다 우리 사이가 영영 멀어지면 어쩌지’ 하는 두려움이 커지기 때문입니다. 결국 한 사람은 상처 주지 않으려 멈추고, 다른 한 사람은 멀어지지 않으려 다가서다 보니 속도가 어긋나는 것뿐입니다. 두 사람 모두 관계를 지키고 싶다는 마음만큼은 똑같습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-17.webp",
+          "caption": "같은 벤치에 앉아 잠시 먼 곳을 바라보는 시간. 열기가 가라앉아야 비로소 진심이 들린다."
+        }
+      },
+      {
+        "heading": "차분해진 맥박 위에서 다시 시작하는 대화",
+        "paras": [
+          "실제로 갈등 실험에서 약 이십 분에서 삼십 분 정도 조용히 깊게 숨을 쉬며 심박수를 원래의 평온한 수준으로 낮춘 뒤 대화를 재개한 커플들은, 그 자리에서 끝까지 말싸움을 이어간 커플들보다 훨씬 부드럽고 건설적으로 화해에 이르렀습니다.",
+          "다툼 뒤에 찾아오는 어색한 정적을 두려워하지 않아도 됩니다. 가팔랐던 숨과 맥박을 먼저 잔잔하게 가라앉히고 다시 마주 앉는 그 짧은 기다림이야말로, 서로를 아끼는 사람만이 내어줄 수 있는 가장 어른스러운 배려입니다.",
+          "다음번에 작은 다툼이 찾아오면 서로의 성격을 탓하기 전에 우리 둘만의 짧은 규칙 하나를 미리 정해 두면 어떨까요. 감정이 가빠질 때는 삼십 분만 각자 물을 마시고 깊게 숨을 고른 뒤 반드시 먼저 손 내밀기로 약속하는 것입니다. 그 작은 약속 하나가 불필요한 말실수로부터 두 사람을 든든하게 지켜 줍니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Communication researchers describe 'ambient presence' as the comforting peripheral sense of another person's wellbeing without active, interruptive dialogue — much like reading quietly in the same room.",
-      "For couples living apart through demanding weekdays, seeing that your partner rested well last night or is taking an afternoon walk offers steady warmth without adding notification pressure.",
-      "When separate weekdays are held in gentle context, weekend reunions skip superficial catch-up and begin immediately in deeper presence."
+    "sectionsEn": [
+      {
+        "heading": "When How You Make Up Hurts More Than Why You Fought",
+        "paras": [
+          "Countless arguments begin over something trivial, only to escalate when one partner wants to talk it through immediately while the other goes quiet and asks for time.",
+          "To the person seeking reassurance, silence looks like abandonment. To the person asking for space, immediate pressure feels overwhelming.",
+          "Often this clash reflects how differently two nervous systems handle sudden physiological arousal."
+        ],
+        "figure": {
+          "img": "maison-journal-05.webp",
+          "caption": "Light and calm geometry — overheated moments need space to settle."
+        }
+      },
+      {
+        "heading": "Why Empathy Shuts Down When the Heart Races",
+        "paras": [
+          "When conflict pushes heart rate past 95 or 100 beats per minute, psychologists describe the body as 'flooded' — empathy narrows and even gentle words sound defensive.",
+          "Stepping back for twenty minutes is often an effort not to say something regrettable while flooded.",
+          "The key is naming a clear return: promising 'Give me twenty minutes to catch my breath and I will call you right back' protects both partners."
+        ],
+        "figure": {
+          "img": "maison-journal-17.webp",
+          "caption": "Resting side by side until the heart returns to its natural pace."
+        }
+      },
+      {
+        "heading": "Returning to the Table With a Steadier Pulse",
+        "paras": [
+          "Couples who let their pulse return to baseline before resuming a difficult talk reach kinder, more lasting resolutions.",
+          "Waiting a quiet half hour for two hearts to cool is never avoidance — it is care.",
+          "Agreeing ahead of time on a thirty-minute pause — always paired with a clear promise to return — spares both hearts from words spoken in haste."
+        ]
+      }
     ],
-    saiTag: "SAI APP · 아침 · 낮 · 저녁 우리 홈",
-    saiTitleKo: "리서치를 경험으로: 시간대별 흐름에 맞춘 조용한 하루 브리핑",
-    saiTitleEn: "Translated into SAI: Time-Aware Morning, Day & Evening Views",
-    saiDescKo: "‘우리 홈’은 아침의 수면, 낮의 활동 걸음, 저녁의 심박 흐름을 시간대의 공기감에 맞추어 차분하게 보여줍니다.",
-    saiDescEn: "Us Home adapts gracefully from morning sleep to daytime steps and evening pulse, offering quiet ambient awareness all week."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "walking-side-by-side-and-date-memory",
-    num: "08",
-    category: "distance",
-    readMin: 4,
-    date: "2026. 10",
-    img: "maison-journal-04.webp",
-    titleKo: "나란히 걸을 때 두 사람의 걸음과 심박에 일어나는 일",
-    titleEn: "Side by Side: The Quiet Physiology of Walking Together on a Date",
-    deckKo: "연인과 나란히 걷는 산책이 정서적 개방성과 심박 리듬에 미치는 효과, 그리고 함께 걸은 길과 두근거림을 한 장의 기록으로 남기는 법.",
-    deckEn: "Why walking shoulder-to-shoulder unlocks effortless conversation and synchronized cadence, preserved as a shared keepsake.",
-    citeKo: "Zivotofsky, A. Z., & Hausdorff, J. M. (2007); Webb, C. E. et al. Interpersonal movement coordination and emotional openness during shared walks.",
-    citeEn: "Zivotofsky & Hausdorff (2007); Webb et al. Spontaneous interpersonal stride harmony and rapport during shared walking.",
-    quoteKo: "오랜만에 만나 나란히 걸은 두 시간 사십 분, 지도 위의 선과 두 사람의 심박이 그날의 온도를 기억합니다.",
-    quoteEn: "Two hours and forty minutes side by side — a traced path and two pulse lines holding the warmth of an autumn afternoon.",
-    bodyKo: [
-      "마주 보고 앉은 자리가 때로 긴장감을 만든다면, 나란히 같은 방향을 바라보며 걷는 산책은 사람의 마음을 가장 자연스럽게 무장 해제시킵니다. 실제로 두 사람이 호감을 느끼며 함께 걸을 때는 의식하지 않아도 걸음의 리듬이 조화를 이루고, 시각적 자극과 가벼운 유산소 움직임이 어우러져 평소보다 솔직하고 깊은 대화가 오갑니다.",
-      "하지만 즐거운 데이트가 끝난 뒤 사진첩에 남는 것은 카페의 디저트 사진 몇 장뿐인 경우가 많습니다. 정작 가장 행복했던 골목길 산책과 그때 두 사람의 설레던 심박의 흐름은 기억 속에만 흩어지곤 합니다.",
-      "SAI의 ‘함께 데이트하기’는 두 사람이 만나 함께 보낸 시간과 산책 경로, 걸음 수, 그리고 나란히 뛴 평균 심박을 한 장의 정제된 기록 카드로 엮어 공유 달력 위에 오래도록 남깁니다."
+    "slug": "reading-the-heart-behind-habitual-im-fine",
+    "num": "08",
+    "category": "talk",
+    "readMin": 6,
+    "date": "2026. 11",
+    "img": "maison-pdp-comfort.webp",
+    "heroCaptionKo": "리넨 위에 가만히 놓인 손과 반지. 말버릇보다 솔직한 것은 몸이 남기는 작은 흔적들이다.",
+    "heroCaptionEn": "A calm hand resting on linen — the body remembers what polite habits gloss over.",
+    "titleKo": "‘괜찮아’라는 습관 뒤에 숨은 마음 읽기",
+    "titleEn": "Reading the Quiet Truth Behind a Habitual ‘I’m Fine’",
+    "deckKo": "배려심이 깊은 사람일수록 자신의 힘듦을 가장 마지막에 말합니다. 씩씩한 연인의 안부를 조금 더 섬세하게 살피는 법.",
+    "deckEn": "Thoughtful partners are often the last to admit they are struggling — here is how to notice sooner.",
+    "quoteKo": "유독 씩씩하고 무던해 보이는 사람에게도, 묻지 않고 건네는 따뜻한 차 한 잔 같은 배려가 필요한 날이 있습니다.",
+    "quoteEn": "Even the steadiest partner has days when unasked-for gentleness means everything.",
+    "sectionsKo": [
+      {
+        "heading": "무던한 사람이 혼자 감당하는 것들",
+        "paras": [
+          "어느 커플에게나 상대적으로 더 무던하고 듬직해 보이는 쪽이 있습니다. 메뉴를 고를 때도 ‘네가 먹고 싶은 걸로 하자’고 웃어 주고, 야근이 겹친 주간에도 피곤한 내색 없이 데이트 장소에 먼저 나와 기다려 주는 사람입니다. 곁에 있는 연인은 그 한결같은 다정함에 기대어 편안함을 느끼곤 합니다.",
+          "하지만 무던한 사람이라고 해서 피로를 덜 느끼거나 상처를 받지 않는 것은 아닙니다. 어릴 때부터 남에게 폐를 끼치지 않는 것이 몸에 배었거나, 연인이 걱정하는 모습을 보기 싫어서 ‘괜찮아, 별일 아니야’라고 넘기는 습관이 깊게 자리 잡았을 뿐입니다.",
+          "이런 사람들은 몸살이 나거나 마음이 아주 지쳐 버린 뒤에야 뒤늦게 힘듦을 들키곤 합니다. 그러면 곁에 있던 연인은 ‘왜 진작 말하지 않았어’라며 속상해하지만, 정작 당사자조차 자신이 얼마나 지쳐 있었는지 미처 몰랐던 경우가 많습니다.",
+          "한국 사회에서는 유독 자신의 피로나 약한 모습을 드러내지 않고 묵묵히 해내는 태도를 미덕으로 여기는 분위기가 강합니다. 그러다 보니 가장 편해야 할 연인 사이에서조차 ‘내가 힘들다고 하면 상대방 어깨가 더 무거워지겠지’라며 속마음을 한 겹 접어 두는 사람들이 많습니다."
+        ],
+        "figure": {
+          "img": "maison-look-03-night.webp",
+          "caption": "창가에 기대어 하루를 정리하는 밤. 늘 든든하던 사람에게도 조용한 쉼표가 필요하다."
+        }
+      },
+      {
+        "heading": "며칠째 이어지는 작은 변화가 보내는 신호",
+        "paras": [
+          "사람의 컨디션은 어느 날 갑자기 무너지기보다 며칠에 걸쳐 잔잔한 예고편을 먼저 보냅니다. 평소보다 잠드는 시간이 자꾸 늦어지고 새벽에 자주 깨거나, 낮 동안의 걸음 수가 부쩍 줄어들고, 쉬고 있을 때의 기본 맥박이 사나흘 연속으로 평소보다 높게 유지되는 식입니다.",
+          "하루치 숫자만 딱 잘라 보면 별일 아닌 것처럼 지나치기 쉽지만, 일주일 남짓한 흐름을 나란히 이어 붙여 보면 ‘아, 이번 주에 이 사람이 무리하고 있구나’ 하는 맥락이 선명하게 드러납니다. 굳이 심각한 표정으로 캐묻지 않아도 먼저 알아차릴 수 있는 작은 힌트가 생기는 셈입니다.",
+          "배려란 거창한 해결책을 내놓는 일이 아닙니다. 이번 주말에는 사람 많은 번화가 대신 집 근처 조용한 공원을 천천히 걷자고 제안하거나, 일찍 들어가 푹 자라고 등을 토닥여 주는 작은 선택 하나면 충분합니다."
+        ],
+        "figure": {
+          "img": "maison-journal-13.webp",
+          "caption": "아침 햇살이 스미는 정갈한 창가. 깊은 휴식은 때로 긴 위로의 말보다 큰 힘이 된다."
+        }
+      },
+      {
+        "heading": "말하지 않아도 나를 살펴주는 사람이 있다는 안도감",
+        "paras": [
+          "늘 괜찮다고만 말하던 사람이 어느 날 ‘오늘 내가 좀 피곤해 보였어? 고마워’라며 웃을 때, 두 사람 사이의 신뢰는 한 뼘 더 깊어집니다. 내 상태를 일일이 설명하지 않아도 내 리듬을 조용히 살피고 아껴 주는 사람이 세상에 단 한 명 있다는 사실만큼 든든한 일은 없기 때문입니다.",
+          "사이가 지향하는 데이터는 차가운 건강 검진표가 아닙니다. 무던한 내 사람의 ‘괜찮아’ 뒤에 숨은 하루를 한발 먼저 헤아리게 돕는, 세상에서 가장 조용한 안부 편지입니다.",
+          "사랑하는 사람의 무던함을 당연하게 여기지 않는 일은 아주 작은 관심에서 시작됩니다. 오늘따라 연인의 걸음이 조금 느려 보이거나 밤잠이 얕았다면, 왜 피곤하냐고 캐묻는 대신 조용히 따뜻한 음료를 건네며 일찍 쉬자고 말해 주는 것. 그 말 없는 눈치챔이 씩씩한 사람의 마음을 가장 깊게 녹여 줍니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Walking shoulder-to-shoulder naturally softens self-consciousness, inviting deeper, unhurried conversation as two people move through a neighborhood at a shared pace.",
-      "Yet camera rolls mostly capture plated desserts or posed snapshots, missing the long twilight walk between them — often the truest part of the date.",
-      "SAI's Date Together preserves the duration, shared route, steps, and dual heart-rate rhythm of your time together as an understated keepsake card on your calendar."
+    "sectionsEn": [
+      {
+        "heading": "What Steady Partners Carry Alone",
+        "paras": [
+          "In nearly every relationship, one partner seems effortlessly steady — quick to smile, last to complain, always arriving early even after a punishing week.",
+          "Yet steadiness does not mean immunity to fatigue. Often it is simply a lifelong habit of saying 'I'm fine' so the person they love never has to worry.",
+          "By the time exhaustion finally shows, even they are surprised by how empty their tank has run."
+        ],
+        "figure": {
+          "img": "maison-look-03-night.webp",
+          "caption": "A quiet window at night — even the most dependable heart needs unasked-for care."
+        }
+      },
+      {
+        "heading": "Noticing Gentle Clues Across Several Days",
+        "paras": [
+          "Fatigue whispers before it shouts: slightly fragmented sleep across three nights, fewer daytime steps, a resting pulse lingering just above its usual calm.",
+          "Seen across a week rather than a single number, those subtle shifts offer a gentle cue to trade a crowded weekend plan for a slow walk and an early night."
+        ],
+        "figure": {
+          "img": "maison-journal-13.webp",
+          "caption": "Soft morning light — giving your partner room to rest deeply."
+        }
+      },
+      {
+        "heading": "The Relief of Being Quietly Looked After",
+        "paras": [
+          "Nothing deepens trust quite like realizing someone noticed you were tired without making you explain it.",
+          "In SAI, rhythm data exists not as a report card, but as a quiet prompt for tenderness.",
+          "Noticing a quiet dip in sleep or energy and offering an early, unhurried evening speaks louder than asking your partner to explain."
+        ]
+      }
     ],
-    saiTag: "SAI APP · 함께 데이트하기",
-    saiTitleKo: "리서치를 경험으로: 만남의 경로 · 시간 · 두 사람의 심박 리캡 카드",
-    saiTitleEn: "Translated into SAI: Shared Route, Steps & Dual-Pulse Keepsake",
-    saiDescKo: "두 사람이 함께 있는 시간 동안의 실시간 심박과 이동 경로를 기록하고, 산책·카페·데이트 등 그날의 이름으로 저장해 공유 카드로 간직합니다.",
-    saiDescEn: "Record your live dual BPM and walking route when you meet, then save and customize a clean editorial recap card."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "photos-keep-the-view-pulse-keeps-the-feeling",
-    num: "09",
-    category: "synchrony",
-    readMin: 4,
-    date: "2026. 10",
-    img: "maison-journal-01.webp",
-    titleKo: "사진은 풍경을 남기지만, 심박은 그날의 떨림을 남긴다",
-    titleEn: "Photos Keep the View; Heartbeat Keeps How the Moment Felt",
-    deckKo: "정서적 각성(Emotional Arousal)이 자전적 기억을 선명하게 각인시키는 원리와, 시간순 기록 달력이 연인의 서사를 쌓아 올리는 방식.",
-    deckEn: "Cognitive neuroscience of emotional arousal in autobiographical memory, and why pairing pulse with memory deepens nostalgia.",
-    citeKo: "McGaugh, J. L. (2004); Kensinger, E. A. (2009). Physiological arousal and vividness of emotional autobiographical memories.",
-    citeEn: "McGaugh (2004); Kensinger (2009). Autonomic arousal and the encoding of vivid personal memories.",
-    quoteKo: "지나간 달력 위 작은 점 하나를 누르면, 그날의 노을빛과 함께 104 bpm으로 뛰던 우리의 저녁이 다시 열립니다.",
-    quoteEn: "Tap a single quiet dot on last month's calendar, and the dusk light returns alongside the exact pulse of that evening.",
-    bodyKo: [
-      "뇌과학자 제임스 맥고(James McGaugh)와 엘리자베스 켄싱어(Elizabeth Kensinger)의 기억 연구에 따르면, 우리가 수년 뒤에도 유독 생생하게 떠올리는 기억들은 언제나 미세한 자율신경계의 떨림(심박의 변화와 정서적 각성)과 함께 부호화된 순간들입니다.",
-      "스마트폰 속 수만 장의 사진은 너무 쉽게 쌓이고 잊히지만, 그날의 짧은 한 줄 메모와 함께 기록된 두 사람의 심박수는 당시의 공기감과 설렘을 놀라울 만큼 구체적으로 되살려 줍니다.",
-      "SAI의 ‘순간’ 탭은 최상단 월간 캘린더 위에 둘이 함께 남긴 주황빛 기록과 내가 스스로를 돌아보며 남긴 개인 기록을 시간의 흐름대로 차곡차곡 쌓아, 두 사람만의 고유한 계절 연대기를 완성합니다."
+    "slug": "how-to-send-a-morning-text-when-your-partner-slept-poorly",
+    "num": "09",
+    "category": "sleep",
+    "readMin": 7,
+    "date": "2026. 11",
+    "img": "maison-look-01-morning.webp",
+    "heroCaptionKo": "아침 빛이 스며드는 각자의 침실. 따로 잠든 밤의 안부가 하루의 첫 인사를 바꾼다.",
+    "heroCaptionEn": "Morning light in one's own room — knowing how the night went softens the first hello.",
+    "titleKo": "어젯밤 잠을 설친 연인에게 아침 첫 카톡을 보내는 법",
+    "titleEn": "How to Send the First Morning Message After a Restless Night",
+    "deckKo": "각자의 집에서 눈을 뜨는 커플은 서로의 새벽을 볼 수 없습니다. 간밤의 잠을 알면 아침 첫마디의 온도가 달라집니다.",
+    "deckEn": "Couples living apart never see each other's 3 a.m. tossing — yet gentle morning context changes everything.",
+    "quoteKo": "어젯밤 네가 잠을 설쳤다는 사실을 알고 나면, 아침의 짧은 답장이 서운함이 아니라 오늘 하루를 응원하고 싶은 마음으로 읽힙니다.",
+    "quoteEn": "Knowing your partner had a restless night turns a brief morning reply from a slight into a reason for warmth.",
+    "sectionsKo": [
+      {
+        "heading": "따로 사는 연인들이 알 수 없는 새벽 세 시",
+        "paras": [
+          "결혼 전 각자의 집에서 생활하는 커플에게 밤 열두 시부터 아침 일곱 시까지의 시간은 서로가 볼 수 없는 빈칸으로 남아 있습니다. 어젯밤 분명 다정하게 ‘잘 자’ 하고 전화를 끊었는데, 정작 그 뒤에 상대방이 다음 날 발표 걱정 때문에 새벽 세 시까지 뒤척였는지, 유난히 얕은 잠에 시달리다 알람 소리에 겨우 눈을 떴는지는 알 길이 없습니다.",
+          "그 사정을 모른 채 아침 출근길에 밝은 목소리로 연락을 건넸다가 평소보다 짧고 무뚝뚝한 답장을 받으면 마음이 살짝 삐끗하기 쉽습니다. ‘아침부터 기분이 안 좋나? 어제 내가 한 말 때문인가?’ 하는 불필요한 추측이 꼬리를 물고, 상대 역시 잠이 덜 깨 머리가 무거운 상태에서 연인의 눈치까지 살펴야 하는 이중고를 겪습니다.",
+          "하루를 여는 첫 십 분의 공기가 삐걱거리면 출근길 내내 마음이 개운치 않습니다. 사소한 오해였을 뿐인데도 저녁에 다시 만날 때까지 어색한 기류가 이어지기도 합니다."
+        ],
+        "figure": {
+          "img": "maison-journal-13.webp",
+          "caption": "이른 아침 창가로 들어오는 빛. 잠의 깊이는 그날 하루의 마음 여유를 좌우한다."
+        }
+      },
+      {
+        "heading": "하룻밤의 수면 부족이 연인의 대화에 미치는 영향",
+        "paras": [
+          "미국 버클리 캘리포니아 대학교의 심리학 연구진이 연인들의 수면과 대화를 함께 추적한 실험이 있습니다. 결과는 매우 직관적이었습니다. 둘 중 한 사람만 전날 밤 잠을 설쳐도 다음 날 연인의 표정과 말투를 정확히 읽는 공감 능력이 뚜렷하게 떨어졌고, 고마움을 표현하는 횟수 역시 눈에 띄게 줄어들었습니다.",
+          "잠이 부족하면 우리 뇌는 사소한 자극에도 예민하게 반응하는 방어 모드로 바뀝니다. 평소에는 다정하던 사람도 잠을 못 잔 아침에는 말수가 줄어들고 이모티콘 하나 붙일 여유조차 사라지는 것이 지극히 자연스러운 몸의 반응이라는 뜻입니다.",
+          "연구진의 실험에서 또 하나 주목할 점은, 상대가 어젯밤 잠을 못 잤다는 사실을 미리 알고 있었던 연인들은 똑같은 상황에서도 전혀 다투지 않았다는 사실입니다. 상대의 무뚝뚝함을 ‘애정의 문제’가 아니라 ‘수면 부족 때문’으로 정확히 이해했기 때문입니다.",
+          "특히 출근 시간 지하철과 버스 안에서 주고받는 아침 카톡은 목소리의 높낮이나 표정이 전혀 보이지 않는 글자뿐이라 오해가 생기기 더 쉽습니다. 평소에는 마침표 하나, 짧은 단답 하나에도 별생각이 없다가도 둘 다 아침잠이 부족한 날에는 그 작은 글자들이 유독 차갑게 읽히곤 합니다."
+        ],
+        "figure": {
+          "img": "maison-journal-02.webp",
+          "caption": "정갈한 아침 실내의 온기. 맥락을 알면 재촉 대신 다정한 안부가 먼저 나온다."
+        }
+      },
+      {
+        "heading": "아침 인사의 문장을 바꾸는 작은 단서",
+        "paras": [
+          "아침에 눈을 떠 ‘우리 홈’을 열었을 때 연인이 간밤에 뒤척임 없이 푹 잤는지, 혹은 잠이 부족했는지 한눈에 볼 수 있다면 아침 첫 메시지의 문장부터 자연스럽게 달라집니다.",
+          "푹 잔 날에는 반갑게 오늘의 일정을 나누고, 잠을 설친 날에는 긴 질문 대신 ‘어제 잠 설쳤네, 오늘 출근길 천천히 조심히 가고 점심 꼭 챙겨 먹어’라는 짧은 응원 한 줄을 보내는 것입니다. 점수를 비교하기 위해서가 아니라 아침의 첫마디를 더 다정하게 고르기 위해 잠을 기록하는 일, 그것이 사이가 제안하는 아침의 습관입니다.",
+          "간밤의 잠을 함께 안다는 건 서로를 감시하기 위해서가 아니라, 오늘 하루 상대를 어떤 온도로 대할지 미리 작은 우산 하나를 챙기는 일과 같습니다. 잠을 설친 날 아침에 도착하는 ‘오늘은 답장 천천히 해도 돼, 무리하지 마’라는 한 줄만큼 다정한 모닝콜은 없습니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Memory research by James McGaugh and Elizabeth Kensinger shows that our most enduring autobiographical memories are anchored by subtle autonomic arousal — the physical quickening of the heart when a moment matters.",
-      "Thousands of phone photos blur together, yet a single line of text paired with the real pulse of that evening restores its emotional texture years later.",
-      "SAI's Moment calendar gathers shared couple memories alongside personal reflections in clean chronological order, building an intimate archive of your seasons together."
+    "sectionsEn": [
+      {
+        "heading": "The Unseen Hours Between Midnight and Seven",
+        "paras": [
+          "For couples living in separate homes, the hours after 'Good night' remain invisible. You never see whether your partner drifted right off or lay awake until 3 a.m. worrying about a morning presentation.",
+          "Without that context, a curt two-word reply on the morning commute is easy to misread as coldness.",
+          "A small morning misunderstanding can cast a quiet shadow across the entire workday."
+        ],
+        "figure": {
+          "img": "maison-journal-13.webp",
+          "caption": "Early morning curtains — how we slept shapes how gently we greet the day."
+        }
+      },
+      {
+        "heading": "What Sleep Research Reveals About Couples",
+        "paras": [
+          "Psychologists at UC Berkeley found that even a single night of poor sleep dulls our ability to read a partner's tone generously and lowers expressions of gratitude.",
+          "Crucially, when partners knew ahead of time that the other had slept poorly, friction vanished — a brief reply was understood as tiredness rather than distance."
+        ],
+        "figure": {
+          "img": "maison-journal-02.webp",
+          "caption": "Warm morning light — context turns impatience into quiet care."
+        }
+      },
+      {
+        "heading": "Choosing a Kinder First Sentence",
+        "paras": [
+          "Glancing at Us Home in the morning lets you send a short, pressure-free note on tired days: 'Looks like a rough night — take the morning slow.'",
+          "Sleep rhythm becomes not a score to compare, but a cue for gentler morning words.",
+          "Knowing how the night went is like packing a small umbrella of patience for the day — nothing beats reading 'No rush replying today, take it easy.'"
+        ]
+      }
     ],
-    saiTag: "SAI APP · 순간 캘린더 아카이브",
-    saiTitleKo: "리서치를 경험으로: 달력 위에 시간순으로 쌓이는 두 사람의 떨림",
-    saiTitleEn: "Translated into SAI: A Chronological Calendar of Shared Pulse & Notes",
-    saiDescKo: "날짜를 누르면 그날 주고받은 20초 심박 순간과 데이트 기록 카드가 열려, 지나간 계절의 감정을 언제든 다시 꺼내볼 수 있습니다.",
-    saiDescEn: "Tap any date on your Moment calendar to revisit the live pulse waves, notes, and date cards saved on that day."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "aesthetics-of-flat-brushed-cylinder",
-    num: "10",
-    category: "craft",
-    readMin: 4,
-    date: "2026. 09",
-    img: "maison-pdp-atelier.webp",
-    titleKo: "장식을 덜어낸 7.5mm 플랫 밴드의 비례",
-    titleEn: "Pure Geometry: The Craft of a Flat 7.5mm Circumferential Brushed Band",
-    deckKo: "불필요한 굴곡이나 과장된 장식 없이 평평하게 뻗은 직선형 플랫 표면과 미세 헤어라인 마감이 파인 커플 주얼리로서 지니는 영속성.",
-    deckEn: "Why SAI Ring embraces a crisp, flat cylindrical outer wall with fine circumferential hairline brushing and subtle bevelled edges.",
-    citeKo: "Maison SAI Industrial Design Studio Note — Architectural Band Proportions & Surface Light Diffusion.",
-    citeEn: "Maison SAI Industrial Design Studio Note — Flat Cylindrical Proportions & Hairline Light Diffusion.",
-    quoteKo: "가장 오래 끼게 되는 반지는 유행하는 기교가 아닌, 단정하고 평평한 한 줄의 면과 정직한 빛의 결에서 완성됩니다.",
-    quoteEn: "The ring you wear every day for years needs no ornament — only one honest, flat brushed plane catching light with restraint.",
-    bodyKo: [
-      "하이 주얼리 하우스의 가장 상징적인 웨딩·커플 밴드들을 살펴보면 공통된 조형 언어가 발견됩니다. 과장되게 파인 굴곡이나 복잡한 단차를 두기보다, 건축적인 직선으로 곧게 뻗은 ‘플랫(Flat) 밴드’ 위에 정교한 표면 마감만으로 깊이를 만든다는 점입니다.",
-      "SAI Ring의 외장은 인위적인 굴곡이나 단차 없이, 단정하고 매끄럽게 뻗은 폭 7.5mm의 플랫 실린더 구조를 채택했습니다. 평평한 외장 표면을 따라 원주 방향으로 한 올씩 결을 낸 미세 헤어라인 브러시드(Hairline Brushed) 마감은 차가운 거울 반사 대신 은은하고 깊이 있는 실크 광택을 만들어냅니다.",
-      "양끝 모서리에는 손가락 마디에 닿을 때 부드럽게 미끄러지도록 정밀한 마이크로 베벨(Micro-Bevel) 커팅을 더했습니다. 멀리서 보면 절제된 하이 주얼리 커플링 그대로이며, 일상의 미세한 생활 스크래치마저 자연스러운 시간의 결로 스며듭니다."
+    "slug": "when-late-night-phone-calls-steal-tomorrows-rest",
+    "num": "10",
+    "category": "sleep",
+    "readMin": 6,
+    "date": "2026. 11",
+    "img": "maison-journal-18.webp",
+    "heroCaptionKo": "조명을 모두 끈 밤 열한 시 반의 방. 아쉬움을 조금 남겨 두어야 내일의 에너지가 채워진다.",
+    "heroCaptionEn": "A dark bedroom at 11:30 p.m. — ending the night gently preserves tomorrow's warmth.",
+    "titleKo": "잠들기 직전까지 이어지는 밤 통화가 다음 날을 망치는 이유",
+    "titleEn": "When Late-Night Calls Quietly Steal Tomorrow’s Energy",
+    "deckKo": "전화를 끊기 아쉬워 새벽까지 이어가는 대화보다, 제시간에 서로를 깊은 잠으로 보내주는 일이 더 깊은 사랑일 때가 있습니다.",
+    "deckEn": "Sometimes the truest affection at midnight is not staying on the line, but tucking each other into real rest.",
+    "quoteKo": "오늘 밤의 대화를 십 분 일찍 마무리하는 작은 절제가, 내일 다시 만날 두 사람의 얼굴에 훨씬 환한 미소를 남겨 줍니다.",
+    "quoteEn": "Ending tonight's call ten minutes earlier leaves a far brighter smile on both faces tomorrow.",
+    "sectionsKo": [
+      {
+        "heading": "끊기 아쉬운 밤 열두 시의 전화기",
+        "paras": [
+          "낮 동안 각자의 일터에서 바쁘게 보낸 커플일수록, 씻고 침대에 누운 밤 열한 시가 되어서야 비로소 둘만의 시간이 시작됩니다. 오늘 있었던 소소한 일들을 이야기하고 웃다 보면 시계 바늘은 금세 자정을 넘어 새벽 한 시를 가리킵니다. 눈꺼풀은 천근만근 무거워지고 하품이 연달아 나오는데도, 먼저 끊자고 말하기가 못내 아쉬워 전화기를 귀에 댄 채 버티곤 합니다.",
+          "연애 초반에는 그렇게 잠을 줄여 가며 통화하는 열정이 사랑의 크기처럼 느껴집니다. 하지만 이런 밤이 평일 내내 반복되면 두 사람 모두 만성적인 피로에 시달리게 됩니다. 아침마다 일어나기 힘든 것은 물론이고, 막상 주말에 만났을 때 둘 다 지쳐서 꾸벅꾸벅 졸거나 예민해지는 역설적인 상황이 벌어집니다.",
+          "더구나 불을 다 끈 어두운 방 안에서 밝은 스마트폰 화면을 들여다보거나 이어폰 너머의 목소리에 계속 귀를 기울이면, 우리 뇌는 아직 낮이 끝나지 않았다고 착각합니다."
+        ],
+        "figure": {
+          "img": "maison-look-03-night.webp",
+          "caption": "고요한 밤 창가의 정적. 잠들기 전 삼십 분은 뇌가 하루의 열기를 식히는 시간이다."
+        }
+      },
+      {
+        "heading": "잠드는 시간만큼 중요한 ‘잠들기 전의 고요’",
+        "paras": [
+          "수면 전문가들은 잠자리에 누워 실제로 잠이 들기까지 걸리는 시간을 줄이려면, 잠들기 최소 이삼십 분 전부터는 뇌에 들어오는 빛과 말소리의 자극을 서서히 줄여 주어야 한다고 조언합니다. 침대에 누운 채로 길게 대화를 나누거나 화면을 스크롤하면, 눈을 감은 뒤에도 뇌가 계속 깨어 있어 깊은 잠의 단계로 내려가지 못하고 얕은 잠만 겉돌게 됩니다.",
+          "똑같이 여섯 시간을 자더라도 밤새 얕은 잠에 머문 날과 깊은 잠에 푹 빠졌던 날의 아침 컨디션은 하늘과 땅 차이입니다. 연인의 내일 하루를 진심으로 아낀다면, 밤늦게까지 붙잡아 두는 다정함보다 제시간에 편안히 눈을 감을 수 있도록 도와주는 다정함이 필요합니다.",
+          "실제로 수면 습관이 건강한 커플일수록 밤 인사를 길게 끌지 않는 대신, 둘만의 짧고 일정한 마무리 습관을 가지고 있습니다.",
+          "실제로 밤 열두 시 전에 잠자리에 들어 일곱 시간 이상 충분히 잔 커플들은 다음 날 낮 동안 연락을 주고받을 때 긍정적인 단어를 쓰는 빈도가 훨씬 높았다는 조사 결과도 있습니다. 어젯밤 통화를 삼십 분 줄인 덕분에 오늘 하루 종일 두 사람이 나누는 대화의 결이 훨씬 부드러워지는 셈입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-06.webp",
+          "caption": "어둠이 차분히 내려앉은 방. 짧고 고요한 밤 인사가 가장 깊은 숙면을 선물한다."
+        }
+      },
+      {
+        "heading": "길고 피곤한 통화 대신 일 분의 같은 호흡으로",
+        "paras": [
+          "밤 열한 시 반, 아쉬운 마음을 길게 늘여 뜨리는 대신 짧게 잘 자라는 인사를 나누고 ‘함께 호흡하기’를 켜서 딱 일 분 동안만 숨을 맞춰 보는 건 어떨까요. 밝은 글자를 읽을 필요도, 말을 이어갈 필요도 없이 은은한 빛의 움직임을 따라 천천히 숨을 내쉬다 보면 어느새 맥박이 차분해지며 잠들 준비가 끝납니다.",
+          "서로의 잠을 빼앗지 않으면서도 잠드는 마지막 순간까지 함께 있다는 평온함을 나누는 일. 오늘 밤을 잘 재워 보내야 내일의 우리도 더 건강하게 사랑할 수 있습니다.",
+          "사랑은 오늘 밤의 에너지를 남김없이 끌어다 쓰는 단거리 경주가 아니라, 내일과 모레에도 기분 좋게 마주 보며 웃어야 하는 긴 산책입니다. 가장 다정한 ‘잘 자’는 상대의 아침까지 개운하게 지켜 주는 인사라는 걸 기억해 두면 좋겠습니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Across the history of fine jewelry maisons, the most enduring couple bands share an architectural discipline: a clean, flat cylindrical exterior free of exaggerated curves or trendy ornament.",
-      "SAI Ring is sculpted with a straight, flat 7.5mm outer band finished in fine circumferential hairline brushing. Rather than harsh mirror glare, its flat brushed plane diffuses light into a warm, satin glow.",
-      "Precision micro-bevelled edges allow the ring to glide smoothly over the knuckle while aging gracefully through years of daily wear."
+    "sectionsEn": [
+      {
+        "heading": "Holding Onto the Line Past Midnight",
+        "paras": [
+          "When busy weekdays leave little time to talk, 11 p.m. under the covers often feels like the only hour a couple truly owns. Before long, midnight turns into 1 a.m. as both partners fight heavy eyelids rather than hang up first.",
+          "What feels romantic in the first month eventually drains both people, leaving weekend dates foggy and irritable.",
+          "Bright screens and active conversation in a dark room also signal the brain to stay alert long after the call ends."
+        ],
+        "figure": {
+          "img": "maison-look-03-night.webp",
+          "caption": "Late-night stillness — the mind needs a quiet runway before deep sleep."
+        }
+      },
+      {
+        "heading": "Why the Quiet Before Sleep Shapes Tomorrow",
+        "paras": [
+          "Sleep researchers emphasize winding down light and cognitive stimulation twenty to thirty minutes before bed so the brain can descend into deep, restorative stages rather than skimming light sleep.",
+          "Caring for your partner's tomorrow sometimes means gently ending tonight's talk while there is still time to rest."
+        ],
+        "figure": {
+          "img": "maison-journal-06.webp",
+          "caption": "A calm darkened room, where a brief ritual invites deeper rest."
+        }
+      },
+      {
+        "heading": "One Shared Minute of Breath Instead of an Exhausting Hour",
+        "paras": [
+          "Saying goodnight at 11:30 and sharing sixty quiet seconds of slow breathing settles both pulses for sleep — keeping you close without stealing tomorrow's energy.",
+          "Love is a long walk rather than a midnight sprint; the kindest goodnight is one that leaves tomorrow morning bright."
+        ]
+      }
     ],
-    saiTag: "SAI RING · FLAT BRUSHED EXTERIOR",
-    saiTitleKo: "리서치를 경험으로: 플랫 외장 표면과 미세 헤어라인 브러시드 마감",
-    saiTitleEn: "Translated into SAI: Straight Flat Silhouette & Hairline Satin Finish",
-    saiDescKo: "평평하고 직선적인 7.5mm 플랫 외장 위에 브러시드 로즈골드, 새틴 실버, 샴페인 골드 세 가지 섬세한 메탈 결을 입혔습니다.",
-    saiDescEn: "Crafted with a completely flat outer band in Brushed Rose Gold, Satin Silver, and Champagne Gold."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "ergonomics-of-2-6-grams-and-2-5-millimeters",
-    num: "11",
-    category: "craft",
-    readMin: 4,
-    date: "2026. 09",
-    img: "maison-pdp-comfort.webp",
-    titleKo: "손가락이 먼저 잊는 무게, 2.6그램의 균형",
-    titleEn: "2.6 Grams & 2.5 Millimeters: Designing a Ring the Hand Forgets",
-    deckKo: "인접한 손가락 사이의 이물감을 결정하는 임계 두께 2.5mm와, 24시간 연속 착용을 가능케 하는 초경량 밸런스 설계.",
-    deckEn: "Anthropometric insights on inter-digital comfort thresholds, and how a 2.5mm low-profile wall disappears during typing, workouts, and sleep.",
-    citeKo: "Ergonomic Finger Clearance & Continuous Wearable Adherence Literature — Digital Interspace Tactile Thresholds.",
-    citeEn: "Hand Ergonomics & Wearable Adherence Studies — Inter-digital thickness thresholds for 24/7 ring comfort.",
-    quoteKo: "좋은 스마트링의 첫 번째 조건은 기술의 화려함이 아니라, 잠자리에 들 때 빼고 싶지 않은 편안함입니다.",
-    quoteEn: "The first test of any 24-hour ring is simple: you never feel the urge to slip it off before sleep.",
-    bodyKo: [
-      "일반 반지보다 두꺼운 초기 스마트링들이 겪었던 가장 큰 장벽은 옆 손가락(중지와 약지, 혹은 검지와 중지) 사이가 벌어지며 느껴지는 묵직한 이물감이었습니다. 인체공학 연구에서 손가락을 자연스럽게 오므렸을 때 인접 관절이 부담을 느끼지 않는 두께의 경계선은 약 2.5mm 내외에서 형성됩니다.",
-      "SAI Ring은 광학 센서 모듈과 배터리, 안테나를 초고밀도로 적층하여 전체 두께를 단 2.5mm, 무게를 2.6–3.2g으로 억제했습니다. 내측에는 피부 자극을 최소화하는 매끄러운 생체친화 몰딩을 적용해 비누 거품이나 물기가 닿아도 답답함 없이 밀착됩니다.",
-      "키보드를 두드리는 오후의 업무 시간부터 저녁의 샤워, 그리고 뒤척이는 새벽의 수면까지 손가락 위에 조용히 녹아드는 비례가 끊김 없는 기록의 바탕이 됩니다."
+    "slug": "how-a-longer-exhale-calms-an-anxious-mind",
+    "num": "11",
+    "category": "sleep",
+    "readMin": 6,
+    "date": "2026. 11",
+    "img": "maison-journal-06.webp",
+    "heroCaptionKo": "고요한 밤의 공기. 숨을 내쉬는 속도를 늦추는 것만으로 몸의 긴장이 스르르 풀린다.",
+    "heroCaptionEn": "Still evening air — slowing your exhale gently eases the body's tension.",
+    "titleKo": "숨을 길게 내쉬는 것만으로 마음이 가라앉는 원리",
+    "titleEn": "How Simply Lengthening Your Exhale Settles the Mind",
+    "deckKo": "복잡한 명상법이 아니어도 괜찮습니다. 코로 네 초 들이마시고 여섯 초 동안 천천히 내쉬는 숨 안에 우리 몸의 브레이크가 숨어 있습니다.",
+    "deckEn": "No complicated meditation required — a four-second inhale and six-second exhale switches on your body's natural brake.",
+    "quoteKo": "생각으로 생각을 멈추기는 어렵지만, 숨의 속도를 늦추어 달아오른 마음을 식히는 일은 누구나 지금 당장 할 수 있습니다.",
+    "quoteEn": "Thoughts rarely quiet thoughts, yet slowing your breath cools a racing mind right away.",
+    "sectionsKo": [
+      {
+        "heading": "마음부터 진정시키려 할 때 생기는 역효과",
+        "paras": [
+          "중요한 일을 앞두고 있거나 연인과 사소한 일로 마음이 상한 밤이면 침대에 누워서도 생각이 꼬리에 꼬리를 뭅니다. ‘그만 생각하고 빨리 자야지’ 하고 다짐할수록 머릿속은 오히려 더 또렷해지고 가슴이 답답해지는 경험을 누구나 해본 적이 있을 것입니다.",
+          "우리 뇌는 ‘생각하지 말라’는 명령을 잘 따르지 못합니다. 이럴 때 마음을 마음으로 누르려 애쓰는 대신 훨씬 쉽고 확실하게 돌아가는 지름길이 하나 있습니다. 바로 몸의 움직임, 그중에서도 우리가 유일하게 내 뜻대로 속도를 조절할 수 있는 ‘호흡’을 이용하는 방법입니다.",
+          "심장 박동이나 소화는 내 마음대로 빠르게 하거나 느리게 할 수 없지만, 숨만큼은 지금 당장이라도 천천히 들이마시고 길게 내쉴 수 있습니다. 그리고 놀랍게도 숨의 속도가 바뀌면 심장과 뇌는 그 신호를 곧바로 따라갑니다."
+        ],
+        "figure": {
+          "img": "maison-journal-18.webp",
+          "caption": "창가로 스미는 깊은 밤빛. 들숨보다 날숨을 조금 더 길게 두는 것에서 휴식이 시작된다."
+        }
+      },
+      {
+        "heading": "우리 몸속의 가속 페달과 브레이크 페달",
+        "paras": [
+          "이 원리를 이해하려면 우리 몸을 자동차에 비유해 보면 아주 쉽습니다. 우리 몸의 신경계에는 낮 동안 에너지를 내고 집중하게 만드는 ‘가속 페달(교감신경)’과, 밤이 되면 심장을 천천히 뛰게 하고 몸을 쉬게 하는 ‘브레이크 페달(부교감신경)’이 함께 달려 있습니다.",
+          "재미있는 사실은 숨을 들이마실 때는 가속 페달이 살짝 밟히며 맥박이 아주 조금 빨라지고, 반대로 숨을 후 하고 길게 내쉴 때는 브레이크 페달이 밟히며 맥박이 천천히 느려진다는 점입니다. 우리가 놀랐을 때 ‘헉’ 하고 숨을 들이마시고, 안도할 때 ‘휴우’ 하고 긴 한숨을 내쉬는 것도 모두 이 자연스러운 원리 때문입니다.",
+          "그래서 네 초 동안 편안하게 코로 숨을 들이마시고, 그보다 조금 더 긴 여섯 초 동안 입이나 코로 천천히 숨을 내쉬는 리듬을 일 분만 반복해도 뇌는 ‘아, 이제 안전한 시간이구나’라고 판단해 온몸의 긴장을 부드럽게 풀어 줍니다.",
+          "처음부터 숨을 무리하게 깊게 들이마실 필요도 없습니다. 오히려 숨을 너무 크게 들이마시려고 어깨에 힘을 주면 몸이 더 긴장하기 쉽습니다. 평소 쉬던 숨 그대로 편안하게 코로 공기를 받아들이고, 내쉴 때만 입술 사이로 가는 실을 내보내듯 천천히 길게 내보내는 것만으로도 충분합니다."
+        ],
+        "figure": {
+          "img": "maison-journal-13.webp",
+          "caption": "바람에 천천히 부풀었다 가라앉는 커튼처럼, 자연스러운 호흡은 몸에 여유를 돌려준다."
+        }
+      },
+      {
+        "heading": "혼자 하는 심호흡보다 둘이 맞추는 숨이 더 따뜻한 이유",
+        "paras": [
+          "혼자서 초를 세며 숨을 고르는 일은 생각보다 금세 지루해지거나 다시 잡생각으로 빠지기 쉽습니다. 하지만 멀리 떨어져 있는 연인과 같은 화면을 켜 두고, 서로의 맥박이 조금씩 차분해지는 모습을 보며 네 초와 여섯 초의 빛을 따라가면 이야기가 달라집니다.",
+          "잘하려고 애쓸 필요도 없고 박자를 조금 놓쳐도 괜찮습니다. 그저 같은 시간, 각자의 방에서 같은 속도로 숨을 고르고 있다는 사실 하나만으로 하루 동안 팽팽하게 당겨졌던 마음의 줄이 한결 느슨해집니다.",
+          "말로 위로하기에는 서로 지쳐 있고 그렇다고 그냥 잠들기에는 마음이 허전한 평일 밤마다, 이 고요한 네 초와 여섯 초의 리듬을 꺼내어 보세요. 거창한 대화 없이도 하루의 먼지를 함께 털어내는 가장 평화로운 밤의 의식이 되어 줄 것입니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Early smart rings often failed the simplest test of jewelry: bulky walls forced adjacent fingers apart, creating constant awareness when gripping a steering wheel or typing.",
-      "By laminating optical sensors, curved battery cells, and antennas into a 2.5mm low-profile wall weighing just 2.6–3.2g, SAI Ring stays below the hand's tactile distraction threshold.",
-      "Paired with a seamless hypoallergenic inner liner and 5ATM water resistance, it remains effortlessly comfortable through work, showers, and sleep."
+    "sectionsEn": [
+      {
+        "heading": "Why Telling Yourself to Calm Down Rarely Works",
+        "paras": [
+          "On restless nights, ordering your brain to stop overthinking usually wakes it up even more.",
+          "Fortunately, there is a gentle back door into calm: while we cannot directly command our heart rate to slow, we can always slow our breath — and the heart immediately follows."
+        ],
+        "figure": {
+          "img": "maison-journal-18.webp",
+          "caption": "Deep twilight across quiet plaster — rest begins with an unhurried exhale."
+        }
+      },
+      {
+        "heading": "Your Body’s Accelerator and Brake Pedals",
+        "paras": [
+          "Think of your nervous system as having two pedals: an accelerator for daytime focus and a gentle brake (the parasympathetic system) for evening rest.",
+          "Every inhale taps the accelerator slightly, while every long, slow exhale presses the brake — just like a natural sigh of relief.",
+          "Inhaling for four seconds and exhaling for six seconds for even a single minute signals the brain that it is safe to let go."
+        ],
+        "figure": {
+          "img": "maison-journal-13.webp",
+          "caption": "Like linen rising and falling in a light breeze, steady breathing restores margin."
+        }
+      },
+      {
+        "heading": "Breathing Together Across Two Rooms",
+        "paras": [
+          "Counting seconds alone is easy to abandon, yet following one soft rhythm alongside your partner as both pulses calm turns simple breathing into quiet comfort.",
+          "No deep straining needed — breathe in naturally and let the exhale drift out slowly, turning any tired weeknight into shared calm."
+        ]
+      }
     ],
-    saiTag: "SAI RING · 2.5MM SLIM PROFILE",
-    saiTitleKo: "리서치를 경험으로: 2.5mm 슬림 두께와 5ATM 일상·수영 방수",
-    saiTitleEn: "Translated into SAI: 2.5mm Low-Profile Wall & 5ATM Water Resistance",
-    saiDescKo: "인접 손가락과의 마찰을 줄인 2.5mm 슬림 프로파일과 2.6g 초경량 설계로 하루 24시간 벗을 필요 없는 착용감을 완성했습니다.",
-    saiDescEn: "Engineered to 2.5mm thinness and 2.6–3.2g featherweight balance for seamless 24/7 wear."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "social-baseline-theory-and-felt-security",
-    num: "12",
-    category: "distance",
-    readMin: 5,
-    date: "2026. 09",
-    img: "maison-look-02-together.webp",
-    titleKo: "곁에 있다는 감각만으로 낮아지는 긴장",
-    titleEn: "Social Baseline Theory: Why Knowing You Are There Quiets the Brain",
-    deckKo: "버지니아 대학교 제임스 코안 교수의 ‘사회적 기저선 이론’을 통해 본 친밀한 유대와 스트레스 완화의 신경과학.",
-    deckEn: "Neuroscientist James Coan's landmark fMRI research shows the human brain treats trusted connection as its natural resting state.",
-    citeKo: "Coan, J. A., Schaefer, H. S., & Davidson, R. J. (2006); Beckes & Coan (2011). Social Baseline Theory & neural threat regulation.",
-    citeEn: "Coan, Schaefer & Davidson (2006); Beckes & Coan (2011). Social Baseline Theory, Psychological Science.",
-    quoteKo: "인간의 뇌는 완전히 혼자일 때를 기본값으로 삼지 않습니다. 믿고 의지할 한 사람이 연결되어 있을 때 비로소 가장 적은 에너지를 씁니다.",
-    quoteEn: "The human brain treats trusted companionship — not isolation — as its true baseline of safety.",
-    bodyKo: [
-      "신경과학자 제임스 코안(James Coan) 교수의 유명한 fMRI 실험에서, 긴장되는 자극을 앞둔 참가자들이 사랑하는 연인의 손을 잡았을 때 뇌의 위협 반응 영역(시상하부 및 전방 뇌섬엽) 활성도가 극적으로 낮아졌습니다. 코안 교수는 이를 ‘사회적 기저선 이론(Social Baseline Theory)’으로 정리했습니다. 인간의 뇌는 신뢰하는 파트너와 연결되어 있다고 느낄 때 세상의 부담을 훨씬 가볍게 인식한다는 것입니다.",
-      "물리적으로 매일 손을 잡고 있을 수 없는 평일의 일상에서도, 손가락 위에 끼워진 커플링과 앱 너머로 이어진 연인의 살아 있는 리듬은 이 ‘연결된 안전기지’의 감각을 조용히 지탱해 줍니다.",
-      "유난히 긴장되는 발표를 앞둔 오후나 낯선 출장지의 밤, 내 손가락 위의 반지와 똑같은 한 쌍이 연인의 손에도 머물고 있으며 언제든 서로의 심박을 나눌 수 있다는 사실은 생각보다 훨씬 든든한 정서적 지지가 됩니다."
+    "slug": "why-weekend-catch-up-sleep-still-leaves-monday-heavy",
+    "num": "12",
+    "category": "sleep",
+    "readMin": 6,
+    "date": "2026. 11",
+    "img": "maison-journal-13.webp",
+    "heroCaptionKo": "늦은 오전의 햇살이 가득 찬 창가. 주말의 긴 잠 뒤에도 몸이 무거운 날이 있다.",
+    "heroCaptionEn": "Late-morning sun by the window — when sleeping in till noon still leaves Monday heavy.",
+    "titleKo": "주말에 몰아서 자도 월요일 아침이 무거운 이유",
+    "titleEn": "Why Sleeping Until Noon on Sunday Still Leaves Monday Heavy",
+    "deckKo": "평일 내내 아껴 둔 잠을 토요일과 일요일에 몰아서 보충했는데도 몸이 찌뿌둥하다면, 수면의 양이 아니라 ‘시차’를 살펴볼 차례입니다.",
+    "deckEn": "If twelve hours of weekend sleep still leaves you groggy on Monday, the culprit is not quantity — it is social jet lag.",
+    "quoteKo": "몸이 가장 좋아하는 휴식은 주말 한 번의 긴 늦잠이 아니라, 평일과 주말이 크게 어긋나지 않는 잔잔한 리듬입니다.",
+    "quoteEn": "The body recovers deepest not from one long Sunday sleep-in, but from a gentle rhythm across the week.",
+    "sectionsKo": [
+      {
+        "heading": "토요일 오후 한 시에 눈을 떴을 때의 멍함",
+        "paras": [
+          "월요일부터 금요일까지 매일 여섯 시간 남짓 자며 버틴 직장인들에게 토요일 아침은 일주일 중 가장 달콤한 보상입니다. 알람을 모두 꺼 두고 암막 커튼을 친 채 정오가 넘도록 푹 자고 일어나면 밀린 피로가 싹 풀릴 것만 같습니다. 그런데 막상 오후 한두 시쯤 눈을 뜨면 개운하기는커녕 머리가 띵하고 하루가 통째로 짧아진 듯한 허탈감이 밀려오곤 합니다.",
+          "데이트 약속 시간에 맞춰 부랴부랴 준비해 나가도 몸이 어딘가 무겁고, 일요일 밤에는 잠이 오지 않아 새벽 두세 시까지 말똥말똥 깨어 있다가 가장 피곤한 얼굴로 월요일 아침을 맞이하는 악순환이 되풀이됩니다.",
+          "수면 연구자들은 현대인들이 매주 겪는 이 피로를 ‘사회적 시차’라고 부릅니다. 비행기를 타고 외국에 나가지 않았는데도, 금요일 밤부터 월요일 아침 사이에 서울에서 방콕이나 두바이로 짧은 여행을 다녀온 것과 똑같은 시차 적응 실패를 몸이 겪고 있다는 뜻입니다.",
+          "특히 금요일 밤에 ‘내일 출근 안 하니까’ 하는 보상 심리로 새벽 세네 시까지 영화나 영상을 몰아 보며 깨어 있는 습관이 겹치면 생체 시계는 더욱 크게 흔들립니다. 몸은 쉬고 싶어 하는데 수면의 시작점과 끝점이 한꺼번에 대여섯 시간씩 밀려나 버리기 때문입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-02.webp",
+          "caption": "오전의 부드러운 자연광. 평소보다 한두 시간만 더 자고 햇볕을 쬐는 편이 몸의 시계를 지켜 준다."
+        }
+      },
+      {
+        "heading": "늦잠은 두 시간 안쪽으로, 낮의 산책은 함께",
+        "paras": [
+          "우리 몸속의 생체 시계는 내가 몇 시간을 잤느냐보다 ‘매일 몇 시에 아침 빛을 보느냐’를 기준으로 하루를 맞춥니다. 평일에 아침 일곱 시에 일어나던 사람이 주말에 오후 한 시에 일어나면, 몸속 시계는 여섯 시간이나 뒤로 밀려 버립니다. 그 상태에서 월요일 아침 일곱 시 알람을 듣는 것은 우리 몸 입장에서는 새벽 한 시에 억지로 불려 나오는 일과 다름없습니다.",
+          "그래서 피로를 현명하게 푸는 커플들은 주말 늦잠을 평소 기상 시간보다 한 시간 반에서 두 시간 정도만 더 자는 선에서 마무리합니다. 아침 아홉 시쯤 가볍게 일어나 창문을 열고, 점심 무렵 연인과 만나 햇살 아래를 삼십 분이라도 천천히 걷는 것입니다.",
+          "낮 동안 자연광을 쬐며 가볍게 걸으면 그날 밤 수면을 돕는 호르몬이 제시간에 준비되어 일요일 밤에도 무리 없이 깊은 잠에 들 수 있습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-17.webp",
+          "caption": "주말 낮 공원 벤치에서의 휴식. 가벼운 산책과 햇살이 일요일 밤의 숙면을 돕는다."
+        }
+      },
+      {
+        "heading": "서로의 월요일을 가볍게 만들어 주는 주말 데이트",
+        "paras": [
+          "일요일 밤 늦게까지 아쉬움을 달래다 둘 다 녹초가 되어 월요일을 맞이하기보다, 일요일 오후에는 따뜻한 햇살 아래 산책을 나누고 조금 일찍 각자의 집으로 돌아가 숙면을 챙겨 주는 연애는 오래도록 지치지 않습니다.",
+          "두 사람의 일주일 수면 흐름을 함께 돌아보며 서로의 월요일 아침까지 가볍게 지켜 주는 일, 사소한 생활 리듬을 맞추어 가는 과정도 사랑의 중요한 일부입니다.",
+          "이번 주말 데이트는 늦은 오후가 아니라 조금 이른 토요일 오전 열한 시 브런치와 공원 산책으로 시작해 보면 어떨까요. 낮의 햇살을 충분히 함께 누리고 일요일 밤 열한 시쯤 기분 좋게 잠자리에 드는 주말은, 월요일 아침 출근길의 발걸음까지 놀라울 만큼 가볍게 바꾸어 놓습니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "In landmark fMRI studies, neuroscientist James Coan discovered that holding a romantic partner's hand dramatically attenuates neural threat responses in the hypothalamus and anterior insula. His Social Baseline Theory proposes that the brain expects trusted connection as its default state.",
-      "Even on weekdays spent across town, wearing a matched pair of rings linked to each other's live physiological rhythm extends this sense of felt security.",
-      "Before a high-stakes meeting or late at night in a quiet apartment, knowing your partner's pulse is one tap away quietly lightens the load."
+    "sectionsEn": [
+      {
+        "heading": "The Grogginess of Waking at One in the Afternoon",
+        "paras": [
+          "After five short weeknights, turning off every Saturday alarm and sleeping past noon feels well earned — yet waking in the afternoon often leaves the head heavy and Sunday night wide awake until 2 a.m.",
+          "Sleep scientists call this weekly swing 'social jet lag': without boarding a plane, your internal clock shifts several time zones every weekend and crashes back on Monday morning."
+        ],
+        "figure": {
+          "img": "maison-journal-02.webp",
+          "caption": "Soft late-morning daylight — keeping wake times within two hours protects your internal clock."
+        }
+      },
+      {
+        "heading": "Gentle Morning Sleep-Ins and Sunlight Walks",
+        "paras": [
+          "Because our body clock anchors to when our eyes first meet morning light, sleeping in by just ninety minutes and stepping outside for a sunlit midday walk restores far more energy than staying in a dark room all day."
+        ],
+        "figure": {
+          "img": "maison-journal-17.webp",
+          "caption": "An unhurried afternoon in the park sets up restful Sunday sleep."
+        }
+      },
+      {
+        "heading": "Weekend Dates That Leave Monday Lighter",
+        "paras": [
+          "Trading late Sunday nights for sunlit afternoon strolls and an early goodnight keeps both partners refreshed for the week ahead.",
+          "Starting Saturday a little earlier in daylight and winding down together by Sunday night transforms how Monday morning feels."
+        ]
+      }
     ],
-    saiTag: "COUPLE EDITION · 2-RING PAIR",
-    saiTitleKo: "리서치를 경험으로: 오직 두 사람을 위한 한 쌍으로만 존재하는 오브제",
-    saiTitleEn: "Translated into SAI: Offered Exclusively as a Pair for Two",
-    saiDescKo: "SAI Ring이 단품이 아닌 2인 커플 세트로만 선보이는 이유는, 이 반지의 본질이 혼자만의 측정이 아닌 두 사람의 연결된 안전기지에 있기 때문입니다.",
-    saiDescEn: "SAI Ring is crafted exclusively as a 2-Ring Couple Edition because its purpose begins between two people."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "why-finger-arteries-read-pulse-clearer-than-wrists",
-    num: "13",
-    category: "craft",
-    readMin: 5,
-    date: "2026. 09",
-    img: "maison-cad-inner-obsidian.webp",
-    titleKo: "손가락 안쪽에서 읽는 맥박의 밀도",
-    titleEn: "Why Palmar Finger Arteries Yield Cleaner Optical Signals Than the Wrist",
-    deckKo: "손가락 바닥면 디지털 동맥의 해부학적 구조가 광학 심박·심박변이도(HRV)·혈중산소(SpO2) 측정 정밀도에 주는 이점.",
-    deckEn: "Biomedical optics explain why measuring blood volume pulse at the palmar side of the finger outperforms wrist-worn sensors.",
-    citeKo: "Allen, J. (2007). Photoplethysmography and its application in clinical physiological measurement. Physiological Measurement.",
-    citeEn: "Allen, J. (2007); Kinnunen et al. Anatomical advantages of palmar finger photoplethysmography over dorsal wrist sensing.",
-    quoteKo: "병원에서 가장 정확한 맥파와 산소포화도를 잴 때 손목이 아닌 손가락 끝을 감싸는 데에는 분명한 해부학적 이유가 있습니다.",
-    quoteEn: "There is an anatomical reason clinical pulse oximeters clip onto the finger rather than strapping to the back of the wrist.",
-    bodyKo: [
-      "임상 의료 현장에서 맥박과 혈중산소포화도(SpO2)를 측정할 때 언제나 손가락을 사용하는 이유는 명확합니다. 손목 바깥쪽은 두꺼운 피부층과 힘줄, 뼈, 체모로 가려져 있고 주요 동맥이 깊숙이 자리하지만, 손가락 안쪽(손바닥 방향) 피부 바로 아래에는 풍부한 모세혈관망과 좌우 손가락 동맥(Palmar Digital Arteries)이 얕고 조밀하게 지나가기 때문입니다.",
-      "또한 무거운 시계 본체가 손목 위에서 흔들리며 노이즈를 만드는 것과 달리, 손가락 둘레에 밀착된 2.6g의 가벼운 링은 수면 중 뒤척임 속에서도 센서와 피부 사이의 간격을 일정하게 유지합니다.",
-      "SAI Ring은 이 해부학적 이점을 극대화하기 위해 내측 센서가 손가락 안쪽 바닥면을 향하도록 설계되었으며, 광학 심박·심박변이도(HRV)·혈중산소(SpO2)와 3축 모션 데이터를 조용하고 정교하게 수집합니다."
+    "slug": "deep-sleep-dreaming-sleep-and-morning-clarity",
+    "num": "13",
+    "category": "sleep",
+    "readMin": 6,
+    "date": "2026. 10",
+    "img": "maison-journal-02.webp",
+    "heroCaptionKo": "정돈된 아침의 방. 여덟 시간을 누워 있었어도 잠의 결에 따라 아침의 표정은 달라진다.",
+    "heroCaptionEn": "A serene morning room — how we feel at dawn depends on the texture of sleep, not hours alone.",
+    "titleKo": "깊은 잠과 꿈꾸는 잠, 아침의 개운함은 어디에서 올까",
+    "titleEn": "Deep Sleep, Dreaming Sleep, and Where Morning Clarity Comes From",
+    "deckKo": "분명 일곱 시간 넘게 잤는데도 눈꺼풀이 무거운 날이 있습니다. 밤사이 우리 몸과 마음을 나누어 돌보는 두 가지 잠 이야기.",
+    "deckEn": "Why seven hours in bed sometimes feels restorative and sometimes exhausting — the two nocturnal shifts inside sleep.",
+    "quoteKo": "깊은 잠이 지친 몸의 근육을 다독인다면, 새벽녘의 꿈꾸는 잠은 낮 동안 엉킨 마음의 감정을 부드럽게 빗질해 줍니다.",
+    "quoteEn": "If deep sleep mends tired muscles, early-morning dreaming sleep gently combs through the day's tangled emotions.",
+    "sectionsKo": [
+      {
+        "heading": "잠든 시간의 길이만으로는 알 수 없는 것",
+        "paras": [
+          "침대에 누운 시간부터 일어난 시간까지 따져 보면 분명 일곱 시간을 넘게 잤는데도, 아침에 일어났을 때 마치 밤새 누군가와 씨름이라도 한 것처럼 온몸이 뻐근한 날이 있습니다. 반대로 여섯 시간 남짓 잤는데도 머리가 맑고 가뿐하게 눈이 떠지는 기분 좋은 아침도 있습니다.",
+          "그 차이는 우리가 눈을 감고 있는 동안 잠이 한 가지 모습으로만 머물러 있지 않기 때문에 생깁니다. 밤사이 우리의 잠은 얕은 잠과 깊은 잠, 그리고 꿈을 꾸는 잠(렘수면)이라는 세 가지 방을 약 구십 분 주기로 여러 번 오가며 각기 다른 청소를 해냅니다.",
+          "이 과정이 방해받지 않고 매끄럽게 이어져야 비로소 아침에 눈을 떴을 때 ‘잘 잤다’는 개운함을 느끼게 됩니다.",
+          "우리가 흔히 ‘기절하듯 잠들었다’고 표현하는 날들이 꼭 좋은 잠은 아닙니다. 너무 지치거나 취해서 순식간에 잠든 밤에는 오히려 정상적인 수면의 순서가 흐트러져 새벽 내내 얕은 잠만 맴돌며 자주 깨어나기 쉽습니다."
+        ],
+        "figure": {
+          "img": "maison-look-01-morning.webp",
+          "caption": "리넨 시트 위로 스미는 아침 햇살. 밤사이 방해받지 않은 잠이 하루의 표정을 밝힌다."
+        }
+      },
+      {
+        "heading": "몸을 고치는 초저녁 잠, 마음을 정리하는 새벽 잠",
+        "paras": [
+          "잠들고 난 뒤 초반부에 주로 찾아오는 ‘깊은 잠’은 하루 동안 지친 몸과 근육, 면역력을 수리하는 시간입니다. 이 시간에는 심장 박동과 호흡이 하루 중 가장 느리고 규칙적으로 내려가며 온몸이 깊은 휴식에 들어갑니다. 늦은 밤에 야식을 먹거나 술을 마시면 소화기관이 쉬지 못해 바로 이 깊은 잠이 가장 먼저 줄어듭니다.",
+          "반면 잠의 후반부인 새벽녘에 길어지는 ‘렘수면(꿈꾸는 잠)’은 낮 동안 겪었던 복잡한 기억과 날 선 감정들을 차분히 정리해 서랍에 넣어 두는 마음의 청소 시간입니다. 잠을 너무 적게 자서 새벽 잠을 잘라 먹게 되면, 몸도 피곤하지만 유독 기분이 우울하거나 사소한 일에 짜증이 쉽게 나는 이유가 바로 이 감정 정리 시간이 부족했기 때문입니다.",
+          "손목시계를 차고 자면 시계 본체가 침구에 걸리거나 손목을 압박해 뒤척이기 쉽지만, 2.6그램의 가벼운 반지는 자는 내내 착용했다는 느낌조차 없이 손가락 안쪽의 맥박과 산소 흐름, 미세한 뒤척임을 조용히 기록해 줍니다."
+        ],
+        "figure": {
+          "img": "maison-cad-inner-obsidian.webp",
+          "caption": "외부 불빛 없이 손가락 안쪽에서 밤사이의 수면 리듬을 읽는 사이 링의 내측 센서."
+        }
+      },
+      {
+        "heading": "어젯밤의 결을 알면 오늘의 속도를 조절할 수 있습니다",
+        "paras": [
+          "어젯밤 깊은 잠이 부족했다면 오늘은 무리한 저녁 운동 대신 가벼운 스트레칭으로 몸을 아껴 주고, 새벽 잠이 짧아 유독 마음이 예민한 날에는 중요한 대화를 조금 미루어 두는 지혜가 생깁니다.",
+          "나와 연인의 잠이 어떤 결로 흘러갔는지 이해하는 일은, 서로의 몸과 마음을 가장 세심하게 아끼는 첫걸음입니다.",
+          "반지가 밤사이 조용히 그려 놓은 수면의 흐름을 아침마다 가볍게 들여다보다 보면 내 몸이 어떤 날에 가장 깊게 쉬는지 자연스레 알게 됩니다. 저녁 산책을 한 날 깊은 잠이 늘어난다거나, 야식을 거른 날 아침 맥박이 훨씬 편안해진다는 나만의 작은 법칙들을 연인과 함께 발견해 가는 즐거움도 꽤 쏠쏠합니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Clinical pulse oximetry relies on the finger rather than the dorsal wrist for clear anatomical reasons: the palmar side of the finger houses dense, superficial digital arteries free of thick tendons and wrist-bone motion artifacts.",
-      "Unlike a heavy watch case shifting during sleep, a 2.6g ring fitted snugly around the proximal phalanx maintains consistent optical coupling throughout the night.",
-      "Positioned along the palmar side of the finger, SAI Ring's inner PPG, SpO2, and 3-axis motion sensors capture crisp beat-to-beat intervals and overnight respiratory oxygen dynamics."
+    "sectionsEn": [
+      {
+        "heading": "Why Hours in Bed Tell Only Half the Story",
+        "paras": [
+          "Some mornings seven hours in bed feels like wrestling all night; other mornings six quiet hours leaves your head remarkably clear.",
+          "Across the night, sleep cycles every ninety minutes through light sleep, deep physical repair, and dreaming REM sleep — each tending to a different part of us."
+        ],
+        "figure": {
+          "img": "maison-look-01-morning.webp",
+          "caption": "Morning light on calm linen after an uninterrupted night."
+        }
+      },
+      {
+        "heading": "Early-Night Body Repair, Early-Morning Emotional Care",
+        "paras": [
+          "Deep sleep in the first half of the night slows pulse and breathing to repair physical fatigue — easily disrupted by late alcohol or heavy meals.",
+          "REM sleep toward dawn Gently untangles emotional stress; cutting sleep short clips those final hours, leaving moods raw the next day.",
+          "At 2.6 grams without a bulky watch case, SAI Ring tracks overnight rest effortlessly."
+        ],
+        "figure": {
+          "img": "maison-cad-inner-obsidian.webp",
+          "caption": "Smoked-black inner optics read overnight rhythms with zero outward glow."
+        }
+      },
+      {
+        "heading": "Pacing Today by How Last Night Felt",
+        "paras": [
+          "Understanding whether body repair or emotional rest ran short helps both partners pace the day ahead with far more grace.",
+          "Over time, glancing gently at overnight rest helps both of you notice which small evening habits — an unhurried walk, an earlier dinner — bring the clearest mornings."
+        ]
+      }
     ],
-    saiTag: "SAI RING · INNER BIO-OPTICS",
-    saiTitleKo: "리서치를 경험으로: 손가락 안쪽에 밀착되는 정밀 광학 PPG & SpO2",
-    saiTitleEn: "Translated into SAI: Palmar Optical HR, HRV & SpO2 Architecture",
-    saiDescKo: "광학 심박·혈중산소(PPG) 센서와 3축 가속도 센서를 손가락 안쪽 곡면에 정밀 배치해 수면과 일상의 생체 신호를 선명하게 읽어냅니다.",
-    saiDescEn: "Precision optical PPG, SpO2, and 3-axis motion sensors sit flush inside the band for clinical-inspired signal clarity."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "translating-numbers-into-the-language-of-care",
-    num: "14",
-    category: "synchrony",
-    readMin: 4,
-    date: "2026. 08",
-    img: "maison-journal-02.webp",
-    titleKo: "숫자를 관계의 언어로 옮기는 일",
-    titleEn: "From Scorecards to Quiet Cues: Designing Data for Two, Not Competition",
-    deckKo: "개인용 피트니스 기기의 ‘목표 달성·경쟁 문법’이 연인 관계에 맞지 않는 이유와, SAI가 데이터를 문장과 맥락으로 풀어내는 방식.",
-    deckEn: "Why gamified fitness rings and red warning scores create anxiety, and how SAI reframes physiological metrics into relational warmth.",
-    citeKo: "Lupton, D. (2016); Elsden, C. et al. Quantified Self vs. Intimate Life — Human-Computer Interaction in Personal Informatics.",
-    citeEn: "Elsden et al. (CHI); Lupton (2016). Beyond self-optimization: Designing intimate and empathetic personal informatics.",
-    quoteKo: "같은 6시간의 수면도 혼자 보면 ‘부족함’이라는 판정이 되지만, 둘 사이에서는 ‘오늘 저녁엔 일찍 쉬게 해주자’는 다정함이 됩니다.",
-    quoteEn: "Seen alone, six hours of sleep reads like a deficit; shared between two, it becomes an invitation to keep tonight gentle.",
-    bodyKo: [
-      "기존의 웨어러블 헬스케어 시장은 철저히 ‘1인 자기관리와 성취’의 언어로 만들어져 왔습니다. 매일 아침 매겨지는 냉정한 점수와 붉은 경고 표시는 때로 쉬고 싶은 날마저 숫자의 압박을 느끼게 만듭니다. 만약 이 성적표 문법을 연인 사이에 그대로 가져온다면, 서로를 보살피기보다 걸음 수를 비교하거나 생활 습관을 지적하는 도구가 되기 쉽습니다.",
-      "인간-컴퓨터 상호작용(HCI) 연구자들은 친밀한 관계를 위한 데이터 디자인은 ‘평가(Evaluation)’가 아니라 ‘공감적 해석(Empathetic Translation)’이어야 한다고 강조합니다.",
-      "그래서 SAI의 화면은 차가운 등수나 압박감을 주는 목표 링 대신, ‘지우는 아직 자고 있어요’, ‘두 사람의 하루를 돌아봐요’ 같은 온기 있는 문장과 두 줄기의 나란한 곡선으로 서로의 하루를 전합니다."
+    "slug": "three-iced-americanos-and-your-afternoon-pulse",
+    "num": "14",
+    "category": "sleep",
+    "readMin": 6,
+    "date": "2026. 10",
+    "img": "maison-journal-05.webp",
+    "heroCaptionKo": "오후 세 시의 햇살과 그림자. 카페인으로 빌려 온 집중력 뒤에는 조용한 휴식이 필요하다.",
+    "heroCaptionEn": "Three o'clock sun and shadow — borrowed focus asks to be repaid in evening calm.",
+    "titleKo": "커피 세 잔으로 버틴 평일 오후, 심장이 보내는 작은 신호",
+    "titleEn": "Three Iced Coffees In: The Quiet Signal Your Heart Sends by Evening",
+    "deckKo": "출근길에 한 잔, 점심 먹고 한 잔, 오후 회의 전에 또 한 잔. 바쁜 한국 직장인 커플의 저녁 맥박이 쉬지 못하는 이유.",
+    "deckEn": "Morning commute, post-lunch, pre-meeting — how everyday caffeine habits quietly follow us into evening dates.",
+    "quoteKo": "카페인으로 잠시 가려 둔 피로는 사라진 것이 아니라, 오늘 밤으로 잠시 미루어졌을 뿐입니다.",
+    "quoteEn": "Fatigue masked by caffeine never vanishes; it simply waits for you at the end of the day.",
+    "sectionsKo": [
+      {
+        "heading": "아이스 아메리카노로 이어 달리는 평일",
+        "paras": [
+          "한국의 직장인 커플이 평일에 가장 자주 주고받는 기프티콘도, 점심시간마다 손에 들고 걷는 음료도 단연 아이스 아메리카노입니다. 아침 출근길에 잠을 깨기 위해 한 잔을 마시고, 점심을 먹은 뒤 쏟아지는 식곤증을 이기려 습관처럼 또 한 잔을 시킵니다. 오후 네 시쯤 눈이 침침해지면 회의실에 들어가기 전 세 번째 컵을 집어 들기도 합니다.",
+          "당장 눈앞의 일을 처리할 때는 커피만큼 든든한 지원군이 없습니다. 하지만 그렇게 오후 늦게까지 마신 카페인은 우리 몸속에서 생각보다 훨씬 오랫동안 머무릅니다. 보통 카페인의 절반이 몸 밖으로 빠져나가는 데만 다섯 시간에서 여섯 시간이 걸리기 때문입니다.",
+          "오후 네 시에 마신 커피 한 잔의 절반은 밤 열 시가 되어도 여전히 혈관 속을 돌며 심장을 가볍게 두드리고 있다는 뜻입니다.",
+          "물론 바쁜 사회생활 속에서 커피를 하루아침에 끊을 수는 없습니다. 점심 식사 뒤 동료들과 테이크아웃 잔을 들고 회사 주변을 잠깐 걷는 시간은 직장인에게 소중한 숨통이기도 하니까요. 중요한 건 무조건 참는 것이 아니라 카페인이 내 저녁 시간까지 침범하지 않도록 작은 선을 그어 두는 일입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-09.webp",
+          "caption": "퇴근 후 창밖으로 보이는 도시의 불빛. 몸은 집에 왔지만 신경은 아직 낮의 속도로 달리고 있을 때가 많다."
+        }
+      },
+      {
+        "heading": "가만히 쉬는데도 심장이 평소보다 빨리 뛴다면",
+        "paras": [
+          "이런 날 저녁에 집에 돌아와 소파에 가만히 앉아 심박을 살펴보면 흥미로운 차이를 발견할 수 있습니다. 평소 편안한 저녁에는 분당 육십 회 초반으로 차분하게 뛰던 맥박이, 커피와 긴장이 겹친 날에는 칠십 회 중반 아래로 좀처럼 내려오지 않는 것입니다.",
+          "이를 ‘안정시 심박수’, 즉 아무 운동도 하지 않고 편히 쉬고 있을 때의 기본 맥박이라고 합니다. 기본 맥박이 평소보다 높다는 건 내 몸의 엔진이 시동을 끄지 못한 채 계속 공회전하고 있다는 신호입니다. 이 상태에서는 데이트를 하더라도 어딘가 조급하고, 밤에 잠자리에 누워도 깊은 잠에 들기 어렵습니다.",
+          "내 몸이 카페인과 피로에 얼마나 민감하게 반응하는지 눈으로 한 번 확인하고 나면, 오후 두 시 이후의 커피 대신 따뜻한 차나 물을 고르는 작은 변화가 훨씬 자연스럽게 시작됩니다."
+        ],
+        "figure": {
+          "img": "maison-pdp-atelier.webp",
+          "caption": "조용히 빛을 머금은 세 가지 마감의 사이 링. 하루의 작은 생활 습관이 몸의 리듬으로 기록된다."
+        }
+      },
+      {
+        "heading": "서로의 저녁을 조금 더 차분하게 돌보는 습관",
+        "paras": [
+          "평일 저녁에 만났을 때 연인이 오늘 유독 커피를 많이 마시고 숨 가쁜 오후를 보냈다는 걸 알면, 저녁 식사 뒤 카페에서도 디카페인 차를 고르거나 조용한 밤 산책으로 코스를 바꿀 수 있습니다.",
+          "거창한 건강 관리가 아니어도 좋습니다. 오늘 마신 커피 한 잔을 내일은 오후 일찍 마시고, 저녁에는 서로의 심장이 편안한 속도로 내려올 수 있게 돕는 다정한 생활의 감각이면 충분합니다.",
+          "오후 두 시 전까지만 커피를 즐기고 그 이후에는 보리차나 페퍼민트, 루이보스처럼 향긋한 차로 잔을 바꾸어 보세요. 불과 사나흘만 실천해도 밤에 잠자리에 누웠을 때 심장이 훨씬 조용하고 포근하게 가라앉는 변화를 몸소 느낄 수 있습니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Conventional wearables speak the language of solo optimization — daily grades, streaks, and red deficit warnings. Imported directly into a relationship, leaderboard mechanics risk turning care into comparison.",
-      "HCI researchers studying intimate informatics emphasize that relational data should foster empathetic interpretation rather than performance judgment.",
-      "SAI replaces stressful scorecards with calm, human-centered phrasing and paired rhythm curves — helping two people understand, never grade, one another."
+    "sectionsEn": [
+      {
+        "heading": "Running the Workweek on Iced Americanos",
+        "paras": [
+          "For working couples in Seoul, iced coffee is practically punctuation: one on the morning subway, one after lunch, sometimes a third before a 4 p.m. meeting.",
+          "Because caffeine has a half-life of five to six hours, half of that late-afternoon cup is still circulating at 10 p.m., quietly tapping on the heart."
+        ],
+        "figure": {
+          "img": "maison-journal-09.webp",
+          "caption": "Home for the evening, even when the nervous system is still pacing at work speed."
+        }
+      },
+      {
+        "heading": "When Your Resting Pulse Refuses to Settle",
+        "paras": [
+          "On heavy-caffeine days, resting heart rate — how fast your heart beats while sitting quietly — often hovers noticeably higher than usual, like an engine idling in park.",
+          "Seeing that subtle difference makes trading a 4 p.m. espresso for herbal tea feel effortless."
+        ],
+        "figure": {
+          "img": "maison-pdp-atelier.webp",
+          "caption": "Three brushed finishes on limestone — small daily choices shape evening calm."
+        }
+      },
+      {
+        "heading": "Choosing Decaf and Slow Walks Together",
+        "paras": [
+          "Knowing your partner powered through the afternoon on caffeine invites an easy kindness on a weeknight date: a warm decaf cup and a slow stroll home.",
+          "Enjoying coffee before 2 p.m. and switching to warm herbal tea afterward lets your evening heart rate settle noticeably within just a few days."
+        ]
+      }
     ],
-    saiTag: "SAI DESIGN · CALM DATA UX",
-    saiTitleKo: "리서치를 경험으로: 실선과 점선으로 나란히 흐르는 듀얼 리듬 차트",
-    saiTitleEn: "Translated into SAI: Paired Solid & Dashed Rhythm Curves",
-    saiDescKo: "나(실선)와 연인(점선)의 수면·활동·심박 흐름을 경쟁 없이 한 눈높이에서 나란히 보여주어 서로의 리듬을 직관적으로 헤아리게 합니다.",
-    saiDescEn: "Paired solid and dashed curves present both partners' rhythms side by side without competitive rankings."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "honest-gaps-when-the-ring-is-off",
-    num: "15",
-    category: "craft",
-    readMin: 4,
-    date: "2026. 08",
-    img: "maison-journal-05.webp",
-    titleKo: "비워둔 시간을 여백 그대로 남기는 이유",
-    titleEn: "The Integrity of Empty Space: Why SAI Never Fabricates Missing Data",
-    deckKo: "미착용 구간의 결측치를 임의로 보간(Interpolation)하지 않고 정직한 여백과 중공 마커(◦)로 남기는 SAI 차트 시스템의 원칙.",
-    deckEn: "Why drawing fake straight lines across hours when a ring wasn't worn distorts trust — and how SAI treats unrecorded moments.",
-    citeKo: "SAI Data Engineering Standard DS_08 — Non-Interpolated Null Segment Rendering & Honest Averaging.",
-    citeEn: "SAI Chart System Specification DS_08 — True-wear denominator averaging and explicit gap segmentation.",
-    quoteKo: "기록되지 않은 한 시간을 그럴듯한 선으로 꾸며내는 것보다, 잠깐 반지를 빼두었다는 정직한 여백 하나가 더 깊은 신뢰를 만듭니다.",
-    quoteEn: "An honest pause on a timeline earns far more trust than a smoothed line pretending to know what was never measured.",
-    bodyKo: [
-      "요리를 하거나 충전을 위해 잠깐 반지를 빼두었을 때, 많은 헬스 앱들은 앞뒤 시간의 숫자를 직선이나 곡선으로 매끄럽게 이어 붙여 마치 그 시간에도 맥박을 측정한 것처럼 그래프를 그립니다. 심지어 미착용 구간의 ‘0’ 값이 평균 계산에 섞여 하루 평균 심박이나 활동량이 왜곡되기도 합니다.",
-      "두 사람 사이의 신뢰를 다루는 브랜드라면 데이터의 작은 디테일에서도 거짓이 없어야 합니다. SAI의 차트 집계 엔진은 반지를 착용하지 않은 시간대를 철저히 분리하여, 임의의 추정선으로 메우는 대신 차트 위에 깨끗한 여백으로 비워 두고 끊어진 양 끝점에만 작은 중공 원(◦)을 표시합니다.",
-      "기간 평균을 계산할 때 역시 실제로 반지를 착용하고 측정된 유효 시간만을 분모로 삼습니다. 보이지 않는 산식 하나까지 정직하게 다듬는 태도가 프리미엄 프로덕트의 완성도를 결정합니다."
+    "slug": "why-changing-seasons-make-both-of-you-tired",
+    "num": "15",
+    "category": "sleep",
+    "readMin": 6,
+    "date": "2026. 10",
+    "img": "maison-journal-14.webp",
+    "heroCaptionKo": "계절이 깊어지는 서울의 돌담길. 해의 길이가 바뀔 때 우리 몸의 시계도 조율을 시작한다.",
+    "heroCaptionEn": "Autumn ginkgo leaves along a stone path — as daylight shifts, our internal clocks recalibrate.",
+    "titleKo": "계절이 바뀔 때 유독 둘 다 예민하고 피곤해지는 까닭",
+    "titleEn": "Why Changing Seasons Quietly Tire Both of You Out",
+    "deckKo": "봄이 오거나 가을이 깊어질 무렵 이유 없이 쏟아지는 졸음과 가라앉는 기분. 계절의 문턱을 부드럽게 함께 건너는 방법.",
+    "deckEn": "When sudden shifts in daylight and air leave both partners sluggish or sensitive, gentle seasonal care goes a long way.",
+    "quoteKo": "계절이 옷을 갈아입을 때 우리 몸도 새로운 빛의 길이에 적응하느라 바쁩니다. 그 사실을 아는 것만으로 스스로와 서로에게 훨씬 너그러워집니다.",
+    "quoteEn": "As the seasons change, our bodies work quietly to match new hours of light — knowing so invites patience.",
+    "sectionsKo": [
+      {
+        "heading": "뚜렷한 사계절을 살아가는 우리의 몸",
+        "paras": [
+          "한국처럼 봄, 여름, 가을, 겨울의 빛과 공기가 뚜렷하게 바뀌는 곳에서는 계절이 넘어가는 환절기마다 유독 피로를 호소하는 사람들이 많아집니다. 봄에는 점심만 먹으면 눈꺼풀이 무거워지고, 찬 바람이 불기 시작하는 늦가을에는 괜스레 마음이 가라앉거나 잠에서 깨기 힘들어지곤 합니다.",
+          "많은 사람이 이를 단순한 의지 부족이나 기분 탓으로 여기지만, 실제로는 아침 해가 뜨는 시각과 낮의 길이가 급격히 달라지면서 몸속 호르몬의 시간표가 새로 맞춰지는 과정에서 나타나는 자연스러운 현상입니다.",
+          "아침 햇살은 기분을 밝게 깨우는 세로토닌을 만들고, 밤의 어둠은 잠을 부르는 멜라토닌을 만듭니다. 해의 길이가 갑자기 길어지거나 짧아지는 달에는 이 두 호르몬이 잠시 새 시간표를 짜느라 평소보다 더 많은 에너지를 쓰게 됩니다.",
+          "실제로 북유럽이나 사계절이 뚜렷한 나라들에서는 가을에서 겨울로 넘어갈 때 일조량이 줄어들며 생기는 피로를 당연한 자연 현상으로 받아들이고, 생활의 속도를 의식적으로 늦추는 지혜를 실천합니다. 계절이 바뀌는데 나만 여름처럼 전력 질주하려 애쓰면 몸에 무리가 갈 수밖에 없습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-17.webp",
+          "caption": "나뭇잎 사이로 부서지는 오후의 햇빛. 하루 이십 분의 자연광이 계절 적응을 가장 부드럽게 돕는다."
+        }
+      },
+      {
+        "heading": "환절기 커플에게 찾아오는 작은 무기력",
+        "paras": [
+          "이 시기에는 연인 사이에서도 작은 오해가 생기기 쉽습니다. 둘 다 몸이 나른하고 감정 기복이 평소보다 커지다 보니, 주말 데이트 계획을 세우는 일조차 버겁게 느껴지거나 상대의 차분해진 텐션을 ‘요즘 나랑 만나는 게 지루한가’ 하고 넘겨짚게 되는 것입니다.",
+          "이럴 때 필요한 건 무리해서 기분을 끌어올리는 강행군이 아니라, ‘요즘 계절이 바뀌는 때라 우리 둘 다 몸이 적응 중이구나’ 하고 자연스럽게 인정해 주는 여유입니다.",
+          "점심시간에 각자 사무실 밖으로 나와 십오 분만 가을 햇살이나 봄볕을 쬐며 걷고, 주말에는 실내 쇼핑몰 대신 계절의 바람이 느껴지는 산책로를 천천히 걸어 보는 것만으로도 생체 시계는 훨씬 빠르게 제자리를 찾습니다.",
+          "연인 사이에서도 환절기는 서로의 보폭을 잠시 늦추어 주기에 참 좋은 핑계가 됩니다. 평소보다 잠이 많아진 연인을 보며 게을러졌다고 놀리기보다, 따뜻한 제철 음식을 함께 챙겨 먹고 저녁 일찍 집으로 바래다주는 세심함이 빛을 발하는 계절입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-01.webp",
+          "caption": "계절의 빛 아래 나란히 맞잡은 두 손."
+        }
+      },
+      {
+        "heading": "사계절의 변화를 나란히 기록하는 즐거움",
+        "paras": [
+          "일 년 동안 두 사람의 수면과 걸음, 함께 걸은 데이트 기록이 차곡차곡 쌓이면 우리 커플만의 계절 지도가 만들어집니다. 봄에 가장 많이 걸었던 공원, 유독 잠이 깊어졌던 가을의 주말들을 돌아보며 다가올 다음 계절도 더 편안하게 맞이할 수 있습니다.",
+          "계절의 문턱에서 찾아오는 나른함을 두 사람이 함께 쉬어 가라는 자연의 신호로 읽어 보세요. 바람의 온도가 바뀔 때마다 서로의 컨디션을 먼저 챙겨 주는 다정함이 쌓여, 어떤 계절이 와도 흔들리지 않는 단단한 관계가 만들어집니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "When you slip off a wearable for an hour to knead dough or recharge, many apps draw an artificial line connecting before and after — or worse, let zero-values skew your daily average.",
-      "A product built for trust between two people must practice data honesty down to every pixel. SAI's chart engine never interpolates across unworn intervals: segments break cleanly with subtle hollow endpoint markers (◦), and period averages count only verified wear time.",
-      "True luxury in software lies in quiet mathematical integrity where the user never even thinks to look."
+    "sectionsEn": [
+      {
+        "heading": "Living Through Four Distinct Seasons",
+        "paras": [
+          "Where spring, summer, autumn, and winter shift sharply, transitional months often bring sudden drowsiness or tender moods.",
+          "Rather than a lack of willpower, these dips reflect the body recalibrating daytime serotonin and nighttime melatonin to rapidly changing hours of sunlight."
+        ],
+        "figure": {
+          "img": "maison-journal-17.webp",
+          "caption": "Dappled park sunlight — twenty minutes outdoors steadies seasonal rhythm."
+        }
+      },
+      {
+        "heading": "Making Room for Seasonal Slowness Together",
+        "paras": [
+          "When both partners feel low-energy during seasonal turns, recognizing the shift prevents mistaking quietness for boredom.",
+          "Trading crowded indoor malls for unhurried outdoor walks helps both internal clocks settle naturally."
+        ],
+        "figure": {
+          "img": "maison-journal-01.webp",
+          "caption": "Warm light across two hands as autumn deepens."
+        }
+      },
+      {
+        "heading": "Keeping a Four-Season Map of Us",
+        "paras": [
+          "Over months together, your shared calendar becomes a gentle chronicle of how the two of you moved and rested through every season.",
+          "Treat seasonal tiredness as nature's invitation to slow down together — sharing warm meals and unhurried evenings until both clocks adjust."
+        ]
+      }
     ],
-    saiTag: "SAI ENGINEERING · HONEST CHARTS",
-    saiTitleKo: "리서치를 경험으로: 미착용 구간 비보간 원칙과 정밀 평균 산식",
-    saiTitleEn: "Translated into SAI: Non-Interpolated Segments & Verified Averages",
-    saiDescKo: "링을 잠시 빼둔 시간대는 억지로 선을 잇지 않고 정직하게 비워 두며, 실제 착용 시간의 데이터만으로 정확한 리듬 요약을 산출합니다.",
-    saiDescEn: "Unworn intervals remain cleanly open without artificial interpolation, preserving genuine daily and weekly summaries."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "asymmetric-metal-pairing-for-two-individuals",
-    num: "16",
-    category: "craft",
-    readMin: 4,
-    date: "2026. 08",
-    img: "maison-cad-trio-obsidian.webp",
-    titleKo: "서로 다른 두 손에 스미는 비대칭의 조화",
-    titleEn: "Two Hands, Two Tones: The Rise of Asymmetric Couple Ring Pairing",
-    deckKo: "똑같은 색을 맞추는 대신 같은 조형 아래 각자의 피부 언더톤과 스타일에 맞는 메탈 피니시를 고르는 현대 하이 주얼리 트렌드.",
-    deckEn: "Modern couples increasingly pair one shared architectural silhouette across two distinct precious metal finishes tailored to each hand.",
-    citeKo: "Contemporary Bridal & Fine Couple Jewelry Styling Report — Silhouette Unity & Undertone Personalization.",
-    citeEn: "Modern High-Jewelry Pairing Insights — Shared form with personalized metal finishes.",
-    quoteKo: "같은 반지라는 사실은 7.5mm의 단정한 플랫 실루엣이 증명하고, 각자의 개성은 피부 위에 얹힌 서로 다른 빛깔이 완성합니다.",
-    quoteEn: "One shared 7.5mm flat silhouette speaks for 'us'; two chosen metal tones honor each individual hand.",
-    bodyKo: [
-      "과거의 커플링이 두 사람 모두 완전히 똑같은 색상과 디자인을 끼는 것에 집중했다면, 오늘날 파리 방돔 광장의 하이 주얼리 부티크를 찾는 커플들의 선택은 훨씬 유연하고 세련되어졌습니다. 조형적 실루엣과 브러시드 마감의 결은 하나로 통일하되, 메탈의 색감만큼은 각자의 피부 언더톤과 평소 착용하는 시계·주얼리에 맞추어 조합하는 ‘비대칭 페어링(Asymmetric Pairing)’입니다.",
-      "따뜻하고 우아한 온기를 머금은 ‘브러시드 로즈골드’와 도회적이고 절제된 무광의 ‘새틴 실버’ 조합, 혹은 클래식한 존재감의 ‘샴페인 골드’와의 매치는 나란히 손을 포개었을 때 오히려 더 입체적이고 감각적인 조화를 이룹니다.",
-      "SAI의 비스포크 페어 스튜디오에서는 나의 링(RING I)과 연인의 링(RING II) 마감을 추가 비용 없이 완전히 독립적으로 조합할 수 있습니다."
+    "slug": "friday-evening-ktx-window-and-long-distance-love",
+    "num": "16",
+    "category": "date",
+    "readMin": 7,
+    "date": "2026. 10",
+    "img": "maison-journal-07.webp",
+    "heroCaptionKo": "금요일 저녁 노을을 가르며 달리는 기차 창가. 일주일 중 마음이 가장 먼저 도착해 있는 시간이다.",
+    "heroCaptionEn": "A Friday sunset outside a high-speed train window, when your heart arrives ahead of schedule.",
+    "titleKo": "금요일 저녁 KTX 창가에서 시작되는 장거리 연애의 시간",
+    "titleEn": "Friday Sunset Through a Train Window: On Loving Across Distance",
+    "deckKo": "서울과 지방, 혹은 왕복 세 시간의 거리를 오가는 커플들에게 평일 닷새의 그리움을 가장 다정하게 건너는 법을 묻습니다.",
+    "deckEn": "For couples separated by cities or long commutes, how five quiet weekdays shape the joy of Friday night.",
+    "quoteKo": "거리가 먼 연인들을 지치게 하는 건 기차표 값이 아니라, 내가 보지 못하는 상대의 평일이 아득하게 느껴지는 순간입니다.",
+    "quoteEn": "What tires long-distance couples is rarely the train fare, but feeling shut out from the ordinary texture of each other's week.",
+    "sectionsKo": [
+      {
+        "heading": "일주일을 두 조각으로 나누어 사는 연인들",
+        "paras": [
+          "금요일 저녁 여섯 시 반, 서울역이나 수서역 승강장에 서 보면 작은 백팩 하나를 메고 설레는 얼굴로 기차를 기다리는 사람들을 어렵지 않게 만날 수 있습니다. 직장이 다른 도시에 있거나, 같은 수도권 안에서도 끝과 끝에 살아 평일에는 얼굴을 보기 어려운 중·장거리 커플들입니다.",
+          "기차가 출발하고 창밖으로 붉은 노을이 스쳐 지나갈 때면 일주일 내내 쌓였던 피로가 조금씩 설렘으로 바뀝니다. 하지만 반대로 일요일 밤 기차역 개찰구 앞에서 손을 흔들고 돌아설 때의 허전함은 몇 년을 반복해도 쉽게 익숙해지지 않습니다.",
+          "장거리 연애를 해본 사람들이 입을 모아 말하는 가장 큰 어려움은 물리적인 이동 시간 그 자체가 아닙니다. 아플 때 죽 한 그릇 사다 줄 수 없다는 미안함, 그리고 월요일부터 목요일까지 상대가 어떤 표정으로 하루를 보내고 있는지 체감하기 어렵다는 막연한 거리감입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-15.webp",
+          "caption": "일요일 밤 집으로 돌아가는 열차 창밖의 불빛. 헤어짐 뒤의 여운이 평일 닷새를 지탱해 준다."
+        }
+      },
+      {
+        "heading": "평일 닷새를 이어 주는 ‘배경의 온기’",
+        "paras": [
+          "장거리 커플에 관한 연구들을 살펴보면 의외의 결과가 눈에 띕니다. 떨어져 지내는 커플이 매일 만나는 커플보다 관계 만족도가 결코 낮지 않으며, 오히려 서로의 작은 표현을 더 깊이 음미하는 경우가 많다는 점입니다. 다만 거기에는 한 가지 조건이 따릅니다. 평일 동안 억지로 몇 시간씩 영상통화에 매달리는 대신, 서로의 일상 리듬이 자연스럽게 이어져 있다는 ‘일상적 현존감’이 있어야 한다는 것입니다.",
+          "일상적 현존감이란 거창한 대화를 나누지 않아도 마치 같은 집 거실 한편에 상대가 앉아 있는 것처럼 은은하게 기척을 느끼는 상태를 말합니다. 오늘 아침 몇 시쯤 일어나 출근 준비를 시작했는지, 점심 먹고 산책을 나갔는지, 퇴근길에 내 생각을 하며 스무 초의 맥박을 보냈는지 조용히 전해지는 감각입니다.",
+          "이렇게 평일 닷새 동안 잔잔한 생활의 결을 공유한 커플은 금요일 저녁 기차역에서 만났을 때 서먹함을 푸는 데 시간을 쓸 필요가 없습니다. 방금 어제도 함께 있었던 사람들처럼 자연스럽게 손을 잡고 저녁을 먹으러 걸어갈 수 있기 때문입니다.",
+          "오히려 매일 의무감으로 한 시간씩 통화 시간을 채우려 애쓰는 장거리 커플일수록 ‘오늘은 또 무슨 얘기를 해야 하지’ 하는 부담에 지치기 쉽습니다. 대화의 길이보다 중요한 건, 말없는 시간에도 서로의 하루가 어떻게 흘러가고 있는지 잔잔하게 공유되는 안도감입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-01.webp",
+          "caption": "오랜만의 재회에도 어제 만난 것처럼 자연스럽게 포개어지는 두 손."
+        }
+      },
+      {
+        "heading": "같은 반지를 나누어 끼고 각자의 도시를 살아가는 일",
+        "paras": [
+          "각자 다른 도시의 사무실에서 키보드를 두드리다 문득 손가락 위의 반지를 내려다볼 때, 수백 킬로미터 떨어진 곳에서 연인도 똑같은 결의 반지를 끼고 오늘을 살아가고 있다는 사실은 조용한 위안이 됩니다.",
+          "거리 때문에 자주 보지 못하는 미안함을 자책하기보다, 떨어져 있는 평일의 그리움과 주말의 밀도 높은 시간을 둘만의 고유한 리듬으로 아껴 주는 것. 사이는 그 먼 길을 오가는 모든 연인의 금요일 저녁을 응원합니다.",
+          "일요일 밤 기차역 플랫폼에서 인사를 나누고 돌아설 때도 이제는 너무 쓸쓸해하지 마세요. 월요일 아침 눈을 뜨는 순간부터 다시 금요일 저녁 기차에 오를 때까지, 손가락 위의 반지가 두 사람의 잠과 걸음, 스쳐 가는 그리움의 맥박들을 가장 가까이에서 이어 주고 있을 테니까요."
+        ]
+      }
     ],
-    bodyEn: [
-      "Walk into any storied Place Vendôme maison today and you will notice how modern couples choose rings: rather than forcing identical colors onto two different hands, they unite around one unmistakable silhouette while tailoring the metal tone to each person's skin undertone and daily wardrobe.",
-      "Pairing warm Brushed Rose Gold with cool, architectural Satin Silver — or classic Champagne Gold — creates a richer visual dialogue whenever two hands meet.",
-      "In SAI's Bespoke Studio, Ring I and Ring II finishes and sizes are always selected independently within every Couple Edition."
+    "sectionsEn": [
+      {
+        "heading": "Living the Week in Two Halves",
+        "paras": [
+          "Stand on the platform at Seoul Station on a Friday evening and you will spot travelers with small overnight bags waiting eagerly to cross the country for someone they love.",
+          "For couples living cities apart — or two hours across metropolitan lines — the hardest part is rarely the train ride itself, but feeling disconnected from the quiet texture of Monday through Thursday."
+        ],
+        "figure": {
+          "img": "maison-journal-15.webp",
+          "caption": "City reflections on the ride home Sunday night, carrying weekend warmth into Monday."
+        }
+      },
+      {
+        "heading": "Ambient Warmth Across Five Weekdays Apart",
+        "paras": [
+          "Studies on long-distance couples show their bond stays remarkably strong when supported by gentle 'ambient presence' — feeling the quiet rhythm of each other's wake times, walks, and passing twenty-second pulses without forced two-hour video calls.",
+          "When Friday evening arrives, there is zero distance to thaw; you simply take each other's hand as if you had never parted."
+        ],
+        "figure": {
+          "img": "maison-journal-01.webp",
+          "caption": "Reuniting at dusk as naturally as if you had seen each other yesterday."
+        }
+      },
+      {
+        "heading": "Two Cities, One Quiet Band on Each Hand",
+        "paras": [
+          "Glancing down at your finger mid-afternoon and knowing its matching half is worn miles away turns distance into steady companionship.",
+          "From Monday morning wake-ups until Friday's train pulls in again, two quiet bands keep your rhythms linked across every mile between you."
+        ]
+      }
     ],
-    saiTag: "BESPOKE STUDIO · MIX & MATCH",
-    saiTitleKo: "리서치를 경험으로: 로즈골드 · 실버 · 골드 자유로운 1:1 페어 조합",
-    saiTitleEn: "Translated into SAI: Independent Finish Selection for Ring I & Ring II",
-    saiDescKo: "각자의 피부 톤과 취향에 맞추어 브러시드 로즈골드, 새틴 실버, 샴페인 골드 중 원하는 조합으로 두 사람만의 세트를 완성할 수 있습니다.",
-    saiDescEn: "Combine Brushed Rose Gold, Satin Silver, or Champagne Gold freely across Ring I and Ring II at no extra cost."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "evening-wind-down-without-blue-light-fatigue",
-    num: "17",
-    category: "sleep",
-    readMin: 4,
-    date: "2026. 07",
-    img: "maison-look-03-night.webp",
-    titleKo: "밤 열한 시, 각자의 방에서 나누는 인사",
-    titleEn: "11 P.M. Apart: Closing the Day Without Endless Late-Night Scrolling",
-    deckKo: "취침 직전 길어지는 연락과 자극적인 화면 노출이 수면 잠복기를 늦추는 현상, 그리고 깊고 짧은 밤의 연결 리추얼.",
-    deckEn: "Sleep hygiene research on pre-bedtime cognitive arousal, and how a calm evening check-in protects both intimacy and deep rest.",
-    citeKo: "Exelmans, L., & Van den Bulck, J. (2016); Sleep Medicine Reviews — Pre-sleep screen arousal and sleep onset latency.",
-    citeEn: "Exelmans & Van den Bulck (2016). Bedtime digital engagement, cognitive arousal, and sleep quality.",
-    quoteKo: "사랑하는 사람과의 밤 인사가 잠을 깨우는 또 하나의 각성이 아니라, 더 깊은 잠으로 데려다주는 마침표가 되기를 바랐습니다.",
-    quoteEn: "Goodnight between two people who love each other should feel like a soft landing into sleep, never another wave of stimulation.",
-    bodyKo: [
-      "각자의 방에 누워 잠들기 전까지 이어지는 끝없는 메시지와 통화는 연인에게 달콤한 습관이지만, 수면 의학의 관점에서는 뇌의 각성 상태를 유지시켜 입면 시간(Sleep Onset Latency)을 늦추고 첫 깊은 수면 주기를 방해하는 주된 원인이 되기도 합니다. 특히 피곤한 평일 밤에는 ‘연락을 더 이어가야 한다’는 미안함과 수면 욕구가 부딪히곤 합니다.",
-      "좋은 밤의 리추얼은 길고 자극적인 대화가 아니라, 짧지만 밀도 높은 안도감에서 완성됩니다. 어두운 다크 톤으로 정돈된 화면 속에서 서로의 하루 심박 흐름이 평온하게 내려앉았음을 확인하고, 1~5분간 조용히 호흡을 맞춘 뒤 기분 좋게 눈을 감는 것입니다.",
-      "잘 자라는 짧은 인사가 진짜 깊은 잠으로 이어질 때, 다음 날 아침 두 사람이 마주하는 컨디션도 한결 맑아집니다."
+    "slug": "why-walking-side-by-side-unlocks-deeper-honesty",
+    "num": "17",
+    "category": "date",
+    "readMin": 6,
+    "date": "2026. 10",
+    "img": "maison-journal-03.webp",
+    "heroCaptionKo": "해 질 무렵의 한강 산책로. 시선을 나란히 두면 마음의 문턱이 한결 낮아진다.",
+    "heroCaptionEn": "A riverside path at dusk — looking toward the same horizon makes honesty easier.",
+    "titleKo": "마주 앉은 카페보다 나란히 걷는 한강 산책에서 속마음이 나오는 이유",
+    "titleEn": "Why Walking Side by Side Opens Conversations Cafés Never Reach",
+    "deckKo": "테이블을 사이에 두고 눈을 마주칠 때는 나오지 않던 진심이, 강변을 따라 나란히 걸을 때 술술 흘러나오는 까닭.",
+    "deckEn": "Truths that stay locked across a café table often surface effortlessly twenty minutes into an evening walk.",
+    "quoteKo": "마주 보는 시선이 때로 작은 긴장을 만든다면, 같은 풍경을 바라보며 걷는 발걸음은 어떤 말도 받아줄 것 같은 안전한 여백을 만듭니다.",
+    "quoteEn": "Sitting face to face can feel like an interview; walking toward the same horizon turns silence into safe ground.",
+    "sectionsKo": [
+      {
+        "heading": "어려운 이야기일수록 산책길에서 꺼내게 되는 경험",
+        "paras": [
+          "오랜만에 꺼내는 진지한 고민이나 조금 미안했던 일을 이야기해야 할 때, 밝은 조명의 카페 테이블에 정면으로 마주 앉으면 왠지 모르게 입이 잘 떨어지지 않습니다. 내 말 한마디에 변하는 상대의 미세한 눈빛과 표정이 실시간으로 정면에 들어오다 보니 무의식중에 긴장하게 되기 때문입니다.",
+          "그런데 저녁을 먹고 나와 한강공원이나 조용한 동네 산책길을 나란히 걷기 시작하면 신기하게도 분위기가 달라집니다. 선선한 강바람을 맞으며 십오 분쯤 발을 맞추어 걷다 보면, 아까 식당에서는 차마 꺼내지 못했던 요즘의 속마음이나 미래에 대한 진솔한 이야기가 물 흐르듯 자연스럽게 이어집니다.",
+          "주변을 둘러봐도 깊은 대화를 나누며 오래 사귄 커플일수록 시끄러운 실내보다 저녁 산책을 유독 좋아하는 모습을 자주 보게 됩니다.",
+          "심리 상담가들도 내담자가 너무 긴장해 말을 잇지 못할 때 마주 앉은 의자 대신 창밖을 나란히 바라보는 자리 배치나 가벼운 산책 상담을 활용하곤 합니다. 사람의 마음이 열리기 위해서는 물리적인 시선의 각도부터 편안해져야 하기 때문입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-04.webp",
+          "caption": "나란히 빛을 향해 걷는 두 사람. 일정한 발걸음은 뇌의 긴장을 부드럽게 낮추어 준다."
+        }
+      },
+      {
+        "heading": "걷기의 리듬이 뇌의 방어벽을 낮추는 원리",
+        "paras": [
+          "여기에는 심리학적으로도, 생리학적으로도 아주 흥미로운 이유가 숨어 있습니다. 우선 두 사람이 정면이 아니라 같은 앞쪽 풍경을 바라보며 나란히 서면, 시선이 부딪힐 때 생기는 미묘한 압박감이 사라집니다. 대화 중간에 잠깐 침묵이 흘러도 어색하게 눈을 피할 필요 없이 그저 흐르는 강물이나 가로수를 함께 바라보면 그만이기 때문입니다.",
+          "게다가 일정한 속도로 왼발과 오른발을 번갈아 내딛는 걷기 운동은 우리 뇌의 불안 중추를 차분하게 달래 주고, 생각을 유연하게 이어 주는 혈류를 늘려 줍니다. 방 안에 가만히 앉아 고민할 때는 막막하게 꼬여만 보이던 문제도 산책을 하고 돌아오면 한결 담백하게 정리되는 이유입니다.",
+          "옆 사람의 발소리와 내 발소리가 자연스럽게 어우러지면서 두 사람은 말을 섞기 전부터 이미 같은 편이라는 깊은 유대감을 느끼게 됩니다."
+        ],
+        "figure": {
+          "img": "maison-journal-14.webp",
+          "caption": "낙엽 깔린 돌길을 함께 걷는 오후. 좋은 대화는 종종 발끝에서 먼저 시작된다."
+        }
+      },
+      {
+        "heading": "함께 걸은 길과 그날의 맥박을 남겨 두는 일",
+        "paras": [
+          "그렇게 속 깊은 이야기를 나누며 한 시간 남짓 걸었던 밤의 산책길은 시간이 지나도 오래 기억하고 싶은 소중한 장면이 됩니다. 사이 앱의 ‘함께 데이트하기’는 두 사람이 나란히 걸은 경로와 걸음 수, 그리고 그 길 위에서 함께 뛰었던 심박의 흐름을 한 장의 기록 카드로 달력에 고스란히 남겨 줍니다.",
+          "특별한 비용도 준비도 필요 없는 저녁 산책 한 바퀴가 두 사람의 마음을 가장 가깝게 이어 주는 시간임을 기억해 두면 좋겠습니다.",
+          "혹시 요즘 연인과 나누고 싶은 진지한 이야기가 있는데 마땅한 타이밍을 찾지 못해 망설이고 있었다면, 시끄러운 식당 대신 해 질 무렵 강변이나 조용한 공원 산책로를 골라 보세요. 나란히 걷는 스무 분의 발걸음이 어떤 어색함보다 먼저 두 사람의 마음을 부드럽게 열어 줄 것입니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Late-night texting from separate beds feels comforting in the moment, yet sleep researchers note that prolonged cognitive engagement and bright white UIs delay melatonin onset and fragment early slow-wave sleep.",
-      "A restorative bedtime ritual relies on concentrated calm rather than duration: glancing at low-luminance dusk cards to see that your partner's evening pulse has settled, sharing a brief paced breath, and letting both rooms fall quiet.",
-      "Protecting each other's sleep is one of the most practical forms of everyday love."
+    "sectionsEn": [
+      {
+        "heading": "Words That Wait Until You Step Outside",
+        "paras": [
+          "Across a brightly lit café table, sharing a vulnerable worry or tender apology can feel oddly daunting under direct eye contact.",
+          "Step out onto a riverside path by the Han River, however, and fifteen minutes of walking side by side often unlocks the exact honesty that stayed hidden indoors."
+        ],
+        "figure": {
+          "img": "maison-journal-04.webp",
+          "caption": "Steady footsteps side by side lower the nervous system's guard."
+        }
+      },
+      {
+        "heading": "Why Shared Horizons Soften Defensiveness",
+        "paras": [
+          "Looking toward the same view removes the subtle pressure of face-to-face scrutiny; natural pauses simply blend into watching the water.",
+          "Meanwhile, rhythmic walking calms the brain's stress centers and lets tangled thoughts flow freely."
+        ],
+        "figure": {
+          "img": "maison-journal-14.webp",
+          "caption": "Walking an autumn stone path — good talks often begin at our feet."
+        }
+      },
+      {
+        "heading": "Keeping the Path and Pulse of That Walk",
+        "paras": [
+          "Date Together quietly saves your walking route, steps, and paired pulse onto your shared calendar — preserving the night a simple stroll brought you closer.",
+          "Whenever a tender topic feels hard to raise indoors, invite your partner on a twilight walk — twenty minutes in stride softens almost anything."
+        ]
+      }
     ],
-    saiTag: "SAI APP · DUSK & NIGHT CALM UI",
-    saiTitleKo: "리서치를 경험으로: 눈부심을 낮춘 다크 더스크 무드와 짧은 밤의 리추얼",
-    saiTitleEn: "Translated into SAI: Low-Glare Dusk Interface & Brief Bedtime Rituals",
-    saiDescKo: "저녁 시간대의 SAI 앱은 시신경 자극을 최소화한 딥 더스크 톤으로 전환되어, 잠들기 전 눈의 피로 없이 차분하게 서로의 하루를 닫을 수 있습니다.",
-    saiDescEn: "Evening screens use low-glare twilight palettes so checking in before sleep calms rather than stimulates."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "heart-rate-variability-and-unspoken-fatigue",
-    num: "18",
-    category: "sleep",
-    readMin: 5,
-    date: "2026. 07",
-    img: "maison-journal-06.webp",
-    titleKo: "말보다 먼저 읽히는 보이지 않는 피로",
-    titleEn: "What Heart Rate Variability Reveals Before Tiredness Finds Words",
-    deckKo: "‘괜찮아’라는 습관적인 대답 뒤에 숨은 자율신경계의 누적 피로를 읽고, 말보다 한발 앞서 배려의 타이밍을 찾는 법.",
-    deckEn: "Understanding HRV as an objective window into autonomic recovery — helping partners notice hidden exhaustion with grace.",
-    citeKo: "Shaffer, F., & Ginsberg, J. P. (2017). An overview of heart rate variability metrics and autonomic nervous system resilience.",
-    citeEn: "Shaffer & Ginsberg (2017). Heart rate variability metrics and autonomic stress-recovery balance.",
-    quoteKo: "아끼는 사람일수록 힘들다는 말을 가장 마지막에 꺼내기에, 몸이 보내는 조용한 신호는 때로 말보다 정직합니다.",
-    quoteEn: "Because the people we love often hide their exhaustion longest, a quiet physiological cue can speak before they do.",
-    bodyKo: [
-      "심박변이도(HRV, Heart Rate Variability)는 심장 박동과 박동 사이의 미세한 시간 간격 변화를 뜻합니다. 얼핏 일정하게 뛰는 것이 좋을 것 같지만, 실제로는 자율신경계가 건강하고 여유로울수록 박동 간격이 유연하게 변화하며 높은 HRV를 보입니다. 반대로 업무 스트레스나 피로가 누적되면 몸이 긴장 모드를 유지하면서 안정시 심박수가 평소보다 소폭 높아지고 HRV는 낮아집니다.",
-      "연인 사이에서는 상대를 걱정시키고 싶지 않아 피곤한 날에도 습관처럼 ‘괜찮아, 안 피곤해’라고 말하곤 합니다. 그러다 작은 일정 변경이나 사소한 대화에서 예상치 못한 피로가 터져 나오기도 합니다.",
-      "평소 연인의 안정 심박과 회복 추이를 조용히 알고 있으면, 굳이 캐묻지 않고도 오늘 데이트 코스를 활동적인 야외 대신 조용한 식사와 산책으로 바꾸는 사려 깊은 센스가 가능해집니다."
+    "slug": "turning-your-phone-face-down-at-the-dinner-table",
+    "num": "18",
+    "category": "date",
+    "readMin": 6,
+    "date": "2026. 10",
+    "img": "maison-journal-10.webp",
+    "heroCaptionKo": "리넨 식탁 구석에 조용히 뒤집어 둔 휴대폰. 화면이 사라진 자리에 서로의 눈빛이 남는다.",
+    "heroCaptionEn": "A phone placed quietly face-down at the edge of the linen table, leaving room for eye contact.",
+    "titleKo": "식탁 위 스마트폰을 뒤집어 두기만 해도 대화가 달라진다",
+    "titleEn": "Simply Turning Your Phone Face-Down Changes Dinner",
+    "deckKo": "알림이 울리지 않아도 테이블 위에 놓인 검은 화면 하나가 우리의 대화를 얼마나 얕게 만드는지 알고 계신가요.",
+    "deckEn": "Even on silent mode, a visible screen on the table quietly taxes the depth of face-to-face conversation.",
+    "quoteKo": "사랑하는 사람 앞에서 화면을 치운다는 건, 지금 이 시간만큼은 세상의 어떤 소식보다 네 목소리가 가장 중요하다는 무언의 고백입니다.",
+    "quoteEn": "Putting your screen out of sight tells the person across from you: nothing in the world outranks your voice right now.",
+    "sectionsKo": [
+      {
+        "heading": "습관처럼 식탁 위에 올려두는 세 번째 참석자",
+        "paras": [
+          "분위기 좋은 식당에 마주 앉아 메뉴를 고른 뒤 우리가 거의 무의식적으로 하는 행동이 있습니다. 주머니나 가방에서 스마트폰을 꺼내 식탁 한쪽 귀퉁이에 자연스럽게 올려두는 일입니다. 물론 예의를 지키기 위해 진동이나 무음으로 해 두고 대화 도중에 일부러 만지작거리지는 않습니다.",
+          "하지만 이야기 도중 테이블 위에서 화면이 반짝하고 한 번 켜지기만 해도 시선은 본능적으로 0.5초쯤 아래로 쏠립니다. 별것 아닌 광고 알림인 걸 확인하고 곧바로 고개를 들어 ‘응, 그래서 어떻게 됐어?’라고 되묻지만, 방금 전까지 깊어지려던 이야기의 흐름에는 이미 미세한 금이 간 뒤입니다.",
+          "더 놀라운 사실은 화면에 아무 불빛이 들어오지 않고 잠잠히 꺼져 있을 때조차 그 영향력이 사라지지 않는다는 점입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-05.webp",
+          "caption": "여백과 빛만 남긴 정갈한 공간. 시선을 빼앗는 요소가 줄어들수록 대화의 밀도는 깊어진다."
+        }
+      },
+      {
+        "heading": "보지 않아도 마음을 빼앗는 ‘단순 노출’의 힘",
+        "paras": [
+          "미국 텍사스 대학교와 영국의 심리학 연구팀들이 진행한 유명한 대화 실험들이 있습니다. 처음 만나거나 친한 두 사람이 십여 분간 대화를 나눌 때, 한 그룹은 식탁 위에 휴대폰을 올려두게 하고 다른 그룹은 휴대폰을 가방 속이나 보이지 않는 곳에 넣어 두게 했습니다. 두 그룹 모두 실험 내내 휴대폰을 한 번도 만지지 않았습니다.",
+          "그런데 대화가 끝난 뒤 설문을 해보니 결과는 놀라웠습니다. 식탁 위에 휴대폰이 그냥 보이기만 했던 그룹은 가방에 넣어 둔 그룹에 비해 ‘상대방이 내 말에 깊이 공감해 주었다’고 느끼는 점수와 대화의 친밀도가 뚜렷하게 낮았습니다. 휴대폰이 시야에 들어와 있는 것만으로도 우리 뇌의 일부가 ‘혹시 연락이 오지 않을까’ 경계하느라 눈앞의 연인에게 백 퍼센트 몰입하지 못했기 때문입니다.",
+          "스마트워치를 차고 데이트를 할 때 손목이 울려 무심코 시계를 흘끔거리는 동작 역시 상대방에게는 ‘지금 나랑 있는 시간이 지루한가?’라는 서운한 인상을 남기기 쉽습니다.",
+          "생각해 보면 일주일 내내 수많은 업무 연락과 단톡방 알림에 시달리다 겨우 마주 앉은 두 사람만의 저녁 시간입니다. 한두 시간쯤 휴대폰을 가방 깊숙이 넣어 둔다고 해서 세상에 큰일이 일어나는 경우는 거의 없습니다. 정작 우리가 놓치기 쉬운 건 바로 지금 내 눈앞에서 웃고 있는 연인의 표정입니다."
+        ],
+        "figure": {
+          "img": "maison-cad-trio-obsidian.webp",
+          "caption": "어떠한 외부 화면도 알림 진동도 두지 않은 플랫 브러시드 밴드."
+        }
+      },
+      {
+        "heading": "마주 앉은 식탁의 시선을 온전히 지키기 위하여",
+        "paras": [
+          "사이가 스마트 링 바깥쪽에서 작은 LED 불빛 하나, 진동 모터 하나까지 끝내 모두 덜어낸 이유는 이 실험들이 말해주는 진실 때문이었습니다. 두 사람이 마주 앉아 눈을 맞추고 웃는 그 소중한 시간만큼은 기술이 절대 끼어들어서는 안 된다고 믿었기 때문입니다.",
+          "오늘 저녁 연인과 마주 앉는다면 스마트폰을 가방 속에 넣어 두거나 멀찍이 뒤집어 두어 보세요. 그 작은 여백 위에서 평소보다 훨씬 깊고 다정한 이야기가 피어날 것입니다.",
+          "식탁 위에는 두 사람의 물잔과 따뜻한 온기, 그리고 손가락 위에 조용히 빛나는 플랫 반지만 남겨 두세요. 작은 화면 하나를 시야에서 치우는 것만으로도 오늘 저녁 우리가 나누는 대화의 깊이는 어제와 전혀 달라질 것입니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Heart Rate Variability (HRV) measures subtle millisecond fluctuations between consecutive heartbeats. Counterintuitively, higher variability signals a resilient, well-recovered nervous system, while sustained stress elevates resting BPM and compresses HRV.",
-      "Out of care, partners frequently mask cumulative workweek fatigue behind a reflexive 'I'm fine.'",
-      "Quietly noticing a dip in recovery lets you suggest an unhurried dinner instead of a crowded itinerary — offering thoughtfulness without making your partner explain their exhaustion."
+    "sectionsEn": [
+      {
+        "heading": "The Uninvited Third Guest on the Table",
+        "paras": [
+          "Almost by reflex, we sit down at dinner and set our phones beside our water glasses — politely muted, of course.",
+          "Yet a single brief screen wake pulls our eyes downward for half a second, breaking the fragile thread of whatever story was just unfolding."
+        ],
+        "figure": {
+          "img": "maison-journal-05.webp",
+          "caption": "Quiet architectural stillness — fewer distractions invite deeper presence."
+        }
+      },
+      {
+        "heading": "Even Silent Screens Tax Our Attention",
+        "paras": [
+          "Landmark psychological studies on the 'mere presence' of smartphones found that simply leaving a silent, untouched phone visible on a table lowered perceived empathy and closeness compared to keeping phones tucked inside a bag.",
+          "Part of the brain stays subtly tethered to the device — just as glancing at a buzzing smartwatch mid-sentence quietly chips away at intimacy."
+        ],
+        "figure": {
+          "img": "maison-cad-trio-obsidian.webp",
+          "caption": "Crafted with zero screens, zero vibrations, and zero outward lights."
+        }
+      },
+      {
+        "heading": "Protecting Eye Contact Across the Table",
+        "paras": [
+          "SAI omitted every outward screen and vibration motor for one simple reason: when two people sit across from each other, technology should disappear completely.",
+          "Tucking phones out of sight for a single hour leaves room for the one thing you actually came to dinner for: each other's eyes and voice."
+        ]
+      }
     ],
-    saiTag: "SAI APP · 심박 & HRV 주간 흐름",
-    saiTitleKo: "리서치를 경험으로: 일간 · 7일 · 30일 흐름으로 읽는 회복의 여유",
-    saiTitleEn: "Translated into SAI: Daily, 7-Day & 30-Day Pulse & HRV Trends",
-    saiDescKo: "단편적인 순간 수치를 넘어 최근 일주일과 한 달간의 안정 심박 및 HRV 추이를 차분한 그래프로 보여주어 컨디션의 흐름을 깊이 있게 이해하도록 돕습니다.",
-    saiDescEn: "Clean 7-day and 30-day trend views reveal subtle shifts in resting heart rate and HRV baseline over time."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "art-of-gifting-without-spoiling-the-surprise",
-    num: "19",
-    category: "craft",
-    readMin: 4,
-    date: "2026. 07",
-    img: "maison-pair-plinth.webp",
-    titleKo: "호수를 묻지 않고 건네는 한 쌍의 반지",
-    titleEn: "Gifting a Bespoke Couple Ring Without Spoiling the Surprise",
-    deckKo: "아침과 밤, 계절에 따라 달라지는 손가락 둘레의 생리적 변화와 ‘프라이빗 사이징 키트 선발송’ 여정이 만든 새로운 선물 방식.",
-    deckEn: "Why finger circumference fluctuates across 24 hours, and how SAI's Sizing-Kit-First concierge makes surprise gifting effortless.",
-    citeKo: "Maison SAI Client Concierge Study — Diurnal Finger Volume Shift & Optical Sensor Fit Optimization.",
-    citeEn: "Maison SAI Concierge Guide — Diurnal finger volume changes and 24-hour home sizing.",
-    quoteKo: "서프라이즈를 준비하며 몰래 실로 손가락을 재던 서툰 추측 대신, 함께 호수를 골라가는 시간까지 선물의 일부로 만들었습니다.",
-    quoteEn: "Instead of guessing a ring size in secret, choosing your truest fit together becomes the opening chapter of the gift.",
-    bodyKo: [
-      "커플링을 선물하려 할 때 가장 먼저 부딪히는 현실적인 고민은 ‘상대방의 정확한 반지 호수를 모른다’는 점입니다. 더구나 일반 패션 반지와 달리 내측 광학 센서가 피부와 안정적으로 맞닿아야 하는 스마트링은 아침 기상 직후의 부기와 저녁의 손가락 둘레 변화까지 고려해 24시간 착용해 보아야 가장 이상적인 호수를 찾을 수 있습니다.",
-      "주얼리 매장에서 잠깐 30초 껴보고 고른 반지가 막상 잠잘 때 답답하거나 손 씻을 때 헐거워지는 이유가 바로 여기에 있습니다.",
-      "SAI는 주문 단계에서 메탈 마감만 먼저 고르고 ‘무료 사이징 키트 먼저 받기’를 선택할 수 있도록 설계했습니다. 먼저 도착한 6–13호 측정 키트를 선물처럼 건네고, 두 사람이 하루 동안 직접 착용해 본 뒤 온라인에서 호수를 확정하면 검수를 마친 새 본품 페어 세트가 즉시 발송됩니다."
+    "slug": "clearer-than-thousands-of-photos-in-your-camera-roll",
+    "num": "19",
+    "category": "date",
+    "readMin": 6,
+    "date": "2026. 09",
+    "img": "maison-look-02-together.webp",
+    "heroCaptionKo": "가볍게 스치는 두 손끝의 떨림. 카메라 렌즈는 담지 못하는 그날의 온도가 있다.",
+    "heroCaptionEn": "Two fingertips brushing close — holding a warmth no camera lens can capture.",
+    "titleKo": "사진첩 속 수천 장의 사진보다 선명한 그날의 맥박 기록",
+    "titleEn": "Clearer Than Thousands of Photos: Remembering How Your Heart Beat That Day",
+    "deckKo": "휴대폰 용량이 가득 차도록 사진을 찍어도 정작 그때 우리의 떨림은 잊히곤 합니다. 풍경 너머의 감정을 간직하는 방식.",
+    "deckEn": "Camera rolls overflow with scenery, yet rarely preserve how warmly our hearts beat inside those moments.",
+    "quoteKo": "사진이 우리가 어디에 있었는지를 보여준다면, 심박의 흔적은 그날 우리가 얼마나 설레고 편안했는지를 조용히 증언합니다.",
+    "quoteEn": "Photographs show where we stood; a trace of our pulse remembers how deeply we felt.",
+    "sectionsKo": [
+      {
+        "heading": "수만 장의 사진 속에서 흐려지는 기억들",
+        "paras": [
+          "스마트폰 사진첩을 열어 보면 지난 몇 년 동안 찍은 음식 사진, 카페 인테리어, 여행지 풍경이 수만 장씩 쌓여 있습니다. 찍을 때는 분명 오래 간직하고 싶어서 셔터를 눌렀지만, 정작 다시 들춰보는 사진은 그중 극히 일부에 불과합니다. 심지어 완벽한 구도로 사진을 남기느라 정작 눈앞의 노을과 연인의 표정을 충분히 눈에 담지 못하고 지나쳐 버리는 날도 있습니다.",
+          "시간이 흐른 뒤 우리가 진짜 그리워하는 건 그날 먹었던 파스타의 접시 모양이 아닙니다. 처음 손을 잡았을 때 손끝에서 전해지던 긴장감, 밤바다 앞을 걸을 때 차분하게 가라앉던 공기, 오랜만에 재회해 마주 웃었을 때 빠르게 뛰던 가슴의 온도 같은 보이지 않는 감각들입니다.",
+          "눈으로 본 모습만 남기는 사진 한 장으로는 그날 우리 몸을 스쳐 지나갔던 생생한 떨림까지 온전히 붙잡아 두기 어렵습니다.",
+          "물론 여행지의 풍경 사진도 소중하지만, 시간이 많이 흐른 뒤 우리를 진짜 미소 짓게 하는 건 완벽하게 연출된 사진보다 그날의 공기와 감정이 고스란히 묻어 있는 작은 조각들입니다. 다이어리 사이에 끼워 두었던 영화표 한 장이나 짧은 메모 한 줄이 수백 장의 사진보다 더 뭉클하게 다가오는 것처럼요."
+        ],
+        "figure": {
+          "img": "maison-journal-03.webp",
+          "caption": "강물 위로 번지는 저녁 노을. 오래 남는 기억에는 언제나 감정의 파동이 함께 새겨져 있다."
+        }
+      },
+      {
+        "heading": "감정이 움직인 순간을 뇌가 기억하는 방식",
+        "paras": [
+          "뇌과학에서 기억을 연구하는 학자들은 우리가 모든 시간을 공평하게 기억하지 않는다고 말합니다. 평범하게 흘러간 열 시간은 금세 잊히지만, 마음이 크게 설레거나 깊은 안도감을 느꼈던 짧은 일 분은 수년이 지나도 어제 일처럼 선명하게 떠오릅니다. 감정이 움직일 때 심장 박동과 호흡이 변하면서 뇌에 ‘이 순간은 소중하니 진하게 밑줄을 그어 두라’는 신호를 보내기 때문입니다.",
+          "만약 풍경 한 조각과 짧은 메모 옆에 그 순간 실제로 뛰고 있던 내 심박의 물결이 함께 남아 있다면 어떨까요. 인위적으로 꾸며낸 포즈가 아니라, 그때 내 몸이 느꼈던 가장 순수하고 정직한 흔적이 사진 위에 겹쳐지는 셈입니다.",
+          "설레서 조금 빠르게 뛰던 고백의 밤도, 나란히 앉아 아무 말 없이 쉬며 잔잔하게 흘러가던 일요일 오후의 맥박도 모두 세상에 단 하나뿐인 두 사람의 무늬가 됩니다."
+        ],
+        "figure": {
+          "img": "maison-journal-11.webp",
+          "caption": "조용한 전시 공간에서 함께 보낸 오후. 보여주기 위한 인증샷보다 둘만의 감각이 더 오래 남는다."
+        }
+      },
+      {
+        "heading": "보여주기 위한 기록이 아닌, 둘만이 꺼내 보는 일기장",
+        "paras": [
+          "누군가에게 자랑하기 위해 보정하고 올리는 SNS 게시물과 달리, 두 사람만의 달력에 차곡차곡 쌓이는 순간과 심박 기록은 오직 우리 둘만을 위한 조용한 일기장입니다.",
+          "계절이 바뀌고 일상이 무뎌질 때쯤 지난봄과 여름의 심박 카드들을 하나씩 열어보면, 우리가 얼마나 많은 순간 서로를 떠올리며 두근거렸는지 다시금 선명하게 만져질 것입니다.",
+          "오늘 연인과 걷다가 문득 마음이 따뜻해지는 순간이 찾아오면, 완벽한 각도를 찾으려 애쓰기보다 눈에 보이는 그대로의 풍경 위에 지금 내 심장의 스무 초를 가볍게 포개어 남겨 보세요. 먼 훗날 다시 펼쳐 보았을 때 그날의 바람 냄새까지 다시 불러와 주는 가장 생생한 책갈피가 되어 줄 것입니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "Every thoughtful ring gift faces the same dilemma: asking for a ring size ruins the surprise, while guessing risks an imperfect fit — especially for a bio-sensing ring that must sit comfortably across morning swelling and cool evening air.",
-      "Trying a ring under boutique lights for thirty seconds rarely predicts how it feels at 2 a.m. or after a workout.",
-      "With SAI's Complimentary Sizing Kit First option, you order by selecting finishes today, experience sizes 6–13 together through a full day and night at home, and confirm online for immediate dispatch of your brand-new pair."
+    "sectionsEn": [
+      {
+        "heading": "Thousands of Snapshots, Fading Feelings",
+        "paras": [
+          "Our phones hold tens of thousands of plates, cafés, and travel views — yet scrolling back rarely revives how it actually felt to hold hands there.",
+          "What we miss years later is never the plating of dinner, but the quiet flutter or deep calm inside our chest."
+        ],
+        "figure": {
+          "img": "maison-journal-03.webp",
+          "caption": "Dusk over the river — our sharpest memories are always tied to how our heart beat."
+        }
+      },
+      {
+        "heading": "How Emotion Underlines Memory",
+        "paras": [
+          "Neuroscience shows that moments of genuine warmth or excitement leave vivid memories because shifts in pulse and emotion signal the brain to underline the scene.",
+          "Pairing a passing view with twenty live seconds of your actual heartbeat captures an unposed truth no filter can imitate."
+        ],
+        "figure": {
+          "img": "maison-journal-11.webp",
+          "caption": "An unhurried afternoon kept for two, never staged for a feed."
+        }
+      },
+      {
+        "heading": "A Private Diary Built Only for Two",
+        "paras": [
+          "Unlike public social feeds, your shared calendar collects quiet pulse keepsakes meant solely for the two of you to revisit as seasons pass.",
+          "Instead of staging the perfect shot, pair the honest view before you with twenty seconds of your pulse — a bookmark that brings back how the air felt."
+        ]
+      }
     ],
-    saiTag: "CONCIERGE · SIZING KIT FIRST",
-    saiTitleKo: "리서치를 경험으로: 6–13호 무료 사이징 키트 선발송 컨시어지",
-    saiTitleEn: "Translated into SAI: Complimentary 6–13 Home Sizing Before Dispatch",
-    saiDescKo: "나와 연인 중 한 사람만 호수를 몰라도 각자 사이징 키트를 신청할 수 있으며, 마이페이지에서 최종 호수를 입력하는 즉시 새 본품이 출고됩니다.",
-    saiDescEn: "Request the complimentary 6–13 sizer kit for either or both rings, then confirm your final sizes in My Page."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   },
   {
-    slug: "on-the-korean-word-sai-and-space-between-two",
-    num: "20",
-    category: "distance",
-    readMin: 5,
-    date: "2026. 07",
-    img: "maison-hero-desktop.webp",
-    titleKo: "사이라는 이름에 대하여",
-    titleEn: "On the Word 'SAI': Honoring the Quiet Space Between Two People",
-    deckKo: "관계이자 거리이며 시간의 틈을 뜻하는 한국어 ‘사이’에서 출발한 메종 SAI의 브랜드 철학과 디자인 선언.",
-    deckEn: "In Korean, 'sai' means both relationship and the interval between two things — a philosophy of closeness that respects distance.",
-    citeKo: "Maison SAI Founding Manifesto — On Intimacy, Interval, and Quiet Craftsmanship.",
-    citeEn: "Maison SAI Founding Essay — Closeness through interval, restraint, and shared rhythm.",
-    quoteKo: "아름다운 관계는 두 사람이 하나로 합쳐져 틈이 사라진 상태가 아니라, 서로의 간격 위로 다정한 다리가 놓인 상태입니다.",
-    quoteEn: "Intimacy is not the erasure of space between two lives, but the quiet bridge built across it.",
-    bodyKo: [
-      "한국어 ‘사이’는 참으로 입체적인 단어입니다. ‘우리 사이가 좋다’고 말할 때 그것은 두 사람을 잇는 깊은 관계와 유대를 뜻하지만, 동시에 물리적인 두 지점 사이의 ‘간격’과 시간의 ‘여백’을 가리키기도 합니다. 곧 관계란 본질적으로 서로 다른 두 세계 사이에 놓인 거리 위에서만 성립한다는 통찰이 이 짧은 두 글자 안에 담겨 있습니다.",
-      "우리는 종종 사랑하면 모든 시간과 공간을 겹쳐야 한다고 믿지만, 각자의 일과 삶, 각자의 방과 고요한 시간을 건강하게 지키는 두 사람이 만났을 때 관계의 숨결은 훨씬 길고 깊어집니다.",
-      "SAI가 화려한 화면 대신 단정한 2.6g의 플랫 링을 깎고, 자극적인 알림 대신 20초의 실시간 심박과 60초의 호흡, 선택적 아침 기록만을 남긴 이유도 그 때문입니다. 두 사람 사이의 거리를 없애는 대신, 그 사이를 가장 따뜻하고 정직한 기록으로 채워가는 것 — 그것이 메종 SAI가 정의하는 가장 가까운 기록입니다."
+    "slug": "when-two-strides-naturally-fall-into-step",
+    "num": "20",
+    "category": "date",
+    "readMin": 6,
+    "date": "2026. 09",
+    "img": "maison-journal-12.webp",
+    "heroCaptionKo": "푸른 저녁빛이 내려앉은 한강변을 나란히 달리는 두 사람. 발걸음이 맞춰질 때 마음의 속도도 가까워진다.",
+    "heroCaptionEn": "Running side by side along the Han River at blue hour, two strides finding one rhythm.",
+    "titleKo": "함께 뛰거나 걸을 때 두 사람의 발걸음이 자연스레 맞춰지는 순간",
+    "titleEn": "When Two Strides Naturally Fall Into Step Together",
+    "deckKo": "키도 보폭도 다른 두 사람이 나란히 걷고 달리다 보면 어느새 같은 박자로 땅을 딛고 있습니다. 몸을 움직이는 데이트가 주는 건강한 유대감.",
+    "deckEn": "Even with different heights and paces, partners walking or running together soon strike the ground in unison.",
+    "quoteKo": "기록을 단축하려고 달리는 혼자의 러닝과 달리, 연인과 맞추어 달리는 저녁의 러닝은 서로의 속도를 배려하는 가장 기분 좋은 대화입니다.",
+    "quoteEn": "Solo runs chase faster splits; running beside the person you love is a moving conversation in mutual pace.",
+    "sectionsKo": [
+      {
+        "heading": "식사와 영화 대신 운동화 끈을 묶는 저녁 데이트",
+        "paras": [
+          "최근 몇 년 사이 한국의 이삼십 대 커플들 사이에서 가장 자연스럽게 자리 잡은 데이트 풍경 중 하나가 바로 저녁 산책과 러닝입니다. 늘 똑같이 밥을 먹고 카페에 갔다가 헤어지는 실내 데이트에서 벗어나, 퇴근 후 편한 운동복 차림으로 한강공원이나 서울숲, 집 근처 천변에서 만나 나란히 달리는 커플들이 부쩍 늘었습니다.",
+          "함께 땀을 흘리는 데이트에는 묘한 해방감이 있습니다. 하루 종일 책상 앞에 앉아 머리로만 씨름하던 복잡한 일들을 시원한 밤바람 속에 털어낼 수 있고, 잘 보이기 위해 애써 꾸미지 않은 편안한 모습으로 마주해도 서로가 더 건강하고 반갑게 느껴지기 때문입니다.",
+          "무엇보다 재미있는 장면은 키와 다리 길이, 평소의 걷는 속도가 서로 다른 두 사람이 나란히 걷거나 뛰기 시작한 지 몇 분 지나지 않아 똑같은 박자로 발을 내딛고 있는 모습입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-04.webp",
+          "caption": "보폭이 빠른 사람은 반걸음 늦추고, 느린 사람은 반걸음 따라붙으며 만들어지는 둘만의 속도."
+        }
+      },
+      {
+        "heading": "서로의 보폭을 배려할 때 일어나는 몸의 조화",
+        "paras": [
+          "보행 연구자들이 실제로 연인과 일반 동행자들의 걸음걸이를 측정해 본 실험이 있습니다. 남성이 혼자 걸을 때의 평균 속도는 꽤 빠르고 여성의 평균 보폭은 상대적으로 좁지만, 사랑하는 연인과 나란히 걸을 때 남성은 무의식중에 자신의 걸음 속도를 약 칠 퍼센트 이상 자연스럽게 늦추어 상대의 편안한 리듬에 맞추는 경향을 보였습니다.",
+          "누가 시키거나 의식해서 계산한 행동이 아닙니다. 옆 사람의 숨소리가 가빠지지 않는지 귀 기울이며 내 발걸음을 조금씩 조절하는 배려가 몸에 저절로 배어 나오는 것입니다. 이렇게 같은 리듬으로 움직일 때 우리 뇌에서는 스트레스를 녹이고 친밀감을 높여 주는 엔도르핀이 혼자 운동할 때보다 훨씬 풍부하게 분비됩니다.",
+          "손목을 꽉 조이는 묵직한 스포츠 시계 없이 가벼운 반지 하나만 끼고 나서면, 달리는 내내 땀이 차거나 거추장스러운 느낌 없이 오직 두 사람의 호흡과 발걸음에만 집중할 수 있습니다.",
+          "처음부터 오 킬로미터나 십 킬로미터를 쉬지 않고 달려야 한다는 부담을 가질 필요도 전혀 없습니다. 이 분쯤 가볍게 뛰다가 숨이 차오르면 삼 분 동안 손을 잡고 천천히 걷고, 다시 바람이 기분 좋아지면 나란히 뛰어 보는 ‘천천히 달리기’면 충분합니다. 옆 사람과 짧은 대화를 나눌 수 있을 정도의 편안한 심박수 구간이 몸의 피로를 풀기에도 가장 좋습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-17.webp",
+          "caption": "가벼운 러닝을 마친 뒤 나무 그늘 벤치에서 함께 숨을 고르는 시간."
+        }
+      },
+      {
+        "heading": "숫자 경쟁 대신 함께 흘린 땀을 기억하기",
+        "paras": [
+          "일 킬로미터를 몇 분 몇 초에 뛰었는지 경쟁할 필요는 없습니다. 숨이 차오르면 잠시 걸으며 편의점 물 한 병을 나누어 마시고, 다시 천천히 호흡을 맞춰 달렸던 그 저녁의 코스와 두 사람의 심박 리듬이 공유 달력에 나란히 남는 것만으로 충분합니다.",
+          "건강해지는 기쁨과 사랑하는 사람과 함께하는 즐거움이 하나로 만나는 저녁, 두 사람의 계절은 훨씬 단단하고 활기차게 채워집니다.",
+          "이번 주 평일 저녁이나 주말 오후, 거창한 약속 대신 가벼운 운동화 차림으로 집 앞 공원에서 만나 보세요. 나란히 맞춘 발소리와 기분 좋게 오른 두 사람의 맥박이 일주일 동안 쌓였던 묵은 피로를 가장 산뜻하게 씻어 줄 것입니다."
+        ]
+      }
     ],
-    bodyEn: [
-      "The Korean word 'sai' holds a quiet duality: it means 'relationship' — the bond between two people — while simultaneously naming the spatial and temporal interval separating two points.",
-      "Modern love flourishes not by collapsing two independent lives into constant noise, but by honoring each person's own space while keeping a tender thread strung between them.",
-      "That is why SAI sculpts a screenless 2.6g flat band and distills digital connection down to live pulse, shared breath, selective rest, and walks side by side — turning the space between two into their closest record."
+    "sectionsEn": [
+      {
+        "heading": "Trading Crowded Cafés for Laced-Up Sneakers",
+        "paras": [
+          "Across Seoul's parks and riverside paths, evening runs and brisk walks have quietly become a favorite ritual for couples in their twenties and thirties.",
+          "Shaking off desk-bound tension in cool night air brings an easy, unpretentious closeness indoor dates rarely match."
+        ],
+        "figure": {
+          "img": "maison-journal-04.webp",
+          "caption": "One slows half a step, the other meets it — creating a pace that belongs only to two."
+        }
+      },
+      {
+        "heading": "The Quiet Science of Matching Strides",
+        "paras": [
+          "Gait researchers found that romantic partners unconsciously adjust their natural walking speeds toward a comfortable middle ground — releasing more mood-lifting endorphins together than solo exercise.",
+          "Without a heavy sports watch trapping sweat on the wrist, a 2.6-gram ring lets both of you focus purely on breath and stride."
+        ],
+        "figure": {
+          "img": "maison-journal-17.webp",
+          "caption": "Catching your breath side by side beneath park trees after an evening run."
+        }
+      },
+      {
+        "heading": "Keeping Shared Routes Rather Than Split Times",
+        "paras": [
+          "No pace targets required — preserving the riverside loop you ran together and your paired heartbeats is reward enough.",
+          "Even alternating two minutes of easy jogging with three minutes of walking side by side clears away a week of desk fatigue."
+        ]
+      }
     ],
-    saiTag: "MAISON SAI · BRAND MANIFESTO",
-    saiTitleKo: "브랜드 철학: 서로를 알아가는 가장 가까운 기록",
-    saiTitleEn: "Maison Manifesto: The Closest Record Between Two",
-    saiDescKo: "각자의 공간에서 여는 고요한 아침부터 나란히 발맞추어 걷는 주말의 데이트까지, 두 사람의 시간을 가장 절제된 하이 주얼리 오브제로 잇습니다.",
-    saiDescEn: "From quiet weekday mornings apart to unhurried weekend walks side by side — crafted exclusively for two."
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
+  },
+  {
+    "slug": "one-minute-pause-for-couples-planning-a-wedding",
+    "num": "21",
+    "category": "date",
+    "readMin": 6,
+    "date": "2026. 09",
+    "img": "maison-journal-16.webp",
+    "heroCaptionKo": "한지 결과 돌 위에 나란히 놓인 한 쌍의 반지. 수많은 선택지 끝에서도 가장 중요한 건 두 사람의 마음이다.",
+    "heroCaptionEn": "Two flat-brushed bands resting quietly on stone and handmade paper — what remains after every checklist.",
+    "titleKo": "결혼을 준비하며 가장 바빠진 두 사람에게 필요한 1분의 쉼표",
+    "titleEn": "A One-Minute Pause for Couples Busy Planning Their Wedding",
+    "deckKo": "예식장과 스튜디오, 가전과 예산을 비교하느라 주말마다 숙제를 해치우듯 만나는 예비부부에게 건네는 이야기.",
+    "deckEn": "When weekend dates turn into spreadsheet reviews and venue tours, how to remember why you chose each other.",
+    "quoteKo": "결혼 준비라는 긴 달리기 속에서 잃지 말아야 할 건 완벽한 식순이 아니라, 우리가 왜 평생을 함께하기로 했는지 떠올리는 다정한 눈빛입니다.",
+    "quoteEn": "Through months of wedding logistics, what matters most is never the flawless schedule, but remembering why you chose a life together.",
+    "sectionsKo": [
+      {
+        "heading": "주말 데이트가 ‘회의 시간’으로 바뀌어 갈 때",
+        "paras": [
+          "결혼을 약속한 순간의 벅찬 감동이 채 가시기도 전에, 한국의 예비부부 앞에는 끝이 보이지 않는 결정의 목록이 펼쳐집니다. 일 년 전부터 서둘러야 한다는 예식장 투어를 시작으로 스튜디오·드레스·메이크업 상담, 신혼집 대출과 인테리어, 양가 인사와 청첩장 모임까지 매주 결정하고 계약해야 할 일들이 쉴 새 없이 밀려옵니다.",
+          "어느 순간부터 두 사람이 카페에 마주 앉아도 테이블 위에는 공유 스프레드시트와 견적서가 먼저 펼쳐집니다. 예전에는 손잡고 계절 이야기를 나누던 주말 오후가 마치 작은 프로젝트 팀의 주간 회의처럼 변해 버리는 것입니다.",
+          "둘 다 잘해보려고 애쓰는 과정인데도 예산과 선택의 기준이 조금씩 어긋나다 보면 평소에는 한 번도 다투지 않던 커플조차 쉽게 날이 서고 지치곤 합니다."
+        ],
+        "figure": {
+          "img": "maison-journal-10.webp",
+          "caption": "잠시 서류와 휴대폰을 덮어 둔 저녁 식탁. 오늘 하루만큼은 결정해야 할 일들을 내려놓아도 괜찮다."
+        }
+      },
+      {
+        "heading": "준비의 피로가 사랑의 피로로 번지지 않게 하려면",
+        "paras": [
+          "결혼 준비 기간을 건강하게 지나온 부부들에게 비결을 물어보면 아주 단순하고도 분명한 대답이 돌아옵니다. 일주일에 단 두 시간만이라도 ‘결혼 이야기 금지 시간’을 정해 두고, 연애 초반처럼 아무 목적 없이 손을 잡고 걷거나 조용히 쉬는 시간을 꼭 지켰다는 것입니다.",
+          "우리 뇌는 끊임없이 가격을 비교하고 미래의 위험을 계산할 때 큰 피로를 느낍니다. 그 피로가 채 풀리지 않은 상태에서 대화를 이어가면 상대방이 내 편이 아니라 협상 상대처럼 느껴지는 착각에 빠지기 쉽습니다.",
+          "상담 일정을 마치고 돌아온 일요일 밤, 각자의 방에 누워 서로의 수고했던 심박 흐름을 보며 일 분 동안 천천히 숨을 맞추는 시간은 ‘오늘도 우리 참 애썼다, 결국 우리는 같은 편이야’라고 서로를 다독이는 가장 조용한 포옹이 됩니다.",
+          "견적서 숫자 하나, 하객 명단 한 줄을 두고 의견이 조금 다를 때마다 ‘우리가 이렇게 안 맞았나’ 하고 덜컥 겁을 먹을 필요도 없습니다. 평생 각자 다른 환경에서 살아온 두 사람이 처음으로 큰 행사를 함께 치르며 손발을 맞춰 보는 당연한 연습 과정일 뿐이니까요. 서툰 것이 자연스럽다고 인정하는 순간 어깨에 들어갔던 힘이 절반쯤 빠집니다."
+        ],
+        "figure": {
+          "img": "maison-journal-01.webp",
+          "caption": "어느 계절의 거리에서나 변함없이 포개어지는 두 손."
+        }
+      },
+      {
+        "heading": "식장이 아닌 그 이후의 매일 아침을 위한 반지",
+        "paras": [
+          "화려한 조명 아래서 단 삼십 분 동안 치러지는 예식보다 훨씬 길고 소중한 건, 결혼식이 끝난 뒤 두 사람이 함께 맞이할 수천 번의 평범한 아침과 저녁입니다.",
+          "서랍 속에 모셔 두는 예물이 아니라 매일의 잠과 걸음, 서로를 향한 작은 배려를 조용히 이어 주는 일상 속의 커플링으로서 사이는 두 사람의 새로운 시작 곁에 머물고 싶습니다.",
+          "오늘 밤만큼은 체크리스트 앱을 잠시 닫아 두고, 처음 결혼을 결심했던 날의 그 설레고 든든했던 마음으로 돌아가 서로에게 짧은 심박 안부 하나를 건네 보세요. 식장의 꽃 장식 색깔은 몇 년 뒤면 흐릿해지지만, 바쁜 준비 기간 동안 서로를 아껴 주었던 다정한 기억은 평생 두 사람의 든든한 뿌리가 되어 줄 것입니다."
+        ]
+      }
+    ],
+    "sectionsEn": [
+      {
+        "heading": "When Weekend Dates Turn Into Planning Meetings",
+        "paras": [
+          "Shortly after getting engaged, couples find their weekends filled with venue tours, photography bookings, apartment budgets, and endless spreadsheets.",
+          "Even deeply loving partners can feel worn thin when every café date starts feeling like a project review."
+        ],
+        "figure": {
+          "img": "maison-journal-10.webp",
+          "caption": "Setting phones and checklists aside for one quiet evening."
+        }
+      },
+      {
+        "heading": "Keeping Logistics Fatigue From Touching Your Bond",
+        "paras": [
+          "Couples who navigate wedding prep gracefully often protect one simple boundary: setting aside wedding-free hours just to walk hand in hand, and sharing one slow evening breath after busy Sundays."
+        ],
+        "figure": {
+          "img": "maison-journal-01.webp",
+          "caption": "Two hands held steady beneath warm evening light."
+        }
+      },
+      {
+        "heading": "Made for the Thousands of Mornings After the Ceremony",
+        "paras": [
+          "More than a thirty-minute ceremony, marriage lives in the thousands of ordinary mornings that follow — where a quiet everyday band truly belongs.",
+          "Years from now the floral arrangements will blur, while the gentleness you showed each other during busy months of preparation will anchor your marriage."
+        ]
+      }
+    ],
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
+  },
+  {
+    "slug": "the-quiet-luxury-of-an-unplanned-date",
+    "num": "22",
+    "category": "date",
+    "readMin": 6,
+    "date": "2026. 09",
+    "img": "maison-journal-11.webp",
+    "heroCaptionKo": "고요한 미술관 전시장에 나란히 선 뒷모습. 빽빽한 일정표가 없을 때 비로소 보이는 것들이 있다.",
+    "heroCaptionEn": "Standing quietly inside a sunlit gallery — what surfaces when the itinerary is left blank.",
+    "titleKo": "아무것도 하지 않고 같은 공간에 머무는 데이트의 가치",
+    "titleEn": "The Value of Doing Nothing Together on a Sunday Afternoon",
+    "deckKo": "새로 생긴 팝업스토어와 긴 대기 줄을 따라다니느라 주말이 더 피곤해진 커플들에게 권하는 ‘비워 둔 오후’의 즐거움.",
+    "deckEn": "For couples worn out by reservation lines and crowded pop-ups, the restorative joy of an unscheduled afternoon.",
+    "quoteKo": "가장 기억에 남는 주말은 많은 곳을 들렀던 날이 아니라, 시간에 쫓기지 않고 서로의 옆얼굴을 천천히 바라보았던 오후입니다.",
+    "quoteEn": "Our fondest weekends are rarely the busiest itineraries, but the unhurried afternoons when time stood wide open.",
+    "sectionsKo": [
+      {
+        "heading": "쉬려고 만난 주말에 더 지쳐서 돌아오는 이유",
+        "paras": [
+          "금요일 밤마다 이번 주말엔 어디를 갈지 검색창을 열고 요즘 가장 유명하다는 성수동이나 한남동의 팝업스토어, 한 시간씩 줄을 서야 들어갈 수 있는 식당을 저장해 두곤 합니다. 모처럼 만나는 날이니 특별한 곳에 데려가고 싶은 예쁜 마음에서 시작된 수고입니다.",
+          "하지만 막상 주말 내내 인파 속에서 대기 번호를 확인하고, 다음 예약 시간에 늦지 않으려 발걸음을 재촉하다 보면 일요일 저녁 집에 돌아왔을 때 평일 출근보다 더 진이 빠져 버리는 경우가 적지 않습니다. 정작 두 사람이 차분히 눈을 맞추고 요즘 무슨 생각을 하며 지내는지 나눈 대화는 채 삼십 분도 되지 않는데 말입니다.",
+          "어디를 가야만 좋은 데이트라는 작은 강박을 내려놓으면 주말의 풍경은 놀라울 만큼 여유로워집니다.",
+          "SNS를 열면 남들은 매주 근사한 신상 공간과 여행지를 부지런히 다니는 것처럼 보여, 우리만 동네에서 조용히 시간을 보내면 왠지 주말을 허투루 쓰는 것 같은 조바심이 들기도 합니다. 하지만 남의 눈에 예뻐 보이는 데이트와 실제 두 사람의 마음이 편안해지는 데이트는 전혀 다릅니다."
+        ],
+        "figure": {
+          "img": "maison-journal-17.webp",
+          "caption": "서울숲 나무 그늘 아래 벤치. 목적지 없이 머무는 시간이 두 사람의 호흡을 가장 편안하게 만든다."
+        }
+      },
+      {
+        "heading": "여백이 있는 시간 속에서 자라는 친밀감",
+        "paras": [
+          "여가와 행복을 연구하는 심리학자들은 촘촘하게 시간표를 짜서 움직이는 휴식보다, 다음 일정을 정해 두지 않은 ‘열린 시간’을 함께 보낼 때 사람들의 정서적 회복과 유대감이 훨씬 깊어진다고 말합니다. 시계를 보지 않아도 될 때 우리 뇌가 비로소 긴장을 풀고 상대의 작은 표정 변화와 주변의 계절 냄새를 온전히 느끼기 때문입니다.",
+          "한적한 오전 시간의 미술관을 천천히 거닐다가 마음에 드는 그림 앞 벤치에 십 분쯤 가만히 앉아 있거나, 동네 공원 그늘에 앉아 바람에 흔들리는 나뭇잎 소리를 함께 듣는 오후를 떠올려 보세요.",
+          "무언가를 소비하거나 인증 사진을 남기지 않아도, 그렇게 나란히 쉬고 돌아온 날 저녁에는 두 사람의 심박과 마음 모두가 한결 맑게 가라앉아 있습니다.",
+          "오히려 줄을 서고 사진을 찍느라 에너지를 다 써버린 날보다, 조용한 동네 서점에서 각자 고른 책 한 권씩을 사 들고 나와 공원 벤치에서 삼십 분쯤 나란히 바람을 쐬었던 날에 훨씬 깊은 대화가 오가곤 합니다. 지루할 틈을 조금 남겨 두어야 그 틈으로 서로의 진심이 걸어 들어오기 때문입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-08.webp",
+          "caption": "발길 닿는 대로 천천히 걸어가는 오후의 골목길."
+        }
+      },
+      {
+        "heading": "다음 주에 한 번쯤 비워 두는 반나절",
+        "paras": [
+          "다가오는 주말에는 식당 예약 하나만 가볍게 해두고 나머지 오후 시간은 통째로 비워 두어 보면 어떨까요. 계획이 없어서 생기는 느긋한 산책과 우연히 들어간 조용한 찻집에서의 한 시간이 두 사람에게 가장 오랜 여운을 남겨 줄 것입니다.",
+          "이번 주말 하루쯤은 지도 앱의 저장 목록을 모두 꺼 두고, 집 앞 골목길에서 발길이 이끄는 대로 천천히 걸어 보세요. 아무것도 하지 않아서 비로소 채워지는 고요한 충만함이 두 사람을 기다리고 있을 것입니다."
+        ]
+      }
+    ],
+    "sectionsEn": [
+      {
+        "heading": "Coming Home From a Weekend Date More Tired Than Friday",
+        "paras": [
+          "Chasing the newest pop-up stores and hour-long restaurant queues comes from a sweet wish to make weekends special — yet rushing from line to line often leaves Sunday night more exhausting than work.",
+          "Letting go of the pressure to constantly 'do something' opens a different kind of afternoon."
+        ],
+        "figure": {
+          "img": "maison-journal-17.webp",
+          "caption": "Sitting unhurried beneath park trees, with nowhere else to be."
+        }
+      },
+      {
+        "heading": "How Unscheduled Hours Restore Closeness",
+        "paras": [
+          "Psychologists studying leisure note that open, unscheduled time deepens emotional recovery far more than tightly packed itineraries.",
+          "Lingering ten quiet minutes on a museum bench or listening to wind in the trees lets both nervous systems genuinely rest together."
+        ],
+        "figure": {
+          "img": "maison-journal-08.webp",
+          "caption": "Wandering a sunlit alley with no clock to check."
+        }
+      },
+      {
+        "heading": "Leaving Half of Next Saturday Blank",
+        "paras": [
+          "Try keeping next weekend's afternoon wide open — the unplanned walk you take instead may become your favorite hour of the month.",
+          "Dates that look impressive on social feeds and dates that genuinely rest two hearts are rarely the same — leave room for quiet boredom and let closeness walk in."
+        ]
+      }
+    ],
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
+  },
+  {
+    "slug": "the-quiet-subway-ride-home-after-saying-goodbye",
+    "num": "23",
+    "category": "date",
+    "readMin": 6,
+    "date": "2026. 08",
+    "img": "maison-journal-15.webp",
+    "heroCaptionKo": "밤 열 시 반, 강을 건너는 지하철 창밖의 서울 야경. 방금 헤어진 온기가 가장 선명하게 남아 있는 자리다.",
+    "heroCaptionEn": "Crossing the river on the 10:30 p.m. train — where the warmth of a date lingers clearest.",
+    "titleKo": "헤어지고 집으로 돌아가는 지하철 안에서의 여운",
+    "titleEn": "The Quiet Subway Ride Home Right After Saying Goodbye",
+    "deckKo": "역 개찰구 앞에서 손을 흔들고 돌아선 뒤 각자의 집으로 향하는 삼십 분. 만남과 일상 사이를 부드럽게 이어 주는 시간.",
+    "deckEn": "Thirty quiet minutes on the train after waving at the turnstile — the gentle bridge between together and apart.",
+    "quoteKo": "좋은 데이트의 진짜 마무리는 식당 문을 나설 때가 아니라, 각자의 방에 무사히 도착해 오늘의 온기를 가만히 되짚어 보는 순간에 완성됩니다.",
+    "quoteEn": "A lovely date truly ends not at the station gate, but in the quiet warmth you carry home.",
+    "sectionsKo": [
+      {
+        "heading": "개찰구를 사이에 두고 손을 흔든 직후의 공기",
+        "paras": [
+          "함께 저녁을 먹고 밤거리를 걸은 뒤 지하철역 개찰구 앞이나 버스 정류장에서 인사를 나눌 때면 언제나 짧은 아쉬움이 남습니다. 한 번 더 뒤돌아 손을 흔들고 계단을 내려와 열차를 기다리는 동안, 조금 전까지 나란히 걷던 손의 온기가 아직 손끝에 선명하게 남아 있습니다.",
+          "비교적 한산해진 밤 열 시 반의 지하철 좌석에 앉아 어두운 창밖으로 흘러가는 한강 다리의 불빛을 바라보는 삼십 분은 연인들에게 참 특별한 시간입니다. 오늘 나누었던 웃음과 사소한 대화들이 머릿속에서 천천히 되감기며 마음속에 차곡차곡 저장되는 시간이기 때문입니다.",
+          "함께 있을 때의 설렘 못지않게, 헤어진 직후 혼자 돌아가는 길에 느끼는 이 잔잔한 행복감이 우리에게 다음 한 주를 살아갈 힘을 줍니다.",
+          "특히 각자 사는 방향이 반대라 지하철 승강장 양쪽으로 갈라져 서서 서로의 열차가 올 때까지 손을 흔들던 장면은, 한국에서 연애해 본 사람이라면 누구나 마음 한편에 간직하고 있는 애틋한 풍경일 것입니다. 열차 문이 닫히고 창밖으로 멀어지는 연인의 모습을 바라볼 때 가슴 한편이 몽글해지곤 합니다."
+        ],
+        "figure": {
+          "img": "maison-journal-07.webp",
+          "caption": "차창 밖으로 번지는 저녁 불빛. 돌아가는 길의 고요가 오늘의 만남을 더 깊이 새겨 준다."
+        }
+      },
+      {
+        "heading": "만남에서 각자의 일상으로 부드럽게 건너가기",
+        "paras": [
+          "심리학에서는 좋은 경험이 오래 기억으로 남으려면 그 경험 직후에 짧은 ‘여운과 정리의 시간’이 필요하다고 말합니다. 헤어지자마자 곧바로 시끄러운 영상이나 업무 이메일로 머릿속을 채워 버리면 방금 나누었던 따뜻한 감정의 결이 금세 흩어지기 쉽습니다.",
+          "집으로 가는 지하철 안에서 창밖을 보며 ‘오늘 같이 걸어서 참 좋았어, 조심히 들어가’라는 짧은 한 줄과 함께 차분해진 내 심박을 스무 초간 실어 보내 보세요. 그리고 집에 도착해 씻고 누운 뒤에는 공유 달력에 자동으로 정리된 오늘 우리의 산책 기록을 한 번 가볍게 들여다보는 것입니다.",
+          "그 작은 마침표 하나가 데이트의 끝을 허전함이 아닌 충만함으로 바꾸어 놓습니다.",
+          "집에 도착하자마자 습관처럼 다시 긴 통화를 시작하기보다, 지하철 창밖으로 흐르는 강물과 불빛을 보며 오늘 나누었던 대화를 마음속으로 한 번 더 천천히 음미해 보는 시간은 두 사람의 관계를 한층 성숙하게 만들어 줍니다."
+        ],
+        "figure": {
+          "img": "maison-journal-03.webp",
+          "caption": "물결 위로 길게 남는 저녁빛처럼, 좋은 만남 뒤에는 조용한 여운이 남는다."
+        }
+      },
+      {
+        "heading": "잘 헤어져야 다음 만남이 더 편안해집니다",
+        "paras": [
+          "매번 헤어질 때마다 내일이 오지 않을 것처럼 잠을 아껴 가며 매달리기보다, 오늘 나눈 온기를 소중히 갈무리하고 각자의 내일을 기분 좋게 응원하며 잠드는 연인들. 그 단단하고 여유로운 뒷모습이 두 사람의 시간을 가장 오래 지켜 줍니다.",
+          "무사히 현관문을 열고 들어와 신발을 벗으며 남기는 짧은 심박 한 줄, 그리고 오늘 함께 걸은 발걸음이 기록된 달력 한 페이지. 그 조용하고 단정한 마무리가 쌓여 내일 아침 다시 힘차게 각자의 일상을 시작할 수 있는 다정한 연료가 됩니다."
+        ]
+      }
+    ],
+    "sectionsEn": [
+      {
+        "heading": "Just Past the Station Turnstile",
+        "paras": [
+          "Waving once more at the subway gate and stepping onto a quiet late-night car leaves the warmth of your partner's hand still vivid on yours.",
+          "Those thirty quiet minutes watching bridge lights shimmer across the river let the evening's laughter settle gently into memory."
+        ],
+        "figure": {
+          "img": "maison-journal-07.webp",
+          "caption": "Evening lights outside the window — quiet transit deepens the warmth of the day."
+        }
+      },
+      {
+        "heading": "Giving Warm Moments Time to Settle",
+        "paras": [
+          "Memory thrives on a brief, unhurried afterglow rather than immediately scrolling noisy feeds.",
+          "Sending one short 'Made it on the train — tonight was lovely' paired with twenty calm seconds of pulse turns parting ways into a gentle period at the end of the day."
+        ],
+        "figure": {
+          "img": "maison-journal-03.webp",
+          "caption": "Reflections lingering across calm evening water."
+        }
+      },
+      {
+        "heading": "Parting Gently Makes Reunion Sweeter",
+        "paras": [
+          "Carrying tonight's warmth peacefully home to bed is what makes waking into a new week feel light.",
+          "Standing on opposite subway platforms and carrying that quiet warmth all the way to your front door turns every goodbye into calm fuel for the week ahead."
+        ]
+      }
+    ],
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
+  },
+  {
+    "slug": "why-we-erased-every-screen-and-light-from-the-outside",
+    "num": "24",
+    "category": "craft",
+    "readMin": 6,
+    "date": "2026. 08",
+    "img": "maison-cad-trio-obsidian.webp",
+    "heroCaptionKo": "어둠 속에서도 어떠한 불빛이나 화면을 드러내지 않는 플랫 브러시드 실루엣.",
+    "heroCaptionEn": "A pure flat-brushed silhouette revealing zero screens or lights in the dark.",
+    "titleKo": "우리가 반지 바깥에서 화면과 불빛을 모두 지운 이유",
+    "titleEn": "Why We Removed Every Screen and Light From the Outside of the Ring",
+    "deckKo": "더 밝게 반짝이고 더 자주 울리는 기기들 사이에서, 아무 소리도 빛도 내지 않는 금속 반지 하나가 지키는 일상의 고요함.",
+    "deckEn": "In a world of buzzing wrists and glowing displays, why a silent brushed metal band protects everyday peace.",
+    "quoteKo": "가장 좋은 기술은 내 시선을 빼앗으며 존재감을 자랑하는 기술이 아니라, 필요할 때만 조용히 돕고 평소에는 보석처럼 사라지는 기술입니다.",
+    "quoteEn": "The finest technology never begs for your eyes; it helps quietly from within and disappears like fine jewelry.",
+    "sectionsKo": [
+      {
+        "heading": "손목 위에서 하루에도 수십 번씩 울리는 작은 화면들",
+        "paras": [
+          "아침에 눈을 뜨는 순간부터 잠자리에 들 때까지 우리는 이미 너무 많은 화면에 둘러싸여 살아갑니다. 책상 위의 모니터와 손안의 스마트폰도 모자라, 이제는 손목 위의 시계까지 쉴 새 없이 진동하며 메신저 알림과 뉴스 속보, 일어나 움직이라는 재촉을 쏟아냅니다.",
+          "처음에는 편리함 때문에 착용했던 기기가 어느새 나를 하루 종일 호출하는 작은 상사처럼 느껴져 서랍 속에 빼두게 되었다는 사람들의 이야기는 이제 낯설지 않습니다. 특히 어두운 영화관이나 조용한 저녁 식사 자리에서 손목을 들 때마다 번쩍하고 켜지는 화면 불빛은 분위기를 단숨에 깨뜨리곤 합니다.",
+          "사이를 처음 구상할 때 디자인 팀이 칠판 가장 위에 적어 두었던 첫 번째 원칙은 ‘더하는 것이 아니라 끝까지 덜어낼 것’이었습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-10.webp",
+          "caption": "리넨 식탁 위 자연스러운 손길. 반지는 대화를 끊지 않고 손가락 위에 조용히 머문다."
+        }
+      },
+      {
+        "heading": "평소에는 잊고 지내는 ‘조용한 기술’의 철학",
+        "paras": [
+          "컴퓨터 과학자 마크 와이저는 일찍이 미래의 가장 성숙한 기술을 ‘조용한 기술(Calm Technology)’이라고 불렀습니다. 안경이나 잘 만든 가구처럼 내 삶 속에 자연스럽게 녹아들어 평소에는 거기 있는지조차 의식하지 않다가, 내가 궁금해할 때만 차분하게 답을 건네는 기술이라는 뜻입니다.",
+          "그래서 사이 링의 바깥면에는 작은 숫자 창도, 상태를 알리는 초록색이나 빨간색 불빛도, 손가락을 간지럽히는 진동 모터도 일절 넣지 않았습니다. 심지어 반지 안쪽에서 혈류를 읽는 광학 센서조차 피부와 빈틈없이 밀착된 안쪽에만 머물러 밖으로는 빛이 새어 나오지 않도록 어두운 스모크 블랙 몰딩으로 마감했습니다.",
+          "멀리서 보아도, 가까이에서 손을 맞잡아 보아도 그저 단정하고 품위 있는 한 쌍의 커플링으로만 보이기를 바랐기 때문입니다.",
+          "심지어 밤에 불을 끄고 누웠을 때조차 반지 틈새로 초록색이나 붉은색 센서 불빛이 번쩍거리며 수면을 방해하는 일이 없도록, 내측의 광학 창 위치와 밀착 구조까지 수없이 다듬었습니다. 어둠 속에서도 빛나지 않아야 진짜 좋은 잠을 지킬 수 있기 때문입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-16.webp",
+          "caption": "자연광 아래 은은한 헤어라인 결만 남긴 두 개의 플랫 링."
+        }
+      },
+      {
+        "heading": "기기가 조용해질 때 비로소 선명해지는 사람",
+        "paras": [
+          "반지가 말을 걸지 않으니 우리는 일하는 시간에는 일에, 연인과 마주 앉은 시간에는 연인의 눈빛에 온전히 머물 수 있습니다. 그러다 하루 중 문득 상대가 궁금해지는 아침이나 밤에만 잠시 앱을 열어 두 사람의 리듬을 확인하면 됩니다.",
+          "기기의 목소리를 가장 작게 줄였을 때 두 사람의 목소리가 가장 또렷하게 들린다는 믿음, 그것이 화면 없는 반지 사이가 지키는 철학입니다.",
+          "기술이 발전할수록 역설적이게도 우리가 가장 그리워하게 되는 사치는 ‘방해받지 않을 자유’입니다. 손가락 위에서 아무 소리 없이 침묵을 지키며 오직 두 사람의 리듬만을 조용히 담아내는 반지 하나가, 소란스러운 디지털 시대에 작은 안식처가 되기를 바랍니다."
+        ]
+      }
+    ],
+    "sectionsEn": [
+      {
+        "heading": "Living Surrounded by Buzzing Wrists and Glowing Glass",
+        "paras": [
+          "Between monitors, phones, and vibrating smartwatches, modern days are punctuated by dozens of tiny demands for attention — even in darkened theaters or quiet restaurants.",
+          "When we began designing SAI Ring, our very first rule on the wall was simple: subtract until only calm remains."
+        ],
+        "figure": {
+          "img": "maison-journal-10.webp",
+          "caption": "Resting naturally on the hand without interrupting dinner."
+        }
+      },
+      {
+        "heading": "The Philosophy of Calm Technology",
+        "paras": [
+          "Designers call technology that recedes peacefully into the background until needed 'calm technology' — like a well-crafted pair of glasses or a favorite chair.",
+          "SAI Ring carries zero outward displays, zero blinking LEDs, and zero vibration motors, sealing its sensors inside a dark smoked-black interior so it reads purely as fine jewelry."
+        ],
+        "figure": {
+          "img": "maison-journal-16.webp",
+          "caption": "Pure hairline-brushed metal in natural daylight."
+        }
+      },
+      {
+        "heading": "When Devices Grow Quiet, People Come Into Focus",
+        "paras": [
+          "Because the ring never interrupts you, your eyes stay on your work by day and on your partner by night — opening the app only when your heart chooses to look.",
+          "Even in a pitch-dark bedroom no stray sensor glow escapes — because in a noisy era, uninterrupted quiet is the rarest luxury of all."
+        ]
+      }
+    ],
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
+  },
+  {
+    "slug": "why-the-inside-of-your-finger-reads-clearer-than-your-wrist",
+    "num": "25",
+    "category": "craft",
+    "readMin": 6,
+    "date": "2026. 08",
+    "img": "maison-cad-inner-obsidian.webp",
+    "heroCaptionKo": "스모크 블랙 내측 몰딩 안에 수납된 정밀 광학 창. 손가락 안쪽 피부와 부드럽게 맞닿는 자리다.",
+    "heroCaptionEn": "Precision optical windows recessed cleanly inside a hypoallergenic smoked-black liner.",
+    "titleKo": "왜 손목이 아니라 손가락 안쪽일까",
+    "titleEn": "Why the Inside of Your Finger Reads Clearer Than Your Wrist",
+    "deckKo": "작은 반지 하나가 어떻게 큼직한 시계 못지않게 정교한 맥박을 읽어낼 수 있을까요. 우리 손가락 안에 숨어 있는 혈관의 비밀.",
+    "deckEn": "How a slender 2.6-gram ring captures remarkably clear pulse signals — the simple anatomy of your finger.",
+    "quoteKo": "손목 위 시계가 두꺼운 옷소매 위를 달리는 기차 같다면, 손가락 안쪽의 반지는 맥박이 흐르는 길목 바로 옆에 귀를 대고 있는 것과 같습니다.",
+    "quoteEn": "Where a wristwatch listens through thicker tissue, a ring rests right beside the clear pulse of palmar arteries.",
+    "sectionsKo": [
+      {
+        "heading": "병원에서 맥박 집게를 손가락 끝에 끼우는 이유",
+        "paras": [
+          "스마트 링을 처음 본 분들이 가장 신기해하는 질문이 있습니다. ‘이렇게 얇고 작은 반지 안에 도대체 어떻게 센서가 들어가고, 손목시계보다 작으면서 어떻게 정확하게 맥박을 읽나요?’라는 궁금증입니다.",
+          "그 답을 가장 쉽게 떠올릴 수 있는 장면이 바로 병원입니다. 병원에서 맥박이나 혈중산소를 정밀하게 잴 때 간호사가 측정 집게를 손목이 아니라 언제나 ‘손가락’에 끼워 주는 모습을 본 적이 있을 것입니다. 여기에는 우리 몸의 아주 명쾌한 해부학적 이유가 있습니다.",
+          "우리가 시계를 차는 손목 바깥쪽(손등 방향)은 피부가 비교적 두껍고 뼈와 힘줄이 복잡하게 지나가며, 팔을 움직일 때마다 시계가 흔들려 틈이 생기기 쉽습니다.",
+          "손목시계를 차고 운동하거나 잠을 자본 분들은 시계 줄을 한 칸 조이면 답답하고, 한 칸 풀면 시계가 헛돌아 측정이 자꾸 끊기는 불편함을 겪어 보셨을 것입니다. 손목은 뼈의 단면이 납작한 타원형이라 움직일 때마다 피부와 센서 사이에 미세한 들뜸이 생길 수밖에 없기 때문입니다."
+        ],
+        "figure": {
+          "img": "maison-pdp-comfort.webp",
+          "caption": "손가락 마디 아래 자연스럽게 밀착되는 반지. 움직임 속에서도 흔들림이 적다."
+        }
+      },
+      {
+        "heading": "손바닥 쪽 피부를 따라 흐르는 선명한 혈류",
+        "paras": [
+          "반면 반지가 감싸고 있는 손가락의 안쪽(손바닥 방향) 피부 바로 아래에는 심장에서 뻗어 나온 맑고 풍부한 작은 동맥들이 얕게 지나갑니다. 피부가 얇고 부드러워 아주 미세한 빛만 비추어도 심장이 뛸 때마다 혈관에 피가 차오르고 빠지는 물결이 손목보다 훨씬 또렷하게 잡힙니다.",
+          "이를 빛으로 맥박을 읽는다는 뜻에서 ‘광학 맥파 측정’이라고 부릅니다. 신호 자체가 처음부터 깨끗하고 선명하게 들어오다 보니, 거대한 배터리로 강한 불빛을 쏘지 않아도 스무 초 동안의 실시간 심박 파형이나 밤사이의 미세한 심박변이도, 혈중산소 흐름까지 섬세하게 읽어낼 수 있는 것입니다.",
+          "게다가 원형 반지는 손가락 둘레를 삼백육십 도로 고르게 감싸고 있어, 잠을 자며 뒤척일 때도 들뜨지 않고 일주일 내내 안정적인 접촉을 유지합니다.",
+          "반면 손가락 마디 아래 자리는 둥글고 고른 살결이 반지 안쪽 면을 자연스럽게 감싸 안아, 굳이 꽉 조이지 않아도 일상생활과 수면 내내 일정한 밀착감을 유지합니다. 가볍고 편안한데도 신호는 오히려 더 깨끗하게 읽히는 비결입니다."
+        ],
+        "figure": {
+          "img": "maison-pair-plinth.webp",
+          "caption": "단정한 외장 안쪽에 정밀 센서를 빈틈없이 수납한 두 개의 사이 링."
+        }
+      },
+      {
+        "heading": "가장 정확한 자리가 가장 자연스러운 커플링의 자리",
+        "paras": [
+          "수천 년 전부터 연인들이 사랑을 약속하며 반지를 끼워 주던 바로 그 손가락 자리가, 생체 신호를 읽기에도 우리 몸에서 가장 이상적인 위치라는 사실은 참 근사한 우연입니다. 기술과 전통적인 약속이 가장 자연스럽게 만나는 지점에 사이 링이 놓여 있습니다.",
+          "무거운 장비를 손목에 차지 않아도, 단 이 점 육 그램의 작은 고리 하나만으로 내 사람에게 가장 정확한 심장의 안부를 전할 수 있다는 것. 우리 몸의 구조에 순응하는 설계가 만든 가장 자연스러운 결과입니다."
+        ]
+      }
+    ],
+    "sectionsEn": [
+      {
+        "heading": "Why Hospitals Clip Pulse Sensors to Your Finger",
+        "paras": [
+          "People meeting a smart ring for the first time often wonder how something so slim can read pulse as accurately as a full-sized watch.",
+          "Recall where doctors clip an oximeter in a clinic: never on the outer wrist, always on the finger — because the outer wrist has thicker skin, tendons, and constant strap movement."
+        ],
+        "figure": {
+          "img": "maison-pdp-comfort.webp",
+          "caption": "Sitting snugly at the base of the finger with minimal motion gap."
+        }
+      },
+      {
+        "heading": "Clearer Signals Along the Palmar Side",
+        "paras": [
+          "Just beneath the soft skin on the palm side of your finger run rich arteries close to the surface, offering a remarkably crisp pulse wave without needing bright, power-hungry lights.",
+          "Wrapped smoothly around the finger, the ring stays gently in contact even as you turn in your sleep."
+        ],
+        "figure": {
+          "img": "maison-pair-plinth.webp",
+          "caption": "Two rings housing precision palmar optics inside a clean band."
+        }
+      },
+      {
+        "heading": "Where Ancient Tradition Meets Human Anatomy",
+        "paras": [
+          "It is a lovely coincidence that the very place couples have worn rings for centuries happens to be the clearest place on the body to listen to the heart.",
+          "Unlike flat wrists where watch straps loosen or pinch, the rounded base of the finger holds a 2.6-gram ring effortlessly flush day and night."
+        ]
+      }
+    ],
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
+  },
+  {
+    "slug": "finding-the-balance-of-7-5mm-flat-and-2-5mm-slim",
+    "num": "26",
+    "category": "craft",
+    "readMin": 6,
+    "date": "2026. 08",
+    "img": "maison-pdp-atelier.webp",
+    "heroCaptionKo": "라임스톤 위에 놓인 세 가지 마감의 사이 링. 불필요한 굴곡을 덜어낸 곧은 평면이 빛을 차분히 머금는다.",
+    "heroCaptionEn": "Three flat-brushed rings on honed limestone — straight geometry holding soft daylight.",
+    "titleKo": "7.5밀리미터의 평평한 면과 2.5밀리미터 두께를 찾기까지",
+    "titleEn": "Finding the Exact Balance of a 7.5mm Flat Band and 2.5mm Wall",
+    "deckKo": "연인과 손을 맞잡았을 때 이물감이 느껴지지 않고, 키보드를 칠 때도 걸리지 않는 반지의 비례는 어떻게 완성되었을까요.",
+    "deckEn": "How fraction-of-a-millimeter choices make a smart ring feel effortless when holding hands or typing all day.",
+    "quoteKo": "좋은 반지는 상자 안에 놓여 있을 때보다 손가락에 끼우고 주먹을 가볍게 쥐어 보았을 때 비로소 그 진가가 드러납니다.",
+    "quoteEn": "A great ring proves itself not inside a velvet box, but the moment you close your hand or hold someone else's.",
+    "sectionsKo": [
+      {
+        "heading": "영점 일 밀리미터의 차이가 가장 크게 느껴지는 곳",
+        "paras": [
+          "우리 손가락 사이는 생각보다 훨씬 예민한 공간입니다. 옷깃의 작은 실밥이나 신발 속 모래알 하나가 하루 종일 신경 쓰이는 것처럼, 손가락에 끼우는 반지의 두께가 단 영점 삼 밀리미터만 두꺼워져도 주먹을 쥐거나 물컵을 잡을 때 양옆 손가락이 벌어지는 이물감이 금세 느껴집니다.",
+          "특히 스마트 링은 금속 외장 안쪽에 배터리와 광학 센서, 안테나 기판을 모두 담아야 하기 때문에 자칫하면 둔탁한 너트처럼 두꺼워지기 쉽습니다. 반대로 두께만 얇게 만들려고 폭을 무작정 넓히면 손가락 마디가 답답해 보이곤 합니다.",
+          "사이 링이 완성되기까지 수많은 시제품을 직접 끼고 자고 타이핑하며 찾아낸 답은 ‘폭 7.5밀리미터, 두께 2.5밀리미터, 무게 2.6그램(작은 호수 기준)’이라는 균형점이었습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-16.webp",
+          "caption": "정통 웨딩 밴드의 비례를 닮은 직선형 플랫 실루엣과 미세 헤어라인 결."
+        }
+      },
+      {
+        "heading": "굴곡 없이 평평하게 뻗은 플랫 헤어라인의 미학",
+        "paras": [
+          "외장 디자인에서도 사이는 유행을 타는 장식을 모두 덜어냈습니다. 겉면에 복잡한 홈이나 볼록한 굴곡을 넣는 대신, 하이 주얼리 하우스의 클래식한 웨딩 밴드처럼 반듯하고 평평하게 뻗은 ‘플랫(Flat) 실린더’ 형태를 선택했습니다.",
+          "그 평평한 표면 위에는 거울처럼 번쩍이는 유광 대신, 원주 방향을 따라 머리카락보다 가느다란 결을 촘촘히 내는 헤어라인 브러시드 마감을 입혔습니다. 덕분에 형광등이나 햇빛 아래서도 차갑게 튀지 않고 은은하고 깊이 있는 광택을 머금으며, 일상 속에서 생기는 미세한 생활 흔적까지 자연스럽게 감싸 안습니다.",
+          "손가락과 맞닿는 모서리 끝부분에는 아주 미세한 각도로 부드럽게 다듬는 마감을 더해, 연인과 손깍지를 끼는 순간에도 날카로운 걸림 없이 매끄럽게 감기도록 완성했습니다.",
+          "내측 마감 역시 보이지 않는 곳이라 해서 소홀히 하지 않았습니다. 스물네 시간 내내 땀과 물기, 비누 거품이 닿는 안쪽 면에는 피부 자극을 최소화한 매끄러운 스모크 블랙 몰딩을 적용해, 돌출된 센서 턱이 손가락을 누르거나 배기는 느낌 없이 한 덩어리처럼 부드럽게 이어지도록 마감했습니다."
+        ],
+        "figure": {
+          "img": "maison-look-02-together.webp",
+          "caption": "손을 포개어 잡았을 때도 옆 손가락에 걸리지 않는 2.5mm 슬림 프로파일."
+        }
+      },
+      {
+        "heading": "십 년 뒤의 사진 속에서도 촌스럽지 않을 형태",
+        "paras": [
+          "전자 기기는 일 년만 지나도 구형처럼 보이기 쉽지만, 절제된 직선과 비례로 다듬은 반지는 시간이 흘러도 질리지 않습니다. 먼 훗날 두 사람이 찍은 오늘의 사진을 다시 꺼내 보았을 때도 그저 단정하고 아름다운 커플링으로 기억되기를 바랍니다.",
+          "매일 아침 반지를 끼울 때마다 느껴지는 매끄러운 촉감과 손가락을 감싸는 가벼운 안정감. 눈에 띄는 화려함 대신 손끝이 먼저 알아보는 정교한 비례 속에 사이가 추구하는 장인정신이 담겨 있습니다."
+        ]
+      }
+    ],
+    "sectionsEn": [
+      {
+        "heading": "Where Tenths of a Millimeter Matter Most",
+        "paras": [
+          "The space between our fingers notices everything; even a fraction of a millimeter too thick splays neighboring fingers whenever you hold a cup or type.",
+          "Housing battery, antenna, and optical sensors inside a slim 2.5mm wall at 7.5mm width and 2.6 grams took countless rounds of daily wear-testing."
+        ],
+        "figure": {
+          "img": "maison-journal-16.webp",
+          "caption": "Straight flat proportions with fine circumferential hairline brushing."
+        }
+      },
+      {
+        "heading": "Why We Chose a Pure Flat Brushed Exterior",
+        "paras": [
+          "Rather than recessed grooves or flashy mirror polish, SAI Ring follows classic wedding-band architecture: a straight, flat cylinder softened with hairline satin brushing and micro-beveled inner edges.",
+          "When you lace fingers with your partner, nothing catches or feels bulky."
+        ],
+        "figure": {
+          "img": "maison-look-02-together.webp",
+          "caption": "Slim enough to disappear between two hands held close."
+        }
+      },
+      {
+        "heading": "Timeless in Photographs Years From Now",
+        "paras": [
+          "Gadgets age overnight, while quiet proportions endure — looking simply like timeless jewelry in every photograph years down the road.",
+          "Inside, a seamless hypoallergenic liner removes protruding ridges so water, soap, and twenty-four-hour wear feel smooth against the skin."
+        ]
+      }
+    ],
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
+  },
+  {
+    "slug": "choosing-finishes-that-flatter-two-different-hands",
+    "num": "27",
+    "category": "craft",
+    "readMin": 6,
+    "date": "2026. 07",
+    "img": "maison-pair-plinth.webp",
+    "heroCaptionKo": "어두운 슬레이트 위에 나란히 기대어 선 새틴 실버와 브러시드 로즈골드 페어.",
+    "heroCaptionEn": "Satin Silver and Brushed Rose Gold resting side by side against dark honed slate.",
+    "titleKo": "똑같은 색 대신 각자의 손빛에 어울리는 반지를 고르는 일",
+    "titleEn": "Choosing Finishes That Suit Two Different Hands",
+    "deckKo": "커플링이라고 해서 반드시 같은 색일 필요는 없습니다. 같은 플랫 실루엣 안에서 각자의 피부 톤에 가장 예쁘게 스미는 조합 찾기.",
+    "deckEn": "Couple rings no longer have to match in color — sharing one silhouette while honoring each person's skin tone.",
+    "quoteKo": "같은 조형을 나누어 끼되 색은 각자의 손에 가장 어울리는 것으로 고르는 일, 서로의 다름을 존중하는 연애의 모습과도 닮아 있습니다.",
+    "quoteEn": "Sharing one form while choosing the shade that flatters each hand mirrors how healthy couples honor individuality.",
+    "sectionsKo": [
+      {
+        "heading": "‘무조건 똑같은 색’이라는 공식을 넘어",
+        "paras": [
+          "예전에는 커플링을 맞출 때 두 사람이 당연히 똑같은 색상을 고르는 것이 정석처럼 여겨졌습니다. 그러다 보니 한 사람의 손에는 화사하게 잘 어울리는 색이 다른 한 사람의 손 위에서는 왠지 겉돌거나 답답해 보여 아쉬움을 삼키는 경우가 종종 있었습니다.",
+          "요즘 웨딩 밴드와 커플 주얼리를 고르는 감각은 훨씬 자연스럽고 유연해졌습니다. 반지의 두께와 평평한 플랫 디자인, 헤어라인 결이라는 ‘조형의 언어’는 똑같이 공유하되, 메탈의 색감만큼은 각자의 피부 톤과 평소 즐겨 입는 옷차림에 맞추어 자유롭게 조합하는 방식입니다.",
+          "실제로 두 사람이 손을 나란히 포개어 놓았을 때, 똑같은 색 두 개보다 은은한 로즈골드와 차분한 실버가 어우러질 때 훨씬 세련된 조화가 만들어지기도 합니다.",
+          "옷차림을 떠올려 봐도 그렇습니다. 평소 따뜻한 베이지와 브라운 니트를 즐겨 입는 사람과, 차분한 블랙과 그레이 재킷을 즐겨 입는 사람의 손목과 손가락에 어울리는 금속의 온도는 자연히 다를 수밖에 없습니다. 매일 스물네 시간 내내 내 피부 위에 얹혀 있을 반지라면 더더욱 내 손빛과 가장 편안하게 어우러지는 색이어야 손이 자주 갑니다."
+        ],
+        "figure": {
+          "img": "maison-look-02-together.webp",
+          "caption": "새틴 실버와 브러시드 로즈골드를 각자 나누어 낀 두 사람의 손."
+        }
+      },
+      {
+        "heading": "내 손등 위에서 가장 편안하게 어우러지는 세 가지 빛",
+        "paras": [
+          "사이 링이 준비한 세 가지 마감은 한국인의 다양한 피부 톤 위에서 들뜨지 않도록 채도를 세심하게 낮추어 조색되었습니다. ‘브러시드 로즈골드’는 붉은 기를 과하게 띄우지 않고 은은한 살구빛 온기를 머금고 있어, 따뜻한 웜톤이나 차분한 뉴트럴 피부 톤 위에 올렸을 때 손가락이 한결 부드러워 보입니다.",
+          "‘새틴 실버’는 차갑게 번쩍이는 은색이 아니라 안개 낀 듯 정제된 무광 실버 결을 지녀, 평소 스테인리스 시계를 즐겨 차거나 셔츠와 미니멀한 옷차림을 좋아하는 분들의 손에 가장 단정하게 스며듭니다.",
+          "‘샴페인 골드’는 노란 기를 덜어낸 깊이 있는 골드 빛으로, 클래식한 반지의 존재감과 우아한 분위기를 선호하는 분들에게 오랜 만족감을 줍니다.",
+          "상세페이지의 페어 스튜디오에서 나의 링과 연인의 링 색상을 이리저리 바꾸어 보며 두 반지가 나란히 놓였을 때의 분위기를 미리 맞추어 보는 과정도 커플들에게 설레는 시간입니다. 로즈골드와 실버의 단정한 대비도, 로즈골드와 샴페인 골드의 따뜻한 조화도 모두 근사한 한 쌍을 이룹니다."
+        ],
+        "figure": {
+          "img": "maison-pdp-atelier.webp",
+          "caption": "브러시드 로즈골드, 새틴 실버, 샴페인 골드 — 채도를 낮추어 피부에 차분히 스미는 세 가지 결."
+        }
+      },
+      {
+        "heading": "닮은 듯 다른 두 사람이 만드는 한 쌍",
+        "paras": [
+          "취향도 피부빛도 다른 두 사람이 만나 하나의 ‘우리’를 이루듯, 각자의 손에 가장 잘 어울리는 빛깔을 고르고 같은 조형으로 묶이는 비대칭 페어링은 두 사람만의 고유한 멋을 완성해 줍니다.",
+          "똑같아야만 하나가 되는 것은 아닙니다. 각자의 고유한 빛깔을 가장 아름답게 살려 주면서 나란히 놓였을 때 비로소 완성되는 한 쌍, 두 사람이 만들어 갈 연애의 모습도 그러하기를 바랍니다."
+        ]
+      }
+    ],
+    "sectionsEn": [
+      {
+        "heading": "Beyond Identical Colors",
+        "paras": [
+          "Traditionally, couple rings meant picking the exact same metal — even when a shade that glowed on one hand felt slightly off on the other.",
+          "Modern couples increasingly share the exact 7.5mm flat silhouette and brushed texture while tailoring the finish to each person's undertone and wardrobe."
+        ],
+        "figure": {
+          "img": "maison-look-02-together.webp",
+          "caption": "Satin Silver paired alongside Brushed Rose Gold — harmonious without being uniform."
+        }
+      },
+      {
+        "heading": "Three Undertones Tuned for Everyday Wear",
+        "paras": [
+          "Brushed Rose Gold carries soft warmth without harsh pink; Satin Silver pairs cleanly with everyday watches and minimal tailoring; Champagne Gold offers muted classic depth."
+        ],
+        "figure": {
+          "img": "maison-pdp-atelier.webp",
+          "caption": "Three desaturated finishes crafted to blend naturally with skin."
+        }
+      },
+      {
+        "heading": "Distinct Hands, One Shared Form",
+        "paras": [
+          "Choosing what flatters each hand while sharing one architectural band reflects love at its healthiest: united, yet distinctly yourselves.",
+          "Previewing two distinct finishes side by side lets each partner honor their own wardrobe and skin tone while sharing one unmistakable silhouette."
+        ]
+      }
+    ],
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
+  },
+  {
+    "slug": "why-your-ring-size-shifts-between-morning-and-night",
+    "num": "28",
+    "category": "craft",
+    "readMin": 6,
+    "date": "2026. 07",
+    "img": "maison-journal-16.webp",
+    "heroCaptionKo": "부드러운 낮 빛 아래 놓인 반지. 우리 손가락은 하루 중에도 미세하게 숨을 쉬듯 변한다.",
+    "heroCaptionEn": "Rings in soft raking daylight — human fingers subtly shift across every twenty-four hours.",
+    "titleKo": "반지 호수는 왜 아침과 저녁마다 조금씩 달라질까",
+    "titleEn": "Why Your Ring Size Subtly Shifts Between Morning and Evening",
+    "deckKo": "백화점 매장에서 삼십 초 껴보고 고른 반지가 집에 와서 불편해지는 이유. 실패 없이 가장 편안한 호수를 찾는 하루의 실험.",
+    "deckEn": "Why a thirty-second boutique try-on often misleads — and how twenty-four hours at home finds your true fit.",
+    "quoteKo": "진짜 내 호수는 시원한 매장 조명 아래서가 아니라, 잠에서 막 깬 아침과 손을 씻는 일상 속에서 찾아집니다.",
+    "quoteEn": "Your truest ring size is discovered not in thirty seconds under store lights, but across waking, washing, and sleeping.",
+    "sectionsKo": [
+      {
+        "heading": "매장에서는 분명 딱 맞았던 반지의 배신",
+        "paras": [
+          "주얼리 매장에서 점원의 안내를 받아 신중하게 호수를 재고 반지를 맞췄는데, 막상 받아서 끼고 다니다 보면 아침마다 손가락이 꽉 조여 자국이 남거나 겨울철 손 씻을 때 미끄러질 듯 헐거워 당황했던 경험이 한 번쯤 있으실 것입니다.",
+          "이는 호수를 잘못 재서라기보다, 우리 손가락 둘레가 하루 스물네 시간 내내 고정되어 있는 단단한 나무막대가 아니기 때문에 생기는 자연스러운 일입니다.",
+          "밤새 수평으로 누워 잠을 자는 동안에는 몸의 수분이 손끝까지 고르게 퍼지면서 아침 기상 직후 손가락이 하루 중 가장 통통하게 부어오릅니다. 반대로 낮 동안 손을 움직이고 서늘한 공기를 맞으면 저녁 무렵에는 손가락이 다시 가늘어집니다. 짠 음식을 먹은 다음 날이나 더운 여름, 추운 겨울의 실내외 기온 차이에 따라서도 반 호수 가까이나 느낌이 달라집니다."
+        ],
+        "figure": {
+          "img": "maison-look-01-morning.webp",
+          "caption": "기상 직후의 아침 손. 하루 중 손가락이 가장 살짝 부어오르는 이 시간에도 조이지 않아야 편안하다."
+        }
+      },
+      {
+        "heading": "집에서 스물네 시간 살아보며 찾는 진짜 호수",
+        "paras": [
+          "게다가 일반 패션 반지와 달리 안쪽에 센서를 품은 스마트 링은 손가락 안에서 빙글빙글 헛돌지 않을 만큼 안정적으로 밀착되면서도, 하루 종일 끼고 자도 답답하지 않은 절묘한 지점을 찾아야 합니다.",
+          "사이가 본품을 보내드리기 전에 6호부터 13호까지 담긴 ‘사이징 키트’를 집으로 먼저 보내드리는 이유가 여기에 있습니다. 매장에서 잠깐 끼웠다 빼는 대신, 내가 평소 자주 쓰는 검지나 중지, 약지에 직접 끼우고 하루 동안 출근도 해보고 손도 씻어 보고 하룻밤 잠도 자보는 것입니다.",
+          "그렇게 아침의 미세한 부기와 저녁의 편안함을 모두 겪어 본 뒤에 고른 호수는 본품을 받아 끼는 첫날부터 마치 원래 내 손의 일부였던 것처럼 자연스럽게 감깁니다.",
+          "사이징 키트를 착용해 보실 때 기억하면 좋은 아주 간단한 기준이 하나 있습니다. 반지를 손가락 뿌리까지 넣은 뒤 주먹을 가볍게 쥐었다 폈을 때 반지와 손가락 안쪽 피부 사이에 큰 틈이 생기지 않고, 반지를 손으로 잡고 살짝 돌렸을 때 겉돌지 않으면서 피부가 함께 살짝 따라 움직이는 정도가 가장 이상적인 호수입니다."
+        ],
+        "figure": {
+          "img": "maison-pdp-comfort.webp",
+          "caption": "검지·중지·약지 중 마디를 부드럽게 지나가며 들뜸 없이 밀착되는 자리를 찾는다."
+        }
+      },
+      {
+        "heading": "호수를 묻지 않고도 건넬 수 있는 서프라이즈 선물",
+        "paras": [
+          "이 방식에는 또 하나의 기분 좋은 장점이 있습니다. 연인에게 몰래 커플링을 선물하고 싶을 때 어설프게 실이나 종이로 손가락을 재려다 들킬 필요가 없다는 점입니다. 두 사람의 마감 색상만 먼저 골라 선물 상자처럼 키트를 건네고, 주말 데이트에서 서로의 손가락에 여러 호수를 끼워보며 함께 최종 호수를 확정하는 시간 자체가 또 하나의 즐거운 추억이 됩니다.",
+          "조금 번거롭게 느껴질 수도 있는 이 하루의 과정이 앞으로 수년간 매일 함께할 반지의 편안함을 결정짓습니다. 서두르지 않고 아침과 밤을 온전히 지내며 내 손가락이 가장 좋아하는 자리를 천천히 찾아보시기를 권합니다."
+        ]
+      }
+    ],
+    "sectionsEn": [
+      {
+        "heading": "When a Store-Fitted Ring Feels Tight by Morning",
+        "paras": [
+          "A ring that felt just right during an afternoon boutique visit can feel snug right after waking or loose on a crisp winter walk.",
+          "Because fluid redistributes while we lie flat overnight and responds to salt intake and seasonal air, finger volume naturally shifts across every twenty-four hours."
+        ],
+        "figure": {
+          "img": "maison-look-01-morning.webp",
+          "caption": "Waking hands are slightly fuller — testing fit at dawn ensures round-the-clock comfort."
+        }
+      },
+      {
+        "heading": "Living With the Sizer Kit Across a Full Day",
+        "paras": [
+          "Sending a 6–13 sizer kit home first lets both partners test index, middle, and ring fingers through work, handwashing, and sleep before final rings ship."
+        ],
+        "figure": {
+          "img": "maison-pdp-comfort.webp",
+          "caption": "Finding a snug, non-spinning fit that still glides gently over the knuckle."
+        }
+      },
+      {
+        "heading": "Gifting a Pair Without Spoiling the Surprise",
+        "paras": [
+          "Ordering with the sizer kit also lets you surprise your partner without secretly measuring their finger — turning sizing into a shared weekend ritual.",
+          "A simple test at home: close your fist gently and rotate the sizer — if skin moves slightly with the band without pinching at dawn, you have found your size."
+        ]
+      }
+    ],
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
+  },
+  {
+    "slug": "leaving-unworn-hours-as-honest-whitespace",
+    "num": "29",
+    "category": "craft",
+    "readMin": 6,
+    "date": "2026. 07",
+    "img": "maison-journal-05.webp",
+    "heroCaptionKo": "빛이 닿은 곳과 비워 둔 여백이 공존하는 조형. 정직한 기록은 모르는 시간을 억지로 채우지 않는다.",
+    "heroCaptionEn": "Light beside quiet negative space — honest records never fabricate what was left unmeasured.",
+    "titleKo": "반지를 빼둔 시간을 임의의 선으로 메우지 않는 정직함",
+    "titleEn": "Why We Leave Unworn Hours as Honest Whitespace",
+    "deckKo": "반지를 잠시 충전하거나 빼두었을 때 그래프가 끊어져 보이는 이유. 그럴듯한 추측 대신 여백을 택한 사이의 데이터 원칙.",
+    "deckEn": "Why our charts pause cleanly when your ring is off — choosing honest negative space over guessed lines.",
+    "quoteKo": "모르는 시간을 아는 척 이어 그리는 매끈한 가짜 선보다, 비어 있는 시간을 있는 그대로 비워 두는 여백이 훨씬 깊은 신뢰를 만듭니다.",
+    "quoteEn": "Clean whitespace where data is absent builds far deeper trust than a smooth, invented line.",
+    "sectionsKo": [
+      {
+        "heading": "끊기지 않는 매끈한 그래프의 유혹",
+        "paras": [
+          "데이터 화면을 디자인하다 보면 유혹에 빠지기 쉬운 순간이 있습니다. 사용자가 샤워를 하거나 설거지를 하며 한두 시간쯤 반지를 빼두었을 때, 그래프 중간이 뚝 끊어져 보이면 왠지 덜 예뻐 보인다는 생각에 앞뒤 숫자를 적당히 평균 내어 매끈한 곡선으로 이어 붙이고 싶어지는 유혹입니다.",
+          "전문 용어로는 이렇게 빈칸의 값을 어림잡아 메우는 방식을 ‘보간법’이라고 부릅니다. 화면을 언뜻 보았을 때는 하루 종일 빈틈없이 기록된 것처럼 그럴듯해 보이지만, 그 선 안에는 실제로 내 심장이 뛰지 않았던 추측의 숫자가 섞여 들어가게 됩니다.",
+          "더 나아가 반지를 빼두었던 시간의 걸음 수나 활동량을 ‘영(0)’으로 계산해 전체 평균을 깎아내리는 방식 역시 실제 내 하루를 왜곡하기는 마찬가지입니다.",
+          "우리가 매일 마주하는 수많은 건강 앱들은 빈칸을 마치 실패나 게으름처럼 다루곤 합니다. 어제 기기를 잠시 빼두었다는 이유만으로 연속 달성 기록이 깨졌다며 경고를 보내거나, 일주일 평균 점수를 뚝 떨어뜨려 사용자를 은근히 재촉하는 식입니다."
+        ],
+        "figure": {
+          "img": "maison-cad-trio-obsidian.webp",
+          "caption": "정직한 소재와 비례처럼, 화면 위의 차트 역시 측정된 사실만을 담백하게 그린다."
+        }
+      },
+      {
+        "heading": "아는 것만 기록하고, 비운 시간은 여백으로 남기기",
+        "paras": [
+          "사이의 엔지니어와 디자이너들은 처음부터 한 가지 약속을 세웠습니다. 반지가 손가락 위에서 실제로 피부와 맞닿아 읽은 생체 신호만을 점과 선으로 그리고, 반지를 빼두어 알 수 없는 시간대는 억지로 잇지 않은 채 깨끗한 여백으로 남겨 두자는 원칙입니다.",
+          "일주일 평균 수면이나 심박을 계산할 때도 반지를 끼지 않았던 날을 영점으로 처리해 평균을 망가뜨리지 않고, 실제로 착용하고 측정된 날들만을 기준으로 정직하게 요약합니다.",
+          "덕분에 차트 중간에 작은 여백이 보이면 ‘아, 이때는 반지를 잠시 충전기에 올려두었던 시간이구나’ 하고 누구나 직관적으로 이해할 수 있습니다.",
+          "하지만 반지는 나를 감시하는 족쇄가 아니라 내 일상을 돕는 동반자여야 합니다. 반죽을 하거나 무거운 운동 기구를 잡을 때, 혹은 그저 손가락에 바람을 쐬어 주고 싶을 때 언제든 마음 편히 반지를 빼두어도 기록이 불이익을 받지 않아야 오래도록 기분 좋게 착용할 수 있습니다."
+        ],
+        "figure": {
+          "img": "maison-journal-16.webp",
+          "caption": "돌과 종이의 여백 위에 놓인 반지. 비워 둘 줄 아는 태도가 기록의 품격을 만든다."
+        }
+      },
+      {
+        "heading": "연인 사이의 신뢰도 결국 정직함에서 자라납니다",
+        "paras": [
+          "잘 모르는 것을 아는 척 꾸며내지 않고 있는 그대로 담백하게 보여주는 태도. 비단 차트 디자인뿐만 아니라 두 사람이 오랜 시간 믿음을 쌓아 가는 방식과도 꼭 닮아 있습니다. 사이는 앞으로도 가장 예쁜 가짜 선보다 가장 정직한 여백을 선택할 것입니다.",
+          "빈칸을 다그치지 않는 여유, 그리고 측정된 순간만큼은 그 어떤 과장도 없이 정직하게 남기는 단정함. 사이가 화면 위의 작은 점과 여백 하나에도 세심하게 마음을 쓰는 이유입니다."
+        ]
+      }
+    ],
+    "sectionsEn": [
+      {
+        "heading": "The Temptation of Smooth, Invented Curves",
+        "paras": [
+          "When you take a wearable off for an hour to charge or knead dough, many apps bridge the missing gap with guessed averages so the graph looks unbroken — or count unworn hours as zeroes that drag down your weekly average.",
+          "Smooth as those lines look, they blur fact with guesswork."
+        ],
+        "figure": {
+          "img": "maison-cad-trio-obsidian.webp",
+          "caption": "Just like honest metal craft, every chart draws only what was truly measured."
+        }
+      },
+      {
+        "heading": "Drawing What Was Felt, Leaving the Rest Open",
+        "paras": [
+          "SAI leaves unworn intervals as clean, open whitespace and calculates averages solely from hours the ring actually rested on your hand.",
+          "When you see a quiet gap on the timeline, you know right away the ring was simply resting off your finger."
+        ],
+        "figure": {
+          "img": "maison-journal-16.webp",
+          "caption": "Resting on open paper — knowing what to leave blank preserves integrity."
+        }
+      },
+      {
+        "heading": "Trust Grows From Unembellished Truth",
+        "paras": [
+          "Never pretending to know what wasn't felt is how lasting trust grows — both in data and between two people.",
+          "Taking your ring off for an hour should never break a streak or penalize your week — calm whitespace respects real life."
+        ]
+      }
+    ],
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
+  },
+  {
+    "slug": "the-meaning-of-sai-close-without-losing-yourself",
+    "num": "30",
+    "category": "craft",
+    "readMin": 6,
+    "date": "2026. 07",
+    "img": "maison-pair-plinth.webp",
+    "heroCaptionKo": "적당한 간격을 두고 기대어 선 두 개의 반지. ‘사이’는 관계이자 숨 쉴 수 있는 여백이다.",
+    "heroCaptionEn": "Two rings resting close with breathing room between them — the quiet meaning of SAI.",
+    "titleKo": "‘사이’라는 이름에 담긴 뜻 — 가깝지만 서로를 삼키지 않는 거리",
+    "titleEn": "On the Name ‘SAI’: Staying Close Without Losing Yourself",
+    "deckKo": "두 사람의 ‘관계’를 뜻하면서도 두 존재 사이의 ‘간격’을 뜻하는 아름다운 우리말. 우리가 꿈꾸는 가장 이상적인 연인의 모습.",
+    "deckEn": "In Korean, ‘sai’ means both an intimate relationship and the space between two things — our philosophy in one word.",
+    "quoteKo": "나무와 나무 사이에 햇빛과 바람이 드나들 틈이 있어야 숲이 함께 자라듯, 연인에게도 각자의 숨이 드나들 고운 ‘사이’가 필요합니다.",
+    "quoteEn": "Just as trees need sunlit space between them to grow into a forest, two lovers thrive on gentle breathing room.",
+    "sectionsKo": [
+      {
+        "heading": "두 가지 뜻을 동시에 품은 우리말, ‘사이’",
+        "paras": [
+          "브랜드의 이름을 지을 때 우리는 화려한 외국어 대신 매일 입에 올리는 아주 짧고 단정한 우리말 단어 하나에 오래 멈추어 섰습니다. 바로 ‘사이’입니다. 국어사전을 펼쳐 보면 이 두 글자 안에는 놀랍게도 서로 다른 두 가지 뜻이 나란히 담겨 있습니다.",
+          "하나는 ‘우리는 참 좋은 사이야’라고 말할 때처럼 사람과 사람이 맺는 깊은 ‘관계’라는 뜻입니다. 그리고 다른 하나는 ‘창문과 책상 사이’라고 말할 때처럼 한 곳에서 다른 곳까지의 물리적인 ‘거리와 틈’이라는 뜻입니다.",
+          "곰곰이 곱씹어 볼수록 좋은 사랑의 본질을 이토록 정확하게 짚어내는 단어가 또 있을까 싶었습니다. 두 사람이 완전히 하나가 되어 서로의 경계를 지워 버리는 것이 아니라, 적당한 숨구멍과 간격을 지킴으로써 오히려 가장 깊고 오래가는 관계가 된다는 지혜가 이 한 단어 안에 이미 들어 있었기 때문입니다."
+        ],
+        "figure": {
+          "img": "maison-journal-11.webp",
+          "caption": "나란히 서서 같은 그림을 바라보는 두 사람. 서로의 자리를 침범하지 않을 때 가장 오래 함께 볼 수 있다."
+        }
+      },
+      {
+        "heading": "너무 멀지도, 숨 막히게 달라붙지도 않는 온도",
+        "paras": [
+          "연애를 하다 보면 거리 조절에 실패해 아파할 때가 많습니다. 너무 멀어지면 외로움에 추워지고, 반대로 불안한 마음에 한 치의 틈도 없이 달라붙으면 서로의 일상이 부딪히며 열기에 데고 맙니다.",
+          "우리가 만들고 싶었던 반지와 앱의 역할도 그 절묘한 ‘사이’를 지켜 주는 일이었습니다. 평일 낮 각자의 일터와 방에서는 자기 삶에 오롯이 집중할 수 있도록 아무 소음 없이 물러나 있고, 문득 그리워지는 저녁이나 잠들기 전의 고요한 순간에는 스무 초의 맥박과 일 분의 호흡으로 두 사람 사이의 거리를 따뜻하게 좁혀 주는 것입니다.",
+          "억지로 묶어 두는 족쇄가 아니라, 언제든 부드럽게 닿았다가 다시 각자의 자리로 돌아갈 수 있게 해주는 다정한 다리 하나를 놓는 마음으로 모든 화면과 문장을 다듬었습니다.",
+          "계절이 바뀌며 두 사람에게도 유독 가까운 날들과 각자 바쁜 날들이 번갈아 찾아올 것입니다. 매일 만날 수 있는 여유로운 달에는 함께 걸은 산책길의 기록으로 달력을 채우고, 각자의 일로 눈코 뜰 새 없이 바쁜 달에는 아침의 수면 안부와 퇴근길 스무 초의 맥박으로 조용히 끈을 이어 가면 됩니다."
+        ],
+        "figure": {
+          "img": "maison-journal-01.webp",
+          "caption": "서로를 알아가는 가장 가까운 기록 — 메종 사이가 지키는 약속."
+        }
+      },
+      {
+        "heading": "서로를 알아가는 가장 가까운 기록",
+        "paras": [
+          "오늘도 각자의 자리에서 최선을 다해 하루를 살아내고, 저녁이면 서로의 안부를 조용히 헤아리는 수많은 연인들에게. 당신과 내 사람 사이에 흐르는 보이지 않는 잠과 걸음, 떨림과 호흡들이 오래도록 다정한 기록으로 남기를 바랍니다.",
+          "가깝지만 서로를 삼키지 않는 거리에서, 사이는 언제나 두 사람의 가장 조용한 목격자로 함께하겠습니다.",
+          "긴 설명이 필요 없는 단정한 두 개의 링처럼, 두 사람의 사랑 역시 요란하지 않아서 더 깊고 오래가는 시간이 되기를 진심으로 응원합니다."
+        ]
+      }
+    ],
+    "sectionsEn": [
+      {
+        "heading": "One Korean Word With Two Intertwined Meanings",
+        "paras": [
+          "When naming our house, we paused over a simple two-syllable Korean word: 'sai' (사이).",
+          "In everyday speech, 'sai' carries two meanings at once — both an intimate 'relationship' between two people, and the gentle 'interval or space' between two things.",
+          "Within that duality lives the secret of lasting love: staying deeply connected precisely because neither person erases the other's room to breathe."
+        ],
+        "figure": {
+          "img": "maison-journal-11.webp",
+          "caption": "Side by side in quiet contemplation — close, yet wholly themselves."
+        }
+      },
+      {
+        "heading": "Warm Enough to Feel Close, Spacious Enough to Breathe",
+        "paras": [
+          "Step too far apart and love grows cold; press too tightly without margin and everyday life chafes.",
+          "Every detail of SAI Ring and SAI App was shaped to honor that delicate interval — staying silent while you focus on your own day, then bridging the evening with twenty seconds of pulse and a shared breath."
+        ],
+        "figure": {
+          "img": "maison-journal-01.webp",
+          "caption": "The closest record between two — our enduring promise."
+        }
+      },
+      {
+        "heading": "The Closest Record Between Us",
+        "paras": [
+          "To every couple living full days in their own spaces and turning gently toward each other at dusk: may the invisible rhythms between you remain a quiet keepsake for years to come.",
+          "Through busy months apart and unhurried weekends side by side, may your love stay deep precisely because it never needs to shout."
+        ]
+      }
+    ],
+    "editorKo": "사이 에디토리얼",
+    "editorEn": "SAI Editorial"
   }
 ];
 
@@ -3293,7 +5225,8 @@ function MyPage({ user, onLogin, onSignup, onLogout, onUpdateUser, orders, onUpd
 
 
 // ============================================================================
-// THE SAI JOURNAL (`#/journal` & `#/journal/:slug`) — Quiet Literary Archive
+// THE SAI JOURNAL v20 (`#/journal` & `#/journal/:slug`)
+// 30 Human-Authored Long-Form Essays · Apple × Aesop Clarity · Inline Photos
 // ============================================================================
 function getCatLabel(catKey) {
   const found = JOURNAL_CATEGORIES.find((c) => c.key === catKey);
@@ -3308,7 +5241,7 @@ function JournalPage({ slug }) {
     const art = idx >= 0 ? JOURNAL_ARTICLES[idx] : JOURNAL_ARTICLES[0];
     const prevArt = JOURNAL_ARTICLES[(idx - 1 + JOURNAL_ARTICLES.length) % JOURNAL_ARTICLES.length];
     const nextArt = JOURNAL_ARTICLES[(idx + 1) % JOURNAL_ARTICLES.length];
-    const paragraphs = T0 === "en" ? art.bodyEn : art.bodyKo;
+    const sections = T0 === "en" ? art.sectionsEn : art.sectionsKo;
 
     return i.jsxs("article", {
       className: "journal-reader-page",
@@ -3319,7 +5252,7 @@ function JournalPage({ slug }) {
             i.jsxs("a", {
               href: "#/journal",
               className: "maison-link",
-              children: ["← ", T("저널 목록", "Journal")]
+              children: ["← ", T("저널 목록", "All Stories")]
             }),
             i.jsxs("span", {
               className: "jr-meta-code",
@@ -3333,71 +5266,98 @@ function JournalPage({ slug }) {
           children: [
             i.jsxs("span", {
               className: "maison-eyebrow bronze",
-              children: ["NO. ", art.num, " · ", getCatLabel(art.category)]
+              children: [getCatLabel(art.category), " · NO. ", art.num]
             }),
             i.jsx("h1", { className: "jr-title", children: T(art.titleKo, art.titleEn) }),
             i.jsx("p", { className: "jr-deck", children: T(art.deckKo, art.deckEn) }),
-            i.jsxs("span", { className: "jr-date", children: [art.date, " · ", art.readMin, T("분", " min read")] })
+            i.jsxs("div", {
+              className: "jr-byline",
+              children: [
+                i.jsx("span", { children: T(`글 · ${art.editorKo}`, `Words · ${art.editorEn}`) }),
+                i.jsx("span", { className: "jr-dot", "aria-hidden": "true", children: "·" }),
+                i.jsx("span", { children: art.date }),
+                i.jsx("span", { className: "jr-dot", "aria-hidden": "true", children: "·" }),
+                i.jsxs("span", { children: [art.readMin, T("분 읽기", " min read")] })
+              ]
+            })
           ]
         }),
 
-        i.jsx("figure", {
+        i.jsxs("figure", {
           className: "jr-hero-plate",
-          children: i.jsx("img", {
-            src: `${Fe}${art.img}?v=${ASSET_VER}`,
-            alt: T(art.titleKo, art.titleEn)
-          })
+          children: [
+            i.jsx("img", {
+              src: `${Fe}${art.img}?v=${ASSET_VER}`,
+              alt: T(art.titleKo, art.titleEn)
+            }),
+            i.jsx("figcaption", {
+              className: "jr-fig-caption",
+              children: T(art.heroCaptionKo, art.heroCaptionEn)
+            })
+          ]
         }),
 
         i.jsxs("div", {
           className: "jr-body-wrap",
           children: [
-            i.jsxs("aside", {
-              className: "jr-research-box",
-              children: [
-                i.jsx("span", { className: "jrb-label", children: "REFERENCE" }),
-                i.jsx("p", { children: T(art.citeKo, art.citeEn) })
-              ]
-            }),
-
             i.jsx("div", {
               className: "jr-prose",
-              children: paragraphs.map((para, pIdx) =>
+              children: sections.map((sec, sIdx) =>
                 i.jsxs(
-                  i.Fragment,
+                  "section",
                   {
+                    className: "jr-section-block",
                     children: [
-                      i.jsx("p", { children: para }),
-                      pIdx === 0 &&
+                      i.jsx("h2", { className: "jr-sec-heading", children: sec.heading }),
+                      sec.paras.map((pText, pIdx) => i.jsx("p", { children: pText }, pIdx)),
+                      sIdx === 0 &&
                         i.jsx("blockquote", {
                           className: "jr-pullquote",
                           children: T(art.quoteKo, art.quoteEn)
+                        }),
+                      sec.figure &&
+                        i.jsxs("figure", {
+                          className: "jr-inline-figure",
+                          children: [
+                            i.jsx("img", {
+                              src: `${Fe}${sec.figure.img}?v=${ASSET_VER}`,
+                              alt: sec.figure.caption,
+                              loading: "lazy"
+                            }),
+                            i.jsx("figcaption", {
+                              className: "jr-fig-caption",
+                              children: sec.figure.caption
+                            })
+                          ]
                         })
                     ]
                   },
-                  pIdx
+                  sIdx
                 )
               )
             }),
 
-            i.jsxs("section", {
-              className: "jr-sai-bridge",
+            i.jsxs("footer", {
+              className: "jr-editorial-signoff",
               children: [
-                i.jsx("span", { className: "maison-eyebrow bronze", children: art.saiTag }),
-                i.jsx("h2", { children: T(art.saiTitleKo.replace(/^리서치를 경험으로:\s*/, ""), art.saiTitleEn.replace(/^Translated into SAI:\s*/, "")) }),
-                i.jsx("p", { children: T(art.saiDescKo, art.saiDescEn) }),
+                i.jsx("p", {
+                  children: T(
+                    "사이 에디토리얼은 두 사람의 일상과 마음을 더 편안하게 이어 주는 방법을 기록합니다.",
+                    "SAI Editorial chronicles quiet ways two lives stay thoughtfully connected."
+                  )
+                }),
                 i.jsxs("div", {
                   className: "jrsb-links",
                   children: [
                     i.jsxs("a", {
                       href: "#/shop",
                       className: "maison-underline-cta ink",
-                      children: [T("더 페어 보기", "Discover the Pair"), i.jsx("span", { children: "→" })]
+                      children: [T("SAI Ring 더 페어 보기", "Discover SAI Ring"), i.jsx("span", { children: "→" })]
                     }),
                     i.jsx("a", {
                       href: "#/journal",
                       className: "maison-link",
-                      children: T("목록으로 돌아가기", "All Essays")
+                      children: T("서른 편의 이야기 목록", "Back to All 30 Stories")
                     })
                   ]
                 })
@@ -3408,13 +5368,13 @@ function JournalPage({ slug }) {
 
         i.jsxs("nav", {
           className: "jr-nextprev",
-          "aria-label": T("이전 및 다음 글", "Previous and next essay"),
+          "aria-label": T("이전 및 다음 이야기", "Previous and next story"),
           children: [
             i.jsxs("a", {
               href: `#/journal/${prevArt.slug}`,
               className: "jr-np-card",
               children: [
-                i.jsxs("span", { children: ["← NO. ", prevArt.num] }),
+                i.jsxs("span", { children: ["← NO. ", prevArt.num, " · ", getCatLabel(prevArt.category)] }),
                 i.jsx("strong", { children: T(prevArt.titleKo, prevArt.titleEn) })
               ]
             }),
@@ -3422,7 +5382,7 @@ function JournalPage({ slug }) {
               href: `#/journal/${nextArt.slug}`,
               className: "jr-np-card align-right",
               children: [
-                i.jsxs("span", { children: ["NO. ", nextArt.num, " →"] }),
+                i.jsxs("span", { children: ["NO. ", nextArt.num, " · ", getCatLabel(nextArt.category), " →"] }),
                 i.jsx("strong", { children: T(nextArt.titleKo, nextArt.titleEn) })
               ]
             })
@@ -3445,29 +5405,26 @@ function JournalPage({ slug }) {
           className: "maison-section journal-mast-inner",
           children: [
             i.jsx("span", { className: "maison-eyebrow bronze", children: "JOURNAL" }),
-            i.jsxs("h1", {
+            i.jsx("h1", {
               className: "journal-h1",
-              children: [
-                T("두 사람 사이의 리듬과", "Notes on shared rhythm"),
-                i.jsx("br", {}),
-                T("조용한 기술에 관한 기록", "and quiet craft")
-              ]
+              children: T("두 사람 사이를 읽는 기록", "Stories Between Two")
             }),
             i.jsx("p", {
               className: "maison-lead",
               children: T(
-                "연인 간의 자율신경 동조, 수면과 공감, 비언어적 친밀감에 관한 연구에서 출발한 스무 편의 에세이.",
-                "Twenty essays grounded in empirical couple research and the making of SAI."
+                "연락의 속도부터 잠든 밤의 안부, 나란히 걷는 주말 오후까지. 연인들이 매일 마주하는 마음과 몸의 이야기를 서른 편의 글로 담았습니다.",
+                "From texting pace and overnight rest to riverside walks — thirty essays on the everyday life of couples."
               )
             }),
 
             i.jsx("div", {
               className: "journal-filter-bar",
               role: "tablist",
-              "aria-label": T("주제별 보기", "Filter by theme"),
+              "aria-label": T("주제별 보기", "Filter by topic"),
               children: JOURNAL_CATEGORIES.map((c) => {
+                const count = c.key === "all" ? JOURNAL_ARTICLES.length : JOURNAL_ARTICLES.filter((a) => a.category === c.key).length;
                 const active = cat === c.key;
-                return i.jsx(
+                return i.jsxs(
                   "button",
                   {
                     type: "button",
@@ -3475,7 +5432,7 @@ function JournalPage({ slug }) {
                     "aria-selected": active,
                     className: "jfb-tab" + (active ? " active" : ""),
                     onClick: () => setCat(c.key),
-                    children: T(c.ko, c.en)
+                    children: [T(c.ko, c.en), i.jsxs("em", { children: [" ", count] })]
                   },
                   c.key
                 );
@@ -3506,13 +5463,13 @@ function JournalPage({ slug }) {
                   children: [
                     i.jsxs("span", {
                       className: "maison-eyebrow bronze",
-                      children: ["NO. ", leadEssay.num, " · ", getCatLabel(leadEssay.category)]
+                      children: [getCatLabel(leadEssay.category), " · NO. ", leadEssay.num]
                     }),
                     i.jsx("h2", { children: T(leadEssay.titleKo, leadEssay.titleEn) }),
                     i.jsx("p", { className: "jlc-deck", children: T(leadEssay.deckKo, leadEssay.deckEn) }),
                     i.jsxs("span", {
                       className: "maison-underline-cta ink",
-                      children: [T("에세이 읽기", "Read Essay"), i.jsx("span", { children: "→" })]
+                      children: [T("이야기 읽기", "Read Story"), i.jsx("span", { children: "→" })]
                     })
                   ]
                 })
@@ -3545,8 +5502,8 @@ function JournalPage({ slug }) {
                     i.jsxs("div", {
                       className: "jag-meta",
                       children: [
-                        i.jsxs("span", { children: ["NO. ", art.num] }),
-                        i.jsx("em", { children: getCatLabel(art.category) })
+                        i.jsxs("span", { children: ["NO. ", art.num, " · ", getCatLabel(art.category)] }),
+                        i.jsxs("em", { children: [art.readMin, T("분", " min")] })
                       ]
                     }),
                     i.jsx("h3", { children: T(art.titleKo, art.titleEn) }),
@@ -3583,14 +5540,14 @@ function JournalPage({ slug }) {
 }
 
 // ============================================================================
-// Main Digital Flagship (`Hh` — `#/`) — Gallery Silence & Poetic Restraint
+// Main Digital Flagship (`Hh` — `#/`)
 // ============================================================================
 function Hh({ onNavigateSection }) {
-  const featuredJournals = [JOURNAL_ARTICLES[0], JOURNAL_ARTICLES[1], JOURNAL_ARTICLES[3]];
+  // Showcase 3 deeply relatable Korean-couple stories (#01 Texting, #09 Morning after poor sleep, #17 Han River walk)
+  const featuredJournals = [JOURNAL_ARTICLES[0], JOURNAL_ARTICLES[8], JOURNAL_ARTICLES[16]];
 
   return i.jsxs(i.Fragment, {
     children: [
-      // Act I · Campaign Hero (Hero image files untouched for parallel work!)
       i.jsxs("section", {
         className: "maison-hero",
         children: [
@@ -3646,7 +5603,6 @@ function Hh({ onNavigateSection }) {
         ]
       }),
 
-      // Act II · The Object (`#the-object` — Pure Monumental Vitrine, Zero Redundant Sub-Cards)
       i.jsx("section", {
         id: "the-object",
         className: "maison-obsidian-band object-showcase-band",
@@ -3709,7 +5665,6 @@ function Hh({ onNavigateSection }) {
         })
       }),
 
-      // Act III · Apart & Together Editorial Lookbook (`#story`)
       i.jsxs("section", {
         id: "story",
         className: "maison-section ecru-surface lookbook-section",
@@ -3832,7 +5787,6 @@ function Hh({ onNavigateSection }) {
         ]
       }),
 
-      // Act IV · SAI App (`#features` — Pure 60fps Stage without Footer Clutter)
       i.jsx("section", {
         id: "features",
         className: "maison-obsidian-band app-theater-band",
@@ -3842,7 +5796,6 @@ function Hh({ onNavigateSection }) {
         })
       }),
 
-      // Act V · Journal Curated Trio (`#journal-preview`)
       i.jsx("section", {
         id: "journal-preview",
         className: "maison-alabaster-band",
@@ -3857,7 +5810,7 @@ function Hh({ onNavigateSection }) {
                     i.jsx("span", { className: "maison-eyebrow bronze", children: "JOURNAL" }),
                     i.jsx("h2", {
                       className: "maison-h2",
-                      children: T("사이의 기록", "The SAI Journal")
+                      children: T("두 사람 사이를 읽는 기록", "Stories Between Two")
                     })
                   ]
                 }),
@@ -3867,14 +5820,14 @@ function Hh({ onNavigateSection }) {
                     i.jsx("p", {
                       className: "maison-lead",
                       children: T(
-                        "연인의 생체 동조와 수면, 조용한 기술에 관한 스무 편의 에세이.",
-                        "Twenty essays on autonomic synchrony, sleep empathy, and screenless craft."
+                        "연락의 속도부터 잠든 밤의 안부, 나란히 걷는 산책길까지. 연인들의 매일을 기록한 서른 편의 이야기.",
+                        "Thirty essays on everyday communication, overnight rest, and quiet ways couples stay close."
                       )
                     }),
                     i.jsxs("a", {
                       href: "#/journal",
                       className: "maison-underline-cta ink",
-                      children: [T("저널 전체 보기", "Read the Journal"), i.jsx("span", { children: "→" })]
+                      children: [T("서른 편의 이야기 보기", "Read All 30 Stories"), i.jsx("span", { children: "→" })]
                     })
                   ]
                 })
@@ -3903,8 +5856,8 @@ function Hh({ onNavigateSection }) {
                         i.jsxs("div", {
                           className: "jag-meta",
                           children: [
-                            i.jsxs("span", { children: ["NO. ", art.num] }),
-                            i.jsx("em", { children: getCatLabel(art.category) })
+                            i.jsxs("span", { children: ["NO. ", art.num, " · ", getCatLabel(art.category)] }),
+                            i.jsxs("em", { children: [art.readMin, T("분", " min")] })
                           ]
                         }),
                         i.jsx("h3", { children: T(art.titleKo, art.titleEn) }),
@@ -3920,7 +5873,6 @@ function Hh({ onNavigateSection }) {
         })
       }),
 
-      // Act VI · The Couple Edition (`#edition`)
       i.jsx("section", {
         id: "edition",
         className: "maison-pair-band",
@@ -3975,9 +5927,6 @@ function Hh({ onNavigateSection }) {
   });
 }
 
-// ============================================================================
-// Client Care FAQ Accordion (`Th`)
-// ============================================================================
 function Th() {
   const faqs = getFaqs();
   return i.jsxs("section", {
@@ -4011,9 +5960,6 @@ function Th() {
   });
 }
 
-// ============================================================================
-// Maison Footer (`Nh`)
-// ============================================================================
 function Nh({ home, showInfo }) {
   const faqs = getFaqs();
   return i.jsxs("footer", {
@@ -4079,9 +6025,6 @@ function Nh({ home, showInfo }) {
   });
 }
 
-// ============================================================================
-// Root Application Shell (`Mh`)
-// ============================================================================
 function Mh() {
   const [lang, setLang] = s.useState(() => {
     try {
