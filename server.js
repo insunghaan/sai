@@ -25,6 +25,7 @@ const MIME_TYPES = {
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
   '.webp': 'image/webp',
+  '.mp4': 'video/mp4',
   '.woff': 'font/woff',
   '.woff2': 'font/woff2',
   '.ttf': 'font/ttf',
@@ -539,8 +540,12 @@ const server = http.createServer(async (req, res) => {
     targetFile = 'ja/index.html';
   } else if (['/hello', '/hello/', '/hello.html'].includes(pathname)) {
     targetFile = 'hello/index.html';
+  } else if (['/hello98', '/hello98/', '/hello98.html'].includes(pathname)) {
+    targetFile = 'hello98/index.html';
   } else if (['/hello99', '/hello99/', '/hello99.html'].includes(pathname)) {
     targetFile = 'hello99/index.html';
+  } else if (['/detail', '/detail/', '/detail.html'].includes(pathname)) {
+    targetFile = 'detail/index.html';
   } else if (['/teaser10', '/teaser10/', '/teaser10.html'].includes(pathname)) {
     targetFile = 'teaser10.html';
   } else if (['/teaser7', '/teaser7/', '/teaser7.html', '/ja/teaser7', '/ja/teaser7/'].includes(pathname)) {
@@ -600,16 +605,48 @@ const server = http.createServer(async (req, res) => {
     const ext = path.extname(filePath).toLowerCase();
     const contentType = MIME_TYPES[ext] || 'application/octet-stream';
 
-    res.statusCode = 200;
-    res.setHeader('Content-Type', contentType);
-    res.setHeader('Content-Length', stats.size);
-    if (targetFile.startsWith('archive/') || /^(teaser|pair|mobile-single|hello|imweb-|ja\/)/.test(targetFile)) res.setHeader('X-Robots-Tag', 'noindex, follow');
+    if (targetFile.startsWith('archive/') || /^(teaser|pair|mobile-single|hello|detail|imweb-|ja\/)/.test(targetFile)) res.setHeader('X-Robots-Tag', 'noindex, follow');
 
-    if (ext === '.html' || targetFile.startsWith('hello/') || targetFile.startsWith('hello99/')) {
+    if (ext === '.html' || targetFile.startsWith('hello/') || targetFile.startsWith('hello98/') || targetFile.startsWith('hello99/') || targetFile.startsWith('detail/')) {
       res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
     } else {
       res.setHeader('Cache-Control', 'public, max-age=86400');
     }
+
+    res.setHeader('Accept-Ranges', 'bytes');
+    const rangeHeader = req.headers.range;
+    if (rangeHeader && stats.size > 0) {
+      const match = /^bytes=(\d*)-(\d*)$/.exec(rangeHeader);
+      const start = match && match[1] ? parseInt(match[1], 10) : 0;
+      const end = match && match[2] ? parseInt(match[2], 10) : stats.size - 1;
+      if (!match || Number.isNaN(start) || Number.isNaN(end) || start > end || end >= stats.size) {
+        res.statusCode = 416;
+        res.setHeader('Content-Range', `bytes */${stats.size}`);
+        res.end();
+        return;
+      }
+      res.statusCode = 206;
+      res.setHeader('Content-Type', contentType);
+      res.setHeader('Content-Range', `bytes ${start}-${end}/${stats.size}`);
+      res.setHeader('Content-Length', end - start + 1);
+      if (req.method === 'HEAD') {
+        res.end();
+        return;
+      }
+      const rangedStream = fs.createReadStream(filePath, { start, end });
+      rangedStream.on('error', () => {
+        if (!res.headersSent) {
+          res.statusCode = 500;
+          res.end('Internal Server Error');
+        }
+      });
+      rangedStream.pipe(res);
+      return;
+    }
+
+    res.statusCode = 200;
+    res.setHeader('Content-Type', contentType);
+    res.setHeader('Content-Length', stats.size);
 
     if (req.method === 'HEAD') {
       res.end();
