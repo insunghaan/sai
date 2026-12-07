@@ -269,7 +269,7 @@ fieldset {
   z-index: 100;
   color: var(--light-ink);
   background: linear-gradient(180deg, rgba(9, 9, 11, 0.44) 0%, rgba(9, 9, 11, 0) 100%);
-  border-bottom: 1px solid rgba(246, 244, 239, 0.08);
+  border-bottom: none;
   transition: background-color 0.32s ease, color 0.32s ease, border-color 0.32s ease, backdrop-filter 0.32s ease;
 }
 
@@ -278,7 +278,7 @@ fieldset {
   background: rgba(246, 244, 239, 0.92);
   backdrop-filter: saturate(140%) blur(16px);
   -webkit-backdrop-filter: saturate(140%) blur(16px);
-  border-bottom-color: var(--hairline);
+  border-bottom: none;
 }
 
 .maison-header .logo {
@@ -4783,3 +4783,133 @@ fieldset {
 
 /* === MAISON SAI V24 ZERO IMAGE CAPTION === */
 .jr-fig-caption { display: none !important; }
+
+/* === MAISON SAI v29 MINIMAL HERO & BORDERLESS HEADER === */
+.maison-header,
+.maison-header.solid {
+  border-bottom: 0 !important;
+}
+
+.v29-hero-scrim {
+  background:
+    linear-gradient(180deg, rgba(9, 9, 11, 0.22) 0%, rgba(9, 9, 11, 0) 46%, rgba(9, 9, 11, 0.56) 100%),
+    radial-gradient(62% 54% at 20% 86%, rgba(9, 9, 11, 0.50) 0%, rgba(9, 9, 11, 0) 100%);
+}
+
+.v29-hero-content {
+  padding-bottom: clamp(54px, 7.5vh, 88px);
+}
+
+.v29-hero-title {
+  margin: 0 0 16px;
+  font-size: clamp(32px, 3.6vw, 50px);
+  font-weight: 400;
+  line-height: 1.24;
+  letter-spacing: -0.03em;
+  color: #FAF8F4;
+  word-break: keep-all;
+  max-width: 660px;
+}
+
+.v29-hero-sub {
+  margin: 0 0 30px;
+  max-width: 490px;
+  font-size: clamp(15px, 1.12vw, 17px);
+  font-weight: 300;
+  line-height: 1.66;
+  color: rgba(246, 244, 239, 0.86);
+  opacity: 1;
+  word-break: keep-all;
+}
+
+.v29-cta-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.v29-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  background: #F6F3EC;
+  color: #151311;
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.26);
+}
+
+.v29-btn-primary:hover {
+  background: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.v29-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  background: rgba(20, 18, 16, 0.42);
+  border: 1px solid rgba(246, 244, 239, 0.28);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: rgba(246, 244, 239, 0.92);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.v29-btn-secondary:hover {
+  background: rgba(246, 244, 239, 0.14);
+  border-color: rgba(246, 244, 239, 0.48);
+}
+
+@media (max-width: 767px) {
+  .v29-minimal-hero {
+    min-height: 92svh;
+    height: 92svh;
+  }
+  .v29-minimal-hero .maison-hero-img {
+    object-position: 50% 36%;
+  }
+  .v29-hero-scrim {
+    background:
+      linear-gradient(180deg, rgba(9, 9, 11, 0.24) 0%, rgba(9, 9, 11, 0) 40%, rgba(9, 9, 11, 0.68) 74%, rgba(9, 9, 11, 0.84) 100%);
+  }
+  .v29-hero-content {
+    padding: 0 22px 44px;
+  }
+  .v29-hero-title {
+    margin: 0 0 12px;
+    font-size: clamp(25px, 6.8vw, 30px);
+    line-height: 1.26;
+  }
+  .v29-hero-sub {
+    margin: 0 0 24px;
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+  .v29-cta-row {
+    gap: 9px;
+  }
+  .v29-btn-primary {
+    padding: 13px 18px;
+    font-size: 13.5px;
+  }
+  .v29-btn-secondary {
+    padding: 12px 15px;
+    font-size: 13px;
+  }
+}

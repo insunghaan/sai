@@ -60,7 +60,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261204v28";
+const ASSET_VER = "20261207v29";
 
 const RING_REGULAR = 349000;
 const RING_PROMO = 279000;
@@ -6589,292 +6589,13 @@ function JournalPage({ slug }) {
 // ============================================================================
 // Main Digital Flagship (`Hh` — `#/`)
 // ============================================================================
-
-const HERO_VARIANTS_97 = {
-  a: {
-    key: "a",
-    shortTabKo: "안 A · 밸런스형",
-    shortTabEn: "Option A · Balanced",
-    badgeKo: "안 A · 밸런스형 (추천)",
-    badgeEn: "Option A · Balanced (Recommended)",
-    noteKo: "본랜딩(42sai.io)의 ‘스마트링·측정·공유’ 명확성과 플래그십의 담백한 톤을 결합한 시안",
-    noteEn: "Combines instant smart-ring service clarity with calm flagship restraint.",
-    eyebrowKo: "SAI SMART COUPLE RING · 스마트 커플링",
-    eyebrowEn: "SAI SMART COUPLE RING · FOR TWO",
-    h1Line1Ko: "단순한 커플링을 넘어,",
-    h1Line1En: "Beyond an ordinary couple ring,",
-    h1Line2Ko: "서로를 측정하고 나누는 스마트링",
-    h1Line2En: "a smart ring that senses and shares",
-    subKo: "겉모습은 단정한 커플링 그대로, 반지 안쪽 센서가 두 사람의 심박과 수면, 컨디션을 측정해 전용 앱으로 이어 줍니다.",
-    subEn: "Shaped like a classic couple band, inner bio-sensors measure both partners' pulse, sleep, and daily readiness through a private app.",
-    proofsKo: ["20초 실시간 심박 전송", "수면·컨디션 공유", "무료 사이징 키트 선배송", "평생 앱 구독료 0원"],
-    proofsEn: ["20s Live Pulse Share", "Sleep & Readiness Sync", "Free Home Sizing Kit", "0₩ Lifetime App"],
-    ctaPrimaryKo: "스마트 커플링 주문하기",
-    ctaPrimaryEn: "Order Smart Couple Ring",
-    ctaSecondaryKo: "앱 서비스 미리보기",
-    ctaSecondaryEn: "Preview App Service"
-  },
-  b: {
-    key: "b",
-    shortTabKo: "안 B · 본랜딩 계승",
-    shortTabEn: "Option B · Direct",
-    badgeKo: "안 B · 본랜딩(42sai.io) 직계 계승형",
-    badgeEn: "Option B · Original Landing Lineage",
-    noteKo: "팀원분들이 선호한 기존 42sai.io의 메인 헤드라인과 서브 문장을 가장 직접적으로 반영한 시안",
-    noteEn: "Directly adapts the high-clarity headline and subtitle from 42sai.io.",
-    eyebrowKo: "SAI · 커플 전용 스마트링",
-    eyebrowEn: "SAI · SMART RING FOR COUPLES",
-    h1Line1Ko: "SAI 스마트 커플링,",
-    h1Line1En: "SAI Smart Couple Ring,",
-    h1Line2Ko: "반지 이젠 서로를 측정하세요",
-    h1Line2En: "measure each other through your rings",
-    subKo: "단순한 커플링을 넘어, 서로의 심박과 수면, 컨디션까지 함께 나누는 커플 전용 스마트링입니다.",
-    subEn: "More than jewelry — a dedicated smart couple ring that measures and shares your heart rate, sleep, and daily condition.",
-    proofsKo: ["심박·수면·걸음 측정", "둘만의 전용 앱 연동", "무료 사이징 키트 선배송", "평생 구독료 0원"],
-    proofsEn: ["Pulse · Sleep · Steps", "Private Couple App", "Free Sizing Kit", "No Subscription Fee"],
-    ctaPrimaryKo: "스마트 커플링 구매하기",
-    ctaPrimaryEn: "Buy Smart Couple Ring",
-    ctaSecondaryKo: "어떤 서비스인지 보기",
-    ctaSecondaryEn: "See How It Works"
-  },
-  c: {
-    key: "c",
-    shortTabKo: "안 C · 서비스 직결",
-    shortTabEn: "Option C · Service-First",
-    badgeKo: "안 C · 서비스 정의 직결형",
-    badgeEn: "Option C · Service Definition First",
-    noteKo: "방문 즉시 ‘무슨 제품이고 어떤 서비스인지’를 첫 문장에서 가장 담백하고 명료하게 정의하는 시안",
-    noteEn: "Defines the product category and core couple service plainly in the very first line.",
-    eyebrowKo: "COUPLE SMART RING · SAI",
-    eyebrowEn: "COUPLE SMART RING · SAI",
-    h1Line1Ko: "서로의 심박과 수면을 나누는",
-    h1Line1En: "Sharing pulse and sleep together,",
-    h1Line2Ko: "커플 전용 스마트링, SAI",
-    h1Line2En: "the smart ring for couples, SAI",
-    subKo: "화면도 알림도 없는 2.6g 스마트링 두 개와 전용 앱으로, 떨어져 있는 시간에도 서로의 컨디션과 일상을 확인합니다.",
-    subEn: "Two screen-free 2.6g smart rings and a shared app keep both of you close to each other's rest and daily rhythm.",
-    proofsKo: ["2.6g 초경량 · 7일 배터리", "iOS · Android 연동", "무료 사이징 키트", "평생 구독료 0원"],
-    proofsEn: ["2.6g · 7-Day Battery", "iOS & Android", "Free Sizing Kit", "0₩ Subscription"],
-    ctaPrimaryKo: "2인 세트 주문하기",
-    ctaPrimaryEn: "Order 2-Ring Set",
-    ctaSecondaryKo: "사이 앱 기능 보기",
-    ctaSecondaryEn: "Explore SAI App"
-  }
-};
-
-function readInitialHeroVariant97() {
-  try {
-    const sp = new URLSearchParams(window.location.search);
-    const q = (sp.get("v") || sp.get("hero") || "").toLowerCase();
-    if (q === "a" || q === "b" || q === "c" || q === "compare") return q;
-    const h = window.location.hash || "";
-    const qIdx = h.indexOf("?");
-    if (qIdx >= 0) {
-      const hp = new URLSearchParams(h.slice(qIdx + 1));
-      const hv = (hp.get("v") || hp.get("hero") || "").toLowerCase();
-      if (hv === "a" || hv === "b" || hv === "c" || hv === "compare") return hv;
-    }
-  } catch {}
-  return "a";
-}
-
 function Hh({ onNavigateSection }) {
   const featuredJournals = [JOURNAL_ARTICLES[0], JOURNAL_ARTICLES[16], JOURNAL_ARTICLES[23]];
-  const initMode = readInitialHeroVariant97();
-  const [heroKey, setHeroKey] = s.useState(initMode === "compare" ? "a" : initMode);
-  const [compareOpen, setCompareOpen] = s.useState(initMode === "compare");
-  const [dockCollapsed, setDockCollapsed] = s.useState(false);
-
-  const selectVariant = s.useCallback((k) => {
-    if (k === "compare") {
-      setCompareOpen(true);
-      return;
-    }
-    setHeroKey(k);
-    setCompareOpen(false);
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }, []);
-
-  s.useEffect(() => {
-    const onKey = (e) => {
-      if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
-      if (e.key === "1") { setHeroKey("a"); setCompareOpen(false); }
-      else if (e.key === "2") { setHeroKey("b"); setCompareOpen(false); }
-      else if (e.key === "3") { setHeroKey("c"); setCompareOpen(false); }
-      else if (e.key === "Escape" && compareOpen) { setCompareOpen(false); }
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [compareOpen]);
-
-  const v = HERO_VARIANTS_97[heroKey] || HERO_VARIANTS_97.a;
-  const proofs = T0 === "en" ? v.proofsEn : v.proofsKo;
 
   return i.jsxs(i.Fragment, {
     children: [
-      // Floating Concept Switcher Dock (Collapsible for pure screen inspection)
-      dockCollapsed
-        ? i.jsxs("button", {
-            type: "button",
-            className: "h97-dock-minimized",
-            onClick: () => setDockCollapsed(false),
-            "aria-label": T("히어로 시안 전환 바 열기", "Open hero variant switcher"),
-            children: [
-              i.jsx("span", { className: "h97-live-dot" }),
-              i.jsx("strong", { children: heroKey.toUpperCase() + "안" }),
-              i.jsx("span", { children: T("시안 전환 ▾", "Switch ▾") })
-            ]
-          })
-        : i.jsxs("div", {
-            className: "h97-switcher-dock",
-            role: "region",
-            "aria-label": T("히어로 시안 비교 스위처", "Hero concept switcher"),
-            children: [
-              i.jsx("span", { className: "h97-dock-kicker", children: T("HERO 시안 비교", "HERO OPTIONS") }),
-              i.jsx("div", {
-                className: "h97-dock-tabs",
-                role: "tablist",
-                children: ["a", "b", "c"].map((k) => {
-                  const item = HERO_VARIANTS_97[k];
-                  const active = !compareOpen && heroKey === k;
-                  return i.jsx(
-                    "button",
-                    {
-                      type: "button",
-                      role: "tab",
-                      "aria-selected": active,
-                      className: "h97-dock-btn" + (active ? " is-active" : ""),
-                      onClick: () => selectVariant(k),
-                      children: T(item.shortTabKo, item.shortTabEn)
-                    },
-                    k
-                  );
-                })
-              }),
-              i.jsx("button", {
-                type: "button",
-                className: "h97-dock-compare-btn" + (compareOpen ? " is-active" : ""),
-                onClick: () => setCompareOpen((prev) => !prev),
-                children: T("3안 한눈에 비교", "Compare All 3")
-              }),
-              i.jsx("button", {
-                type: "button",
-                className: "h97-dock-hide",
-                onClick: () => setDockCollapsed(true),
-                title: T("바 숨기기", "Minimize switcher"),
-                "aria-label": T("시안 전환 바 숨기기", "Minimize switcher"),
-                children: "×"
-              })
-            ]
-          }),
-
-      // Side-by-Side 3-Option Comparison Studio Overlay
-      compareOpen &&
-        i.jsx("div", {
-          className: "h97-compare-backdrop",
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-label": T("히어로 3가지 시안 한눈에 비교", "Compare 3 Hero Options"),
-          onClick: (e) => {
-            if (e.target === e.currentTarget) setCompareOpen(false);
-          },
-          children: i.jsxs("div", {
-            className: "h97-compare-sheet",
-            children: [
-              i.jsxs("div", {
-                className: "h97-compare-head",
-                children: [
-                  i.jsxs("div", {
-                    children: [
-                      i.jsx("span", { className: "h97-compare-eyebrow", children: "HELLO97 · HERO DIRECTION REVIEW" }),
-                      i.jsx("h2", { children: T("상단 히어로 3가지 시안 나란히 비교", "Side-by-Side Hero Direction Review") }),
-                      i.jsx("p", {
-                        children: T(
-                          "각 시안의 ‘이 시안으로 전체 화면 보기’를 누르면 실제 웹·모바일 풀스크린 히어로에 즉시 적용됩니다.",
-                          "Select any option below to experience it live at full viewport scale."
-                        )
-                      })
-                    ]
-                  }),
-                  i.jsx("button", {
-                    type: "button",
-                    className: "h97-compare-close",
-                    onClick: () => setCompareOpen(false),
-                    children: T("닫기 ×", "Close ×")
-                  })
-                ]
-              }),
-              i.jsx("div", {
-                className: "h97-compare-grid",
-                children: ["a", "b", "c"].map((k) => {
-                  const opt = HERO_VARIANTS_97[k];
-                  const isCurrent = heroKey === k;
-                  const optProofs = T0 === "en" ? opt.proofsEn : opt.proofsKo;
-                  return i.jsxs(
-                    "article",
-                    {
-                      className: "h97-compare-card" + (isCurrent ? " is-selected" : ""),
-                      children: [
-                        i.jsxs("div", {
-                          className: "h97-cc-top",
-                          children: [
-                            i.jsx("span", { className: "h97-cc-badge" + (k === "a" ? " rec" : ""), children: T(opt.badgeKo, opt.badgeEn) }),
-                            i.jsx("p", { className: "h97-cc-note", children: T(opt.noteKo, opt.noteEn) })
-                          ]
-                        }),
-                        i.jsxs("div", {
-                          className: "h97-cc-stage",
-                          style: { backgroundImage: `url(${Fe}maison-hero-desktop.webp?v=${ASSET_VER})` },
-                          children: [
-                            i.jsx("div", { className: "h97-cc-scrim" }),
-                            i.jsxs("div", {
-                              className: "h97-cc-preview-copy",
-                              children: [
-                                i.jsx("span", { className: "h97-cc-eyebrow", children: T(opt.eyebrowKo, opt.eyebrowEn) }),
-                                i.jsxs("h3", {
-                                  children: [
-                                    T(opt.h1Line1Ko, opt.h1Line1En),
-                                    i.jsx("br", {}),
-                                    T(opt.h1Line2Ko, opt.h1Line2En)
-                                  ]
-                                }),
-                                i.jsx("p", { children: T(opt.subKo, opt.subEn) }),
-                                i.jsx("div", {
-                                  className: "h97-cc-proofs",
-                                  children: optProofs.map((pf, pIdx) => i.jsx("span", { children: pf }, pIdx))
-                                }),
-                                i.jsxs("div", {
-                                  className: "h97-cc-ctas",
-                                  children: [
-                                    i.jsxs("span", { className: "pill-pri", children: [T(opt.ctaPrimaryKo, opt.ctaPrimaryEn), " →"] }),
-                                    i.jsxs("span", { className: "pill-sec", children: [T(opt.ctaSecondaryKo, opt.ctaSecondaryEn), " ↓"] })
-                                  ]
-                                })
-                              ]
-                            })
-                          ]
-                        }),
-                        i.jsx("button", {
-                          type: "button",
-                          className: "h97-cc-apply-btn" + (isCurrent ? " active" : ""),
-                          onClick: () => selectVariant(k),
-                          children: isCurrent
-                            ? T("현재 적용 중 · 전체 화면으로 보기", "Active · View Fullscreen")
-                            : T("이 시안으로 전체 화면 보기 →", "Apply & View Fullscreen →")
-                        })
-                      ]
-                    },
-                    k
-                  );
-                })
-              })
-            ]
-          })
-        }),
-
-      // Full-Bleed 3K Hero with Active Option (A / B / C)
       i.jsxs("section", {
-        className: "maison-hero h97-hero variant-" + v.key,
+        className: "maison-hero v29-minimal-hero",
         children: [
           i.jsxs("picture", {
             className: "maison-hero-media",
@@ -6895,54 +6616,42 @@ function Hh({ onNavigateSection }) {
               })
             ]
           }),
-          i.jsx("div", { className: "maison-hero-scrim h97-hero-scrim", "aria-hidden": "true" }),
+          i.jsx("div", { className: "maison-hero-scrim v29-hero-scrim", "aria-hidden": "true" }),
           i.jsxs("div", {
-            className: "maison-hero-content h97-hero-content",
-            key: v.key,
+            className: "maison-hero-content v29-hero-content",
             children: [
-              i.jsxs("div", {
-                className: "h97-eyebrow-pill",
-                children: [
-                  i.jsx("i", { className: "h97-eyebrow-dot", "aria-hidden": "true" }),
-                  i.jsx("span", { children: T(v.eyebrowKo, v.eyebrowEn) })
-                ]
-              }),
               i.jsxs("h1", {
-                className: "maison-hero-title h97-hero-title",
+                className: "maison-hero-title v29-hero-title",
                 children: [
-                  T(v.h1Line1Ko, v.h1Line1En),
+                  T("SAI 스마트 커플링,", "SAI Smart Couple Ring,"),
                   i.jsx("br", {}),
-                  T(v.h1Line2Ko, v.h1Line2En)
+                  T("반지 이젠 서로를 측정하세요", "measure each other through your rings")
                 ]
               }),
               i.jsx("p", {
-                className: "maison-hero-sub h97-hero-sub",
-                children: T(v.subKo, v.subEn)
-              }),
-              i.jsx("ul", {
-                className: "h97-proof-strip",
-                "aria-label": T("핵심 서비스 및 혜택", "Key features and benefits"),
-                children: proofs.map((pf, idx) =>
-                  i.jsx("li", { children: pf }, idx)
+                className: "maison-hero-sub v29-hero-sub",
+                children: T(
+                  "단순한 커플링을 넘어, 서로의 심박과 수면, 컨디션까지 함께 나누는 커플 전용 스마트링입니다.",
+                  "More than jewelry — a dedicated smart couple ring that measures and shares your heart rate, sleep, and daily condition."
                 )
               }),
               i.jsxs("div", {
-                className: "maison-hero-links h97-cta-row",
+                className: "maison-hero-links v29-cta-row",
                 children: [
                   i.jsxs("a", {
-                    className: "h97-btn-primary",
+                    className: "v29-btn-primary",
                     href: "#/shop",
                     children: [
-                      T(v.ctaPrimaryKo, v.ctaPrimaryEn),
+                      T("스마트 커플링 구매하기", "Buy Smart Couple Ring"),
                       i.jsx("span", { "aria-hidden": "true", children: "→" })
                     ]
                   }),
                   i.jsxs("button", {
                     type: "button",
-                    className: "h97-btn-secondary",
+                    className: "v29-btn-secondary",
                     onClick: () => onNavigateSection("features"),
                     children: [
-                      T(v.ctaSecondaryKo, v.ctaSecondaryEn),
+                      T("어떤 서비스인지 보기", "See How It Works"),
                       i.jsx("span", { "aria-hidden": "true", children: "↓" })
                     ]
                   })

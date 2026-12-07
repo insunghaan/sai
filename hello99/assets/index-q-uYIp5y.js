@@ -60,7 +60,7 @@ const ph = (lang) => { T0 = lang; };
 const T = (ko, en) => (T0 === "en" ? en : ko);
 
 const Fe = "/hello99/assets/";
-const ASSET_VER = "20261204v28";
+const ASSET_VER = "20261207v29";
 
 const RING_REGULAR = 349000;
 const RING_PROMO = 279000;
@@ -5289,7 +5289,7 @@ function bh({ cart, setCart, promotion, setPromotion, onClose }) {
             children: [
               i.jsx("span", { className: "empty-monogram", children: "SAI" }),
               i.jsx("h3", { children: T("쇼핑백이 비어 있습니다.", "Your shopping bag is empty.") }),
-              i.jsx("p", { className: "muted", children: T("두 사람을 위한 한 쌍의 커플링, 사이 링을 만나보세요.", "Discover SAI Ring — The Couple Edition.") }),
+              i.jsx("p", { className: "muted", children: T("두 사람을 위한 한 쌍의 스마트 커플링, 사이 링을 만나보세요.", "Discover SAI Ring — The Couple Edition.") }),
               i.jsx("a", { href: "#/shop", className: "maison-btn primary", onClick: onClose, children: T("스토어 보기", "Discover the Pair") })
             ]
           })
@@ -6595,7 +6595,7 @@ function Hh({ onNavigateSection }) {
   return i.jsxs(i.Fragment, {
     children: [
       i.jsxs("section", {
-        className: "maison-hero",
+        className: "maison-hero v29-minimal-hero",
         children: [
           i.jsxs("picture", {
             className: "maison-hero-media",
@@ -6609,40 +6609,53 @@ function Hh({ onNavigateSection }) {
                 className: "maison-hero-img",
                 src: `${Fe}maison-hero-desktop.webp?v=${ASSET_VER}`,
                 alt: T(
-                  "플랫 브러시드 로즈골드와 새틴 실버 사이 링을 착용한 두 사람의 손",
-                  "A couple wearing flat-brushed Rose Gold and Satin Silver SAI Rings"
+                  "플랫 브러시드 로즈골드와 새틴 실버 사이 스마트 커플링을 착용한 두 사람의 손",
+                  "A couple wearing flat-brushed Rose Gold and Satin Silver SAI Smart Couple Rings"
                 ),
                 fetchPriority: "high"
               })
             ]
           }),
-          i.jsx("div", { className: "maison-hero-scrim", "aria-hidden": "true" }),
+          i.jsx("div", { className: "maison-hero-scrim v29-hero-scrim", "aria-hidden": "true" }),
           i.jsxs("div", {
-            className: "maison-hero-content",
+            className: "maison-hero-content v29-hero-content",
             children: [
-              i.jsx("span", { className: "maison-eyebrow hero-eyebrow", children: "SAI RING · THE COUPLE EDITION" }),
               i.jsxs("h1", {
-                className: "maison-hero-title",
+                className: "maison-hero-title v29-hero-title",
                 children: [
-                  T("서로를 알아가는", "Getting to know each other,"),
+                  T("SAI 스마트 커플링,", "SAI Smart Couple Ring,"),
                   i.jsx("br", {}),
-                  T("가장 가까운 기록", "the closest record between us")
+                  T("반지 이젠 서로를 측정하세요", "measure each other through your rings")
                 ]
               }),
               i.jsx("p", {
-                className: "maison-hero-sub",
+                className: "maison-hero-sub v29-hero-sub",
                 children: T(
-                  "화면도 알림도 없는 두 개의 반지로 수면과 걸음, 심박을 부담 없이 나눕니다.",
-                  "Beneath brushed metal, two rhythms of rest, pulse, and breath quietly meet."
+                  "단순한 커플링을 넘어, 서로의 심박과 수면, 컨디션까지 함께 나누는 커플 전용 스마트링입니다.",
+                  "More than jewelry — a dedicated smart couple ring that measures and shares your heart rate, sleep, and daily condition."
                 )
               }),
-              i.jsx("div", {
-                className: "maison-hero-links",
-                children: i.jsxs("a", {
-                  className: "maison-underline-cta light",
-                  href: "#/shop",
-                  children: [T("페어 에디션 보기", "Discover the Pair"), i.jsx("span", { "aria-hidden": "true", children: "→" })]
-                })
+              i.jsxs("div", {
+                className: "maison-hero-links v29-cta-row",
+                children: [
+                  i.jsxs("a", {
+                    className: "v29-btn-primary",
+                    href: "#/shop",
+                    children: [
+                      T("스마트 커플링 구매하기", "Buy Smart Couple Ring"),
+                      i.jsx("span", { "aria-hidden": "true", children: "→" })
+                    ]
+                  }),
+                  i.jsxs("button", {
+                    type: "button",
+                    className: "v29-btn-secondary",
+                    onClick: () => onNavigateSection("features"),
+                    children: [
+                      T("어떤 서비스인지 보기", "See How It Works"),
+                      i.jsx("span", { "aria-hidden": "true", children: "↓" })
+                    ]
+                  })
+                ]
               })
             ]
           })
