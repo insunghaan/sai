@@ -9,12 +9,12 @@
   <meta property="og:title" content="SAI 스마트 커플링 | 수면·심박 공유와 둘만의 데이트 기록">
   <meta property="og:description" content="서로의 수면·심박·컨디션을 공유하고 둘만의 데이트를 기록하는 SAI 스마트 커플링. 싱글 279,000원, 커플 세트 558,000원. 사전예약 20% 할인과 평생 구독료 면제 혜택을 확인하세요.">
   <meta property="og:image" content="https://42sai.io/hello99/assets/maison-hero-desktop.webp">
-  <link rel="icon" type="image/svg+xml" href="/hello99/assets/sai-app-icon.svg?v=20261207v29">
-  <link rel="apple-touch-icon" sizes="180x180" href="/hello99/assets/apple-touch-icon-v2.png?v=20261207v29">
+  <link rel="icon" type="image/svg+xml" href="/hello99/assets/sai-app-icon.svg?v=20261207v30">
+  <link rel="apple-touch-icon" sizes="180x180" href="/hello99/assets/apple-touch-icon-v2.png?v=20261207v30">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="/hello99/assets/maison-hero-desktop.webp?v=20261207v29" type="image/webp" media="(min-width: 768px)" fetchpriority="high">
-  <link rel="preload" as="image" href="/hello99/assets/maison-hero-mobile.webp?v=20261207v29" type="image/webp" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/hello99/assets/maison-hero-desktop.webp?v=20261207v30" type="image/webp" media="(min-width: 768px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/hello99/assets/maison-hero-mobile.webp?v=20261207v30" type="image/webp" media="(max-width: 767px)" fetchpriority="high">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
   <script defer src="/sai-analytics.js"></script>
   <style>
@@ -2918,6 +2918,1186 @@
       font-size: 1.5rem;
       margin: 0 auto 20px;
     }
+
+    /* =========================================================================
+       LATEST V30 UPGRADES: 6-SCREEN APP RAIL + NATURAL WEARING PHOTO +
+       REAL INTERACTIVE SAI APP FIGMA COMPONENTS (sp-stage iOS Viewport)
+       ========================================================================= */
+    .app-screen-rail {
+      grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+      gap: 16px !important;
+      max-width: 1240px !important;
+    }
+    .app-screen button {
+      border-radius: 24px;
+    }
+    .app-screen figcaption {
+      font-size: 12px;
+      gap: 6px;
+      margin-top: 13px;
+    }
+    @media (min-width: 768px) and (max-width: 1120px) {
+      .app-screen-rail {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 20px !important;
+        max-width: 820px !important;
+      }
+    }
+    @media (max-width: 767px) {
+      .app-screen-rail {
+        display: flex !important;
+        gap: 16px !important;
+      }
+      .app-screen {
+        flex: 0 0 68vw !important;
+      }
+      .unified-brand-img {
+        aspect-ratio: 1620 / 1701;
+        object-position: 50% 50%;
+      }
+    }
+
+    /* Interactive Card Grid Alignment */
+    .section-interactions .interaction-card {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 34px;
+      align-items: center;
+    }
+    @media (min-width: 920px) {
+      .section-interactions .interaction-card {
+        grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+        padding: 48px 46px;
+        gap: 44px;
+      }
+      .section-interactions .interaction-card.reversed {
+        grid-template-columns: minmax(0, 0.98fr) minmax(0, 1.02fr);
+      }
+      .section-interactions .interaction-card.reversed .interaction-info { order: 2; }
+      .section-interactions .interaction-card.reversed .interaction-demo { order: 1; }
+    }
+
+    .sai-comp-shell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+    }
+    .sai-comp-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      padding: 5px;
+      border-radius: 999px;
+      background: #EFECE5;
+      border: 1px solid var(--border-subtle);
+    }
+    .sai-comp-tab {
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: all 0.22s ease;
+      white-space: nowrap;
+    }
+    .sai-comp-tab:hover {
+      color: var(--text-primary);
+    }
+    .sai-comp-tab.active {
+      background: var(--bg-obsidian);
+      color: var(--light-ink);
+      box-shadow: 0 4px 12px rgba(18, 18, 22, 0.16);
+    }
+    .sai-comp-caption {
+      font-size: 12px;
+      color: var(--text-tertiary);
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .sai-comp-caption i {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-champagne);
+      display: inline-block;
+    }
+
+    /* Realistic Hardware Bezel & Native SAI App Stage */
+    .sai-iphone-bezel {
+      width: 100%;
+      max-width: 352px;
+      height: 664px;
+      border-radius: 46px;
+      padding: 10px;
+      background: linear-gradient(145deg, #2D2C31 0%, #17171B 52%, #0C0C0F 100%);
+      box-shadow:
+        0 26px 60px rgba(16, 15, 14, 0.22),
+        0 4px 14px rgba(16, 15, 14, 0.10),
+        inset 0 1px 1px rgba(255, 255, 255, 0.18);
+      position: relative;
+      user-select: none;
+    }
+    @media (max-width: 400px) {
+      .sai-iphone-bezel {
+        max-width: 326px;
+        height: 636px;
+        border-radius: 42px;
+        padding: 9px;
+      }
+    }
+    .sai-iphone-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 37px;
+      overflow: hidden;
+      background: #0E0F13;
+      color: #F7F3EC;
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sp-stage {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .sp-stage.warm-dusk {
+      background: radial-gradient(120% 80% at 50% 24%, #3D2E23 0%, #171518 58%, #0C0D10 100%);
+    }
+    .sp-stage.bronze-sanctuary {
+      background: radial-gradient(110% 75% at 50% 42%, #7D6249 0%, #3C2F25 52%, #171413 100%);
+    }
+    .sp-stage.slate-dawn {
+      background: linear-gradient(180deg, #1E2530 0%, #3E3632 48%, #15171C 100%);
+    }
+    .sp-stage.obsidian-night {
+      background: radial-gradient(100% 70% at 50% 18%, #23252D 0%, #101216 62%, #0A0B0E 100%);
+    }
+
+    .sp-bg-photo {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.34;
+      filter: blur(18px) saturate(115%);
+      transform: scale(1.08);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .sp-bg-photo::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(12,13,17,0.45) 0%, rgba(12,13,17,0.28) 45%, rgba(10,11,15,0.82) 100%);
+    }
+
+    /* Status Bar + Dynamic Island */
+    .sp-status-bar {
+      position: relative;
+      z-index: 30;
+      height: 42px;
+      padding: 10px 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: rgba(247, 243, 236, 0.94);
+    }
+    .sp-clock {
+      font-variant-numeric: tabular-nums;
+      width: 48px;
+    }
+    .sp-dynamic-island {
+      position: absolute;
+      left: 50%;
+      top: 9px;
+      transform: translateX(-50%);
+      width: 82px;
+      height: 22px;
+      border-radius: 999px;
+      background: #040405;
+      box-shadow: inset 0 0 0 0.75px rgba(255,255,255,0.09);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 8px;
+      transition: width 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .sp-dynamic-island.is-live {
+      width: 108px;
+    }
+    .sp-di-lens {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #1E2838 30%, #090B10 100%);
+    }
+    .sp-di-wave {
+      width: 13px;
+      height: 6px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, #EED6BA, #C69F79);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      animation: spPulseGlow 1.3s ease-in-out infinite;
+    }
+    .sp-dynamic-island.is-live .sp-di-wave {
+      opacity: 1;
+    }
+    @keyframes spPulseGlow {
+      0%, 100% { transform: scaleX(0.82); }
+      50% { transform: scaleX(1.1); }
+    }
+    .sp-sys-icons {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      width: 48px;
+      justify-content: flex-end;
+    }
+
+    /* Native Push/Pop Screen Layers */
+    .sp-screen {
+      position: absolute;
+      inset: 42px 0 20px 0;
+      padding: 8px 15px 10px;
+      display: flex;
+      flex-direction: column;
+      transition:
+        transform 0.46s cubic-bezier(0.32, 0.72, 0, 1),
+        opacity 0.38s cubic-bezier(0.32, 0.72, 0, 1);
+      will-change: transform, opacity;
+      z-index: 4;
+    }
+    .sp-screen.is-active {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+      pointer-events: auto;
+      z-index: 10;
+    }
+    .sp-screen.is-pushed-left {
+      transform: translate3d(-26%, 0, 0);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .sp-screen.is-off-right {
+      transform: translate3d(100%, 0, 0);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .sp-home-indicator {
+      position: absolute;
+      bottom: 7px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 104px;
+      height: 4px;
+      border-radius: 99px;
+      background: rgba(247, 243, 236, 0.34);
+      z-index: 30;
+    }
+
+    /* Shared App UI Elements */
+    .sp-nav-row,
+    .sp-home-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 32px;
+      margin-bottom: 9px;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-back-cir {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: #F7F3EC;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      line-height: 1;
+      transition: background-color 0.2s ease;
+    }
+    .sp-back-cir:hover {
+      background: rgba(255,255,255,0.16);
+    }
+    .sp-nav-title {
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: #FAF6EF;
+    }
+    .sp-pill-ghost,
+    .sp-date-chip,
+    .sp-ring-pill {
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.10);
+      font-size: 10.5px;
+      font-weight: 400;
+      color: rgba(247,243,236,0.88);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.2s ease;
+    }
+    button.sp-pill-ghost:hover,
+    button.sp-date-chip:hover {
+      background: rgba(238,214,186,0.18);
+      border-color: rgba(238,214,186,0.36);
+      color: #FAF6EF;
+    }
+    .sp-mini-ring {
+      width: 11px;
+      height: 7px;
+      border-radius: 99px;
+      border: 1.5px solid #EED6BA;
+      display: inline-block;
+    }
+
+    .sp-glass-card {
+      background: rgba(22, 22, 28, 0.68);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 18px;
+      padding: 12px 13px;
+      margin-bottom: 9px;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-glass-card.compact {
+      padding: 10px 12px;
+    }
+    .sp-card-hd {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .sp-card-hd strong {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: #FAF6EF;
+    }
+    .sp-card-hd span {
+      font-size: 10px;
+      color: rgba(247,243,236,0.54);
+    }
+
+    .sp-choice-row {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8.5px 11px;
+      border-radius: 11px;
+      background: rgba(255,255,255,0.045);
+      border: 1px solid transparent;
+      font-size: 11.5px;
+      color: rgba(247,243,236,0.74);
+      margin-bottom: 5px;
+      text-align: left;
+      transition: all 0.18s ease;
+    }
+    .sp-choice-row:last-child {
+      margin-bottom: 0;
+    }
+    .sp-choice-row:hover {
+      background: rgba(255,255,255,0.08);
+      color: #FAF6EF;
+    }
+    .sp-choice-row.selected {
+      background: rgba(238, 214, 186, 0.16);
+      border-color: rgba(238, 214, 186, 0.32);
+      color: #FAF6EF;
+      font-weight: 500;
+    }
+    .sp-choice-row em {
+      font-style: normal;
+      color: #EED6BA;
+      font-size: 11px;
+    }
+
+    .sp-memo-input {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.10);
+      font-size: 11.5px;
+      color: #FAF6EF;
+      line-height: 1.4;
+      outline: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .sp-memo-input:focus {
+      background: rgba(255,255,255,0.10);
+      border-color: rgba(238,214,186,0.45);
+    }
+
+    .sp-cta-bottom {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-cta-bottom.above-dock {
+      margin-bottom: 8px;
+    }
+    .sp-primary-pill {
+      width: 100%;
+      height: 43px;
+      border-radius: 999px;
+      background: #EFECE6;
+      color: #131316;
+      font-size: 12.5px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 0.16s ease, background-color 0.18s ease;
+    }
+    .sp-primary-pill:hover {
+      background: #FFFFFF;
+      transform: translateY(-1px);
+    }
+    .sp-primary-pill:active {
+      transform: scale(0.97);
+    }
+    .sp-dark-pill {
+      width: 100%;
+      height: 41px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.10);
+      border: 1px solid rgba(255,255,255,0.14);
+      color: #F7F3EC;
+      font-size: 12px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.18s ease, transform 0.16s ease;
+    }
+    .sp-dark-pill:hover {
+      background: rgba(255,255,255,0.16);
+    }
+    .sp-micro-hint {
+      margin: 0;
+      font-size: 10px;
+      color: rgba(247,243,236,0.52);
+      text-align: center;
+    }
+
+    /* Live Camera Sunset Layer */
+    .sp-live-cam-bg {
+      position: absolute;
+      inset: -42px -4px -22px -4px;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transform: scale(1.05);
+      transition: opacity 0.45s ease, transform 1.8s ease-out;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .sp-live-cam-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(10,11,14,0.64) 0%, rgba(10,11,14,0.28) 50%, rgba(10,11,14,0.82) 100%);
+    }
+    .sp-live-cam-bg.on {
+      opacity: 1;
+      transform: scale(1.0);
+    }
+    .sp-live-status-pill {
+      align-self: center;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(15, 16, 20, 0.72);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.12);
+      font-size: 10.5px;
+      font-variant-numeric: tabular-nums;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 2px;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-rec-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #EED6BA;
+    }
+    .sp-rec-dot.live {
+      background: #E06C5F;
+    }
+    .sp-bpm-hero {
+      margin: 22px 0 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-bpm-kicker {
+      font-size: 10.5px;
+      color: #EED6BA;
+      margin-bottom: 4px;
+    }
+    .sp-bpm-giant {
+      font-size: 62px;
+      font-weight: 300;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      color: #FAF6EF;
+    }
+    .sp-bpm-unit {
+      margin-top: 6px;
+      font-size: 10.5px;
+      color: rgba(247,243,236,0.64);
+    }
+    .sp-wave-band {
+      margin: 10px -15px 0;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-cam-toggle {
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(16, 17, 21, 0.76);
+      border: 1px solid rgba(255,255,255,0.15);
+      font-size: 10.5px;
+      color: rgba(247,243,236,0.82);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 2px;
+      transition: all 0.2s ease;
+    }
+    .sp-cam-toggle.on {
+      color: #FAF6EF;
+      border-color: rgba(238,214,186,0.48);
+      background: rgba(34, 28, 24, 0.82);
+    }
+    .sp-cam-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      border: 1.3px solid currentColor;
+    }
+    .sp-cam-toggle.on .sp-cam-dot {
+      background: #E06C5F;
+      border-color: #E06C5F;
+    }
+
+    /* Partner Photo Avatars */
+    .sp-photo-avatar {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid #DFB899;
+      flex-shrink: 0;
+    }
+    .sp-photo-avatar.silver {
+      border-color: #BAC6D4;
+    }
+
+    /* Us Home & Privacy Toggle Switches */
+    .sp-home-greeting {
+      position: relative;
+      z-index: 2;
+    }
+    .sp-home-greeting h4 {
+      margin: 2px 0 4px;
+      font-size: 19px;
+      font-weight: 500;
+      line-height: 1.28;
+      letter-spacing: -0.02em;
+      color: #FAF6EF;
+    }
+    .sp-home-greeting p {
+      margin: 0 0 10px;
+      font-size: 11px;
+      color: rgba(247,243,236,0.62);
+    }
+    .sp-partner-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-p-chip {
+      flex: 1;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(22, 23, 29, 0.68);
+      border: 1px solid rgba(255,255,255,0.10);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10.5px;
+      color: #FAF6EF;
+      min-width: 0;
+    }
+    .sp-p-chip span {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .sp-p-chip.right {
+      justify-content: flex-end;
+    }
+    .sp-days-orb {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: rgba(22, 23, 29, 0.72);
+      border: 1px solid rgba(238,214,186,0.28);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .sp-days-orb small {
+      font-size: 8px;
+      color: rgba(247,243,236,0.58);
+    }
+    .sp-days-orb strong {
+      font-size: 11px;
+      font-weight: 600;
+      color: #FAF6EF;
+    }
+
+    .sp-toggle-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-toggle-card {
+      width: 100%;
+      padding: 10.5px 12px;
+      border-radius: 15px;
+      background: rgba(22, 24, 30, 0.70);
+      border: 1px solid rgba(255,255,255,0.09);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .sp-toggle-card:hover {
+      border-color: rgba(238,214,186,0.28);
+    }
+    .sp-toggle-card strong {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: #FAF6EF;
+      margin-bottom: 1px;
+    }
+    .sp-toggle-card span {
+      display: block;
+      font-size: 9.8px;
+      color: rgba(247,243,236,0.56);
+    }
+    .sp-ios-switch {
+      width: 44px;
+      height: 25px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.16);
+      padding: 2.5px;
+      transition: background-color 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      flex-shrink: 0;
+    }
+    .sp-ios-switch.on {
+      background: #A6896B;
+    }
+    .sp-switch-thumb {
+      display: block;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #FAF7F2;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.28);
+      transform: translate3d(0, 0, 0);
+      transition: transform 0.32s cubic-bezier(0.22, 1.18, 0.36, 1);
+    }
+    .sp-ios-switch.on .sp-switch-thumb {
+      transform: translate3d(19px, 0, 0);
+    }
+
+    .sp-scroll-area {
+      flex: 1;
+      overflow-y: auto;
+      scrollbar-width: none;
+      padding-bottom: 6px;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-scroll-area::-webkit-scrollbar { display: none; }
+
+    .sp-sleep-duet {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .sp-sleep-duet small {
+      display: block;
+      font-size: 9.5px;
+      color: rgba(247,243,236,0.58);
+      margin-bottom: 2px;
+    }
+    .sp-sleep-duet strong {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #FAF6EF;
+      margin-bottom: 5px;
+    }
+    .sp-bar {
+      display: block;
+      height: 4px;
+      border-radius: 99px;
+    }
+    .sp-bar.warm { background: #EED6BA; }
+    .sp-bar.cool { background: #CED8E4; }
+
+    .sp-dual-stat-inline {
+      display: flex;
+      gap: 14px;
+      font-size: 11px;
+      margin-bottom: 4px;
+    }
+    .sp-dual-stat-inline .warm { color: #EED6BA; }
+    .sp-dual-stat-inline .cool { color: #CED8E4; }
+    .sp-dual-stat-inline b {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #FAF6EF;
+    }
+
+    /* Spring Toast & Bottom Dock */
+    .sp-spring-toast {
+      padding: 9px 11px;
+      border-radius: 14px;
+      background: rgba(30, 29, 35, 0.94);
+      border: 1px solid rgba(238, 214, 186, 0.32);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 8px;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-toast-check {
+      width: 21px;
+      height: 21px;
+      border-radius: 50%;
+      background: rgba(238,214,186,0.20);
+      color: #EED6BA;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      flex-shrink: 0;
+    }
+    .sp-spring-toast strong {
+      display: block;
+      font-size: 11px;
+      font-weight: 500;
+      color: #FAF6EF;
+    }
+    .sp-spring-toast span {
+      display: block;
+      font-size: 9.6px;
+      color: rgba(247,243,236,0.62);
+    }
+
+    .sp-bottom-dock {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      position: relative;
+      z-index: 20;
+    }
+    .sp-dock-tabs {
+      flex: 1;
+      height: 42px;
+      padding: 4px;
+      border-radius: 999px;
+      background: rgba(20, 21, 26, 0.82);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255,255,255,0.09);
+      display: flex;
+      align-items: center;
+    }
+    .sp-dtab {
+      flex: 1;
+      height: 100%;
+      border-radius: 999px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 9.5px;
+      color: rgba(247,243,236,0.50);
+      gap: 2px;
+      transition: all 0.2s ease;
+    }
+    .sp-dtab.on {
+      background: rgba(255,255,255,0.13);
+      color: #FAF6EF;
+      font-weight: 500;
+    }
+    .sp-ico-pair, .sp-ico-frame, .sp-ico-dot {
+      width: 8.5px;
+      height: 8.5px;
+      border-radius: 50%;
+      border: 1.3px solid currentColor;
+      display: block;
+    }
+    .sp-ico-frame { border-radius: 2.5px; }
+    .sp-dock-heart {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(20, 21, 26, 0.82);
+      border: 1px solid rgba(238,214,186,0.22);
+      color: #EED6BA;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+    }
+
+    /* Breathe Together Component */
+    .sp-breathe-preview-orbs {
+      position: relative;
+      height: 126px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 4px 0 6px;
+    }
+    .sp-orb {
+      position: absolute;
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      filter: blur(20px);
+    }
+    .sp-orb.warm {
+      background: rgba(242, 210, 174, 0.48);
+      transform: translateX(-20px);
+    }
+    .sp-orb.cool {
+      background: rgba(206, 216, 228, 0.34);
+      transform: translateX(20px);
+    }
+    .sp-dual-bpm-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      margin: 4px 0 6px;
+    }
+    .sp-dbh-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .sp-dbh-col small {
+      margin-top: 4px;
+      font-size: 10px;
+      color: rgba(247,243,236,0.70);
+    }
+    .sp-dbh-col strong {
+      font-size: 36px;
+      font-weight: 300;
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+      color: #FAF6EF;
+    }
+    .sp-dbh-col em {
+      font-style: normal;
+      font-size: 9.5px;
+      color: rgba(247,243,236,0.50);
+    }
+    .sp-dbh-sep {
+      font-size: 20px;
+      opacity: 0.35;
+    }
+    .sp-live-aura-stage {
+      position: relative;
+      margin: 8px -15px;
+      height: 132px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sp-live-orb {
+      position: absolute;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      filter: blur(20px);
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
+    .sp-live-orb.left { background: rgba(244, 212, 174, 0.56); }
+    .sp-live-orb.right { background: rgba(206, 218, 232, 0.42); }
+    .sp-breath-guide {
+      text-align: center;
+      margin: 6px 10px 0;
+    }
+    .sp-breath-guide p {
+      margin: 0 0 8px;
+      font-size: 11.5px;
+      color: rgba(247,243,236,0.88);
+      font-weight: 500;
+    }
+    .sp-breath-bar {
+      height: 3px;
+      background: rgba(255,255,255,0.14);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .sp-breath-bar span {
+      display: block;
+      height: 100%;
+      background: #EED6BA;
+      border-radius: 99px;
+    }
+
+    /* Keepsake Cards, Segmented Control & Moments Calendar */
+    .sp-keepsake-card {
+      border-radius: 18px;
+      padding: 14px;
+      border: 1px solid rgba(255,255,255,0.11);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 176px;
+      margin-bottom: 9px;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-keepsake-card.warm {
+      background: radial-gradient(100% 80% at 50% 35%, rgba(154,122,92,0.46), rgba(24,20,18,0.92));
+    }
+    .sp-keepsake-card.dark-slate {
+      background: linear-gradient(165deg, #191C24 0%, #101217 100%);
+    }
+    .sp-kc-top,
+    .sp-kc-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .sp-kc-top {
+      font-size: 10px;
+      color: rgba(247,243,236,0.68);
+    }
+    .sp-kc-brand {
+      font-size: 11.5px;
+      letter-spacing: 0.08em;
+      color: #FAF6EF;
+      font-weight: 600;
+    }
+    .sp-kc-bottom small {
+      display: block;
+      font-size: 9.5px;
+      color: rgba(247,243,236,0.54);
+      margin-bottom: 2px;
+    }
+    .sp-kc-bottom strong {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #FAF6EF;
+      font-variant-numeric: tabular-nums;
+    }
+    .sp-kc-bottom .right {
+      text-align: right;
+    }
+
+    .sp-seg-control {
+      position: relative;
+      align-self: center;
+      width: 156px;
+      height: 31px;
+      padding: 3px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.08);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      margin: 8px 0;
+    }
+    .sp-seg-thumb {
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: calc(50% - 3px);
+      height: 23px;
+      border-radius: 999px;
+      background: #EFECE6;
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .sp-seg-thumb.right {
+      transform: translate3d(100%, 0, 0);
+    }
+    .sp-seg-btn {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      font-size: 10.5px;
+      font-weight: 500;
+      color: rgba(247,243,236,0.68);
+      height: 100%;
+    }
+    .sp-seg-btn.on {
+      color: #131316;
+      font-weight: 600;
+    }
+
+    .sp-vector-map {
+      width: 100%;
+      height: 148px;
+      border-radius: 16px;
+      background: #12151B;
+      border: 1px solid rgba(255,255,255,0.08);
+      display: block;
+    }
+    .sp-metrics-trio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 14px;
+      padding: 9px 6px;
+      margin-bottom: 6px;
+    }
+    .sp-metrics-trio small {
+      display: block;
+      font-size: 9.2px;
+      color: rgba(247,243,236,0.52);
+      margin-bottom: 2px;
+    }
+    .sp-metrics-trio strong {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #FAF6EF;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sp-chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+    .sp-chip-btn {
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 10px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.09);
+      color: rgba(247,243,236,0.72);
+      transition: all 0.18s ease;
+    }
+    .sp-chip-btn.on {
+      background: #EFECE6;
+      border-color: #EFECE6;
+      color: #131316;
+      font-weight: 600;
+    }
+
+    /* App Calendar Grid inside Screen */
+    .sp-cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 4px;
+      text-align: center;
+    }
+    .sp-cal-grid small {
+      font-size: 9px;
+      color: rgba(247,243,236,0.42);
+      padding-bottom: 3px;
+    }
+    .sp-cal-day {
+      height: 30px;
+      border-radius: 9px;
+      font-size: 10.5px;
+      color: rgba(247,243,236,0.46);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      font-variant-numeric: tabular-nums;
+    }
+    .sp-cal-day.has-rec {
+      background: rgba(238,214,186,0.10);
+      border: 1px solid rgba(238,214,186,0.22);
+      color: #FAF6EF;
+      font-weight: 500;
+    }
+    .sp-cal-day.has-rec i {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #DFB899;
+      margin-top: 1px;
+    }
+    .sp-cal-day.active {
+      background: #EFECE6;
+      border-color: #EFECE6;
+      color: #131316;
+      font-weight: 600;
+    }
+    .sp-cal-day.active i {
+      background: #8A654D;
+    }
+
   </style>
 </head>
 <body>
@@ -2929,8 +4109,8 @@
         <a href="/hello96" class="nav-brand" aria-label="SAI"><svg class="sai-wordmark-svg" viewBox="0 0 44 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.36034 2.01803C8.45378 1.24437 9.80992 0.857528 11.4287 0.857528C13.6789 0.857528 15.4232 1.59603 16.6601 3.07213H16.888L17.3555 1.07214C16.766 0.762851 15.9032 0.506764 14.7688 0.303878C13.6335 0.101893 12.5596 0 11.5489 0C9.27299 0 7.36212 0.553653 5.8181 1.66096C4.2732 2.76825 3.37563 4.22634 3.12455 6.03607C2.95624 7.25068 3.12722 8.29215 3.63921 9.16141C4.15032 10.0307 4.85466 10.7926 5.74955 11.4472C6.64532 12.1028 7.59452 12.7277 8.59982 13.3219C10.0486 14.1794 11.1705 14.9774 11.9666 15.7151C12.7617 16.4536 13.3058 17.1794 13.5987 17.8936C13.8917 18.6077 13.9798 19.3814 13.865 20.2146C13.6566 21.7142 12.9594 22.9107 11.7733 23.8043C10.5873 24.697 9.1341 25.1434 7.41466 25.1434C6.201 25.1434 5.00513 24.917 3.82886 24.4644C2.65262 24.0126 1.62683 23.3814 0.75331 22.5717H0.525357L0 24.7142C1.18606 25.0956 2.44603 25.4049 3.77812 25.6429C5.11111 25.881 6.28291 26 7.29444 26C8.88743 26 10.3246 25.7142 11.6051 25.1425C12.8855 24.5708 13.9246 23.78 14.7225 22.7674C15.5203 21.7556 16.0118 20.5834 16.197 19.2498C16.3983 17.798 16.2184 16.5888 15.6565 15.6249C15.0947 14.6609 14.3244 13.8332 13.3458 13.1425C12.3664 12.4517 11.3513 11.7971 10.2988 11.1786C9.38519 10.6546 8.53661 10.1136 7.75482 9.55366C6.97212 8.99458 6.3577 8.3634 5.91249 7.66097C5.4655 6.95851 5.31056 6.11992 5.4468 5.14336C5.62844 3.83409 6.26601 2.79261 7.36034 2.01803Z" fill="currentColor"/><path d="M33.6532 0.58477L33.6043 0.476562H30.4352L15.8232 25.5H18.4758L24.3144 14.4648H33.0495L34.9747 25.5H37.6273L33.2739 1.41164L33.6532 0.58477ZM30.7157 2.33499H30.9339L32.9017 13.6073H24.7659L30.7157 2.33499Z" fill="currentColor"/><path d="M43.6015 0.476562H41.3531L40.9248 25.5H43.5044V1.19793L43.7468 0.704695L43.6015 0.476562Z" fill="currentColor"/></svg></a>
         <nav class="nav-links">
           <a href="#why-sai" class="nav-link-item" id="nav-item-compare">왜 스마트 커플링인가</a>
-          <a href="#hardware" class="nav-link-item" id="nav-item-hardware">센서</a>
-          <a href="#interactions" class="nav-link-item" id="nav-item-interactions">둘만의 데이터 교감</a>
+          <a href="#hardware" class="nav-link-item" id="nav-item-hardware">하드웨어</a>
+          <a href="#interactions" class="nav-link-item" id="nav-item-interactions">주요 기능 체험</a>
           <a href="#benefits" class="nav-link-item" id="nav-item-benefits">사전예약 혜택</a>
         </nav>
       </div>
@@ -2953,7 +4133,7 @@
       </div>
 
       <p class="hero-subtitle" id="hero-subtext">
-        단순한 커플링을 넘어,<br>서로의 심박과 수면, 컨디션까지 함께 나누는 세상에 없던 스마트 커플링
+        단순한 커플링을 넘어,<br>서로의 심박과 수면, 컨디션까지 함께 나누는 커플 전용 스마트링
       </p>
 
       <div class="hero-benefits-capsule" id="hero-perks-capsule">
@@ -2972,71 +4152,81 @@
       <!-- Hero Visual Stage (Latest Maison 3K Master with Subtle Ring Dodge & 35mm Grain) -->
       <div class="hero-visual-stage">
         <picture>
-          <source media="(max-width: 767px)" srcset="/hello99/assets/maison-hero-mobile.webp?v=20261207v29" type="image/webp">
-          <img src="/hello99/assets/maison-hero-desktop.webp?v=20261207v29" alt="SAI Smart Couple Ring" class="hero-visual-img" width="2880" height="1620" fetchpriority="high" decoding="async">
+          <source media="(max-width: 767px)" srcset="/hello99/assets/maison-hero-mobile.webp?v=20261207v30" type="image/webp">
+          <img src="/hello99/assets/maison-hero-desktop.webp?v=20261207v30" alt="SAI Smart Couple Ring" class="hero-visual-img" width="2880" height="1620" fetchpriority="high" decoding="async">
         </picture>
       </div>
     </div>
   </section>
 
   <!-- ========================================================
-       APP 5-SCREEN SHOWCASE (From hello99, without text header)
+       LATEST SAI APP 6-SCREEN SHOWCASE (01 · 프로토타입 + 04 · 추가기능)
        ======================================================== -->
   <div id="app-screens" class="app-showcase">
-    <div class="app-screen-rail" id="app-screen-rail" aria-label="SAI 앱 화면 다섯 장">
+    <div class="app-screen-rail" id="app-screen-rail" aria-label="SAI 최신 앱 화면 여섯 장">
       <figure class="app-screen screen-0">
-        <button type="button" onclick="openAppScreenModal(0)" aria-label="나를 알아가는 시작 화면 크게 보기">
-          <img src="/hello96/assets/app/app-welcome.webp?v=20261207v29" alt="나를 알아가는 시작" width="900" height="1949" decoding="async">
+        <button type="button" onclick="openAppScreenModal(0)" aria-label="두 사람의 지금, 우리 홈 화면 크게 보기">
+          <img src="/hello96/assets/app/screen-01-us-home.webp?v=20261207v30" alt="두 사람의 지금, 우리 홈" width="900" height="1949" decoding="async">
           <span class="screen-expand" aria-hidden="true">
             <svg width="19" height="19" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>
           </span>
         </button>
-        <figcaption><span>01</span><em id="app-cap-0" style="font-style:normal;">나를 알아가는 시작</em></figcaption>
+        <figcaption><span>01</span><em id="app-cap-0" style="font-style:normal;">두 사람의 지금, 우리 홈</em></figcaption>
       </figure>
 
       <figure class="app-screen screen-1">
-        <button type="button" onclick="openAppScreenModal(1)" aria-label="오늘의 나를 만나기 화면 크게 보기">
-          <img src="/hello96/assets/app/app-morning.webp?v=20261207v29" alt="오늘의 나를 만나기" width="900" height="1949" decoding="async">
+        <button type="button" onclick="openAppScreenModal(1)" aria-label="아침 수면과 기분 체크인 화면 크게 보기">
+          <img src="/hello96/assets/app/screen-02-morning-checkin.webp?v=20261207v30" alt="아침 수면과 기분 체크인" width="900" height="1949" decoding="async">
           <span class="screen-expand" aria-hidden="true">
             <svg width="19" height="19" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>
           </span>
         </button>
-        <figcaption><span>02</span><em id="app-cap-1" style="font-style:normal;">오늘의 나를 만나기</em></figcaption>
+        <figcaption><span>02</span><em id="app-cap-1" style="font-style:normal;">아침 수면과 기분 체크인</em></figcaption>
       </figure>
 
       <figure class="app-screen screen-2">
-        <button type="button" onclick="openAppScreenModal(2)" aria-label="각자의 하루, 하나의 사이 화면 크게 보기">
-          <img src="/hello96/assets/app/app-together.webp?v=20261207v29" alt="각자의 하루, 하나의 사이" width="900" height="1949" decoding="async">
+        <button type="button" onclick="openAppScreenModal(2)" aria-label="20초 심박, 이 순간 보내기 화면 크게 보기">
+          <img src="/hello96/assets/app/screen-03-moment-live.webp?v=20261207v30" alt="20초 심박, 이 순간 보내기" width="900" height="1949" decoding="async">
           <span class="screen-expand" aria-hidden="true">
             <svg width="19" height="19" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>
           </span>
         </button>
-        <figcaption><span>03</span><em id="app-cap-2" style="font-style:normal;">각자의 하루, 하나의 사이</em></figcaption>
+        <figcaption><span>03</span><em id="app-cap-2" style="font-style:normal;">20초 심박, 이 순간 보내기</em></figcaption>
       </figure>
 
       <figure class="app-screen screen-3">
-        <button type="button" onclick="openAppScreenModal(3)" aria-label="함께, 같은 리듬으로 화면 크게 보기">
-          <img src="/hello96/assets/app/app-breathe.webp?v=20261207v29" alt="함께, 같은 리듬으로" width="900" height="1949" decoding="async">
+        <button type="button" onclick="openAppScreenModal(3)" aria-label="리듬을 맞추는 함께 호흡 화면 크게 보기">
+          <img src="/hello96/assets/app/screen-04-breathe-sync.webp?v=20261207v30" alt="리듬을 맞추는 함께 호흡" width="900" height="1949" decoding="async">
           <span class="screen-expand" aria-hidden="true">
             <svg width="19" height="19" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>
           </span>
         </button>
-        <figcaption><span>04</span><em id="app-cap-3" style="font-style:normal;">함께, 같은 리듬으로</em></figcaption>
+        <figcaption><span>04</span><em id="app-cap-3" style="font-style:normal;">리듬을 맞추는 함께 호흡</em></figcaption>
       </figure>
 
       <figure class="app-screen screen-4">
-        <button type="button" onclick="openAppScreenModal(4)" aria-label="쌓여가는 나의 걸음 화면 크게 보기">
-          <img src="/hello96/assets/app/app-steps.webp?v=20261207v29" alt="쌓여가는 나의 걸음" width="900" height="1949" decoding="async">
+        <button type="button" onclick="openAppScreenModal(4)" aria-label="함께 걸은 길과 심박 기록 화면 크게 보기">
+          <img src="/hello96/assets/app/screen-05-date-together.webp?v=20261207v30" alt="함께 걸은 길과 심박 기록" width="900" height="1949" decoding="async">
           <span class="screen-expand" aria-hidden="true">
             <svg width="19" height="19" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>
           </span>
         </button>
-        <figcaption><span>05</span><em id="app-cap-4" style="font-style:normal;">쌓여가는 나의 걸음</em></figcaption>
+        <figcaption><span>05</span><em id="app-cap-4" style="font-style:normal;">함께 걸은 길과 심박 기록</em></figcaption>
+      </figure>
+
+      <figure class="app-screen screen-5">
+        <button type="button" onclick="openAppScreenModal(5)" aria-label="생리 주기와 배려 시기 알림 화면 크게 보기">
+          <img src="/hello96/assets/app/screen-06-cycle-care.webp?v=20261207v30" alt="생리 주기와 배려 시기 알림" width="900" height="1949" decoding="async">
+          <span class="screen-expand" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>
+          </span>
+        </button>
+        <figcaption><span>06</span><em id="app-cap-5" style="font-style:normal;">생리 주기와 배려 시기 알림</em></figcaption>
       </figure>
     </div>
 
     <div class="app-screen-controls">
-      <span>SAI APP · EVERYDAY, CLOSER.</span>
+      <span>SAI APP · LATEST INTERFACE</span>
       <div>
         <button type="button" class="app-nav-icon" id="app-rail-prev" aria-label="이전 앱 화면" disabled onclick="scrollAppScreenRail(-1)">
           <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path></svg>
@@ -3051,12 +4241,12 @@
       <button type="button" class="screen-close" aria-label="닫기" onclick="closeAppScreenModal()">
         <svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>
       </button>
-      <img id="app-modal-img" src="/hello96/assets/app/app-welcome.webp?v=20261207v29" alt="나를 알아가는 시작" decoding="async">
+      <img id="app-modal-img" src="/hello96/assets/app/screen-01-us-home.webp?v=20261207v30" alt="두 사람의 지금, 우리 홈" decoding="async">
       <div class="screen-modal-controls">
         <button type="button" class="app-nav-icon" id="app-modal-prev" aria-label="이전 앱 화면" onclick="stepAppScreenModal(-1)">
           <svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path></svg>
         </button>
-        <p><strong id="app-modal-title" style="font-weight:600;">나를 알아가는 시작</strong><span id="app-modal-count">1 / 5</span></p>
+        <p><strong id="app-modal-title" style="font-weight:600;">두 사람의 지금, 우리 홈</strong><span id="app-modal-count">1 / 6</span></p>
         <button type="button" class="app-nav-icon" id="app-modal-next" aria-label="다음 앱 화면" onclick="stepAppScreenModal(1)">
           <svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg>
         </button>
@@ -3075,7 +4265,7 @@
           왜 <span style="color:var(--accent-rose)">스마트 커플링 SAI</span> 일까요?
         </h2>
         <p class="section-desc" id="compare-desc">
-          시간이 지나면 서랍에 보관되는 금속 대신, 매일 서로의 건강과 마음을 돌보는 살아있는 반지를 만나보세요.
+          서랍 속에 넣어두는 반지 대신, 매일 서로의 수면과 컨디션을 살피고 순간을 기록하는 커플 전용 스마트링입니다.
         </p>
       </div>
 
@@ -3097,29 +4287,29 @@
             <span id="row1-legacy">손가락에 끼우는 <br class="m-br">단순장식품</span>
           </div>
           <div class="compare-cell col-sai">
-            <strong id="row1-sai">24시간 서로의 건강·수면·심박을 돌보는 케어링</strong>
+            <strong id="row1-sai">24시간 수면·심박·걸음을 측정하고 둘의 일상을 잇는 스마트 커플링</strong>
           </div>
         </div>
 
         <!-- Row 3: Daily Care -->
         <div class="compare-grid">
-          <div class="compare-cell col-feature" id="row3-feature">연인의 컨디션 파악</div>
+          <div class="compare-cell col-feature" id="row3-feature">컨디션 공유와 배려</div>
           <div class="compare-cell col-legacy">
             <span id="row3-legacy">직접 묻기 전까지는 <br class="m-br">알 수 없음</span>
           </div>
           <div class="compare-cell col-sai">
-            <strong id="row3-sai">기상 시 수면 점수 및 피로도 자동 공유</strong>
+            <strong id="row3-sai">아침 기분 체크인과 직접 고른 수면·걸음·심박 공유, 배려 시기 알림</strong>
           </div>
         </div>
 
         <!-- Row 4: Memories -->
         <div class="compare-grid">
-          <div class="compare-cell col-feature" id="row4-feature">데이트 추억 기록</div>
+          <div class="compare-cell col-feature" id="row4-feature">마음 전달과 공동 기록</div>
           <div class="compare-cell col-legacy">
             <span id="row4-legacy">기록 불가 <br class="m-br">(사진에만 의존)</span>
           </div>
           <div class="compare-cell col-sai">
-            <strong id="row4-sai">두 손 잡은 설렘의 순간, 심박수 그래프 자동 기록</strong>
+            <strong id="row4-sai">20초 실시간 심박 ‘이 순간 보내기’, ‘함께 호흡’, 데이트 경로·심박 달력 기록</strong>
           </div>
         </div>
       </div>
@@ -3136,10 +4326,10 @@
           <div class="unified-hw-group">
             <div class="section-tag" id="hw-tag">PRECISION ENGINEERING</div>
             <h2 class="section-title" id="hw-title">
-              놀랍도록 가볍고, <br class="m-br">영원히 견고하게.
+              하루 종일 편하게 끼는 <br class="m-br">2.7g 티타늄 스마트링.
             </h2>
             <p class="section-desc" id="hw-desc">
-              손가락에 낀 것을 잊을 만큼 가벼운 2.7g. 24시간 샤워할 때도, 잠들 때도 완벽한 편안함을 선사합니다.
+              7.5mm 플랫 브러시드 밴드 안쪽에 정밀 광학 센서를 매끄럽게 수납해 잠들 때나 손을 씻을 때도 이물감 없이 편안합니다.
             </p>
           </div>
         </div>
@@ -3147,7 +4337,8 @@
 
       <div class="hardware-brand-stage">
         <picture>
-          <img src="/hello99/assets/maison-cad-trio-obsidian.webp?v=20261207v29" alt="SAI 스마트 커플링 3가지 브러시드 피니시와 내부 광학 센서" class="unified-brand-img" width="2000" height="1116" loading="lazy" decoding="async">
+          <source media="(max-width: 767px)" srcset="/hello96/assets/hardware-wearing-mobile.webp?v=20261207v30" type="image/webp">
+          <img src="/hello96/assets/hardware-wearing-desktop.webp?v=20261207v30" alt="자연광 아래 SAI 스마트 커플링을 착용한 두 사람" class="unified-brand-img" width="2880" height="1620" loading="lazy" decoding="async">
         </picture>
       </div>
 
@@ -3192,19 +4383,19 @@
               <div class="finish-cards-grid" role="radiogroup" aria-label="반지 컬러 선택">
                 <!-- Finish 1: Rose Gold -->
                 <div class="finish-select-card active" data-finish="rose_gold" onclick="selectStudioFinish('rose_gold')">
-                  <img src="/hello96/assets/rings/rosegold-right34-thumb.webp?v=20261207v29" alt="로즈골드 모델" class="finish-card-thumb" width="72" height="72" decoding="async">
+                  <img src="/hello96/assets/rings/rosegold-right34-thumb.webp?v=20261207v30" alt="로즈골드 모델" class="finish-card-thumb" width="72" height="72" decoding="async">
                   <div class="finish-card-name" id="finish-name-rg">로즈골드</div>
                 </div>
 
                 <!-- Finish 2: Silver -->
                 <div class="finish-select-card" data-finish="silver" onclick="selectStudioFinish('silver')">
-                  <img src="/hello96/assets/rings/silver-right34-thumb.webp?v=20261207v29" alt="실버 모델" class="finish-card-thumb" width="72" height="72" decoding="async">
+                  <img src="/hello96/assets/rings/silver-right34-thumb.webp?v=20261207v30" alt="실버 모델" class="finish-card-thumb" width="72" height="72" decoding="async">
                   <div class="finish-card-name" id="finish-name-sv">실버</div>
                 </div>
 
                 <!-- Finish 3: Gold -->
                 <div class="finish-select-card" data-finish="gold" onclick="selectStudioFinish('gold')">
-                  <img src="/hello96/assets/rings/gold-right34-thumb.webp?v=20261207v29" alt="골드 모델" class="finish-card-thumb" width="72" height="72" decoding="async">
+                  <img src="/hello96/assets/rings/gold-right34-thumb.webp?v=20261207v30" alt="골드 모델" class="finish-card-thumb" width="72" height="72" decoding="async">
                   <div class="finish-card-name" id="finish-name-gd">골드</div>
                 </div>
               </div>
@@ -3221,42 +4412,42 @@
               <div class="studio-slider-viewport">
                 <div class="studio-slider-track" id="studio-slider-track">
                   <div class="studio-slide" data-angle-idx="0">
-                    <img src="/hello96/assets/rings/rosegold-right34.webp?v=20261207v29" alt="SAI Ring 3/4 측면 뷰" class="studio-main-img" id="studio-slide-img-0" width="240" height="240" decoding="async">
+                    <img src="/hello96/assets/rings/rosegold-right34.webp?v=20261207v30" alt="SAI Ring 3/4 측면 뷰" class="studio-main-img" id="studio-slide-img-0" width="240" height="240" decoding="async">
                   </div>
                   <div class="studio-slide" data-angle-idx="1">
-                    <img src="/hello96/assets/rings/rosegold-left34.webp?v=20261207v29" alt="SAI Ring 이너 센서 뷰" class="studio-main-img" id="studio-slide-img-1" width="240" height="240" decoding="async">
+                    <img src="/hello96/assets/rings/rosegold-left34.webp?v=20261207v30" alt="SAI Ring 이너 센서 뷰" class="studio-main-img" id="studio-slide-img-1" width="240" height="240" decoding="async">
                   </div>
                   <div class="studio-slide" data-angle-idx="2">
-                    <img src="/hello96/assets/rings/rosegold-front.webp?v=20261207v29" alt="SAI Ring 정면 서클 뷰" class="studio-main-img" id="studio-slide-img-2" width="240" height="240" decoding="async">
+                    <img src="/hello96/assets/rings/rosegold-front.webp?v=20261207v30" alt="SAI Ring 정면 서클 뷰" class="studio-main-img" id="studio-slide-img-2" width="240" height="240" decoding="async">
                   </div>
                   <div class="studio-slide" data-angle-idx="3">
-                    <img src="/hello96/assets/rings/rosegold-side.webp?v=20261207v29" alt="SAI Ring 슬림 밴드 뷰" class="studio-main-img" id="studio-slide-img-3" width="240" height="240" decoding="async">
+                    <img src="/hello96/assets/rings/rosegold-side.webp?v=20261207v30" alt="SAI Ring 슬림 밴드 뷰" class="studio-main-img" id="studio-slide-img-3" width="240" height="240" decoding="async">
                   </div>
                   <div class="studio-slide" data-angle-idx="4">
-                    <img src="/hello96/assets/rings/rosegold-engraved.webp?v=20261207v29" alt="SAI Ring 디테일 뷰" class="studio-main-img" id="studio-slide-img-4" width="240" height="240" decoding="async">
+                    <img src="/hello96/assets/rings/rosegold-engraved.webp?v=20261207v30" alt="SAI Ring 디테일 뷰" class="studio-main-img" id="studio-slide-img-4" width="240" height="240" decoding="async">
                   </div>
                 </div>
               </div>
 
               <div class="studio-angle-tabs" role="tablist" aria-label="반지 각도 썸네일 선택">
                 <button type="button" class="studio-angle-btn active" data-angle="right34" data-angle-idx="0" onclick="selectRingAngle('right34')">
-                  <img src="/hello96/assets/rings/rosegold-right34-thumb.webp?v=20261207v29" alt="" class="studio-angle-thumb" id="studio-thumb-img-0" width="38" height="38" decoding="async">
+                  <img src="/hello96/assets/rings/rosegold-right34-thumb.webp?v=20261207v30" alt="" class="studio-angle-thumb" id="studio-thumb-img-0" width="38" height="38" decoding="async">
                   <span id="angle-btn-1">3/4 측면 뷰</span>
                 </button>
                 <button type="button" class="studio-angle-btn" data-angle="left34" data-angle-idx="1" onclick="selectRingAngle('left34')">
-                  <img src="/hello96/assets/rings/rosegold-left34-thumb.webp?v=20261207v29" alt="" class="studio-angle-thumb" id="studio-thumb-img-1" width="38" height="38" decoding="async">
+                  <img src="/hello96/assets/rings/rosegold-left34-thumb.webp?v=20261207v30" alt="" class="studio-angle-thumb" id="studio-thumb-img-1" width="38" height="38" decoding="async">
                   <span id="angle-btn-2">이너 센서 뷰</span>
                 </button>
                 <button type="button" class="studio-angle-btn" data-angle="front" data-angle-idx="2" onclick="selectRingAngle('front')">
-                  <img src="/hello96/assets/rings/rosegold-front-thumb.webp?v=20261207v29" alt="" class="studio-angle-thumb" id="studio-thumb-img-2" width="38" height="38" decoding="async">
+                  <img src="/hello96/assets/rings/rosegold-front-thumb.webp?v=20261207v30" alt="" class="studio-angle-thumb" id="studio-thumb-img-2" width="38" height="38" decoding="async">
                   <span id="angle-btn-3">정면 서클 뷰</span>
                 </button>
                 <button type="button" class="studio-angle-btn" data-angle="side" data-angle-idx="3" onclick="selectRingAngle('side')">
-                  <img src="/hello96/assets/rings/rosegold-side-thumb.webp?v=20261207v29" alt="" class="studio-angle-thumb" id="studio-thumb-img-3" width="38" height="38" decoding="async">
+                  <img src="/hello96/assets/rings/rosegold-side-thumb.webp?v=20261207v30" alt="" class="studio-angle-thumb" id="studio-thumb-img-3" width="38" height="38" decoding="async">
                   <span id="angle-btn-4">슬림 밴드 뷰</span>
                 </button>
                 <button type="button" class="studio-angle-btn" data-angle="engraved" data-angle-idx="4" onclick="selectRingAngle('engraved')">
-                  <img src="/hello96/assets/rings/rosegold-engraved-thumb.webp?v=20261207v29" alt="" class="studio-angle-thumb" id="studio-thumb-img-4" width="38" height="38" decoding="async">
+                  <img src="/hello96/assets/rings/rosegold-engraved-thumb.webp?v=20261207v30" alt="" class="studio-angle-thumb" id="studio-thumb-img-4" width="38" height="38" decoding="async">
                   <span id="angle-btn-5">디테일 뷰</span>
                 </button>
               </div>
@@ -3268,114 +4459,619 @@
   </section>
 
   <!-- ========================================================
-       SECTION 04: COUPLE DATA INTERACTIONS
+       SECTION 04: REAL INTERACTIVE SAI APP FIGMA COMPONENTS (4 CORE FEATURES)
        ======================================================== -->
   <section class="section-interactions" id="interactions">
     <div class="container">
       <div class="section-header">
-        <div class="section-tag" id="interact-tag">COUPLE DATA INTERACTION</div>
+        <div class="section-tag" id="interact-tag">INTERACTIVE APP EXPERIENCE</div>
         <h2 class="section-title" id="interact-title">
-          혼자 보는 스마트링이 <br class="m-br">아닙니다.<br>
-          <span style="color:var(--accent-rose)">둘이기에 비로소 <br class="m-br">완성되는 교감.</span>
+          혼자 보는 스마트링이 아닙니다.<br>
+          <span style="color:var(--accent-rose)">실제 앱 화면으로 직접 체험해보세요.</span>
         </h2>
         <p class="section-desc" id="interact-desc">
-          스마트워치처럼 혼자 숫자만 들여다보지 마세요. SAI는 반지를 통해 서로의 컨디션을 살피고 따뜻한 온도를 나눕니다.
+          화면 속 항목과 스위치, 버튼을 직접 눌러 SAI 앱의 핵심 기능을 그대로 경험해볼 수 있습니다.
         </p>
       </div>
 
-      <!-- Feature 1: Morning data sharing -->
-      <div class="interaction-card morning-feature" id="morning-feature">
+      <!-- ======================================================
+           FEATURE 01 · 이 순간 보내기 (Send Moment — Live 20s BPM + Memo + Live View)
+           ====================================================== -->
+      <div class="interaction-card" id="feature-moment-card">
         <div class="interaction-info">
-          <span class="interaction-badge" id="feat1-badge">INTERACTION 01 · MORNING SYNC</span>
-          <h3 id="feat1-title"></h3><p id="feat1-desc"></p>
-        </div>
-        <div id="morning-demo"></div>
-      </div>
-
-      <!-- Feature 2: Live Pulse (Real 20s BPM + Message Sharing via App) -->
-      <div class="interaction-card reversed">
-        <div class="interaction-info">
-          <span class="interaction-badge" id="feat2-badge">INTERACTION 02 · LIVE PULSE</span>
-          <h3 id="feat2-title">말 대신 전하는 마음,<br>지금 내 심장 박동을 <br class="m-br">공유하는 순간</h3>
-          <p id="feat2-desc">
-            서로 떨어져 있을 때나 문득 보고 싶은 순간, 반지가 측정한 최근 20초간의 실시간 심박(BPM) 변화와 짧은 한마디를 연인의 앱으로 바로 전송해보세요.
+          <span class="interaction-badge" id="feat1-badge">FEATURE 01 · 이 순간 보내기</span>
+          <h3 id="feat1-title">말 대신 전하는 마음,<br>20초 실시간 심박을 담아 보내는 순간</h3>
+          <p id="feat1-desc">
+            문득 생각나는 순간, 지금 어떤 상황인지 고르고 짧은 메모와 함께 20초 동안 측정한 실제 심박 파형을 연인의 앱으로 보냅니다. 눈앞의 풍경을 라이브 배경으로 함께 담을 수도 있습니다.
           </p>
           <ul class="feature-points-list">
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat2-pt1">최근 20초간의 실시간 심박 흐름(BPM 그래프)과 메시지를 함께 전송</span>
+              <span id="feat1-pt1">상황 선택과 60자 메모, 20초 실시간 심박(BPM) 파형을 한 장의 카드로 전송</span>
             </li>
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat2-pt2">멀리 떨어져 있어도 연인의 앱 알림으로 즉시 전해지는 지금 이 순간의 두근거림</span>
+              <span id="feat1-pt2">카메라 라이브 배경 켜기·끄기 지원 및 연인 앱에서 즉시 확인·답장 가능</span>
             </li>
           </ul>
         </div>
+
         <div class="interaction-demo">
-          <div class="interaction-demo-box pulse-figma-box">
-            <div class="pulse-figma-topbar">
-              <span class="pulse-live-pill"><i class="pulse-live-dot"></i>LIVE PPG · 20S</span>
-              <span class="pulse-figma-meta" id="pulse-meta-time">오후 8:30 · 이 순간 보내기</span>
+          <div class="sai-comp-shell" id="comp-moment">
+            <div class="sai-comp-tabs" role="tablist" aria-label="이 순간 보내기 단계 선택">
+              <button type="button" class="sai-comp-tab active" data-moment-step="0">1. 순간 작성</button>
+              <button type="button" class="sai-comp-tab" data-moment-step="1">2. 20초 심박 측정</button>
+              <button type="button" class="sai-comp-tab" data-moment-step="2">3. 전달 완료</button>
             </div>
-            <div class="ring-pulse-stage">
-              <div class="ring-touch-target" id="touch-ring-target" role="button" tabindex="0" aria-label="반지를 탭하여 심박 전송" onclick="triggerHeartbeat()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();triggerHeartbeat();}">
-                <div class="ring-rear-glow"></div>
-                <div class="ring-pulse-light"></div>
-                <div class="ring-pulse-light" style="animation-delay: 0.65s;"></div>
-                <div class="ring-pulse-wave"></div>
-                <div class="ring-pulse-wave" style="animation-delay: 0.65s;"></div>
-                <img src="/hello96/assets/rings/rosegold-right34.webp?v=20261207v29" alt="SAI Rose Gold Flat Brushed Smart Ring" class="ring-center-img" width="172" height="172" loading="lazy" decoding="async">
-              </div>
-              <div class="pulse-wave-card" id="pulse-wave-card">
-                <div class="pulse-wave-head">
-                  <div class="pulse-bpm-readout">
-                    <strong id="pulse-bpm-num">74</strong><span>bpm</span>
-                  </div>
-                  <span class="pulse-note-chip" id="pulse-note-chip">“퇴근길 노을이 예뻐서 생각났어”</span>
+
+            <div class="sai-iphone-bezel">
+              <div class="sai-iphone-screen">
+                <div class="sp-stage warm-dusk">
+                  <div class="sp-bg-photo" style="background-image:url('/hello96/assets/app/bg-dusk-sunset.webp?v=20261207v30')"></div>
+                  <div class="sp-status-bar">
+                <span class="sp-clock">18:40</span>
+                <div class="sp-dynamic-island" id="di-moment">
+                  <span class="sp-di-lens"></span>
+                  <span class="sp-di-wave"></span>
                 </div>
-                <svg class="pulse-ppg-svg" viewBox="0 0 320 54" preserveAspectRatio="none" aria-hidden="true">
-                  <defs>
-                    <linearGradient id="pulseLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                      <stop offset="0%" stop-color="#DFB899" stop-opacity="0.28"/>
-                      <stop offset="55%" stop-color="#DFB899" stop-opacity="0.92"/>
-                      <stop offset="100%" stop-color="#F6E6D7" stop-opacity="1"/>
-                    </linearGradient>
-                  </defs>
-                  <path class="pulse-ppg-grid" d="M0 27 H320" stroke="rgba(246,244,239,0.10)" stroke-dasharray="2 5" fill="none"/>
-                  <path class="pulse-ppg-path" id="pulse-ppg-path" d="M4 34 C24 34, 34 18, 48 28 C62 38, 74 33, 92 31 C110 29, 120 12, 134 26 C148 40, 162 32, 180 30 C198 28, 208 10, 222 25 C236 40, 250 31, 268 29 C284 27, 294 14, 308 24" stroke="url(#pulseLineGrad)" stroke-width="2" stroke-linecap="round" fill="none"/>
-                  <circle class="pulse-ppg-cursor" cx="308" cy="24" r="4" fill="#F6E6D7"/>
-                  <circle class="pulse-ppg-cursor-halo" cx="308" cy="24" r="9" fill="rgba(223,184,153,0.28)"/>
-                </svg>
+                <div class="sp-sys-icons" aria-hidden="true">
+                  <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><rect x="0" y="6" width="2.2" height="4" rx="0.7"/><rect x="3.6" y="4.2" width="2.2" height="5.8" rx="0.7"/><rect x="7.2" y="2.2" width="2.2" height="7.8" rx="0.7"/><rect x="10.8" y="0" width="2.2" height="10" rx="0.7"/></svg>
+                  <svg width="18" height="10" viewBox="0 0 20 11" fill="none"><rect x="0.6" y="0.8" width="16.5" height="9.4" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.1"/><rect x="2.2" y="2.3" width="12.6" height="6.4" rx="1.4" fill="currentColor"/><path d="M18.4 3.8v3.4" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.3" stroke-linecap="round"/></svg>
+                </div>
               </div>
-              <p class="touch-hint" id="touch-hint-text">위 반지를 탭하여 실시간 심박과 마음을 전송해보세요</p>
-              <div class="haptic-feedback-status" id="haptic-msg">
-                <span>74 BPM 실시간 심박 측정 중</span>
+
+                  <!-- Step 0: Compose Moment -->
+                  <div class="sp-screen is-active" data-moment-panel="0">
+                    <div class="sp-nav-row">
+                      <span class="sp-back-cir" aria-hidden="true">‹</span>
+                      <strong class="sp-nav-title">이 순간 보내기</strong>
+                      <button type="button" class="sp-pill-ghost" data-moment-goto="2">보낸 기록</button>
+                    </div>
+                    <div class="sp-glass-card">
+                      <div class="sp-card-hd">
+                        <strong>지금 어떤 순간인가요?</strong>
+                        <span>탭하여 선택</span>
+                      </div>
+                      <div id="moment-choices"></div>
+                    </div>
+                    <div class="sp-glass-card compact">
+                      <div class="sp-card-hd">
+                        <strong>간단 메모</strong>
+                        <span id="moment-memo-count">23 / 60</span>
+                      </div>
+                      <input type="text" id="moment-memo-input" class="sp-memo-input" maxlength="60" value="집 가는 길에 노을이 예뻐서 지우 생각났어" aria-label="연인에게 보낼 간단 메모">
+                    </div>
+                    <div class="sp-cta-bottom">
+                      <button type="button" class="sp-primary-pill" data-moment-goto="1">20초 심박 측정하고 보내기</button>
+                      <p class="sp-micro-hint">반지가 20초 동안 실제 심박 파형을 측정합니다.</p>
+                    </div>
+                  </div>
+
+                  <!-- Step 1: 20s Live Pulse + Camera Background Toggle -->
+                  <div class="sp-screen is-off-right" data-moment-panel="1">
+                    <div class="sp-live-cam-bg on" id="moment-cam-bg" style="background-image:url('/hello96/assets/app/bg-live-sunset.webp?v=20261207v30')"></div>
+                    <div class="sp-nav-row">
+                      <button type="button" class="sp-back-cir" data-moment-goto="0" aria-label="이전 화면">‹</button>
+                      <strong class="sp-nav-title">이 순간 보내기</strong>
+                      <span style="width:30px"></span>
+                    </div>
+                    <div class="sp-live-status-pill">
+                      <i class="sp-rec-dot live" id="moment-rec-dot"></i>
+                      <span id="moment-sec-readout">LIVE · 08 / 20s</span>
+                    </div>
+                    <div class="sp-bpm-hero">
+                      <span class="sp-bpm-kicker">♥ 이 순간 실시간 심박</span>
+                      <strong class="sp-bpm-giant" id="moment-live-bpm">77</strong>
+                      <span class="sp-bpm-unit">bpm · 내 링 78%</span>
+                    </div>
+                    <div class="sp-wave-band">
+                      <canvas id="canvas-moment-ppg" style="width:100%;height:88px;display:block;"></canvas>
+                    </div>
+                    <div class="sp-cta-bottom">
+                      <button type="button" class="sp-cam-toggle on" id="moment-cam-toggle">
+                        <i class="sp-cam-dot"></i>
+                        <span id="moment-cam-label">라이브 배경 켜짐</span>
+                      </button>
+                      <button type="button" class="sp-primary-pill" data-moment-goto="2">지우님에게 지금 보내기</button>
+                    </div>
+                  </div>
+
+                  <!-- Step 2: Delivered Keepsake + Toast -->
+                  <div class="sp-screen is-off-right" data-moment-panel="2">
+                    <div class="sp-home-top">
+                      <span class="sp-date-chip">‹ 오늘 · 18:42 ›</span>
+                      <span class="sp-ring-pill">78% <i class="sp-mini-ring"></i></span>
+                    </div>
+                    <div class="sp-keepsake-card warm" style="margin-top:2px;">
+                      <div class="sp-kc-top">
+                        <span id="moment-sent-situation">퇴근길 문득 생각나서</span>
+                        <span>20s LIVE PPG</span>
+                      </div>
+                      <p id="moment-sent-memo" style="font-size:13px;font-weight:500;color:#FAF6EF;line-height:1.45;margin:8px 0 6px;">“집 가는 길에 노을이 예뻐서 지우 생각났어”</p>
+                      <svg viewBox="0 0 240 52" style="width:100%;height:50px;display:block;">
+                        <path d="M4 34 C22 34, 30 14, 44 28 C58 40, 72 31, 88 30 C104 29, 114 11, 128 26 C142 40, 156 31, 174 29 C190 28, 200 12, 214 25 C224 34, 230 29, 236 26" fill="none" stroke="#EED6BA" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="236" cy="26" r="3.5" fill="#FAF6EF"/>
+                      </svg>
+                      <div class="sp-kc-bottom">
+                        <div><small>보낸 사람 · 수현</small><strong id="moment-sent-bpm">평균 77 bpm</strong></div>
+                        <div class="right"><small>배경 모드</small><strong id="moment-sent-bgmode">라이브 노을</strong></div>
+                      </div>
+                    </div>
+                    <div class="sp-spring-toast">
+                      <span class="sp-toast-check">✓</span>
+                      <div>
+                        <strong>지우님에게 이 순간을 보냈어요</strong>
+                        <span>20초 심박 파형과 메모가 전달되었습니다</span>
+                      </div>
+                    </div>
+                    <button type="button" class="sp-dark-pill" data-moment-goto="0" style="margin-bottom:8px;">다른 메시지로 다시 보내보기</button>
+                    <div class="sp-bottom-dock">
+                      <div class="sp-dock-tabs">
+                        <span class="sp-dtab on"><i class="sp-ico-pair"></i>우리</span>
+                        <span class="sp-dtab"><i class="sp-ico-frame"></i>순간</span>
+                        <span class="sp-dtab"><i class="sp-ico-dot"></i>나</span>
+                      </div>
+                      <button type="button" class="sp-dock-heart" data-moment-goto="0" aria-label="이 순간 다시 작성">♡</button>
+                    </div>
+                  </div>
+
+                  <div class="sp-home-indicator"></div>
+                </div>
               </div>
             </div>
+            <p class="sai-comp-caption"><i></i>메모를 직접 수정하거나 라이브 배경을 켜고 꺼보세요</p>
           </div>
         </div>
       </div>
 
-      <!-- Feature 3: Date Heartbeat Archive -->
-      <div class="interaction-card date-feature" id="date-feature">
+      <!-- ======================================================
+           FEATURE 02 · 우리 홈 & 선택 공유 (Morning Check-in + Privacy Switches + Cycle Care)
+           ====================================================== -->
+      <div class="interaction-card reversed" id="feature-ushome-card">
         <div class="interaction-info">
-          <span class="interaction-badge" id="feat3-badge">INTERACTION 03 · DATE RHYTHM</span>
-          <h3 id="feat3-title">우리가 처음 손잡았던 순간,<br>심박수까지 기억하는 달력</h3>
-          <p id="feat3-desc">
-            데이트 도중 둘만의 특별한 설렘이 찾아올 때, SAI가 두 사람의 동시 심박 피크를 포착하여 둘만의 캘린더에 사진과 함께 아카이빙합니다.
+          <span class="interaction-badge" id="feat2-badge">FEATURE 02 · 우리 홈 &amp; 선택 공유</span>
+          <h3 id="feat2-title">아침 안부부터 배려 시기까지,<br>내가 켠 항목만 편안하게 공유</h3>
+          <p id="feat2-desc">
+            아침에 눈을 뜨면 지난밤 수면 기록을 확인하고 오늘 기분을 간단히 남깁니다. 수면·걸음·심박은 물론 생리 주기 배려 시기 알림까지 원하는 항목만 직접 켜서 부담 없이 나눕니다.
           </p>
           <ul class="feature-points-list">
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat3-pt1">영화관, 노을 앞, 여행지에서 함께 뛴 심박 타임라인 기록</span>
+              <span id="feat2-pt1">지난밤 수면 시간 확인과 다섯 가지 아침 기분 체크인</span>
             </li>
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat3-pt2">기념일마다 돌아보는 둘만의 특별한 생체 리듬 다이어리</span>
+              <span id="feat2-pt2">수면 · 걸음 · 심박 · 배려 시기 알림을 항목별로 켜고 끄는 프라이버시 설정</span>
             </li>
           </ul>
         </div>
-        <div id="date-demo" class="date-demo"></div>
+
+        <div class="interaction-demo">
+          <div class="sai-comp-shell" id="comp-ushome">
+            <div class="sai-comp-tabs" role="tablist" aria-label="우리 홈 단계 선택">
+              <button type="button" class="sai-comp-tab active" data-ushome-step="0">1. 아침 체크인</button>
+              <button type="button" class="sai-comp-tab" data-ushome-step="1">2. 공유 항목 설정</button>
+              <button type="button" class="sai-comp-tab" data-ushome-step="2">3. 우리 홈 확인</button>
+            </div>
+
+            <div class="sai-iphone-bezel">
+              <div class="sai-iphone-screen">
+                <div class="sp-stage slate-dawn">
+                  <div class="sp-bg-photo" id="ushome-bg-photo" style="background-image:url('/hello96/assets/app/bg-morning-dawn.webp?v=20261207v30')"></div>
+                  <div class="sp-status-bar">
+                <span class="sp-clock">07:18</span>
+                <div class="sp-dynamic-island" id="di-ushome">
+                  <span class="sp-di-lens"></span>
+                  <span class="sp-di-wave"></span>
+                </div>
+                <div class="sp-sys-icons" aria-hidden="true">
+                  <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><rect x="0" y="6" width="2.2" height="4" rx="0.7"/><rect x="3.6" y="4.2" width="2.2" height="5.8" rx="0.7"/><rect x="7.2" y="2.2" width="2.2" height="7.8" rx="0.7"/><rect x="10.8" y="0" width="2.2" height="10" rx="0.7"/></svg>
+                  <svg width="18" height="10" viewBox="0 0 20 11" fill="none"><rect x="0.6" y="0.8" width="16.5" height="9.4" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.1"/><rect x="2.2" y="2.3" width="12.6" height="6.4" rx="1.4" fill="currentColor"/><path d="M18.4 3.8v3.4" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.3" stroke-linecap="round"/></svg>
+                </div>
+              </div>
+
+                  <!-- Step 0: Morning Check-in -->
+                  <div class="sp-screen is-active" data-ushome-panel="0">
+                    <div class="sp-home-top">
+                      <span class="sp-date-chip">아침 체크인 · 07:18</span>
+                      <button type="button" class="sp-pill-ghost" data-ushome-goto="1">공유 설정</button>
+                    </div>
+                    <div class="sp-home-greeting">
+                      <h4>수현님, 잘 잤나요?</h4>
+                      <p>지난밤 7시간 18분 수면 · 오늘 아침 기분을 골라주세요</p>
+                    </div>
+                    <div class="sp-glass-card">
+                      <div class="sp-card-hd">
+                        <strong>오늘 아침 컨디션</strong>
+                        <span>우리 홈에 표시</span>
+                      </div>
+                      <div id="ushome-mood-list"></div>
+                    </div>
+                    <div class="sp-cta-bottom">
+                      <button type="button" class="sp-primary-pill" data-ushome-goto="1">기분 저장하고 공유 항목 고르기</button>
+                    </div>
+                  </div>
+
+                  <!-- Step 1: Per-Metric Selective Sharing Switches (incl. Cycle Care!) -->
+                  <div class="sp-screen is-off-right" data-ushome-panel="1">
+                    <div class="sp-home-top">
+                      <button type="button" class="sp-back-cir" data-ushome-goto="0" aria-label="이전 화면">‹</button>
+                      <strong class="sp-nav-title">공유 항목 설정</strong>
+                      <span style="width:30px"></span>
+                    </div>
+                    <div class="sp-home-greeting">
+                      <h4>공유할 기록을 골라요</h4>
+                      <p>내가 켠 항목만 지우님의 우리 홈에 열립니다</p>
+                    </div>
+                    <div class="sp-toggle-stack" id="ushome-toggle-list"></div>
+                    <div class="sp-cta-bottom above-dock">
+                      <button type="button" class="sp-primary-pill" id="ushome-save-btn" data-ushome-goto="2">우리 홈에서 반영 화면 보기 (4개 켜짐)</button>
+                    </div>
+                    <div class="sp-bottom-dock">
+                      <div class="sp-dock-tabs">
+                        <span class="sp-dtab on"><i class="sp-ico-pair"></i>우리</span>
+                        <span class="sp-dtab"><i class="sp-ico-frame"></i>순간</span>
+                        <span class="sp-dtab"><i class="sp-ico-dot"></i>나</span>
+                      </div>
+                      <span class="sp-dock-heart">♡</span>
+                    </div>
+                  </div>
+
+                  <!-- Step 2: Live Filtered Us Home (04 · 추가기능 Deep-Blur Home) -->
+                  <div class="sp-screen is-off-right" data-ushome-panel="2">
+                    <div class="sp-home-top">
+                      <span class="sp-date-chip">‹ 오늘 ›</span>
+                      <button type="button" class="sp-pill-ghost" data-ushome-goto="1">공유 편집</button>
+                    </div>
+                    <div class="sp-home-greeting">
+                      <h4>두 사람의 오늘 리듬</h4>
+                      <p id="ushome-active-summary">선택한 4개 항목이 실시간 공유되고 있어요</p>
+                    </div>
+                    <div class="sp-partner-strip">
+                      <div class="sp-p-chip">
+                        <img src="/hello96/assets/app/avatar-suhyun.webp?v=20261207v30" alt="수현" class="sp-photo-avatar" width="26" height="26">
+                        <span id="ushome-my-mood-chip">편안해요</span>
+                      </div>
+                      <div class="sp-days-orb">
+                        <small>함께한 날</small>
+                        <strong>134일</strong>
+                      </div>
+                      <div class="sp-p-chip right">
+                        <span>평온해요</span>
+                        <img src="/hello96/assets/app/avatar-jiwoo.webp?v=20261207v30" alt="지우" class="sp-photo-avatar silver" width="26" height="26">
+                      </div>
+                    </div>
+                    <div class="sp-scroll-area" id="ushome-cards-container"></div>
+                    <div class="sp-bottom-dock">
+                      <div class="sp-dock-tabs">
+                        <span class="sp-dtab on"><i class="sp-ico-pair"></i>우리</span>
+                        <span class="sp-dtab"><i class="sp-ico-frame"></i>순간</span>
+                        <span class="sp-dtab"><i class="sp-ico-dot"></i>나</span>
+                      </div>
+                      <span class="sp-dock-heart">♡</span>
+                    </div>
+                  </div>
+
+                  <div class="sp-home-indicator"></div>
+                </div>
+              </div>
+            </div>
+            <p class="sai-comp-caption"><i></i>스위치를 켜고 끄면 ‘우리 홈’ 노출 카드가 즉시 바뀝니다</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======================================================
+           FEATURE 03 · 함께 호흡 (Breathe Together — Renewed 04 · 추가기능 Flow)
+           ====================================================== -->
+      <div class="interaction-card" id="feature-breathe-card">
+        <div class="interaction-info">
+          <span class="interaction-badge" id="feat3-badge">FEATURE 03 · 함께 호흡</span>
+          <h3 id="feat3-title">멀리 떨어져 있는 밤에도,<br>실시간 심박을 보며 숨을 맞추는 시간</h3>
+          <p id="feat3-desc">
+            잠들기 전이나 긴장을 풀고 싶을 때 같은 호흡 리듬을 골라 함께 숨을 고릅니다. 들숨과 날숨 길이에 맞춰 두 원이 천천히 움직이고, 서로의 심박이 차분해지는 흐름을 나란히 확인합니다.
+          </p>
+          <ul class="feature-points-list">
+            <li class="feature-point-item">
+              <span class="feature-point-dot"></span>
+              <span id="feat3-pt1">클래식(4초·6초), 밸런스(5초·5초), 릴랙스(4초·7초) 3가지 호흡 가이드</span>
+            </li>
+            <li class="feature-point-item">
+              <span class="feature-point-dot"></span>
+              <span id="feat3-pt2">두 사람의 실시간 심박(BPM) 동기화와 호흡 완료 카드 기록</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="interaction-demo">
+          <div class="sai-comp-shell" id="comp-breathe">
+            <div class="sai-comp-tabs" role="tablist" aria-label="함께 호흡 단계 선택">
+              <button type="button" class="sai-comp-tab active" data-breathe-step="0">1. 리듬 고르기</button>
+              <button type="button" class="sai-comp-tab" data-breathe-step="1">2. 실시간 함께 호흡</button>
+              <button type="button" class="sai-comp-tab" data-breathe-step="2">3. 호흡 완료 카드</button>
+            </div>
+
+            <div class="sai-iphone-bezel">
+              <div class="sai-iphone-screen">
+                <div class="sp-stage bronze-sanctuary">
+                  <div class="sp-status-bar">
+                <span class="sp-clock">23:10</span>
+                <div class="sp-dynamic-island" id="di-breathe">
+                  <span class="sp-di-lens"></span>
+                  <span class="sp-di-wave"></span>
+                </div>
+                <div class="sp-sys-icons" aria-hidden="true">
+                  <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><rect x="0" y="6" width="2.2" height="4" rx="0.7"/><rect x="3.6" y="4.2" width="2.2" height="5.8" rx="0.7"/><rect x="7.2" y="2.2" width="2.2" height="7.8" rx="0.7"/><rect x="10.8" y="0" width="2.2" height="10" rx="0.7"/></svg>
+                  <svg width="18" height="10" viewBox="0 0 20 11" fill="none"><rect x="0.6" y="0.8" width="16.5" height="9.4" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.1"/><rect x="2.2" y="2.3" width="12.6" height="6.4" rx="1.4" fill="currentColor"/><path d="M18.4 3.8v3.4" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.3" stroke-linecap="round"/></svg>
+                </div>
+              </div>
+
+                  <!-- Step 0: Rhythm Selection -->
+                  <div class="sp-screen is-active" data-breathe-panel="0">
+                    <div class="sp-nav-row">
+                      <span class="sp-back-cir" aria-hidden="true">‹</span>
+                      <strong class="sp-nav-title">함께 호흡</strong>
+                      <span class="sp-pill-ghost">지우 접속 중</span>
+                    </div>
+                    <div class="sp-breathe-preview-orbs">
+                      <span class="sp-orb warm"></span>
+                      <span class="sp-orb cool"></span>
+                    </div>
+                    <div class="sp-glass-card">
+                      <div class="sp-card-hd">
+                        <strong>호흡 리듬 선택</strong>
+                        <span>탭하여 변경</span>
+                      </div>
+                      <div id="breathe-mode-list"></div>
+                    </div>
+                    <div class="sp-cta-bottom">
+                      <button type="button" class="sp-primary-pill" data-breathe-goto="1">이 리듬으로 함께 시작</button>
+                    </div>
+                  </div>
+
+                  <!-- Step 1: Live Synchronized Dual-Orb & Dual-PPG Breathing -->
+                  <div class="sp-screen is-off-right" data-breathe-panel="1">
+                    <div class="sp-nav-row">
+                      <button type="button" class="sp-back-cir" data-breathe-goto="0" aria-label="이전 화면">‹</button>
+                      <strong class="sp-nav-title" id="breathe-live-title">함께 호흡 · 클래식</strong>
+                      <span class="sp-pill-ghost" id="breathe-live-timer">02:48</span>
+                    </div>
+                    <div class="sp-dual-bpm-header">
+                      <div class="sp-dbh-col">
+                        <img src="/hello96/assets/app/avatar-suhyun.webp?v=20261207v30" alt="수현" class="sp-photo-avatar" width="28" height="28">
+                        <small>♥ 수현 · 나</small>
+                        <strong id="breathe-my-bpm">62</strong>
+                        <em>bpm</em>
+                      </div>
+                      <span class="sp-dbh-sep">·</span>
+                      <div class="sp-dbh-col">
+                        <img src="/hello96/assets/app/avatar-jiwoo.webp?v=20261207v30" alt="지우" class="sp-photo-avatar silver" width="28" height="28">
+                        <small>♥ 지우 · 함께</small>
+                        <strong id="breathe-partner-bpm">64</strong>
+                        <em>bpm</em>
+                      </div>
+                    </div>
+                    <div class="sp-live-aura-stage">
+                      <div class="sp-live-orb left" id="breathe-orb-left"></div>
+                      <div class="sp-live-orb right" id="breathe-orb-right"></div>
+                      <canvas id="canvas-breathe-ppg" style="width:100%;height:90px;display:block;position:relative;z-index:2;"></canvas>
+                    </div>
+                    <div class="sp-breath-guide">
+                      <p id="breathe-phase-text">편안하게 들이쉬어요 · 4초</p>
+                      <div class="sp-breath-bar"><span id="breathe-phase-bar" style="width:45%"></span></div>
+                    </div>
+                    <div class="sp-cta-bottom">
+                      <button type="button" class="sp-dark-pill" data-breathe-goto="2">호흡 마치고 기록 보기</button>
+                    </div>
+                  </div>
+
+                  <!-- Step 2: Settled Breath Keepsake Card -->
+                  <div class="sp-screen is-off-right" data-breathe-panel="2">
+                    <div class="sp-nav-row">
+                      <button type="button" class="sp-back-cir" data-breathe-goto="1" aria-label="이전 화면">‹</button>
+                      <strong class="sp-nav-title">함께한 숨</strong>
+                      <span style="width:30px"></span>
+                    </div>
+                    <div class="sp-home-greeting">
+                      <h4>차분하게 숨을 맞췄어요</h4>
+                      <p>두 사람의 심박 리듬이 안정적으로 가까워졌습니다.</p>
+                    </div>
+                    <div class="sp-keepsake-card warm">
+                      <div class="sp-kc-top">
+                        <strong class="sp-kc-brand">SAI BREATHE</strong>
+                        <span id="breathe-done-mode">클래식 · 들숨 4초 / 날숨 6초</span>
+                      </div>
+                      <svg viewBox="0 0 240 64" style="width:100%;height:64px;display:block;">
+                        <path d="M10 28 C50 18, 90 36, 130 26 C170 16, 202 32, 228 25" fill="none" stroke="#CED8E4" stroke-width="1.8"/>
+                        <path d="M10 36 C50 26, 90 44, 130 34 C170 24, 202 38, 228 31" fill="none" stroke="#EED6BA" stroke-width="2.0"/>
+                        <circle cx="228" cy="25" r="3" fill="#CED8E4"/>
+                        <circle cx="228" cy="31" r="3" fill="#EED6BA"/>
+                      </svg>
+                      <div class="sp-kc-bottom">
+                        <div><small>호흡 동조율</small><strong>94% 일치</strong></div>
+                        <div class="right"><small>평균 안정 심박</small><strong>61 · 63 bpm</strong></div>
+                      </div>
+                    </div>
+                    <div class="sp-cta-bottom">
+                      <button type="button" class="sp-primary-pill" data-breathe-goto="0">다른 리듬으로 다시 해보기</button>
+                    </div>
+                  </div>
+
+                  <div class="sp-home-indicator"></div>
+                </div>
+              </div>
+            </div>
+            <p class="sai-comp-caption"><i></i>리듬 모드를 바꾸고 실시간 들숨·날숨 동기화를 확인해보세요</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======================================================
+           FEATURE 04 · 함께하는 중 & 순간 달력 (Together Walk/Run + Keepsake + Calendar)
+           ====================================================== -->
+      <div class="interaction-card reversed" id="feature-together-card" style="margin-bottom:0;">
+        <div class="interaction-info">
+          <span class="interaction-badge" id="feat4-badge">FEATURE 04 · 함께하는 중 &amp; 순간 달력</span>
+          <h3 id="feat4-title">나란히 걸은 길과 두 사람의 심박,<br>한 장의 카드로 남는 순간 달력</h3>
+          <p id="feat4-desc">
+            산책이나 러닝, 데이트를 시작할 때 ‘함께하는 중’을 켜면 이동 경로와 걸음 수, 두 사람의 실시간 심박이 함께 기록됩니다. 만남을 마치면 공유 카드로 정리되어 둘만의 달력에 날짜별로 남습니다.
+          </p>
+          <ul class="feature-points-list">
+            <li class="feature-point-item">
+              <span class="feature-point-dot"></span>
+              <span id="feat4-pt1">실시간 심박 파형과 이동 경로 지도를 자유롭게 오가는 ‘함께하는 중’ 화면</span>
+            </li>
+            <li class="feature-point-item">
+              <span class="feature-point-dot"></span>
+              <span id="feat4-pt2">출발·도착 상세 위치 숨김 옵션과 날짜별로 다시 꺼내 보는 순간 달력</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="interaction-demo">
+          <div class="sai-comp-shell" id="comp-together">
+            <div class="sai-comp-tabs" role="tablist" aria-label="함께하는 중 단계 선택">
+              <button type="button" class="sai-comp-tab active" data-together-step="0">1. 함께하는 중</button>
+              <button type="button" class="sai-comp-tab" data-together-step="1">2. 공유 카드 설정</button>
+              <button type="button" class="sai-comp-tab" data-together-step="2">3. 순간 달력</button>
+            </div>
+
+            <div class="sai-iphone-bezel">
+              <div class="sai-iphone-screen">
+                <div class="sp-stage obsidian-night">
+                  <div class="sp-status-bar">
+                <span class="sp-clock">16:20</span>
+                <div class="sp-dynamic-island" id="di-together">
+                  <span class="sp-di-lens"></span>
+                  <span class="sp-di-wave"></span>
+                </div>
+                <div class="sp-sys-icons" aria-hidden="true">
+                  <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><rect x="0" y="6" width="2.2" height="4" rx="0.7"/><rect x="3.6" y="4.2" width="2.2" height="5.8" rx="0.7"/><rect x="7.2" y="2.2" width="2.2" height="7.8" rx="0.7"/><rect x="10.8" y="0" width="2.2" height="10" rx="0.7"/></svg>
+                  <svg width="18" height="10" viewBox="0 0 20 11" fill="none"><rect x="0.6" y="0.8" width="16.5" height="9.4" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.1"/><rect x="2.2" y="2.3" width="12.6" height="6.4" rx="1.4" fill="currentColor"/><path d="M18.4 3.8v3.4" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.3" stroke-linecap="round"/></svg>
+                </div>
+              </div>
+
+                  <!-- Step 0: Live Together Session (Segmented Control: Pulse | Route) -->
+                  <div class="sp-screen is-active" data-together-panel="0">
+                    <div class="sp-home-top">
+                      <span class="sp-live-status-pill" style="margin-top:0;"><i class="sp-rec-dot live"></i><span id="together-elapsed">01:20:14</span></span>
+                      <button type="button" class="sp-pill-ghost" id="together-preset-btn">성수 산책 ↻</button>
+                    </div>
+
+                    <!-- View A: Dual Live BPM -->
+                    <div id="together-view-pulse">
+                      <div class="sp-dual-bpm-header" style="margin:10px 0 4px;">
+                        <div class="sp-dbh-col">
+                          <img src="/hello96/assets/app/avatar-suhyun.webp?v=20261207v30" alt="수현" class="sp-photo-avatar" width="28" height="28">
+                          <small>♥ 수현 · 나</small>
+                          <strong id="together-bpm-a">74</strong>
+                          <em>실시간 bpm</em>
+                        </div>
+                        <span class="sp-dbh-sep">·</span>
+                        <div class="sp-dbh-col">
+                          <img src="/hello96/assets/app/avatar-jiwoo.webp?v=20261207v30" alt="지우" class="sp-photo-avatar silver" width="28" height="28">
+                          <small>♥ 지우 · 함께</small>
+                          <strong id="together-bpm-b">78</strong>
+                          <em>실시간 bpm</em>
+                        </div>
+                      </div>
+                      <canvas id="canvas-together-ppg" style="width:100%;height:82px;display:block;margin:6px 0;"></canvas>
+                    </div>
+
+                    <!-- View B: Architectural Route Vector Map -->
+                    <div id="together-view-route" style="display:none;">
+                      <div class="sp-pill-ghost" style="align-self:center;display:flex;justify-content:center;margin-bottom:8px;">
+                        <span>수현 <b id="together-hud-a" style="color:#EED6BA;">74</b> bpm · 지우 <b id="together-hud-b" style="color:#CED8E4;">78</b> bpm</span>
+                      </div>
+                      <svg viewBox="0 0 260 156" class="sp-vector-map">
+                        <path d="M0 34 L260 18 M0 90 L260 72 M0 140 L260 124 M54 0 L32 156 M138 0 L114 156 M218 0 L194 156" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                        <rect x="44" y="38" width="60" height="30" rx="6" fill="rgba(255,255,255,0.03)"/>
+                        <rect x="134" y="80" width="60" height="32" rx="6" fill="rgba(255,255,255,0.03)"/>
+                        <path d="M168 52 L190 20 A32 32 0 0 1 208 42 Z" fill="rgba(238,214,186,0.15)"/>
+                        <path id="together-map-path" d="M40 136 C74 118, 94 96, 122 84 C144 75, 156 64, 168 52" fill="none" stroke="#EED6BA" stroke-width="3.2" stroke-linecap="round"/>
+                        <circle cx="40" cy="136" r="4" fill="#121316" stroke="#EED6BA" stroke-width="2"/>
+                        <circle cx="168" cy="52" r="9" fill="rgba(238,214,186,0.24)"/>
+                        <circle cx="168" cy="52" r="4.5" fill="#FAF6EF"/>
+                      </svg>
+                    </div>
+
+                    <div class="sp-seg-control" role="tablist" aria-label="심박 또는 경로 보기">
+                      <span class="sp-seg-thumb" id="together-seg-thumb"></span>
+                      <button type="button" class="sp-seg-btn on" data-together-mode="pulse">심박</button>
+                      <button type="button" class="sp-seg-btn" data-together-mode="route">경로</button>
+                    </div>
+
+                    <div class="sp-metrics-trio">
+                      <div><small>이동 거리</small><strong id="together-dist">0.90 km</strong></div>
+                      <div><small>함께 걸음</small><strong id="together-steps">3,420</strong></div>
+                      <div><small>평균 심박</small><strong id="together-avg">76 bpm</strong></div>
+                    </div>
+
+                    <div class="sp-cta-bottom">
+                      <button type="button" class="sp-primary-pill" data-together-goto="1">만남 마치고 카드 남기기</button>
+                    </div>
+                  </div>
+
+                  <!-- Step 1: Keepsake Share Card Builder -->
+                  <div class="sp-screen is-off-right" data-together-panel="1">
+                    <div class="sp-nav-row">
+                      <button type="button" class="sp-back-cir" data-together-goto="0" aria-label="이전 화면">‹</button>
+                      <strong class="sp-nav-title">공유 카드 남기기</strong>
+                      <span style="width:30px"></span>
+                    </div>
+                    <div class="sp-keepsake-card dark-slate">
+                      <div class="sp-kc-top">
+                        <strong class="sp-kc-brand">SAI TOGETHER</strong>
+                        <span id="together-card-loc">2026. 12 · 성수동</span>
+                      </div>
+                      <svg viewBox="0 0 240 76" style="width:100%;height:72px;display:block;" id="together-card-svg">
+                        <path id="together-card-route" d="M38 62 C72 34, 104 32, 134 44 C162 55, 184 34, 204 18" fill="none" stroke="#F7F3EC" stroke-width="2.5" stroke-linecap="round"/>
+                        <circle id="together-card-start" cx="38" cy="62" r="4" fill="#14161B" stroke="#F7F3EC" stroke-width="2"/>
+                        <circle id="together-card-end" cx="204" cy="18" r="4.2" fill="#F7F3EC"/>
+                      </svg>
+                      <div class="sp-kc-bottom">
+                        <div><small id="together-card-memo-preview">손잡고 천천히 걸었던 저녁 산책</small><strong id="together-card-dist">0.90 km · 1시간 20분</strong></div>
+                        <div class="right" id="together-card-bpm-box"><small>서로의 평균 심박</small><strong id="together-card-bpm">74 · 78 bpm</strong></div>
+                      </div>
+                    </div>
+                    <div class="sp-chip-group" id="together-chip-group">
+                      <button type="button" class="sp-chip-btn on" data-card-opt="bpm">심박 표시</button>
+                      <button type="button" class="sp-chip-btn on" data-card-opt="route">경로 라인</button>
+                      <button type="button" class="sp-chip-btn" data-card-opt="hideLoc">출발·도착 위치 숨김</button>
+                    </div>
+                    <input type="text" id="together-memo-input" class="sp-memo-input" maxlength="36" value="손잡고 천천히 걸었던 저녁 산책" aria-label="산책 한 줄 메모" style="margin-bottom:8px;">
+                    <div class="sp-cta-bottom">
+                      <button type="button" class="sp-primary-pill" data-together-goto="2">순간 달력에 저장하기</button>
+                    </div>
+                  </div>
+
+                  <!-- Step 2: Interactive Moments Calendar -->
+                  <div class="sp-screen is-off-right" data-together-panel="2">
+                    <div class="sp-home-top">
+                      <span class="sp-date-chip">2026년 12월</span>
+                      <button type="button" class="sp-pill-ghost" data-together-goto="0">+ 새 기록</button>
+                    </div>
+                    <div class="sp-glass-card compact">
+                      <div class="sp-cal-grid" id="together-cal-grid"></div>
+                    </div>
+                    <div class="sp-glass-card compact" id="together-cal-detail" style="margin-bottom:8px;"></div>
+                    <div class="sp-bottom-dock">
+                      <div class="sp-dock-tabs">
+                        <span class="sp-dtab"><i class="sp-ico-pair"></i>우리</span>
+                        <span class="sp-dtab on"><i class="sp-ico-frame"></i>순간</span>
+                        <span class="sp-dtab"><i class="sp-ico-dot"></i>나</span>
+                      </div>
+                      <span class="sp-dock-heart">♡</span>
+                    </div>
+                  </div>
+
+                  <div class="sp-home-indicator"></div>
+                </div>
+              </div>
+            </div>
+            <p class="sai-comp-caption"><i></i>‘심박 / 경로’ 탭을 전환하고 순간 달력의 날짜를 눌러보세요</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -3474,9 +5170,9 @@
           <div class="form-group">
             <label class="form-label" id="lbl-feature">가장 기대되는 기능을 골라주세요 *</label>
             <div class="form-options-grid" id="feature-selector">
-              <button type="button" class="option-chip selected" data-feature="heartbeat_send" onclick="selectFeature(this)">심박 보내기</button>
-              <button type="button" class="option-chip" data-feature="sleep_share" onclick="selectFeature(this)">수면 공유</button>
-              <button type="button" class="option-chip" data-feature="timeline_archive" onclick="selectFeature(this)">둘만의 기록</button>
+              <button type="button" class="option-chip selected" data-feature="heartbeat_send" onclick="selectFeature(this)">이 순간 보내기</button>
+              <button type="button" class="option-chip" data-feature="sleep_share" onclick="selectFeature(this)">수면 · 선택 공유</button>
+              <button type="button" class="option-chip" data-feature="timeline_archive" onclick="selectFeature(this)">함께 호흡 · 데이트 기록</button>
             </div>
           </div>
 
@@ -3485,17 +5181,17 @@
             <div class="form-options-grid" id="color-selector" role="radiogroup" aria-labelledby="lbl-color">
               <label class="option-chip color-option">
                 <input type="radio" name="ring_color" value="rose_gold" required checked>
-                <img src="/hello96/assets/rings/rosegold-right34-thumb.webp?v=20261207v29" alt="로즈골드" class="color-option-thumb" width="48" height="48" loading="lazy" decoding="async">
+                <img src="/hello96/assets/rings/rosegold-right34-thumb.webp?v=20261207v30" alt="로즈골드" class="color-option-thumb" width="48" height="48" loading="lazy" decoding="async">
                 <span data-color-label="rose_gold">로즈골드</span>
               </label>
               <label class="option-chip color-option">
                 <input type="radio" name="ring_color" value="silver" required>
-                <img src="/hello96/assets/rings/silver-right34-thumb.webp?v=20261207v29" alt="실버" class="color-option-thumb" width="48" height="48" loading="lazy" decoding="async">
+                <img src="/hello96/assets/rings/silver-right34-thumb.webp?v=20261207v30" alt="실버" class="color-option-thumb" width="48" height="48" loading="lazy" decoding="async">
                 <span data-color-label="silver">실버</span>
               </label>
               <label class="option-chip color-option">
                 <input type="radio" name="ring_color" value="gold" required>
-                <img src="/hello96/assets/rings/gold-right34-thumb.webp?v=20261207v29" alt="골드" class="color-option-thumb" width="48" height="48" loading="lazy" decoding="async">
+                <img src="/hello96/assets/rings/gold-right34-thumb.webp?v=20261207v30" alt="골드" class="color-option-thumb" width="48" height="48" loading="lazy" decoding="async">
                 <span data-color-label="gold">골드</span>
               </label>
             </div>
@@ -3531,6 +5227,16 @@
           </div>
           <div class="faq-answer" id="faq-a1">
             네, SAI는 로즈골드, 실버, 골드 3가지 색상과 6호부터 13호까지 8가지 정밀 사이즈로 출시됩니다. 정식 결제 후 사이즈 키트를 먼저 받아보신 뒤 두 분이 각자 원하는 색상과 호수를 자유롭게 조합하실 수 있습니다.
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span id="faq-q5">내 모든 생체 데이터가 연인에게 자동으로 공개되나요?</span>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-answer" id="faq-a5">
+            아닙니다. 수면, 걸음, 심박, 생리 주기 배려 시기 알림 모두 항목별로 직접 켜고 끌 수 있습니다. 내가 켠 항목만 연인의 ‘우리 홈’에 표시되며 언제든 공유 범위를 바꿀 수 있습니다.
           </div>
         </div>
 
@@ -3645,18 +5351,18 @@
         labelKo: '로즈골드 · Rose Gold',
         labelJa: 'ローズゴールド · Rose Gold',
         images: {
-          right34: '/hello96/assets/rings/rosegold-right34.webp?v=20261207v29',
-          left34: '/hello96/assets/rings/rosegold-left34.webp?v=20261207v29',
-          front: '/hello96/assets/rings/rosegold-front.webp?v=20261207v29',
-          side: '/hello96/assets/rings/rosegold-side.webp?v=20261207v29',
-          engraved: '/hello96/assets/rings/rosegold-engraved.webp?v=20261207v29'
+          right34: '/hello96/assets/rings/rosegold-right34.webp?v=20261207v30',
+          left34: '/hello96/assets/rings/rosegold-left34.webp?v=20261207v30',
+          front: '/hello96/assets/rings/rosegold-front.webp?v=20261207v30',
+          side: '/hello96/assets/rings/rosegold-side.webp?v=20261207v30',
+          engraved: '/hello96/assets/rings/rosegold-engraved.webp?v=20261207v30'
         },
         thumbs: {
-          right34: '/hello96/assets/rings/rosegold-right34-thumb.webp?v=20261207v29',
-          left34: '/hello96/assets/rings/rosegold-left34-thumb.webp?v=20261207v29',
-          front: '/hello96/assets/rings/rosegold-front-thumb.webp?v=20261207v29',
-          side: '/hello96/assets/rings/rosegold-side-thumb.webp?v=20261207v29',
-          engraved: '/hello96/assets/rings/rosegold-engraved-thumb.webp?v=20261207v29'
+          right34: '/hello96/assets/rings/rosegold-right34-thumb.webp?v=20261207v30',
+          left34: '/hello96/assets/rings/rosegold-left34-thumb.webp?v=20261207v30',
+          front: '/hello96/assets/rings/rosegold-front-thumb.webp?v=20261207v30',
+          side: '/hello96/assets/rings/rosegold-side-thumb.webp?v=20261207v30',
+          engraved: '/hello96/assets/rings/rosegold-engraved-thumb.webp?v=20261207v30'
         }
       },
       silver: {
@@ -3664,18 +5370,18 @@
         labelKo: '실버 · Satin Silver',
         labelJa: 'シルバー · Satin Silver',
         images: {
-          right34: '/hello96/assets/rings/silver-right34.webp?v=20261207v29',
-          left34: '/hello96/assets/rings/silver-left34.webp?v=20261207v29',
-          front: '/hello96/assets/rings/silver-front.webp?v=20261207v29',
-          side: '/hello96/assets/rings/silver-side.webp?v=20261207v29',
-          engraved: '/hello96/assets/rings/silver-engraved.webp?v=20261207v29'
+          right34: '/hello96/assets/rings/silver-right34.webp?v=20261207v30',
+          left34: '/hello96/assets/rings/silver-left34.webp?v=20261207v30',
+          front: '/hello96/assets/rings/silver-front.webp?v=20261207v30',
+          side: '/hello96/assets/rings/silver-side.webp?v=20261207v30',
+          engraved: '/hello96/assets/rings/silver-engraved.webp?v=20261207v30'
         },
         thumbs: {
-          right34: '/hello96/assets/rings/silver-right34-thumb.webp?v=20261207v29',
-          left34: '/hello96/assets/rings/silver-left34-thumb.webp?v=20261207v29',
-          front: '/hello96/assets/rings/silver-front-thumb.webp?v=20261207v29',
-          side: '/hello96/assets/rings/silver-side-thumb.webp?v=20261207v29',
-          engraved: '/hello96/assets/rings/silver-engraved-thumb.webp?v=20261207v29'
+          right34: '/hello96/assets/rings/silver-right34-thumb.webp?v=20261207v30',
+          left34: '/hello96/assets/rings/silver-left34-thumb.webp?v=20261207v30',
+          front: '/hello96/assets/rings/silver-front-thumb.webp?v=20261207v30',
+          side: '/hello96/assets/rings/silver-side-thumb.webp?v=20261207v30',
+          engraved: '/hello96/assets/rings/silver-engraved-thumb.webp?v=20261207v30'
         }
       },
       gold: {
@@ -3683,18 +5389,18 @@
         labelKo: '골드 · Champagne Gold',
         labelJa: 'ゴールド · Champagne Gold',
         images: {
-          right34: '/hello96/assets/rings/gold-right34.webp?v=20261207v29',
-          left34: '/hello96/assets/rings/gold-left34.webp?v=20261207v29',
-          front: '/hello96/assets/rings/gold-front.webp?v=20261207v29',
-          side: '/hello96/assets/rings/gold-side.webp?v=20261207v29',
-          engraved: '/hello96/assets/rings/gold-engraved.webp?v=20261207v29'
+          right34: '/hello96/assets/rings/gold-right34.webp?v=20261207v30',
+          left34: '/hello96/assets/rings/gold-left34.webp?v=20261207v30',
+          front: '/hello96/assets/rings/gold-front.webp?v=20261207v30',
+          side: '/hello96/assets/rings/gold-side.webp?v=20261207v30',
+          engraved: '/hello96/assets/rings/gold-engraved.webp?v=20261207v30'
         },
         thumbs: {
-          right34: '/hello96/assets/rings/gold-right34-thumb.webp?v=20261207v29',
-          left34: '/hello96/assets/rings/gold-left34-thumb.webp?v=20261207v29',
-          front: '/hello96/assets/rings/gold-front-thumb.webp?v=20261207v29',
-          side: '/hello96/assets/rings/gold-side-thumb.webp?v=20261207v29',
-          engraved: '/hello96/assets/rings/gold-engraved-thumb.webp?v=20261207v29'
+          right34: '/hello96/assets/rings/gold-right34-thumb.webp?v=20261207v30',
+          left34: '/hello96/assets/rings/gold-left34-thumb.webp?v=20261207v30',
+          front: '/hello96/assets/rings/gold-front-thumb.webp?v=20261207v30',
+          side: '/hello96/assets/rings/gold-side-thumb.webp?v=20261207v30',
+          engraved: '/hello96/assets/rings/gold-engraved-thumb.webp?v=20261207v30'
         }
       }
     };
@@ -3759,13 +5465,14 @@
       updateStudioView(true);
     }
 
-    // App 5-Screen Showcase Data & Handlers (Optimized WebP)
+    // Latest SAI App 6-Screen Showcase Data & Handlers
     const APP_SCREENS_DATA = [
-      { file: '/hello96/assets/app/app-welcome.webp?v=20261207v29', ko: '나를 알아가는 시작', ja: '自分を知ることから' },
-      { file: '/hello96/assets/app/app-morning.webp?v=20261207v29', ko: '오늘의 나를 만나기', ja: '今日の自分に出会う' },
-      { file: '/hello96/assets/app/app-together.webp?v=20261207v29', ko: '각자의 하루, 하나의 사이', ja: 'それぞれの1日、ひとつのSAI' },
-      { file: '/hello96/assets/app/app-breathe.webp?v=20261207v29', ko: '함께, 같은 리듬으로', ja: 'ふたり、同じリズムで' },
-      { file: '/hello96/assets/app/app-steps.webp?v=20261207v29', ko: '쌓여가는 나의 걸음', ja: '積み重なる毎日の歩み' }
+      { file: '/hello96/assets/app/screen-01-us-home.webp?v=20261207v30', ko: '두 사람의 지금, 우리 홈', ja: 'ふたりの今、ホーム' },
+      { file: '/hello96/assets/app/screen-02-morning-checkin.webp?v=20261207v30', ko: '아침 수면과 기분 체크인', ja: '睡眠と朝チェックイン' },
+      { file: '/hello96/assets/app/screen-03-moment-live.webp?v=20261207v30', ko: '20초 심박, 이 순간 보내기', ja: '20秒心拍、この瞬間を送る' },
+      { file: '/hello96/assets/app/screen-04-breathe-sync.webp?v=20261207v30', ko: '리듬을 맞추는 함께 호흡', ja: 'リズムを合わせる呼吸' },
+      { file: '/hello96/assets/app/screen-05-date-together.webp?v=20261207v30', ko: '함께 걸은 길과 심박 기록', ja: '歩いた道と心拍の記録' },
+      { file: '/hello96/assets/app/screen-06-cycle-care.webp?v=20261207v30', ko: '생리 주기와 배려 시기 알림', ja: '生理周期と思いやり通知' }
     ];
     let currentAppModalIdx = null;
 
@@ -3836,99 +5543,69 @@
       {
         ko: {
           title: 'SAI 스마트 커플링,<br>반지 이젠 <span class="highlight">측정하세요.</span>',
-          sub: '단순한 커플링을 넘어,<br>서로의 심박과 수면, 컨디션까지 함께 나누는 세상에 없던 스마트 커플링',
+          sub: '단순한 커플링을 넘어,<br>서로의 심박과 수면, 컨디션까지 함께 나누는 커플 전용 스마트링',
           pill: 'A. 기준 제시 (기본)'
         },
         ja: {
           title: 'ペアリングの<br class="m-br">新しい基準、<br>指輪で測る<br class="m-br"><span class="highlight">ふたりのいま。</span>',
-          sub: '単なるペアリングを超えて、<br>お互いの心拍や睡眠、コンディションまで分かち合う、これまでにないスマートペアリング',
+          sub: '単なるペアリングを超えて、<br>お互いの心拍や睡眠、コンディションまで分かち合うカップル専用スマートリング',
           pill: 'A. 基準提示（基本）'
         }
       }
     ];
 
-    // Multilingual Translations Dictionary
     const I18N = {
       ko: {
         navCompare: '왜 스마트 커플링인가',
-        navHardware: '센서',
-        navInteractions: '둘만의 데이터 교감',
+        navHardware: '하드웨어',
+        navInteractions: '주요 기능 체험',
         navBenefits: '사전예약 혜택',
         navReserveBtn: '사전예약 20% OFF',
         heroPerksCapsule: '<span class="capsule-title"><span class="capsule-ornament" aria-hidden="true"></span><strong>사전 예약 단독 혜택</strong></span><span class="benefit-tag">반지 20% 특별 할인</span><span class="capsule-dot">•</span><span class="benefit-tag">평생 구독료 전액 면제(0원)</span>',
         heroPrimaryCta: '사전 예약하고 혜택 받기',
 
-        // Compare Section
         compareTag: 'COMPARE TO TRADITIONAL RINGS',
         compareTitle: '왜 <span style="color:var(--accent-rose)">스마트 커플링 SAI</span> 일까요?',
-        compareDesc: '시간이 지나면 서랍에 보관되는 금속 대신, 매일 서로의 건강과 마음을 돌보는 살아있는 반지를 만나보세요.',
+        compareDesc: '서랍 속에 넣어두는 반지 대신, 매일 서로의 수면과 컨디션을 살피고 순간을 기록하는 커플 전용 스마트링입니다.',
         thFeature: '구분',
         thLegacy: '일반 브랜드 커플링',
         saiUpgradeBadge: 'SMART UPGRADE',
         thSai: 'SAI 스마트 커플링',
         row1Feature: '일상의 역할',
         row1Legacy: '손가락에 끼우는 <br class="m-br">단순장식품',
-        row1Sai: '24시간 서로의 건강·수면·심박을 돌보는 케어링',
-        row3Feature: '연인의 컨디션 파악',
+        row1Sai: '24시간 수면·심박·걸음을 측정하고 둘의 일상을 잇는 스마트 커플링',
+        row3Feature: '컨디션 공유와 배려',
         row3Legacy: '직접 묻기 전까지는 <br class="m-br">알 수 없음',
-        row3Sai: '기상 시 수면 점수 및 피로도 자동 공유',
-        row4Feature: '데이트 추억 기록',
+        row3Sai: '아침 기분 체크인과 직접 고른 수면·걸음·심박 공유, 배려 시기 알림',
+        row4Feature: '마음 전달과 공동 기록',
         row4Legacy: '기록 불가 <br class="m-br">(사진에만 의존)',
-        row4Sai: '두 손 잡은 설렘의 순간, 심박수 그래프 자동 기록',
-        calloutTitle: '"이제 예쁜 것만으로는 <br class="m-br">부족합니다."',
-        calloutDesc: '2030 스마트 커플들이 SAI를 선택하는 이유: 매일 착용하는 반지 하나로 서로의 건강을 살피고 둘만의 유대감을 더욱 깊게 만듭니다.',
+        row4Sai: '20초 실시간 심박 ‘이 순간 보내기’, ‘함께 호흡’, 데이트 경로·심박 달력 기록',
 
-        // Hardware Bento
         hwTag: 'PRECISION ENGINEERING',
-        hwTitle: '놀랍도록 가볍고, <br class="m-br">영원히 견고하게.',
-        hwDesc: '손가락에 낀 것을 잊을 만큼 가벼운 2.7g. 24시간 샤워할 때도, 잠들 때도 완벽한 편안함을 선사합니다.',
+        hwTitle: '하루 종일 편하게 끼는 <br class="m-br">2.7g 티타늄 스마트링.',
+        hwDesc: '7.5mm 플랫 브러시드 밴드 안쪽에 정밀 광학 센서를 매끄럽게 수납해 잠들 때나 손을 씻을 때도 이물감 없이 편안합니다.',
         bento1Title: '하루 종일, 가볍게',
         bento1Desc: '단 2.7g의 가벼움. 일상부터 잠드는 순간까지 편안하게 함께합니다.',
         bento2Title: '일상 속에서도 안심',
-        bento2Desc: '손을 씻거나 비를 맞아도 걱정 없이. 매일의 순간을 함께합니다.',
+        bento2Desc: '5ATM 방수 설계로 손을 씻거나 샤워할 때도 그대로 착용할 수 있습니다.',
         bento3Title: '오래도록 이어지는 연결',
         bento3Unit: 'DAYS',
-        bento3Desc: '한 번 충전으로 최대 7일. 소중한 사람과의 연결을 더 오래 이어갑니다.',
-        studioHeading: '영원히 변치 않는 3가지 브러시드 피니시',
-        studioSubdesc: '원하는 컬러를 선택하고 좌우 슬라이드 또는 각도별 썸네일을 탭하여 실제 SAI 스마트링의 마감과 내부 생체 센서 구조를 확인해보세요.',
+        bento3Desc: '한 번 충전으로 최대 7일. 매일 충전할 번거로움 없이 착용합니다.',
+        studioHeading: '3가지 플랫 브러시드 피니시',
+        studioSubdesc: '원하는 컬러와 각도별 썸네일을 눌러 실제 SAI 스마트링의 헤어라인 마감과 내부 광학 센서 구조를 확인해보세요.',
         angleBtn1: '3/4 측면 뷰',
         angleBtn2: '이너 센서 뷰',
         angleBtn3: '정면 서클 뷰',
         angleBtn4: '슬림 밴드 뷰',
         angleBtn5: '디테일 뷰',
         finishNameRg: '로즈골드',
-        finishSubRg: '웜 로즈골드 브러시드',
         finishNameSv: '실버',
-        finishSubSv: '퓨어 실버 브러시드',
         finishNameGd: '골드',
-        finishSubGd: '18K 샴페인 골드 브러시드',
-        sizeGuideTitle: '📏 전 사이즈 지원 (6호 ~ 13호)',
-        sizeKitTag: '사이즈 키트 지원',
-        sizeGuideDesc: '반지 호수를 몰라도 걱정하지 마세요. 정식 주문 시 집에서 정확히 측정할 수 있는 <strong>사이즈 키트</strong>를 먼저 보내드리며, 커플 세트도 두 분이 각자 다른 컬러와 호수를 자유롭게 선택할 수 있습니다.',
 
-        // Interactions
-        interactTag: 'COUPLE DATA INTERACTION',
-        interactTitle: '혼자 보는 스마트링이 <br class="m-br">아닙니다.<br><span style="color:var(--accent-rose)">둘이기에 비로소 <br class="m-br">완성되는 교감.</span>',
-        interactDesc: '스마트워치처럼 혼자 숫자만 들여다보지 마세요. SAI는 반지를 통해 서로의 컨디션을 살피고 따뜻한 온도를 나눕니다.',
-        feat1Badge: 'INTERACTION 01 · MORNING SYNC',
-        feat1Title: '눈뜨자마자 닿는<br>너의 수면과 오늘 컨디션',
-        feat1Desc: '"잘 잤어?" 매번 물어보지 않아도, 아침에 눈을 뜨면 연인이 지난밤 얼마나 깊이 잤는지, 오늘의 에너지 레벨은 어떤지 반지가 먼저 알려줍니다.',
+        interactTag: 'INTERACTIVE APP EXPERIENCE',
+        interactTitle: '혼자 보는 스마트링이 아닙니다.<br><span style="color:var(--accent-rose)">실제 앱 화면으로 직접 체험해보세요.</span>',
+        interactDesc: '화면 속 항목과 스위치, 버튼을 직접 눌러 SAI 앱의 핵심 기능을 그대로 경험해볼 수 있습니다.',
 
-        feat2Badge: 'INTERACTION 02 · LIVE PULSE',
-        feat2Title: '말 대신 전하는 마음,<br>지금 내 심장 박동을 <br class="m-br">공유하는 순간',
-        feat2Desc: '서로 떨어져 있을 때나 문득 보고 싶은 순간, 반지가 측정한 최근 20초간의 실시간 심박(BPM) 변화와 짧은 한마디를 연인의 앱으로 바로 전송해보세요.',
-        feat2Pt1: '최근 20초간의 실시간 심박 흐름(BPM 그래프)과 메시지를 함께 전송',
-        feat2Pt2: '멀리 떨어져 있어도 연인의 앱 알림으로 즉시 전해지는 지금 이 순간의 두근거림',
-        touchHintText: '위 반지를 탭하여 실시간 심박과 마음을 전송해보세요',
-        hapticWaiting: '74 BPM 실시간 심박 측정 중',
-
-        feat3Badge: 'INTERACTION 03 · DATE RHYTHM',
-        feat3Title: '우리가 처음 손잡았던 순간,<br>심박수까지 기억하는 달력',
-        feat3Desc: '데이트 도중 둘만의 특별한 설렘이 찾아올 때, SAI가 두 사람의 동시 심박 피크를 포착하여 둘만의 캘린더에 사진과 함께 아카이빙합니다.',
-        feat3Pt1: '영화관, 노을 앞, 여행지에서 함께 뛴 심박 타임라인 기록',
-        feat3Pt2: '기념일마다 돌아보는 둘만의 특별한 생체 리듬 다이어리',
-
-        // Perks
         perksTag: 'EXCLUSIVE LAUNCH PRIVILEGES',
         perksTitle: '사전 예약 시 드리는 혜택',
         perksDesc: '정식 런칭 후 유료화되는 모든 구독 혜택을 사전 예약 고객님께만 평생 무료로 제공합니다.',
@@ -3941,119 +5618,88 @@
         perk2Val: '₩0 / 평생',
         perk2Desc: '정식 출시 후 유료로 제공되는 커플 생체 데이터 분석 구독료를 평생 무료로 이용하세요.',
 
-        // Form
         formTitle: 'SAI 얼리버드 사전 예약',
-        formDesc: '이메일 등록하면 20% 할인권과 평생 무료 구독권이 제공 됩니다.',
+        formDesc: '이메일을 등록하시면 20% 할인권과 평생 무료 구독권이 제공됩니다.',
         lblEmail: '이메일 주소 *',
         lblAge: '연령대를 선택해주세요 *',
         age35Plus: '35세 이상',
         lblFeature: '가장 기대되는 기능을 골라주세요 *',
-        lblColor: '어떤 색상의 반지를 선호하시나요? (3종 라인업) *',
+        lblColor: '선호하는 반지 색상을 골라주세요 (3종 라인업) *',
         colors: { gold: '골드', silver: '실버', rose_gold: '로즈골드' },
         submitBtnText: '20% 할인 & 평생 구독료<br class="btn-br"> 무료 신청하기',
         formNote: '* 이메일은 출시 소식·혜택 안내에, 성별·연령·선호 응답은 사전예약 수요 분석에 사용됩니다.',
 
-        // FAQ
         faqTitle: '자주 묻는 질문',
         faqQ1: '반지 색상과 사이즈는 어떻게 선택하나요? 커플끼리 다른 색상을 골라도 되나요?',
-        faqA1: '네, SAI는 로즈골드, 실버, 골드 3가지 색상과 6호부터 13호까지 8가지 정밀 사이즈로 출시됩니다. 정식 결제 후 사이즈 키트를 먼저 받아보신 뒤 두 분이 각자 원하는 색상과 호수를 자유롭게 조합하실 수 있습니다.',
+        faqA1: '네, 로즈골드·실버·골드 3가지 색상과 6호부터 13호까지 8가지 사이즈로 출시됩니다. 정식 주문 시 사이즈 키트를 먼저 받아보신 뒤 두 분이 각자 원하는 색상과 호수를 자유롭게 고를 수 있습니다.',
+        faqQ5: '내 모든 생체 데이터가 연인에게 자동으로 공개되나요?',
+        faqA5: '아닙니다. 수면, 걸음, 심박, 생리 주기 배려 시기 알림 모두 항목별로 직접 켜고 끌 수 있습니다. 내가 켠 항목만 연인의 ‘우리 홈’에 표시되며 언제든 공유 범위를 바꿀 수 있습니다.',
         faqQ2: '일상에서 손을 씻거나 샤워할 때 착용해도 괜찮나요?',
-        faqA2: '네, SAI는 5ATM 생활 방수 등급을 갖추고 있어 손을 씻거나 비를 맞는 일상적인 상황은 물론, 가벼운 샤워 시에도 반지를 빼지 않고 안심하고 착용하실 수 있습니다.',
+        faqA2: '네, 5ATM 방수 등급을 갖추고 있어 손 씻기, 비, 샤워 시에도 반지를 빼지 않고 그대로 착용하실 수 있습니다.',
         faqQ3: '아이폰과 갤럭시(안드로이드) 사용자끼리도 연동되나요?',
-        faqA3: '네, iOS와 Android 모두 완벽하게 지원합니다. 한 분이 아이폰을 쓰시고 다른 한 분이 갤럭시를 쓰셔도 실시간 심박 전송과 수면 컨디션 공유가 아무런 지연 없이 실시간으로 작동합니다.',
-        faqQ4: '\'평생 구독료 면제\'는 정말 추가 비용이 없나요?',
-        faqA4: '정식 출시 후 데이터 분석 멤버십은 유료로 운영되지만, 사전 예약 기간에 등록하신 고객님께는 평생 무료(월 0원)로 제공됩니다.',
+        faqA3: '네, iOS와 Android 모두 지원합니다. 서로 다른 기기를 사용해도 ‘이 순간 보내기’, ‘함께 호흡’, ‘우리 홈’, ‘순간 달력’의 모든 기능이 동일하게 작동합니다.',
+        faqQ4: '‘평생 구독료 면제’는 정말 추가 비용이 없나요?',
+        faqA4: '정식 출시 후 앱 데이터 분석 멤버십은 유료로 운영되지만, 사전 예약 기간에 등록하신 고객님께는 평생 무료(월 0원)로 제공됩니다.',
 
-        // Modal
         modalSuccessTitle: '사전 예약이 완료되었습니다!',
-        modalSuccessDesc: '스마트 커플링 SAI 20% 특별 할인권과 평생 구독료 면제 혜택이 안전하게 등록되었습니다.<br><br>출시 일정을 등록하신 이메일로 가장 먼저 전해드릴게요.',
+        modalSuccessDesc: '스마트 커플링 SAI 20% 특별 할인권과 평생 구독료 면제 혜택이 안전하게 등록되었습니다.<br><br>출시 일정을 등록하신 이메일로 가장 먼저 안내해드릴게요.',
         modalOkBtn: '확인',
 
-        // Floating
         mFloatTitle: 'SAI 얼리버드 예약',
         mFloatDesc: '20% 할인 (27.9만~) + 평생 구독 0원',
         mFloatBtn: '사전예약'
       },
       ja: {
         navCompare: 'なぜスマート指輪なのか',
-        navHardware: 'センサー',
-        navInteractions: 'ふたりのデータ連携',
+        navHardware: 'ハードウェア',
+        navInteractions: 'アプリ機能体験',
         navBenefits: '事前登録特典',
         navReserveBtn: '事前登録 20%割引',
         heroPerksCapsule: '<span class="capsule-title"><span class="capsule-ornament" aria-hidden="true"></span><strong>事前登録限定特典</strong></span><span class="benefit-tag">指輪20%特別割引</span><span class="capsule-dot">•</span><span class="benefit-tag">生涯サブスク完全無料(0円)</span>',
         heroPrimaryCta: '事前登録して特典を受け取る',
 
-        // Compare Section
-        compareTag: '従来の指輪との比較',
+        compareTag: 'COMPARE TO TRADITIONAL RINGS',
         compareTitle: 'なぜ <span style="color:var(--accent-rose)">スマートペアリング SAI</span> なのか？',
-        compareDesc: '時間が経てば引き出しに眠ってしまう金属ではなく、毎日お互いの健康と心を寄り添って守る生きた指輪に出会ってください。',
+        compareDesc: '引き出しに眠る指輪ではなく、毎日お互いの睡眠や体調を気遣い、瞬間を記録するカップル専用スマートリングです。',
         thFeature: '項目',
         thLegacy: '一般的なブランド指輪',
-        saiUpgradeBadge: 'スマート進化',
+        saiUpgradeBadge: 'SMART UPGRADE',
         thSai: 'SAI スマートペアリング',
         row1Feature: '日常の役割',
         row1Legacy: '指にはめるだけの単なる装飾品',
-        row1Sai: '24時間お互いの健康・睡眠・心拍を見守るケアリング',
-        row3Feature: '恋人の体調の把握',
+        row1Sai: '24時間睡眠・心拍・歩数を計測し日常をつなぐスマートペアリング',
+        row3Feature: '体調共有と思いやり',
         row3Legacy: '直接聞くまでわからない',
-        row3Sai: '起床時に睡眠スコアと疲労度を自動共有',
-        row4Feature: 'デートの思い出記録',
+        row3Sai: '朝の気分チェックインと選んだ項目（睡眠・歩数・心拍・配慮時期）の共有',
+        row4Feature: '想いの伝達と共同記録',
         row4Legacy: '記録不可（写真だけに依存）',
-        row4Sai: '手をつないだ時の高鳴る心拍グラフを自動保存',
-        calloutTitle: '「もう、見た目がおしゃれなだけでは<br class="m-br">物足りない。」',
-        calloutDesc: '20〜30代カップルがSAIを選ぶ理由：毎日つける指輪ひとつで互いの健康を見守り、ふたりの絆をより深くします。',
+        row4Sai: '20秒リアルタイム心拍送信・一緒に呼吸・デート経路カレンダー記録',
 
-        // Hardware Bento
-        hwTag: '超精密エンジニアリング',
-        hwTitle: '驚くほど軽く、<br class="m-br">どこまでも強固。',
-        hwDesc: '着けていることを忘れるわずか2.7g。24時間シャワーの時も、就寝時も究極の快適さをお届けします。',
+        hwTag: 'PRECISION ENGINEERING',
+        hwTitle: '一日中快適に着けられる<br class="m-br">2.7g チタン製スマートリング。',
+        hwDesc: '7.5mmフラットブラッシュドバンドの内側に精密光学センサーを収め、就寝時も手洗い時も違和感なく快適です。',
         bento1Title: '一日中、軽やかに',
         bento1Desc: 'わずか2.7gの軽さ。日常から眠りにつく瞬間まで心地よく寄り添います。',
         bento2Title: '日常の中でも安心',
-        bento2Desc: '手を洗うときや雨に濡れても安心。毎日の瞬間をともに過ごせます。',
+        bento2Desc: '5ATM防水設計で手洗いやシャワーの際もそのまま着用できます。',
         bento3Title: '長く続くつながり',
         bento3Unit: 'DAYS',
-        bento3Desc: '1回の充電で最大7日間。大切な人とのつながりをより長く保ちます。',
-        studioHeading: '色褪せない3つのブラッシュド仕上げ',
-        studioSubdesc: 'カラーを選び、左右のスライドまたはアングル別サムネイルをタップして、SAIスマートリングの質感と内部センサー構造をご確認ください。',
+        bento3Desc: '1回の充電で最大7日間。毎日の充電の手間なく使えます。',
+        studioHeading: '3つのフラットブラッシュド仕上げ',
+        studioSubdesc: 'カラーとアングル別サムネイルをタップして、SAIスマートリングの質感と内部センサー構造をご確認ください。',
         angleBtn1: '3/4 サイド',
         angleBtn2: '内部センサー',
         angleBtn3: '正面サークル',
         angleBtn4: 'スリムバンド',
         angleBtn5: 'ディテール',
         finishNameRg: 'ローズゴールド',
-        finishSubRg: 'ウォームローズ ブラッシュド',
         finishNameSv: 'シルバー',
-        finishSubSv: 'ピュアシルバー ブラッシュド',
         finishNameGd: 'ゴールド',
-        finishSubGd: 'シャンパンゴールド ブラッシュド',
-        sizeGuideTitle: '📏 全サイズ対応（6号 〜 13号）',
-        sizeKitTag: 'サイズキット対応',
-        sizeGuideDesc: '指輪のサイズが分からなくてもご安心ください。正式注文時にご自宅で正確に測れる<strong>サイズ測定キット</strong>を先にお届けし、ペアセットでもおふたりそれぞれ別のカラー・号数を自由に選べます。',
 
-        // Interactions
-        interactTag: 'ふたりのデータ連携',
-        interactTitle: 'ひとりで見るスマートリングでは<br class="m-br">ありません。<br><span style="color:var(--accent-rose)">ふたりだからこそ<br class="m-br">完成する温もり。</span>',
-        interactDesc: 'スマートウォッチのようにひとりで数字を眺めるだけではありません。SAIは指輪を通してお互いのコンディションを気遣い合えます。',
-        feat1Badge: 'インタラクション 01 · モーニング同期',
-        feat1Title: '目覚めた瞬間に届く<br>あの人の睡眠と<br class="m-br">今日の体調',
-        feat1Desc: '「よく眠れた？」と聞かなくても、朝起きた時にパートナーがどれだけぐっすり眠れたか、今日のエネルギー状態を指輪がそっと教えてくれます。',
+        interactTag: 'INTERACTIVE APP EXPERIENCE',
+        interactTitle: 'ひとりで見るスマートリングではありません。<br><span style="color:var(--accent-rose)">実際のアプリ画面で体験してみてください。</span>',
+        interactDesc: '画面内の項目やスイッチ、ボタンを直接タップしてSAIアプリの主要機能を体験できます。',
 
-        feat2Badge: 'インタラクション 02 · リアルタイム鼓動',
-        feat2Title: '言葉の代わりに届ける想い、<br>いまの鼓動を<br class="m-br">分かち合う瞬間',
-        feat2Desc: '離れている時やふと会いたくなった瞬間、リングが計測した直近20秒間のリアルタイム心拍（BPM）の変化と短いメッセージをパートナーのアプリへすぐに届けられます。',
-        feat2Pt1: '直近20秒間のリアルタイム心拍グラフ（BPM）とメッセージを一緒に送信',
-        feat2Pt2: '遠く離れていてもパートナーのアプリ通知へ即座に届く今のときめき',
-        touchHintText: '上の指輪をタップしてリアルタイム心拍と想いを送ってみてください',
-        hapticWaiting: '74 BPM リアルタイム心拍計測中',
-
-        feat3Badge: 'インタラクション 03 · デートの思い出記録',
-        feat3Title: 'ふたりが初めて<br class="m-br">手をつないだ瞬間、<br>ドキドキした鼓動まで<br class="m-br">覚えているカレンダー',
-        feat3Desc: 'デート中に特別なときめきが訪れた時、SAIがふたりの同時心拍ピークを検知し、ふたりのカレンダーに写真と一緒に保存します。',
-        feat3Pt1: '映画館、夕日の前、旅行先で一緒に高鳴った心拍タイムライン',
-        feat3Pt2: '記念日ごとに振り返るふたりだけのバイオリズムダイアリー',
-
-        // Perks
         perksTag: '事前登録限定特典',
         perksTitle: '事前登録の特典',
         perksDesc: '正式リリース後は有料となるすべてのサブスクリプション特典を、事前登録のお客様限定で生涯無料で提供いたします。',
@@ -4066,35 +5712,33 @@
         perk2Val: '¥0 / 生涯',
         perk2Desc: '正式発売後は有料となるカップルデータ分析のサブスクを生涯無料でご利用いただけます。',
 
-        // Form
         formTitle: 'SAI アーリーバード事前登録',
         formDesc: 'メールアドレスを登録すると、20%割引券と生涯無料サブスク権が提供されます。',
         lblEmail: 'メールアドレス *',
         lblAge: '年齢層を選択してください *',
         age35Plus: '35歳以上',
         lblFeature: '最も期待する機能を選択してください *',
-        lblColor: 'どの色のリングがお好みですか？（3種ラインナップ） *',
+        lblColor: 'ご希望のリングカラーを選択してください（3種ラインナップ） *',
         colors: { gold: 'ゴールド', silver: 'シルバー', rose_gold: 'ローズゴールド' },
         submitBtnText: '20%割引＆生涯サブスク無料を<br class="btn-br">申し込む',
         formNote: '※ メールアドレスは発売・特典のご案内に、性別・年齢・希望の回答は事前登録の需要分析に使用します。',
 
-        // FAQ
         faqTitle: 'よくあるご質問',
         faqQ1: 'リングの色とサイズはどのように選びますか？ペアで別々の色を選べますか？',
-        faqA1: 'はい、SAIはローズゴールド、シルバー、ゴールドの3色と、6号から13号までの8サイズで展開されます。サイズキットを先にお受け取りいただいた後、おふたりそれぞれご希望の色とサイズを自由に組み合わせることができます。',
+        faqA1: 'はい、ローズゴールド、シルバー、ゴールドの3色と6号〜13号の8サイズで展開されます。サイズキットを先にお受け取り後、それぞれご希望の色と号数を自由に選べます。',
+        faqQ5: 'すべての生体データがパートナーに自動公開されますか？',
+        faqA5: 'いいえ。睡眠・歩数・心拍・配慮時期の通知はすべて項目ごとにオン・オフを設定でき、オンにした項目のみ相手のホームに表示されます。',
         faqQ2: '日常で手を洗ったりシャワーを浴びる時に着けていても大丈夫ですか？',
-        faqA2: 'はい、SAIは5ATM生活防水規格を備えており、手洗いや雨に濡れる日常のシーンはもちろん、軽いシャワーの際も指輪を外すことなく安心してご着用いただけます。',
+        faqA2: 'はい、5ATM防水規格を備えており、手洗いや雨、シャワーの際も外さずに安心してご着用いただけます。',
         faqQ3: 'iPhoneとAndroid（Galaxyなど）の間でも連動しますか？',
-        faqA3: 'はい、iOSとAndroidの両方に完全対応しています。一方がiPhone、もう一方がAndroidをお使いの場合でも、リアルタイム心拍送信や睡眠データ共有がタイムラグなく正常に動作します。',
+        faqA3: 'はい、iOSとAndroidの両方に対応しており、異なるOS同士でもすべての機能がリアルタイムに連動します。',
         faqQ4: '「生涯サブスク無料」は本当にずっと追加費用なしですか？',
-        faqA4: 'データ分析メンバーシップは正式発売後に有料となりますが、事前登録期間中にご登録いただいたお客様には生涯無料（月額0円）で提供いたします。',
+        faqA4: '正式発売後は有料メンバーシップとなりますが、事前登録期間中にご登録いただいたお客様には生涯無料（月額0円）で提供いたします。',
 
-        // Modal
         modalSuccessTitle: '事前登録が完了しました！',
-        modalSuccessDesc: 'スマートペアリングSAI 20%特別割引権と生涯サブスク無料特典が正常に登録されました。<br><br>発売スケジュールを、ご登録いただいたメールアドレスへいち早くお届けします。',
+        modalSuccessDesc: 'スマートペアリングSAI 20%特別割引権と生涯サブスク無料特典が正常に登録されました。<br><br>発売スケジュールをご登録のメールアドレスへいち早くお届けします。',
         modalOkBtn: '確認',
 
-        // Floating
         mFloatTitle: 'SAI アーリーバード登録',
         mFloatDesc: '20%割引 ＋ 生涯サブスク0円',
         mFloatBtn: '事前登録'
@@ -4143,13 +5787,11 @@
       const pCta = document.getElementById('hero-primary-cta');
       if (pCta && pCta.firstElementChild) pCta.firstElementChild.textContent = dict.heroPrimaryCta;
 
-      // App 5-screen captions
       APP_SCREENS_DATA.forEach((item, idx) => {
         setText('app-cap-' + idx, lang === 'ja' ? item.ja : item.ko);
       });
       updateAppModalView();
 
-      // Compare
       setText('compare-tag', dict.compareTag);
       setHtml('compare-title', dict.compareTitle);
       setText('compare-desc', dict.compareDesc);
@@ -4166,10 +5808,7 @@
       setText('row4-feature', dict.row4Feature);
       setHtml('row4-legacy', dict.row4Legacy);
       setText('row4-sai', dict.row4Sai);
-      setHtml('callout-title', dict.calloutTitle);
-      setText('callout-desc', dict.calloutDesc);
 
-      // Hardware
       setText('hw-tag', dict.hwTag);
       setHtml('hw-title', dict.hwTitle);
       setText('hw-desc', dict.hwDesc);
@@ -4188,43 +5827,14 @@
       setText('angle-btn-4', dict.angleBtn4);
       setText('angle-btn-5', dict.angleBtn5);
       setText('finish-name-rg', dict.finishNameRg);
-      setText('finish-sub-rg', dict.finishSubRg);
       setText('finish-name-sv', dict.finishNameSv);
-      setText('finish-sub-sv', dict.finishSubSv);
       setText('finish-name-gd', dict.finishNameGd);
-      setText('finish-sub-gd', dict.finishSubGd);
-      setText('size-guide-title', dict.sizeGuideTitle);
-      setText('size-kit-tag', dict.sizeKitTag);
-      setHtml('size-guide-desc', dict.sizeGuideDesc);
-      const sizeSuffix = lang === 'ja' ? '号' : '호';
-      document.querySelectorAll('.size-num-pill').forEach((el, i) => {
-        el.textContent = (6 + i) + sizeSuffix;
-      });
       updateStudioView(false);
 
-      // Interactions
       setText('interact-tag', dict.interactTag);
       setHtml('interact-title', dict.interactTitle);
       setText('interact-desc', dict.interactDesc);
-      setText('feat1-badge', dict.feat1Badge);
-      setHtml('feat1-title', dict.feat1Title);
-      setText('feat1-desc', dict.feat1Desc);
 
-      setText('feat2-badge', dict.feat2Badge);
-      setHtml('feat2-title', dict.feat2Title);
-      setText('feat2-desc', dict.feat2Desc);
-      setText('feat2-pt1', dict.feat2Pt1);
-      setText('feat2-pt2', dict.feat2Pt2);
-      setText('touch-hint-text', dict.touchHintText);
-      setHtml('haptic-msg', '<span>' + dict.hapticWaiting + '</span>');
-
-      setText('feat3-badge', dict.feat3Badge);
-      setHtml('feat3-title', dict.feat3Title);
-      setText('feat3-desc', dict.feat3Desc);
-      setText('feat3-pt1', dict.feat3Pt1);
-      setText('feat3-pt2', dict.feat3Pt2);
-
-      // Perks
       setText('perks-tag', dict.perksTag);
       setHtml('perks-title', dict.perksTitle);
       setText('perks-desc', dict.perksDesc);
@@ -4237,7 +5847,6 @@
       setText('perk2-val', dict.perk2Val);
       setText('perk2-desc', dict.perk2Desc);
 
-      // Form
       setText('form-title', dict.formTitle);
       setText('form-desc', dict.formDesc);
       setText('lbl-email', dict.lblEmail);
@@ -4253,15 +5862,20 @@
           el.textContent = dict.colors[el.dataset.colorLabel];
         }
       });
-      const featureLabels = lang === 'ja' ? ['心拍を送る', '睡眠の共有', 'ふたりの記録'] : ['심박 보내기', '수면 공유', '둘만의 기록'];
-      document.querySelectorAll('#feature-selector .option-chip').forEach((el, i) => { el.textContent = featureLabels[i]; });
+      const featureLabels = lang === 'ja'
+        ? ['この瞬間を送る', '睡眠・選択共有', '一緒に呼吸・デート記録']
+        : ['이 순간 보내기', '수면 · 선택 공유', '함께 호흡 · 데이트 기록'];
+      document.querySelectorAll('#feature-selector .option-chip').forEach((el, i) => {
+        if (featureLabels[i]) el.textContent = featureLabels[i];
+      });
       setHtml('submit-btn-text', dict.submitBtnText);
       setText('form-note', dict.formNote);
 
-      // FAQ
       setText('faq-title', dict.faqTitle);
       setText('faq-q1', dict.faqQ1);
       setText('faq-a1', dict.faqA1);
+      setText('faq-q5', dict.faqQ5);
+      setText('faq-a5', dict.faqA5);
       setText('faq-q2', dict.faqQ2);
       setText('faq-a2', dict.faqA2);
       setText('faq-q3', dict.faqQ3);
@@ -4269,7 +5883,6 @@
       setText('faq-q4', dict.faqQ4);
       setText('faq-a4', dict.faqA4);
 
-      // Modal & Floating
       setText('modal-success-title', dict.modalSuccessTitle);
       setHtml('modal-success-desc', dict.modalSuccessDesc);
       setText('modal-ok-btn', dict.modalOkBtn);
@@ -4277,8 +5890,6 @@
       setText('m-float-desc', dict.mFloatDesc);
       setText('m-float-btn', dict.mFloatBtn);
 
-      window.renderMorning?.();
-      window.renderDateDemo?.();
       updateHeadlineDisplay();
     }
 
@@ -4358,7 +5969,7 @@
         ring_color: document.querySelector('[name=ring_color]:checked').value,
         feature: selectedFeatureGroup,
         features: [selectedFeatureGroup],
-        feature_label: selectedFeatureGroup === 'heartbeat_send' ? '실시간 심박 전송' : selectedFeatureGroup === 'sleep_share' ? '수면 & 컨디션 공유' : '둘만의 데이트 심박 캘린더',
+        feature_label: selectedFeatureGroup === 'heartbeat_send' ? '이 순간 보내기 (20초 심박)' : selectedFeatureGroup === 'sleep_share' ? '우리 홈 · 수면 및 선택 공유' : '함께 호흡 · 데이트 순간 달력',
         feature_labels: [selectedFeatureGroup],
         language: currentLang,
         locale: currentLang,
@@ -4535,202 +6146,655 @@
   </script>
   <script>
     /* =========================================================================
-       INTERACTION 01: FIGMA-TONED MORNING SYNC MODULE
-       Preserves 100% of original data, share -> receive -> confirm -> reset flow,
-       while replacing anime cartoon art with Latest SAI Figma Morning Check-in UI.
+       SAI APP INTERACTIVE COMPONENT ENGINE (v30)
+       4 Real Interactive iOS App Components:
+       01 · 이 순간 보내기 (#comp-moment)
+       02 · 우리 홈 & 선택 공유 (#comp-ushome)
+       03 · 함께 호흡 (#comp-breathe)
+       04 · 함께하는 중 & 순간 달력 (#comp-together)
        ========================================================================= */
     (() => {
-      const root = document.getElementById('morning-demo');
-      if (!root) return;
-      let sent = null, mood = 'okay', active = 'sumin', sending = false, transferTimer = null, tabInteracted = false;
+      const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-      const data = {
-        sumin: { sleep: 462, score: 86, hrv: 42, oxygen: 98, total: 84, photo: '/hello99/assets/maison-look-01-morning.webp?v=20261207v29', ringColor: '#DFB899', barColor: '#B69178' },
-        jiwoo: { sleep: 372, score: 72, hrv: 36, oxygen: 97, total: 76, photo: '/hello99/assets/maison-pdp-comfort.webp?v=20261207v29', ringColor: '#BAC6D4', barColor: '#7C8898' }
-      };
-      const mobile = matchMedia('(max-width:700px)');
-      const t = (ko, ja) => document.documentElement.lang === 'ja' ? ja : ko;
-      const moods = {
-        low:  { dot: '#8E9AA8', ko: '피곤해', ja: '疲れ気味' },
-        okay: { dot: '#C9A88E', ko: '보통',   ja: '普通' },
-        good: { dot: '#DFB899', ko: '개운해', ja: 'すっきり' }
-      };
-
-      function moodPicker() {
-        return `<fieldset class="morning-moods"><legend class="morning-moods-legend"><span>${t('오늘 내 아침 기분은?', '今朝の自分の気分は？')}</span><span class="morning-mood-hint">${t('기분을 눌러 변경할 수 있어요', 'タップして気分を選び直せます')}</span></legend><div class="morning-mood-options">${Object.entries(moods).map(([key, v]) => `<button type="button" data-morning="mood" data-mood="${key}" aria-pressed="${mood === key}" ${sent ? 'disabled' : ''}><span class="morning-mood-dot" style="background:${v.dot}" aria-hidden="true"></span><strong>${t(v.ko, v.ja)}</strong></button>`).join('')}</div></fieldset>`;
+      // Physiological PPG Waveform Sample (Systolic Peak + Dicrotic Notch)
+      function ppgSample(phase) {
+        const u = phase - Math.floor(phase);
+        const sys = Math.exp(-Math.pow((u - 0.22) / 0.082, 2));
+        const dic = 0.34 * Math.exp(-Math.pow((u - 0.44) / 0.105, 2));
+        const base = -0.20 * Math.sin(u * Math.PI * 2);
+        return sys + dic + base - 0.23;
       }
 
-      function receivedMood(key) {
-        const v = moods[key];
-        return `<div class="morning-shared-mood"><span class="morning-ring-monogram" aria-hidden="true">${t('수', 'ユ')}</span><div><small>${t('수민이 전한 오늘의 기분', 'ユイが伝えた今朝の気分')}</small><strong>${t(v.ko, v.ja)}</strong></div></div>`;
-      }
+      function drawPpgFrame(cvs, t, opts) {
+        if (!cvs) return;
+        const dpr = Math.min(window.devicePixelRatio || 2, 3);
+        const cw = cvs.clientWidth || 290;
+        const ch = cvs.clientHeight || 88;
+        if (cvs.width !== Math.round(cw * dpr) || cvs.height !== Math.round(ch * dpr)) {
+          cvs.width = Math.round(cw * dpr);
+          cvs.height = Math.round(ch * dpr);
+        }
+        const ctx = cvs.getContext('2d');
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, cw, ch);
 
-      function metrics(v, barColor) {
-        return `<div class="morning-chart" style="--bar-color:${barColor || '#B69178'}" role="group" aria-label="${t('수면과 신체 기록', '睡眠とからだの記録')}">${[
-          [t('수면 시간', '睡眠時間'), `${Math.floor(v.sleep / 60)}<small>${t('시간', '時間')} ${v.sleep % 60}${t('분', '分')}</small>`, v.sleep / 720 * 100],
-          [t('심박 변이도(HRV)', '心拍変動(HRV)'), `${v.hrv}<small>ms</small>`, v.hrv],
-          [t('혈중 산소(SpO₂)', '血중酸素(SpO₂)'), `${v.oxygen}<small>%</small>`, v.oxygen]
-        ].map(([label, value, bar]) => `<div class="morning-chart-row"><div class="morning-chart-label"><span>${label}</span><strong>${value}</strong></div><div class="morning-chart-track" aria-hidden="true"><i style="width:${Math.min(bar, 100)}%"></i></div></div>`).join('')}<div class="morning-chart-foot"><span>${t('수면 점수', '睡眠スコア')}</span><strong>${v.score}<small> / 100</small></strong></div></div>`;
-      }
+        const midY = ch * 0.52;
+        ctx.strokeStyle = 'rgba(246, 244, 239, 0.08)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(0, midY);
+        ctx.lineTo(cw, midY);
+        ctx.stroke();
 
-      function morningArt(person) {
-        const d = data[person];
-        const isJiwoo = person === 'jiwoo';
-        const nameLabel = isJiwoo ? t('지우', 'レン') : t('수민', 'ユイ');
-        const mono = isJiwoo ? t('지', 'レ') : t('수', 'ユ');
-        return `<div class="morning-figma-hero"><img src="${d.photo}" alt="${nameLabel}" decoding="async"><div class="morning-art-overlay"><header><span class="morning-person-chip"><span class="morning-ring-monogram ${isJiwoo ? 'slate' : ''}">${mono}</span><span>${nameLabel} · ${t('아침 체크인', '朝チェックイン')}</span></span><time>07:30</time></header><div class="morning-score-row"><div class="morning-score-copy"><small>${t('오늘 컨디션 지수', '今日のコンディション')}</small><strong>${d.total}<span>/ 100</span></strong></div><div class="morning-orbit" style="--score:${d.total}%; --ring-color:${d.ringColor}" aria-hidden="true"><span class="morning-orbit-inner"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.5M12 19v2.5M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2.5 12h2.5M19 12h2.5M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></span></div></div></div></div>`;
-      }
+        const strokeWave = (yBase, amp, endRatio, speed, phaseOff, color, glow, dashed) => {
+          const maxX = Math.max(28, cw * endRatio);
+          ctx.save();
+          if (dashed) ctx.setLineDash([4, 3.5]);
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 2.0;
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+          ctx.beginPath();
+          let lx = 0, ly = yBase;
+          const steps = 104;
+          for (let k = 0; k <= steps; k++) {
+            const u = k / steps;
+            const x = maxX * u;
+            const y = yBase - ppgSample(u * 2.55 - t * speed + phaseOff) * amp;
+            if (k === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+            lx = x; ly = y;
+          }
+          ctx.stroke();
+          ctx.restore();
 
-      function sharedList() {
-        const v = sent.values, m = moods[sent.mood];
-        return `<section class="morning-shared-list"><header><span class="morning-person-chip" style="background:#EAE4DA;color:#141312;border-color:rgba(20,19,18,0.1);"><span class="morning-ring-monogram" style="color:#8A654D;background:rgba(182,145,120,0.18);">${t('수', 'ユ')}</span><span>${t('수민', 'ユイ')}</span></span><strong>${t(m.ko, m.ja)}</strong></header><dl>${[
-          [t('수면 시간', '睡眠時間'), `${Math.floor(v.sleep / 60)}${t('시간', '時間')} ${v.sleep % 60}${t('분', '分')}`],
-          [t('심박 변이도(HRV)', '心拍変動(HRV)'), `${v.hrv} ms`],
-          [t('혈중 산소(SpO₂)', '血中酸素(SpO₂)'), `${v.oxygen}%`],
-          [t('수면 점수', '睡眠スコア'), `${v.score} / 100`]
-        ].map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></section>`;
-      }
+          const g = ctx.createRadialGradient(lx, ly, 0, lx, ly, 10);
+          g.addColorStop(0, glow);
+          g.addColorStop(1, 'rgba(255,255,255,0)');
+          ctx.fillStyle = g;
+          ctx.beginPath();
+          ctx.arc(lx, ly, 10, 0, Math.PI * 2);
+          ctx.fill();
 
-      function partner() {
-        return `${morningArt('jiwoo')}${sent && !sent.seen ? `<div class="morning-received"><div class="morning-received-label">${t('수민의 아침 브리핑 도착', 'ユイの朝ブリーフィング')}</div>${receivedMood(sent.mood)}${metrics(sent.values, data.sumin.barColor)}<button type="button" class="morning-primary" data-morning="confirm">${t('좋은 아침, 확인했어', 'おはよう、確認したよ')}</button></div>` : ''}<div class="morning-own-data">${metrics(data.jiwoo, data.jiwoo.barColor)}</div>${sent && sent.seen ? sharedList() : ''}${sent ? `<button type="button" class="morning-sub-action" data-morning="reset">${t('다시 해보기 ↻', 'もう一度 ↻')}</button>` : ''}`;
-      }
-
-      function render() {
-        const copy = {
-          'feat1-title': t('잘 잤어?<br>데이터로 아침 인사를 전해요', 'よく眠れた？<br>データで朝のあいさつを。'),
-          'feat1-desc': t('지난밤 얼마나 잘 잤는지 보면, 오늘의 컨디션을 가늠할 수 있어요. 지금 느끼는 기분도 함께 전해보세요.', '昨夜の眠りから、今日の調子のヒントが見えてきます。今の気分も一緒に伝えてみましょう。')
+          ctx.fillStyle = '#FAF6EF';
+          ctx.beginPath();
+          ctx.arc(lx, ly, 3.2, 0, Math.PI * 2);
+          ctx.fill();
         };
-        Object.entries(copy).forEach(([id, v]) => {
-          const el = document.getElementById(id);
-          if (el) el.innerHTML = v;
+
+        if (opts.mode === 'single') {
+          strokeWave(midY, 19, 0.84, 1.22, 0, 'rgba(238, 214, 186, 0.96)', 'rgba(238, 214, 186, 0.42)', false);
+        } else {
+          const cv = opts.converge ?? 0.65;
+          const gap = 22 * (1 - 0.55 * cv);
+          const pDiff = 0.22 * (1 - 0.78 * cv);
+          strokeWave(midY - gap * 0.5, 13.5, 0.82, 1.04, pDiff, 'rgba(206, 216, 228, 0.86)', 'rgba(206, 216, 228, 0.32)', true);
+          strokeWave(midY + gap * 0.5, 14.5, 0.82, 1.04, 0, 'rgba(238, 214, 186, 0.96)', 'rgba(238, 214, 186, 0.40)', false);
+        }
+      }
+
+      function applyScreenStep(rootEl, attrPrefix, activeStep) {
+        rootEl.querySelectorAll(`[data-${attrPrefix}-step]`).forEach((btn) => {
+          btn.classList.toggle('active', Number(btn.dataset[`${attrPrefix}Step`]) === activeStep);
         });
-        root.innerHTML = `<div class="morning-inline" data-active="${active}">${!tabInteracted ? `<div class="morning-tab-hint" role="note"><span class="morning-tab-hint-pulse"></span>${t('탭을 눌러 서로의 화면을 확인해보세요', 'タップしてふたりの画面を切り替えられます')}</div>` : ''}<div class="morning-tabs" role="tablist" aria-label="${t('화면 선택', '画面を選択')}">${['sumin', 'jiwoo'].map(person => `<button type="button" id="morning-tab-${person}" role="tab" aria-controls="morning-panel-${person}" aria-selected="${active === person}" tabindex="${active === person ? 0 : -1}" data-morning="tab" data-person="${person}">${person === 'sumin' ? t('수민', 'ユイ') : t('지우', 'レン')}${person === 'jiwoo' && sent && !sent.seen ? '<i aria-label="New">•</i>' : ''}</button>`).join('')}</div>${sending ? `<div class="morning-transfer" role="status"><span>${t('수민', 'ユイ')}</span><span aria-hidden="true">→</span><span>${t('지우', 'レン')}</span></div>` : ''}<div class="morning-screens"><section id="morning-panel-sumin" class="morning-screen" ${mobile.matches ? 'role="tabpanel" aria-labelledby="morning-tab-sumin"' : ''}>${morningArt('sumin')}${metrics(data.sumin, data.sumin.barColor)}${moodPicker()}<button type="button" class="morning-primary" data-morning="share" ${sent || !mood ? 'disabled' : ''}>${sent ? t('기분과 데이터 전달 완료 ✓', '気分とデータを送りました ✓') : t('내 기분과 함께 데이터 전달하기', '気分と一緒にデータを送る')}</button>${sent ? `<button type="button" class="morning-sub-action" data-morning="reset">${t('다시 해보기 ↻', 'もう一度 ↻')}</button>` : ''}</section><section id="morning-panel-jiwoo" class="morning-screen morning-desktop-partner" ${mobile.matches ? 'role="tabpanel" aria-labelledby="morning-tab-jiwoo"' : ''}>${partner()}</section></div></div>`;
+        rootEl.querySelectorAll(`[data-${attrPrefix}-panel]`).forEach((panel) => {
+          const idx = Number(panel.dataset[`${attrPrefix}Panel`]);
+          panel.classList.remove('is-active', 'is-pushed-left', 'is-off-right');
+          if (idx === activeStep) panel.classList.add('is-active');
+          else if (idx < activeStep) panel.classList.add('is-pushed-left');
+          else panel.classList.add('is-off-right');
+        });
       }
 
-      function focusTab() {
-        if (mobile.matches) root.querySelector(`#morning-tab-${active}`)?.focus({ preventScroll: true });
+      /* -----------------------------------------------------------------------
+         01 · 이 순간 보내기 (#comp-moment)
+         ----------------------------------------------------------------------- */
+      const momentRoot = document.getElementById('comp-moment');
+      const momentState = {
+        step: 0,
+        choiceIdx: 0,
+        liveCam: true,
+        bpm: 77,
+        secStart: performance.now(),
+        situations: [
+          { label: '퇴근길 문득 생각나서', defaultMemo: '집 가는 길에 노을이 예뻐서 지우 생각났어' },
+          { label: '커피 마시며 잠깐 쉬는 중', defaultMemo: '오후에 잠깐 쉬는데 목소리 듣고 싶네' },
+          { label: '오늘 고마운 마음 전하고 싶어서', defaultMemo: '아침부터 챙겨줘서 고마워, 이따 만나' },
+          { label: '자기 전 하루 마무리하며', defaultMemo: '오늘 하루도 고생 많았어, 푹 자요' }
+        ]
+      };
+
+      function renderMomentChoices() {
+        const box = document.getElementById('moment-choices');
+        if (!box) return;
+        box.innerHTML = momentState.situations.map((s, idx) => `
+          <button type="button" class="sp-choice-row ${idx === momentState.choiceIdx ? 'selected' : ''}" data-moment-choice="${idx}">
+            <span>${esc(s.label)}</span>
+            ${idx === momentState.choiceIdx ? '<em>✓</em>' : ''}
+          </button>
+        `).join('');
       }
 
-      function resetMorning(focus = false) {
-        clearTimeout(transferTimer); transferTimer = null;
-        sent = null; mood = 'okay'; active = 'sumin'; sending = false;
-        render();
-        if (focus) {
-          if (mobile.matches) focusTab();
-          else root.querySelector('[data-morning="mood"]')?.focus({ preventScroll: true });
-        }
+      function syncMomentSentSummary() {
+        const memoEl = document.getElementById('moment-memo-input');
+        const memoVal = (memoEl && memoEl.value.trim()) || momentState.situations[momentState.choiceIdx].defaultMemo;
+        const sitEl = document.getElementById('moment-sent-situation');
+        const sentMemoEl = document.getElementById('moment-sent-memo');
+        const sentBpmEl = document.getElementById('moment-sent-bpm');
+        const sentBgEl = document.getElementById('moment-sent-bgmode');
+        if (sitEl) sitEl.textContent = momentState.situations[momentState.choiceIdx].label;
+        if (sentMemoEl) sentMemoEl.textContent = `“${memoVal}”`;
+        if (sentBpmEl) sentBpmEl.textContent = `평균 ${momentState.bpm} bpm`;
+        if (sentBgEl) sentBgEl.textContent = momentState.liveCam ? '라이브 노을 켜짐' : '심박 파형 집중';
       }
 
-      root.addEventListener('click', e => {
-        const a = e.target.closest('[data-morning]')?.dataset.morning;
-        if (!a) return;
-        if (a === 'mood' && !sent) {
-          const key = e.target.closest('[data-mood]').dataset.mood;
-          if (moods[key]) { mood = key; render(); root.querySelector(`[data-mood="${key}"]`)?.focus({ preventScroll: true }); }
+      function setMomentStep(step) {
+        momentState.step = step;
+        if (step === 1) momentState.secStart = performance.now();
+        if (step === 2) syncMomentSentSummary();
+        applyScreenStep(momentRoot, 'moment', step);
+        const di = document.getElementById('di-moment');
+        if (di) di.classList.toggle('is-live', step === 1);
+      }
+
+      if (momentRoot) {
+        renderMomentChoices();
+        const memoInput = document.getElementById('moment-memo-input');
+        const memoCount = document.getElementById('moment-memo-count');
+        if (memoInput && memoCount) {
+          memoCount.textContent = `${memoInput.value.length} / 60`;
+          memoInput.addEventListener('input', () => {
+            memoCount.textContent = `${memoInput.value.length} / 60`;
+          });
         }
-        if (a === 'tab') {
-          tabInteracted = true;
-          active = e.target.closest('[data-person]').dataset.person;
-          clearTimeout(transferTimer); transferTimer = null; sending = false;
-          render(); focusTab();
+
+        momentRoot.addEventListener('click', (e) => {
+          const stepBtn = e.target.closest('[data-moment-step]');
+          if (stepBtn) { setMomentStep(Number(stepBtn.dataset.momentStep)); return; }
+          const gotoBtn = e.target.closest('[data-moment-goto]');
+          if (gotoBtn) { setMomentStep(Number(gotoBtn.dataset.momentGoto)); return; }
+          const choiceBtn = e.target.closest('[data-moment-choice]');
+          if (choiceBtn) {
+            const idx = Number(choiceBtn.dataset.momentChoice);
+            momentState.choiceIdx = idx;
+            if (memoInput) {
+              memoInput.value = momentState.situations[idx].defaultMemo;
+              if (memoCount) memoCount.textContent = `${memoInput.value.length} / 60`;
+            }
+            renderMomentChoices();
+            return;
+          }
+          if (e.target.closest('#moment-cam-toggle')) {
+            momentState.liveCam = !momentState.liveCam;
+            const bg = document.getElementById('moment-cam-bg');
+            const toggle = document.getElementById('moment-cam-toggle');
+            const lbl = document.getElementById('moment-cam-label');
+            const dot = document.getElementById('moment-rec-dot');
+            if (bg) bg.classList.toggle('on', momentState.liveCam);
+            if (toggle) toggle.classList.toggle('on', momentState.liveCam);
+            if (dot) dot.classList.toggle('live', momentState.liveCam);
+            if (lbl) lbl.textContent = momentState.liveCam ? '라이브 배경 켜짐' : '라이브 배경 끔';
+          }
+        });
+      }
+
+      /* -----------------------------------------------------------------------
+         02 · 우리 홈 & 선택 공유 (#comp-ushome)
+         ----------------------------------------------------------------------- */
+      const ushomeRoot = document.getElementById('comp-ushome');
+      const ushomeState = {
+        step: 0,
+        moodIdx: 0,
+        moods: ['편안해요', '기분 좋아요', '설레요', '조금 피곤해요', '오늘은 쉬고 싶어요'],
+        toggles: [
+          { key: 'sleep', title: '수면', desc: '지난밤 수면 시간과 기상 시각', on: true },
+          { key: 'pulse', title: '심박', desc: '실시간·안정시 심박수 흐름 (bpm)', on: true },
+          { key: 'steps', title: '걸음', desc: '오늘 걸음 수와 활동 리듬', on: true },
+          { key: 'care', title: '배려 시기 알림', desc: '상세 증상 없이 배려가 필요한 시기만 전달', on: true }
+        ]
+      };
+
+      function renderUshomeMoods() {
+        const box = document.getElementById('ushome-mood-list');
+        if (!box) return;
+        box.innerHTML = ushomeState.moods.map((m, idx) => `
+          <button type="button" class="sp-choice-row ${idx === ushomeState.moodIdx ? 'selected' : ''}" data-ushome-mood="${idx}">
+            <span>${esc(m)}</span>
+            ${idx === ushomeState.moodIdx ? '<em>✓</em>' : ''}
+          </button>
+        `).join('');
+      }
+
+      function renderUshomeToggles() {
+        const box = document.getElementById('ushome-toggle-list');
+        const saveBtn = document.getElementById('ushome-save-btn');
+        if (!box) return;
+        box.innerHTML = ushomeState.toggles.map((item, idx) => `
+          <button type="button" class="sp-toggle-card" data-ushome-toggle="${idx}" aria-pressed="${item.on}">
+            <div>
+              <strong>${esc(item.title)}</strong>
+              <span>${esc(item.desc)}</span>
+            </div>
+            <div class="sp-ios-switch ${item.on ? 'on' : ''}"><i class="sp-switch-thumb"></i></div>
+          </button>
+        `).join('');
+        const onCount = ushomeState.toggles.filter((t) => t.on).length;
+        if (saveBtn) saveBtn.textContent = `우리 홈에서 반영 화면 보기 (${onCount}개 켜짐)`;
+      }
+
+      function renderUshomeDashboard() {
+        const moodChip = document.getElementById('ushome-my-mood-chip');
+        const summary = document.getElementById('ushome-active-summary');
+        const cardsBox = document.getElementById('ushome-cards-container');
+        if (moodChip) moodChip.textContent = ushomeState.moods[ushomeState.moodIdx];
+        const activeMap = Object.fromEntries(ushomeState.toggles.map((t) => [t.key, t.on]));
+        const onCount = ushomeState.toggles.filter((t) => t.on).length;
+        if (summary) {
+          summary.textContent = onCount > 0
+            ? `직접 켠 ${onCount}개 항목만 지우님과 공유 중이에요`
+            : '모든 생체 기록 공유가 잠시 멈춰 있어요 (연결은 유지됨)';
         }
-        if (a === 'share' && !sent && mood) {
-          sent = { values: { sleep: data.sumin.sleep, score: data.sumin.score, hrv: data.sumin.hrv, oxygen: data.sumin.oxygen }, mood, seen: false };
-          sending = mobile.matches; render();
-          if (mobile.matches) {
-            focusTab();
-            transferTimer = setTimeout(() => { sending = false; active = 'jiwoo'; render(); focusTab(); }, 650);
-          } else {
-            root.querySelector('[data-morning="confirm"]')?.focus({ preventScroll: true });
+        if (!cardsBox) return;
+
+        const cards = [];
+        if (activeMap.care) {
+          cards.push(`
+            <div class="sp-glass-card compact" style="border-color:rgba(238,214,186,0.28);background:rgba(46,34,30,0.68);">
+              <div class="sp-card-hd"><strong>배려 시기 알림</strong><span>세부 증상 비공개</span></div>
+              <p style="font-size:11px;color:rgba(247,243,236,0.88);line-height:1.45;margin:0;">수현님에게 따뜻한 배려와 휴식이 필요한 시기예요.</p>
+            </div>
+          `);
+        }
+        if (activeMap.sleep) {
+          cards.push(`
+            <div class="sp-glass-card compact">
+              <div class="sp-card-hd"><strong>어젯밤 수면</strong><span>기상 완료</span></div>
+              <div class="sp-sleep-duet">
+                <div><small>● 수현 · 07:05 기상</small><strong>7시간 18분</strong><i class="sp-bar warm" style="width:85%"></i></div>
+                <div><small>● 지우 · 07:20 기상</small><strong>6시간 50분</strong><i class="sp-bar cool" style="width:76%"></i></div>
+              </div>
+            </div>
+          `);
+        }
+        if (activeMap.pulse) {
+          cards.push(`
+            <div class="sp-glass-card compact">
+              <div class="sp-card-hd"><strong>두 사람의 심박</strong><span>실시간 연동</span></div>
+              <div class="sp-dual-stat-inline">
+                <span class="warm">● 수현 <b>64</b> bpm</span>
+                <span class="cool">● 지우 <b>68</b> bpm</span>
+              </div>
+            </div>
+          `);
+        }
+        if (activeMap.steps) {
+          cards.push(`
+            <div class="sp-glass-card compact">
+              <div class="sp-card-hd"><strong>오늘 걸음</strong><span>활동 리듬</span></div>
+              <div class="sp-sleep-duet">
+                <div><small>수현</small><strong>6,240 걸음</strong></div>
+                <div><small>지우</small><strong>8,760 걸음</strong></div>
+              </div>
+            </div>
+          `);
+        }
+        if (cards.length === 0) {
+          cards.push(`
+            <div class="sp-glass-card">
+              <div class="sp-card-hd"><strong>프라이버시 보호 중</strong><span>나만 보기</span></div>
+              <p style="font-size:11.5px;color:rgba(247,243,236,0.75);line-height:1.5;margin:0;">혼자만의 시간이 필요할 때는 연결을 유지한 채 기록 공유만 쉬어갈 수 있습니다.</p>
+            </div>
+          `);
+        }
+        cardsBox.innerHTML = cards.join('');
+      }
+
+      function setUshomeStep(step) {
+        ushomeState.step = step;
+        const bgPhoto = document.getElementById('ushome-bg-photo');
+        if (bgPhoto) {
+          bgPhoto.style.backgroundImage = step === 2
+            ? "url('/hello96/assets/app/bg-dusk-sunset.webp?v=20261207v30')"
+            : "url('/hello96/assets/app/bg-morning-dawn.webp?v=20261207v30')";
+        }
+        renderUshomeDashboard();
+        applyScreenStep(ushomeRoot, 'ushome', step);
+      }
+
+      if (ushomeRoot) {
+        renderUshomeMoods();
+        renderUshomeToggles();
+        renderUshomeDashboard();
+        ushomeRoot.addEventListener('click', (e) => {
+          const stepBtn = e.target.closest('[data-ushome-step]');
+          if (stepBtn) { setUshomeStep(Number(stepBtn.dataset.ushomeStep)); return; }
+          const gotoBtn = e.target.closest('[data-ushome-goto]');
+          if (gotoBtn) { setUshomeStep(Number(gotoBtn.dataset.ushomeGoto)); return; }
+          const moodBtn = e.target.closest('[data-ushome-mood]');
+          if (moodBtn) {
+            ushomeState.moodIdx = Number(moodBtn.dataset.ushomeMood);
+            renderUshomeMoods();
+            renderUshomeDashboard();
+            return;
+          }
+          const togBtn = e.target.closest('[data-ushome-toggle]');
+          if (togBtn) {
+            const idx = Number(togBtn.dataset.ushomeToggle);
+            ushomeState.toggles[idx].on = !ushomeState.toggles[idx].on;
+            renderUshomeToggles();
+            renderUshomeDashboard();
+          }
+        });
+      }
+
+      /* -----------------------------------------------------------------------
+         03 · 함께 호흡 (#comp-breathe)
+         ----------------------------------------------------------------------- */
+      const breatheRoot = document.getElementById('comp-breathe');
+      const breatheState = {
+        step: 0,
+        modeIdx: 0,
+        startAt: performance.now(),
+        modes: [
+          { name: '클래식', inhale: 4, exhale: 6, label: '3분 · 들숨 4초 · 날숨 6초' },
+          { name: '밸런스', inhale: 5, exhale: 5, label: '3분 · 들숨 5초 · 날숨 5초' },
+          { name: '릴랙스', inhale: 4, exhale: 7, label: '5분 · 들숨 4초 · 날숨 7초' }
+        ]
+      };
+
+      function renderBreatheModes() {
+        const box = document.getElementById('breathe-mode-list');
+        if (!box) return;
+        box.innerHTML = breatheState.modes.map((m, idx) => `
+          <button type="button" class="sp-choice-row ${idx === breatheState.modeIdx ? 'selected' : ''}" data-breathe-mode="${idx}">
+            <span><strong>${esc(m.name)}</strong> · ${esc(m.label)}</span>
+            ${idx === breatheState.modeIdx ? '<em>✓</em>' : ''}
+          </button>
+        `).join('');
+        const cur = breatheState.modes[breatheState.modeIdx];
+        const liveTitle = document.getElementById('breathe-live-title');
+        const doneMode = document.getElementById('breathe-done-mode');
+        if (liveTitle) liveTitle.textContent = `함께 호흡 · ${cur.name}`;
+        if (doneMode) doneMode.textContent = `${cur.name} · 들숨 ${cur.inhale}초 / 날숨 ${cur.exhale}초`;
+      }
+
+      function setBreatheStep(step) {
+        breatheState.step = step;
+        if (step === 1) breatheState.startAt = performance.now();
+        applyScreenStep(breatheRoot, 'breathe', step);
+        const di = document.getElementById('di-breathe');
+        if (di) di.classList.toggle('is-live', step === 1);
+      }
+
+      if (breatheRoot) {
+        renderBreatheModes();
+        breatheRoot.addEventListener('click', (e) => {
+          const stepBtn = e.target.closest('[data-breathe-step]');
+          if (stepBtn) { setBreatheStep(Number(stepBtn.dataset.breatheStep)); return; }
+          const gotoBtn = e.target.closest('[data-breathe-goto]');
+          if (gotoBtn) { setBreatheStep(Number(gotoBtn.dataset.breatheGoto)); return; }
+          const modeBtn = e.target.closest('[data-breathe-mode]');
+          if (modeBtn) {
+            breatheState.modeIdx = Number(modeBtn.dataset.breatheMode);
+            renderBreatheModes();
+          }
+        });
+      }
+
+      /* -----------------------------------------------------------------------
+         04 · 함께하는 중 & 순간 달력 (#comp-together)
+         ----------------------------------------------------------------------- */
+      const togetherRoot = document.getElementById('comp-together');
+      const togetherState = {
+        step: 0,
+        seg: 'pulse',
+        presetIdx: 0,
+        showBpm: true,
+        showRoute: true,
+        hideLoc: false,
+        selectedDay: 28,
+        presets: [
+          {
+            btn: '성수 산책 ↻',
+            loc: '2026. 12 · 성수동',
+            dist: '0.90 km',
+            steps: '3,420',
+            avg: '76 bpm',
+            bpmA: 74,
+            bpmB: 78,
+            dur: '1시간 20분',
+            path: 'M40 136 C74 118, 94 96, 122 84 C144 75, 156 64, 168 52'
+          },
+          {
+            btn: '한강 러닝 ↻',
+            loc: '2026. 12 · 반포 한강',
+            dist: '2.48 km',
+            steps: '5,890',
+            avg: '118 bpm',
+            bpmA: 116,
+            bpmB: 121,
+            dur: '28분 40초',
+            path: 'M32 128 C68 124, 102 88, 138 76 C168 66, 196 44, 218 34'
+          }
+        ],
+        memories: {
+          7: { title: '이 순간 보내기 · 퇴근길 노을', meta: '평균 77 bpm · 20초 실시간 심박 카드', tag: '이 순간' },
+          14: { title: '잠들기 전 함께 호흡 · 클래식', meta: '5분 호흡 · 안정 심박 61 · 63 bpm', tag: '함께 호흡' },
+          21: { title: '연남동 주말 오후 산책', meta: '1.65 km · 함께 걸음 4,820 · 72 · 76 bpm', tag: '함께하는 중' },
+          28: { title: '손잡고 천천히 걸었던 저녁 산책', meta: '0.90 km · 1시간 20분 · 74 · 78 bpm', tag: '오늘 저장됨' }
+        }
+      };
+
+      function syncTogetherUI() {
+        const p = togetherState.presets[togetherState.presetIdx];
+        const presetBtn = document.getElementById('together-preset-btn');
+        if (presetBtn) presetBtn.textContent = p.btn;
+        const setT = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+        setT('together-bpm-a', String(p.bpmA));
+        setT('together-bpm-b', String(p.bpmB));
+        setT('together-hud-a', String(p.bpmA));
+        setT('together-hud-b', String(p.bpmB));
+        setT('together-dist', p.dist);
+        setT('together-steps', p.steps);
+        setT('together-avg', p.avg);
+
+        const mapPath = document.getElementById('together-map-path');
+        if (mapPath) mapPath.setAttribute('d', p.path);
+
+        const isRoute = togetherState.seg === 'route';
+        const vPulse = document.getElementById('together-view-pulse');
+        const vRoute = document.getElementById('together-view-route');
+        const thumb = document.getElementById('together-seg-thumb');
+        if (vPulse) vPulse.style.display = isRoute ? 'none' : 'block';
+        if (vRoute) vRoute.style.display = isRoute ? 'block' : 'none';
+        if (thumb) thumb.classList.toggle('right', isRoute);
+        togetherRoot.querySelectorAll('[data-together-mode]').forEach((b) => {
+          b.classList.toggle('on', b.dataset.togetherMode === togetherState.seg);
+        });
+
+        // Keepsake Share Card preview
+        const memoIn = document.getElementById('together-memo-input');
+        const memoTxt = (memoIn && memoIn.value.trim()) || '손잡고 천천히 걸었던 저녁 산책';
+        setT('together-card-loc', togetherState.hideLoc ? '2026. 12 · 위치 비공개' : p.loc);
+        setT('together-card-memo-preview', memoTxt);
+        setT('together-card-dist', `${p.dist} · ${p.dur}`);
+        setT('together-card-bpm', `${p.bpmA} · ${p.bpmB} bpm`);
+
+        const bpmBox = document.getElementById('together-card-bpm-box');
+        const cardRoute = document.getElementById('together-card-route');
+        const cStart = document.getElementById('together-card-start');
+        const cEnd = document.getElementById('together-card-end');
+        if (bpmBox) bpmBox.style.opacity = togetherState.showBpm ? '1' : '0.22';
+        if (cardRoute) cardRoute.style.opacity = togetherState.showRoute ? '1' : '0.15';
+        if (cStart) cStart.style.display = togetherState.hideLoc ? 'none' : 'block';
+        if (cEnd) cEnd.style.display = togetherState.hideLoc ? 'none' : 'block';
+
+        // Update today's saved calendar item live
+        togetherState.memories[28] = {
+          title: memoTxt,
+          meta: `${p.dist} · ${p.dur}${togetherState.showBpm ? ` · ${p.bpmA} · ${p.bpmB} bpm` : ''}`,
+          tag: togetherState.hideLoc ? '위치 숨김 카드' : '오늘 저장됨'
+        };
+        renderTogetherCalendar();
+      }
+
+      function renderTogetherCalendar() {
+        const grid = document.getElementById('together-cal-grid');
+        const detail = document.getElementById('together-cal-detail');
+        if (!grid || !detail) return;
+        const daysHeader = ['일', '월', '화', '수', '목', '금', '토'].map((w) => `<small>${w}</small>`).join('');
+        const cells = [];
+        for (let d = 1; d <= 28; d++) {
+          const has = Boolean(togetherState.memories[d]);
+          const act = d === togetherState.selectedDay;
+          cells.push(`
+            <button type="button" class="sp-cal-day ${has ? 'has-rec' : ''} ${act ? 'active' : ''}" ${has ? `data-cal-day="${d}"` : 'disabled'}>
+              <span>${d}</span>${has ? '<i></i>' : ''}
+            </button>
+          `);
+        }
+        grid.innerHTML = daysHeader + cells.join('');
+        const rec = togetherState.memories[togetherState.selectedDay] || togetherState.memories[28];
+        detail.innerHTML = `
+          <div class="sp-card-hd">
+            <strong>12월 ${togetherState.selectedDay}일의 기록</strong>
+            <span style="color:#EED6BA;">${esc(rec.tag)}</span>
+          </div>
+          <strong style="display:block;font-size:12.5px;color:#FAF6EF;margin-bottom:3px;">${esc(rec.title)}</strong>
+          <span style="display:block;font-size:10.5px;color:rgba(247,243,236,0.64);">${esc(rec.meta)}</span>
+        `;
+      }
+
+      function setTogetherStep(step) {
+        togetherState.step = step;
+        syncTogetherUI();
+        applyScreenStep(togetherRoot, 'together', step);
+        const di = document.getElementById('di-together');
+        if (di) di.classList.toggle('is-live', step === 0);
+      }
+
+      if (togetherRoot) {
+        syncTogetherUI();
+        const tMemo = document.getElementById('together-memo-input');
+        if (tMemo) tMemo.addEventListener('input', syncTogetherUI);
+
+        togetherRoot.addEventListener('click', (e) => {
+          const stepBtn = e.target.closest('[data-together-step]');
+          if (stepBtn) { setTogetherStep(Number(stepBtn.dataset.togetherStep)); return; }
+          const gotoBtn = e.target.closest('[data-together-goto]');
+          if (gotoBtn) {
+            const next = Number(gotoBtn.dataset.togetherGoto);
+            if (next === 2) togetherState.selectedDay = 28;
+            setTogetherStep(next);
+            return;
+          }
+          if (e.target.closest('#together-preset-btn')) {
+            togetherState.presetIdx = (togetherState.presetIdx + 1) % togetherState.presets.length;
+            syncTogetherUI();
+            return;
+          }
+          const segBtn = e.target.closest('[data-together-mode]');
+          if (segBtn) {
+            togetherState.seg = segBtn.dataset.togetherMode;
+            syncTogetherUI();
+            return;
+          }
+          const optBtn = e.target.closest('[data-card-opt]');
+          if (optBtn) {
+            const k = optBtn.dataset.cardOpt;
+            if (k === 'bpm') togetherState.showBpm = !togetherState.showBpm;
+            if (k === 'route') togetherState.showRoute = !togetherState.showRoute;
+            if (k === 'hideLoc') togetherState.hideLoc = !togetherState.hideLoc;
+            optBtn.classList.toggle('on');
+            syncTogetherUI();
+            return;
+          }
+          const dayBtn = e.target.closest('[data-cal-day]');
+          if (dayBtn) {
+            togetherState.selectedDay = Number(dayBtn.dataset.calDay);
+            renderTogetherCalendar();
+          }
+        });
+      }
+
+      /* -----------------------------------------------------------------------
+         Viewport-Aware 60fps Animation Loop (PPG Canvases + Breathing Physics)
+         ----------------------------------------------------------------------- */
+      let interVisible = true;
+      const interSec = document.getElementById('interactions');
+      if (interSec && 'IntersectionObserver' in window) {
+        new IntersectionObserver((entries) => {
+          interVisible = entries.some((en) => en.isIntersecting);
+        }, { rootMargin: '240px' }).observe(interSec);
+      }
+
+      const t0 = performance.now();
+      function tick(now) {
+        if (interVisible) {
+          const t = (now - t0) / 1000;
+
+          // 1. Moment Live PPG & 20s Counter
+          if (momentState.step === 1) {
+            drawPpgFrame(document.getElementById('canvas-moment-ppg'), t, { mode: 'single' });
+            const elapsedSec = Math.floor(((now - momentState.secStart) / 1000) % 20) + 1;
+            const secEl = document.getElementById('moment-sec-readout');
+            const bpmEl = document.getElementById('moment-live-bpm');
+            const liveBpm = 76 + Math.round(Math.sin(t * 0.9) * 1.5);
+            momentState.bpm = liveBpm;
+            if (secEl) {
+              const pad = String(elapsedSec).padStart(2, '0');
+              secEl.textContent = momentState.liveCam ? `LIVE · ${pad} / 20s` : `심박 측정 중 · ${pad} / 20s`;
+            }
+            if (bpmEl) bpmEl.textContent = String(liveBpm);
+          }
+
+          // 2. Breathe Together Dual Orbs + Dual Converging PPG
+          if (breatheState.step === 1) {
+            const cur = breatheState.modes[breatheState.modeIdx];
+            const cycle = cur.inhale + cur.exhale;
+            const localT = ((now - breatheState.startAt) / 1000) % cycle;
+            const isExhale = localT >= cur.inhale;
+            const amt = !isExhale
+              ? Math.sin((localT / cur.inhale) * (Math.PI / 2))
+              : Math.cos(((localT - cur.inhale) / cur.exhale) * (Math.PI / 2));
+
+            const orbL = document.getElementById('breathe-orb-left');
+            const orbR = document.getElementById('breathe-orb-right');
+            const pText = document.getElementById('breathe-phase-text');
+            const pBar = document.getElementById('breathe-phase-bar');
+            const myBpmEl = document.getElementById('breathe-my-bpm');
+            const ptBpmEl = document.getElementById('breathe-partner-bpm');
+
+            if (orbL) {
+              orbL.style.transform = `translate3d(${(1 - amt) * -14}px, 0, 0) scale(${0.82 + 0.34 * amt})`;
+              orbL.style.opacity = String(0.40 + 0.32 * amt);
+            }
+            if (orbR) {
+              orbR.style.transform = `translate3d(${(1 - amt) * 14}px, 0, 0) scale(${0.82 + 0.34 * amt})`;
+              orbR.style.opacity = String(0.36 + 0.30 * amt);
+            }
+            if (pText) {
+              pText.textContent = isExhale
+                ? `길고 천천히 내쉬어요 · ${cur.exhale}초`
+                : `편안하게 들이쉬어요 · ${cur.inhale}초`;
+            }
+            if (pBar) pBar.style.width = `${18 + amt * 82}%`;
+
+            const settle = Math.min(1, ((now - breatheState.startAt) / 1000) / 12);
+            if (myBpmEl) myBpmEl.textContent = String(Math.round(64 - 3 * settle));
+            if (ptBpmEl) ptBpmEl.textContent = String(Math.round(66 - 3 * settle));
+
+            drawPpgFrame(document.getElementById('canvas-breathe-ppg'), t, { mode: 'dual', converge: 0.45 + 0.5 * settle });
+          }
+
+          // 3. Together Live Dual PPG
+          if (togetherState.step === 0 && togetherState.seg === 'pulse') {
+            drawPpgFrame(document.getElementById('canvas-together-ppg'), t, { mode: 'dual', converge: 0.72 });
           }
         }
-        if (a === 'confirm' && sent && !sent.seen) {
-          sent.seen = true; render();
-          if (mobile.matches) focusTab();
-          else root.querySelector('[data-morning="reset"]')?.focus({ preventScroll: true });
-        }
-        if (a === 'reset') resetMorning(true);
-      });
-
-      mobile.addEventListener('change', () => { clearTimeout(transferTimer); if (sending) active = 'jiwoo'; sending = false; render(); });
-      window.renderMorning = render;
-      window.addEventListener('pageshow', () => resetMorning());
-      resetMorning();
-    })();
-
-    /* =========================================================================
-       INTERACTION 03: FIGMA-TONED DATE DUAL-BPM & MOMENTS CALENDAR
-       Matches SAI Figma Dual Heart-Rate Graph (#DFB899 Champagne & #BAC6D4 Silver)
-       ========================================================================= */
-    (() => {
-      const root = document.getElementById('date-demo');
-      if (!root) return;
-      const t = (ko, ja) => document.documentElement.lang === 'ja' ? ja : ko;
-      const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-      const sampleA = [76, 78, 81, 85, 80, 89, 98, 112, 102, 94, 86, 82];
-      const sampleB = [72, 75, 77, 81, 79, 85, 93, 106, 97, 88, 81, 78];
-      let phase = 'ready', count = 0, timer = null, note = '', choice = '', records = [], selected = null, started = 0;
-      const today = new Date();
-      const year = today.getFullYear(), month = today.getMonth(), day = today.getDate();
-
-      function option(k) { return k === 'hands' ? t('손잡았을 때', '手をつないだとき') : t('같이 웃던 순간', '一緒に笑った瞬間'); }
-      function peak(n) { const vals = sampleA.slice(0, n); const max = Math.max(...vals); return { a: max, b: Math.max(...sampleB.slice(0, n)), index: vals.indexOf(max) }; }
-
-      function graph(n, highlight = false) {
-        const x = i => 16 + i * 268 / 11, y = v => 130 - (v - 60) * 1.75;
-        const p = n ? peak(n) : null;
-        return `<div class="date-graph-frame"><svg class="date-graph" viewBox="0 0 300 162" preserveAspectRatio="none" role="img" aria-label="${t('두 사람의 심박 기록 예시', 'ふたりの心拍記録の例')}"><g stroke="rgba(246,244,239,0.10)" stroke-dasharray="2 5"><path d="M16 26H284M16 78H284M16 130H284"/></g>${[sampleA, sampleB].map((arr, j) => `<polyline points="${arr.slice(0, n).map((v, i) => `${x(i)},${y(v)}`).join(' ')}" fill="none" stroke="${j ? '#BAC6D4' : '#DFB899'}" stroke-width="${j ? '1.6' : '2.0'}" ${j ? 'stroke-dasharray="3 2"' : ''} stroke-linejoin="round" stroke-linecap="round"/>`).join('')}${highlight && p ? `<path d="M${x(p.index)} 16V134" stroke="rgba(223,184,153,0.55)" stroke-dasharray="3 4"/><circle cx="${x(p.index)}" cy="${y(p.a)}" r="4" fill="#DFB899"/><text x="${Math.min(244, Math.max(42, x(p.index)))}" y="${y(p.a) - 11}" text-anchor="middle" style="fill:#F6E6D7;font-weight:600;">${p.a} BPM</text>` : ''}<text x="16" y="152">${t('기록 시작', '記録開始')}</text><text x="284" y="152" text-anchor="end">${highlight ? t('기록 종료', '記録終了') : t('지금', '今')}</text></svg></div>`;
+        requestAnimationFrame(tick);
       }
-
-      function stats(n) {
-        const p = peak(n);
-        return `<div class="date-stats"><span><i></i>${t('수민', 'ユイ')} <strong>${p.a}</strong> BPM</span><span><i></i>${t('지우', 'レン')} <strong>${p.b}</strong> BPM</span></div>`;
-      }
-
-      function calendar() {
-        const start = new Date(year, month, day - today.getDay() - 7);
-        const dates = Array.from({ length: 14 }, (_, i) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + i));
-        const end = dates[13];
-        const range = `${start.getMonth() + 1}.${start.getDate()} — ${end.getMonth() + 1}.${end.getDate()}`;
-        return `<div class="date-calendar"><h4>${range}</h4><div class="date-grid">${t(['일', '월', '화', '수', '목', '금', '토'], ['日', '月', '火', '水', '木', '金', '土']).map(w => `<small>${w}</small>`).join('')}${dates.map(date => {
-          const d = date.getDate(), isToday = date.getFullYear() === year && date.getMonth() === month && d === day, has = isToday && records.length;
-          return `<button type="button" data-date="day" data-day="${d}" ${has ? '' : 'disabled'} class="${has ? 'has-memory' : ''} ${has && selected === day ? 'selected' : ''}" aria-label="${date.getMonth() + 1}${t('월', '月')} ${d}${t('일', '日')} ${has ? t('저장된 기록', '保存した記録') : t('기록 없음', '記録なし')}" ${has ? `aria-pressed="${selected === day}"` : ''}>${d}${has ? '<i></i>' : ''}</button>`;
-        }).join('')}</div></div>${selected === day ? records.map(r => `<article class="date-memory"><h4>${esc(r.choice ? option(r.choice) : r.note)}</h4>${stats(r.count)}${graph(r.count, true)}</article>`).join('') : ''}`;
-      }
-
-      const RINGS_ICON = `<span class="date-emblem-rings" aria-hidden="true"><svg width="26" height="22" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10.5" cy="12" r="6.5"/><circle cx="17.5" cy="12" r="6.5" stroke="#BAC6D4"/></svg></span>`;
-
-      function render() {
-        const step = phase === 'calendar' ? 3 : phase === 'annotate' ? 2 : 1;
-        root.innerHTML = `<div class="date-demo-top"><span>${t('함께한 순간 · 순간 아카이브', 'ふたりの瞬間 · アーカイブ')}</span></div><ol class="date-steps">${[t('기록', '記録'), t('순간 남기기', 'メモ'), t('달력', 'カレンダー')].map((v, i) => `<li ${step === i + 1 ? 'aria-current="step"' : ''}><b>${i + 1}</b>${v}</li>`).join('')}</ol><div class="date-demo-content">
-        ${phase === 'ready' ? `<div class="date-start">${RINGS_ICON}<h4>${t('오늘의 데이트, 기록할까?', '今日のデート、記録する？')}</h4><p>${t('기록하기를 누르면 둘의 심박 기록이 시작돼요.', '記録するを押すと、ふたりの心拍記録が始まります。')}</p></div><div class="date-btn-tooltip-wrap"><div class="date-btn-tooltip" role="note">${t('아래 버튼을 눌러 직접 체험해보세요', '下のボタンを押して体験してみてください')}</div><button type="button" class="date-primary" data-date="start">${t('기록하기', '記録する')}</button></div>` : ''}
-        ${phase === 'recording' ? `<div class="date-recording"><strong><i></i>${t('심박 기록 중', '心拍を記録中')}</strong><span>${count} / ${sampleA.length}</span></div>${graph(count)}<div class="date-stats"><span><i></i>${t('수민', 'ユイ')} <strong>${sampleA[Math.max(0, count - 1)]}</strong> BPM</span><span><i></i>${t('지우', 'レン')} <strong>${sampleB[Math.max(0, count - 1)]}</strong> BPM</span></div><button type="button" class="date-primary" data-date="stop" ${count < 2 ? 'disabled' : ''}>${t('기록 마치기', '記録を終える')}</button>` : ''}
-        ${phase === 'annotate' ? `<h4>${t('어떤 순간이었나요?', 'どんな瞬間だった？')}</h4>${graph(count, true)}${stats(count)}<div class="date-choices">${['hands', 'laugh', 'custom'].map(k => `<button type="button" data-date="choice" data-choice="${k}" aria-pressed="${choice === k}">${k === 'custom' ? t('직접 입력', '自分で入力') : option(k)}</button>`).join('')}</div>${choice === 'custom' ? `<label class="date-note-label" for="date-note">${t('순간을 한 줄로', 'ひと言で残す')}</label><textarea id="date-note" maxlength="100" rows="2" placeholder="${t('그때 무슨 일이 있었나요?', 'そのとき、何があった？')}">${esc(note)}</textarea>` : ''}<button type="button" class="date-primary" data-date="save" ${!choice || choice === 'custom' && !note.trim() ? 'disabled' : ''}>${t('달력에 남기기', 'カレンダーに保存')}</button>` : ''}
-        ${phase === 'calendar' ? `<p class="date-saved" role="status">${t('오늘의 순간이 달력에 남았어요. 날짜를 눌러 다시 볼 수 있어요.', '今日の瞬間を保存しました。日付を押すと振り返れます。')}</p>${calendar()}<button type="button" class="date-primary" data-date="start">${t('다른 순간 기록하기', '別の瞬間を記録する')}</button><button type="button" class="date-sub-action" data-date="reset">${t('처음부터 다시 해보기 ↻', '最初からやり直す ↻')}</button>` : ''}
-        </div>`;
-      }
-
-      function focusAction(name) { root.querySelector(`[data-date="${name}"]`)?.focus({ preventScroll: true }); }
-      function stop() { clearInterval(timer); timer = null; phase = 'annotate'; render(); focusAction('choice'); }
-      function reset() { clearInterval(timer); timer = null; phase = 'ready'; count = 0; choice = ''; note = ''; records = []; selected = null; render(); }
-
-      root.addEventListener('click', e => {
-        const el = e.target.closest('[data-date]');
-        if (!el) return;
-        switch (el.dataset.date) {
-          case 'start': clearInterval(timer); records = []; selected = null; phase = 'recording'; count = 0; choice = ''; note = ''; started = Date.now(); render(); timer = setInterval(() => { count++; if (count >= sampleA.length) { stop(); return; } render(); }, 600); break;
-          case 'stop': if (phase === 'recording' && count >= 2) stop(); break;
-          case 'choice': choice = el.dataset.choice; render(); if (choice === 'custom') root.querySelector('textarea')?.focus({ preventScroll: true }); else root.querySelector(`[data-choice="${choice}"]`)?.focus({ preventScroll: true }); break;
-          case 'save': if (phase !== 'annotate' || !choice || choice === 'custom' && !note.trim()) return; records.unshift({ count, choice: choice === 'custom' ? '' : choice, note: note.trim(), time: new Date(started + peak(count).index * 600).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) }); phase = 'calendar'; selected = day; render(); focusAction('day'); break;
-          case 'day': selected = selected === day ? null : day; render(); focusAction('day'); break;
-          case 'reset': reset(); focusAction('start'); break;
-        }
-      });
-      root.addEventListener('input', e => { if (e.target.id === 'date-note') { note = e.target.value; root.querySelector('[data-date="save"]').disabled = !note.trim(); } });
-      window.renderDateDemo = render;
-      window.addEventListener('pageshow', reset);
-      window.addEventListener('pagehide', () => clearInterval(timer));
-      reset();
+      requestAnimationFrame(tick);
     })();
   </script>
 </body>
