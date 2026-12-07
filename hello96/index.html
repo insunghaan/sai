@@ -818,24 +818,27 @@
     }
 
     .hardware-brand-stage {
+      position: relative;
       width: 100%;
+      max-width: 100%;
       margin: 24px auto 0;
-      border-radius: 24px;
+      border-radius: 28px;
       overflow: hidden;
-      background: var(--bg-obsidian);
+      background: #E8E5DF;
       border: 1px solid var(--border-subtle);
-      box-shadow: var(--shadow-obsidian);
+      box-shadow: var(--shadow-ambient);
     }
 
     .unified-brand-img {
+      display: block;
       width: 100%;
-      aspect-ratio: 16 / 9;
+      height: auto;
       object-fit: cover;
-      transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .hardware-brand-stage:hover .unified-brand-img {
-      transform: scale(1.015);
+      transform: scale(1.02);
     }
 
     .bento-grid {
@@ -2958,9 +2961,9 @@
       .app-screen {
         flex: 0 0 66vw !important;
       }
-      .unified-brand-img {
-        aspect-ratio: 1360 / 1428;
-        object-position: 50% 50%;
+      .hardware-brand-stage {
+        margin-top: 20px;
+        border-radius: 24px;
       }
     }
 
@@ -3373,8 +3376,8 @@
 
       <div class="hardware-brand-stage">
         <picture>
-          <source media="(max-width: 767px)" srcset="/hello96/assets/hardware-wearing-mobile.webp?v=20261207v31" type="image/webp">
-          <img src="/hello96/assets/hardware-wearing-desktop.webp?v=20261207v31" alt="아침 햇살 아래 리넨 침구 위에서 SAI 스마트 커플링을 착용한 두 사람의 손" class="unified-brand-img" width="2400" height="1350" loading="lazy" decoding="async">
+          <source srcset="/assets/teaser7/brand-hands-touch.webp" type="image/webp">
+          <img src="/assets/teaser7/brand-hands-touch.jpg" alt="SAI 스마트 커플링 브랜드 이미지" class="unified-brand-img" width="1376" height="768" loading="lazy">
         </picture>
       </div>
 
