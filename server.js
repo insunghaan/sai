@@ -540,6 +540,8 @@ const server = http.createServer(async (req, res) => {
     targetFile = 'ja/index.html';
   } else if (['/hello', '/hello/', '/hello.html'].includes(pathname)) {
     targetFile = 'hello/index.html';
+  } else if (['/hello97', '/hello97/', '/hello97.html'].includes(pathname)) {
+    targetFile = 'hello97/index.html';
   } else if (['/hello98', '/hello98/', '/hello98.html'].includes(pathname)) {
     targetFile = 'hello98/index.html';
   } else if (['/hello99', '/hello99/', '/hello99.html'].includes(pathname)) {
@@ -607,7 +609,7 @@ const server = http.createServer(async (req, res) => {
 
     if (targetFile.startsWith('archive/') || /^(teaser|pair|mobile-single|hello|detail|imweb-|ja\/)/.test(targetFile)) res.setHeader('X-Robots-Tag', 'noindex, follow');
 
-    if (ext === '.html' || targetFile.startsWith('hello/') || targetFile.startsWith('hello98/') || targetFile.startsWith('hello99/') || targetFile.startsWith('detail/')) {
+    if (ext === '.html' || targetFile.startsWith('hello/') || targetFile.startsWith('hello97/') || targetFile.startsWith('hello98/') || targetFile.startsWith('hello99/') || targetFile.startsWith('detail/')) {
       res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
     } else {
       res.setHeader('Cache-Control', 'public, max-age=86400');
