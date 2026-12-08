@@ -278,10 +278,10 @@
     }
 
     .hero-subtitle {
-      font-size: clamp(1.02rem, 2.1vw, 1.28rem);
+      font-size: clamp(0.96rem, 2.1vw, 1.24rem);
       font-weight: 300;
       color: var(--text-secondary);
-      max-width: 640px;
+      max-width: 680px;
       margin: 0 auto 28px;
       line-height: 1.62;
     }
@@ -605,7 +605,7 @@
       .app-screen-controls {
         display: flex;
         align-items: center;
-        justify-content: space-between;
+        justify-content: flex-end;
         margin: 8px 24px 0;
         padding-top: 16px;
         border-top: 1px solid var(--border-subtle);
@@ -1007,62 +1007,21 @@
       background: radial-gradient(circle at 50% 42%, #25252E 0%, #16161B 62%, #0F0F13 100%);
       border: 1px solid rgba(246, 244, 239, 0.10);
       border-radius: 22px;
-      padding: 40px 22px 22px;
+      padding: 24px 22px 20px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       position: relative;
-      min-height: 396px;
+      min-height: 360px;
       width: 100%;
       overflow: hidden;
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
     }
 
-    .studio-finish-pill {
-      position: absolute;
-      top: 16px;
-      left: 16px;
-      background: rgba(246, 244, 239, 0.08);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(246, 244, 239, 0.14);
-      color: var(--light-ink);
-      padding: 5px 13px;
-      border-radius: 999px;
-      font-size: 0.76rem;
-      font-weight: 400;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      z-index: 3;
-    }
-
-    .studio-finish-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: #DFB899;
-      display: inline-block;
-    }
-
-    .studio-slide-counter {
-      position: absolute;
-      top: 16px;
-      right: 16px;
-      background: rgba(246, 244, 239, 0.08);
-      border: 1px solid rgba(246, 244, 239, 0.14);
-      color: var(--light-muted);
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 0.74rem;
-      font-weight: 500;
-      font-variant-numeric: tabular-nums;
-      z-index: 3;
-    }
-
     .studio-slider-viewport {
       width: 100%;
-      margin: 18px auto 14px;
+      margin: 8px auto 14px;
       overflow: hidden;
     }
 
@@ -1108,22 +1067,18 @@
       background: rgba(246, 244, 239, 0.05);
       border: 1px solid rgba(246, 244, 239, 0.12);
       color: rgba(246, 244, 239, 0.68);
-      padding: 8px 4px 7px;
+      padding: 10px 6px;
       border-radius: 13px;
-      font-size: 0.68rem;
-      font-weight: 400;
       display: flex;
-      flex-direction: column;
       align-items: center;
-      gap: 5px;
-      line-height: 1.2;
+      justify-content: center;
       transition: all 0.2s ease;
       min-width: 0;
     }
 
     .studio-angle-thumb {
-      width: 36px;
-      height: 36px;
+      width: 38px;
+      height: 38px;
       object-fit: contain;
       pointer-events: none;
     }
@@ -1147,12 +1102,12 @@
       }
       .studio-preview-stage {
         min-height: 0;
-        padding: 46px 12px 16px;
+        padding: 20px 12px 14px;
       }
       .studio-slide { height: 196px; }
       .studio-main-img { width: 172px; height: 172px; }
-      .studio-angle-btn { font-size: 0.6rem; padding: 6px 2px; }
-      .studio-angle-thumb { width: 28px; height: 28px; }
+      .studio-angle-btn { padding: 8px 4px; }
+      .studio-angle-thumb { width: 32px; height: 32px; }
     }
 
     /* =========================================================================
@@ -1230,31 +1185,32 @@
       font-size: 0.98rem;
       font-weight: 300;
       color: var(--text-secondary);
-      line-height: 1.68;
-      margin-bottom: 22px;
+      line-height: 1.64;
+      margin-bottom: 18px;
     }
 
     .feature-points-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 11px;
+      gap: 4px;
     }
 
     .feature-point-item {
       display: flex;
       align-items: flex-start;
-      gap: 11px;
+      gap: 9px;
       font-size: 0.92rem;
+      line-height: 1.36;
       color: var(--text-primary);
     }
 
     .feature-point-dot {
-      width: 6px;
-      height: 6px;
+      width: 5px;
+      height: 5px;
       border-radius: 50%;
       background: var(--accent-champagne);
-      margin-top: 9px;
+      margin-top: 0.50em;
       flex-shrink: 0;
     }
 
@@ -3176,7 +3132,7 @@
       </div>
 
       <p class="hero-subtitle" id="hero-subtext">
-        단순한 커플링을 넘어,<br>서로의 심박과 수면, 컨디션까지 함께 나누는 커플 전용 스마트링
+        단순한 커플링을 넘어,<br>서로의 심박과 수면, 컨디션까지 함께 나누는<br>세상에 없던 스마트 커플링
       </p>
 
       <div class="hero-benefits-capsule" id="hero-perks-capsule">
@@ -3269,7 +3225,6 @@
     </div>
 
     <div class="app-screen-controls">
-      <span>SAI APP · LATEST INTERFACE</span>
       <div>
         <button type="button" class="app-nav-icon" id="app-rail-prev" aria-label="이전 앱 화면" disabled onclick="scrollAppScreenRail(-1)">
           <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path></svg>
@@ -3446,12 +3401,6 @@
 
             <!-- Right: Multi-Angle Ring Slide Preview + Thumbnail Strip -->
             <div class="studio-preview-stage">
-              <div class="studio-finish-pill">
-                <span class="studio-finish-dot" id="studio-active-dot"></span>
-                <span id="studio-active-label">로즈골드 · Rose Gold</span>
-              </div>
-              <span class="studio-slide-counter" id="studio-slide-counter">1 / 5</span>
-
               <div class="studio-slider-viewport">
                 <div class="studio-slider-track" id="studio-slider-track">
                   <div class="studio-slide" data-angle-idx="0">
@@ -3473,25 +3422,20 @@
               </div>
 
               <div class="studio-angle-tabs" role="tablist" aria-label="반지 각도 썸네일 선택">
-                <button type="button" class="studio-angle-btn active" data-angle="right34" data-angle-idx="0" onclick="selectRingAngle('right34')">
+                <button type="button" class="studio-angle-btn active" data-angle="right34" data-angle-idx="0" aria-label="1번 각도" onclick="selectRingAngle('right34')">
                   <img src="/hello96/assets/rings/rosegold-right34-thumb.webp?v=20261207v31" alt="" class="studio-angle-thumb" id="studio-thumb-img-0" width="38" height="38" decoding="async">
-                  <span id="angle-btn-1">3/4 측면 뷰</span>
                 </button>
-                <button type="button" class="studio-angle-btn" data-angle="left34" data-angle-idx="1" onclick="selectRingAngle('left34')">
+                <button type="button" class="studio-angle-btn" data-angle="left34" data-angle-idx="1" aria-label="2번 각도" onclick="selectRingAngle('left34')">
                   <img src="/hello96/assets/rings/rosegold-left34-thumb.webp?v=20261207v31" alt="" class="studio-angle-thumb" id="studio-thumb-img-1" width="38" height="38" decoding="async">
-                  <span id="angle-btn-2">이너 센서 뷰</span>
                 </button>
-                <button type="button" class="studio-angle-btn" data-angle="front" data-angle-idx="2" onclick="selectRingAngle('front')">
+                <button type="button" class="studio-angle-btn" data-angle="front" data-angle-idx="2" aria-label="3번 각도" onclick="selectRingAngle('front')">
                   <img src="/hello96/assets/rings/rosegold-front-thumb.webp?v=20261207v31" alt="" class="studio-angle-thumb" id="studio-thumb-img-2" width="38" height="38" decoding="async">
-                  <span id="angle-btn-3">정면 서클 뷰</span>
                 </button>
-                <button type="button" class="studio-angle-btn" data-angle="side" data-angle-idx="3" onclick="selectRingAngle('side')">
+                <button type="button" class="studio-angle-btn" data-angle="side" data-angle-idx="3" aria-label="4번 각도" onclick="selectRingAngle('side')">
                   <img src="/hello96/assets/rings/rosegold-side-thumb.webp?v=20261207v31" alt="" class="studio-angle-thumb" id="studio-thumb-img-3" width="38" height="38" decoding="async">
-                  <span id="angle-btn-4">슬림 밴드 뷰</span>
                 </button>
-                <button type="button" class="studio-angle-btn" data-angle="engraved" data-angle-idx="4" onclick="selectRingAngle('engraved')">
+                <button type="button" class="studio-angle-btn" data-angle="engraved" data-angle-idx="4" aria-label="5번 각도" onclick="selectRingAngle('engraved')">
                   <img src="/hello96/assets/rings/rosegold-engraved-thumb.webp?v=20261207v31" alt="" class="studio-angle-thumb" id="studio-thumb-img-4" width="38" height="38" decoding="async">
-                  <span id="angle-btn-5">디테일 뷰</span>
                 </button>
               </div>
             </div>
@@ -3502,27 +3446,27 @@
   </section>
 
   <!-- ========================================================
-       SECTION 04: 4 HOTKEY CORE FEATURES (iPhone 18 Pro Ratio · Auto-Sliding Final Figma Screens)
+       SECTION 04: COUPLE DATA INTERACTION (iPhone 18 Pro Ratio · Auto-Sliding Final Figma Screens)
        ======================================================== -->
   <section class="section-interactions" id="interactions">
     <div class="container">
       <div class="section-header">
-        <div class="section-tag" id="interact-tag">HOTKEY CORE FEATURES</div>
+        <div class="section-tag" id="interact-tag">COUPLE DATA INTERACTION</div>
         <h2 class="section-title" id="interact-title">
-          하트 버튼 하나로 여는 네 가지 순간.<br>
-          <span style="color:var(--accent-rose)">실제 앱 화면으로 확인해보세요.</span>
+          하트 버튼 하나로 여는<br>
+          <span style="color:var(--accent-rose)">네 가지 순간.</span>
         </h2>
         <p class="section-desc" id="interact-desc">
-          하단 핫키(♡)에서 바로 실행하는 핵심 기능 4가지입니다.
+          떨어져 있을 때도 함께일 때도, SAI 스마트링으로 서로의 심박과 일상의 순간을 실시간으로 나눕니다.
         </p>
       </div>
 
       <!-- ======================================================
-           HOTKEY 01 · 이 순간 보내기 (Real-Time Video + 20s Heartbeat · 4 Auto-Sliding Screens)
+           01 · 이 순간 보내기 (Real-Time Video + 20s Heartbeat · 4 Auto-Sliding Screens)
            ====================================================== -->
       <div class="interaction-card" id="feature-moment-card">
         <div class="interaction-info">
-          <span class="interaction-badge" id="feat1-badge">HOTKEY 01 · SEND MOMENT</span>
+          <span class="interaction-badge" id="feat1-badge">SEND MOMENT</span>
           <h3 id="feat1-title">이 순간 보내기</h3>
           <p class="interaction-lead" id="feat1-lead">실시간 영상에 20초 심박을 담아 전하는 지금</p>
           <p id="feat1-desc">
@@ -3575,11 +3519,11 @@
       </div>
 
       <!-- ======================================================
-           HOTKEY 02 · 함께 호흡 (04 · 추가기능 · 4 Auto-Sliding Screens)
+           02 · 함께 호흡 (04 · 추가기능 · 4 Auto-Sliding Screens)
            ====================================================== -->
       <div class="interaction-card reversed" id="feature-breathe-card">
         <div class="interaction-info">
-          <span class="interaction-badge" id="feat2-badge">HOTKEY 02 · BREATHE TOGETHER</span>
+          <span class="interaction-badge" id="feat2-badge">BREATHE TOGETHER</span>
           <h3 id="feat2-title">함께 호흡</h3>
           <p class="interaction-lead" id="feat2-lead">서로의 실시간 심박을 보며 맞추는 호흡 리듬</p>
           <p id="feat2-desc">
@@ -3632,11 +3576,11 @@
       </div>
 
       <!-- ======================================================
-           HOTKEY 03 · 데이트 기록 (Date Record · 3 Auto-Sliding Screens)
+           03 · 데이트 기록 (Date Record · 3 Auto-Sliding Screens)
            ====================================================== -->
       <div class="interaction-card" id="feature-date-card">
         <div class="interaction-info">
-          <span class="interaction-badge" id="feat3-badge">HOTKEY 03 · DATE RECORD</span>
+          <span class="interaction-badge" id="feat3-badge">DATE RECORD</span>
           <h3 id="feat3-title">데이트 기록</h3>
           <p class="interaction-lead" id="feat3-lead">함께 걸은 경로와 두 사람의 심박 기록</p>
           <p id="feat3-desc">
@@ -3685,11 +3629,11 @@
       </div>
 
       <!-- ======================================================
-           HOTKEY 04 · 운동 기록하기 (Workout Record · 4 Auto-Sliding Screens)
+           04 · 운동 기록하기 (Workout Record · 4 Auto-Sliding Screens)
            ====================================================== -->
       <div class="interaction-card reversed" id="feature-workout-card" style="margin-bottom:0;">
         <div class="interaction-info">
-          <span class="interaction-badge" id="feat4-badge">HOTKEY 04 · WORKOUT RECORD</span>
+          <span class="interaction-badge" id="feat4-badge">WORKOUT RECORD</span>
           <h3 id="feat4-title">운동 기록하기</h3>
           <p class="interaction-lead" id="feat4-lead">7가지 운동 코스와 두 사람의 심박 리듬</p>
           <p id="feat4-desc">
@@ -4074,9 +4018,6 @@
 
     function updateStudioView(scrollToSlide = true) {
       const model = RING_MODELS_MAP[selectedStudioFinish];
-      const dotEl = document.getElementById('studio-active-dot');
-      const labelEl = document.getElementById('studio-active-label');
-      const counterEl = document.getElementById('studio-slide-counter');
       const trackEl = document.getElementById('studio-slider-track');
       if (!model) return;
 
@@ -4090,9 +4031,6 @@
       });
 
       const activeIdx = Math.max(0, STUDIO_ANGLES.indexOf(selectedStudioAngle));
-      if (counterEl) counterEl.textContent = `${activeIdx + 1} / ${STUDIO_ANGLES.length}`;
-      if (dotEl) dotEl.style.background = model.dotColor;
-      if (labelEl) labelEl.textContent = currentLang === 'ja' ? model.labelJa : model.labelKo;
 
       document.querySelectorAll('.studio-angle-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.angle === selectedStudioAngle);
@@ -4210,12 +4148,12 @@
       {
         ko: {
           title: 'SAI 스마트 커플링,<br>반지 이젠 <span class="highlight">측정하세요.</span>',
-          sub: '단순한 커플링을 넘어,<br>서로의 심박과 수면, 컨디션까지 함께 나누는 커플 전용 스마트링',
+          sub: '단순한 커플링을 넘어,<br>서로의 심박과 수면, 컨디션까지 함께 나누는<br>세상에 없던 스마트 커플링',
           pill: 'A. 기준 제시 (기본)'
         },
         ja: {
           title: 'ペアリングの<br class="m-br">新しい基準、<br>指輪で測る<br class="m-br"><span class="highlight">ふたりのいま。</span>',
-          sub: '単なるペアリングを超えて、<br>お互いの心拍や睡眠、コンディションまで分かち合うカップル専用スマートリング',
+          sub: '単なるペアリングを超えて、<br>お互いの心拍や睡眠、コンディションまで分かち合う<br>今までにないスマートペアリング',
           pill: 'A. 基準提示（基本）'
         }
       }
@@ -4259,19 +4197,14 @@
         bento3Unit: 'DAYS',
         bento3Desc: '한 번 충전으로 최대 7일. 매일 충전할 번거로움 없이 착용합니다.',
         studioHeading: '3가지 플랫 브러시드 피니시',
-        studioSubdesc: '원하는 컬러와 각도별 썸네일을 눌러 실제 SAI 스마트링의 헤어라인 마감과 내부 광학 센서 구조를 확인해보세요.',
-        angleBtn1: '3/4 측면 뷰',
-        angleBtn2: '이너 센서 뷰',
-        angleBtn3: '정면 서클 뷰',
-        angleBtn4: '슬림 밴드 뷰',
-        angleBtn5: '디테일 뷰',
+        studioSubdesc: '원하는 컬러와 각도별 이미지를 눌러 실제 SAI 스마트링의 헤어라인 마감과 내부 광학 센서 구조를 확인해보세요.',
         finishNameRg: '로즈골드',
         finishNameSv: '실버',
         finishNameGd: '골드',
 
-        interactTag: 'HOTKEY CORE FEATURES',
-        interactTitle: '하트 버튼 하나로 여는 네 가지 순간.<br><span style="color:var(--accent-rose)">실제 앱 화면으로 확인해보세요.</span>',
-        interactDesc: '하단 핫키(♡)에서 바로 실행하는 핵심 기능 4가지입니다.',
+        interactTag: 'COUPLE DATA INTERACTION',
+        interactTitle: '하트 버튼 하나로 여는<br><span style="color:var(--accent-rose)">네 가지 순간.</span>',
+        interactDesc: '떨어져 있을 때도 함께일 때도, SAI 스마트링으로 서로의 심박과 일상의 순간을 실시간으로 나눕니다.',
         feat1Title: '이 순간 보내기',
         feat1Lead: '실시간 영상에 20초 심박을 담아 전하는 지금',
         feat1Desc: '실시간 영상과 20초간의 심박 파형, 한 줄 메모를 연인에게 바로 보냅니다.',
@@ -4373,19 +4306,14 @@
         bento3Unit: 'DAYS',
         bento3Desc: '1回の充電で最大7日間。毎日の充電の手間なく使えます。',
         studioHeading: '3つのフラットブラッシュド仕上げ',
-        studioSubdesc: 'カラーとアングル別サムネイルをタップして、SAIスマートリングの質感と内部センサー構造をご確認ください。',
-        angleBtn1: '3/4 サイド',
-        angleBtn2: '内部センサー',
-        angleBtn3: '正面サークル',
-        angleBtn4: 'スリムバンド',
-        angleBtn5: 'ディテール',
+        studioSubdesc: 'カラーとアングル別画像をタップして、SAIスマートリングの質感と内部センサー構造をご確認ください。',
         finishNameRg: 'ローズゴールド',
         finishNameSv: 'シルバー',
         finishNameGd: 'ゴールド',
 
-        interactTag: 'HOTKEY CORE FEATURES',
-        interactTitle: 'ハートボタンひとつで開く4つの瞬間。<br><span style="color:var(--accent-rose)">実際のアプリ画面でご確認ください。</span>',
-        interactDesc: '下部ホットキー(♡)からすぐ使える4つのコア機能です。',
+        interactTag: 'COUPLE DATA INTERACTION',
+        interactTitle: 'ハートボタンひとつで開く<br><span style="color:var(--accent-rose)">4つの瞬間。</span>',
+        interactDesc: '離れているときも一緒のときも、SAIスマートリングでお互いの心拍と日常の瞬間をリアルタイムで分かち合います。',
         feat1Title: 'この瞬間を送る',
         feat1Lead: 'リアルタイム映像に20秒の心拍をのせて届けるいま',
         feat1Desc: 'いまの瞬間をリアルタイム映像で撮りながら、20秒間の心拍波形と短いメモをパートナーへすぐ送ります。',
@@ -4528,11 +4456,6 @@
       setText('bento3-desc', dict.bento3Desc);
       setText('studio-heading', dict.studioHeading);
       setText('studio-subdesc', dict.studioSubdesc);
-      setText('angle-btn-1', dict.angleBtn1);
-      setText('angle-btn-2', dict.angleBtn2);
-      setText('angle-btn-3', dict.angleBtn3);
-      setText('angle-btn-4', dict.angleBtn4);
-      setText('angle-btn-5', dict.angleBtn5);
       setText('finish-name-rg', dict.finishNameRg);
       setText('finish-name-sv', dict.finishNameSv);
       setText('finish-name-gd', dict.finishNameGd);
