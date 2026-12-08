@@ -8,13 +8,12 @@
   <meta name="description" content="서로의 수면·심박·컨디션을 공유하고 둘만의 데이트를 기록하는 SAI 스마트 커플링. 커플 세트(2개) 558,000원. 사전예약 20% 할인과 평생 구독료 면제 혜택을 확인하세요.">
   <meta property="og:title" content="SAI 스마트 커플링 | 수면·심박 공유와 둘만의 데이트 기록">
   <meta property="og:description" content="서로의 수면·심박·컨디션을 공유하고 둘만의 데이트를 기록하는 SAI 스마트 커플링. 커플 세트(2개) 558,000원. 사전예약 20% 할인과 평생 구독료 면제 혜택을 확인하세요.">
-  <meta property="og:image" content="https://42sai.io/hello96/assets/hero-couple-desktop.webp?v=20261207v31">
+  <meta property="og:image" content="https://42sai.io/hello96/assets/hero-european-plaza-3k.jpg?v=20261208v35">
   <link rel="icon" type="image/svg+xml" href="/hello99/assets/sai-app-icon.svg?v=20261207v31">
   <link rel="apple-touch-icon" sizes="180x180" href="/hello99/assets/apple-touch-icon-v2.png?v=20261207v31">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="/hello96/assets/hero-couple-desktop.webp?v=20261207v31" type="image/webp" media="(min-width: 768px)" fetchpriority="high">
-  <link rel="preload" as="image" href="/hello96/assets/hero-couple-mobile.webp?v=20261207v31" type="image/webp" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/hello96/assets/hero-european-plaza-3k.webp?v=20261208v35" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <script defer src="/sai-analytics.js"></script>
@@ -375,27 +374,29 @@
     .hero-visual-stage {
       position: relative;
       width: 100%;
-      border-radius: 24px;
+      border-radius: 28px;
       overflow: hidden;
-      background: var(--bg-obsidian);
+      background: #EAE4DA;
       border: 1px solid var(--border-subtle);
-      box-shadow: 0 26px 64px rgba(20, 19, 18, 0.12);
+      box-shadow: 0 24px 60px rgba(20, 19, 18, 0.11);
     }
 
     .hero-visual-img {
       width: 100%;
+      height: auto;
       aspect-ratio: 16 / 9;
       object-fit: cover;
       display: block;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .hero-visual-stage:hover .hero-visual-img {
+      transform: scale(1.02);
     }
 
     @media (max-width: 767px) {
       .hero-section { padding-top: 32px; }
       .hero-visual-stage { border-radius: 20px; }
-      .hero-visual-img {
-        aspect-ratio: 4 / 4.6;
-        object-position: 50% 42%;
-      }
     }
 
     /* =========================================================================
@@ -3151,11 +3152,11 @@
         </a>
       </div>
 
-      <!-- Hero Visual Stage (Latest Maison 3K Master with Subtle Ring Dodge & 35mm Grain) -->
+      <!-- Hero Visual Stage (European Plaza 3K Master) -->
       <div class="hero-visual-stage">
         <picture>
-          <source media="(max-width: 767px)" srcset="/hello96/assets/hero-couple-mobile.webp?v=20261207v31" type="image/webp">
-          <img src="/hello96/assets/hero-couple-desktop.webp?v=20261207v31" alt="따뜻한 오후 햇살 아래 SAI 스마트 커플링을 착용한 연인의 손" class="hero-visual-img" width="2400" height="1350" fetchpriority="high" decoding="async">
+          <source srcset="/hello96/assets/hero-european-plaza-3k.webp?v=20261208v35" type="image/webp">
+          <img src="/hello96/assets/hero-european-plaza-3k.jpg?v=20261208v35" alt="따뜻한 햇살 아래 SAI 스마트 커플링을 착용하고 손을 맞잡은 연인" class="hero-visual-img" width="2880" height="1620" fetchpriority="high" decoding="async">
         </picture>
       </div>
     </div>
