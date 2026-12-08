@@ -9,8 +9,8 @@
   <meta property="og:title" content="SAI 스마트 커플링 — 반지 이젠 서로를 측정하세요">
   <meta property="og:description" content="단순한 커플링을 넘어, 서로의 심박과 수면, 컨디션까지 함께 나누는 커플 전용 스마트링입니다. 커플 세트(2개) 사전예약 20% 할인과 평생 구독료 면제 혜택을 확인하세요.">
   <meta property="og:image" content="https://42sai.io/hello99/assets/maison-hero-desktop.webp?v=20261207v29">
-  <link rel="icon" type="image/svg+xml" href="/hello99/assets/sai-app-icon.svg?v=20261207v31">
-  <link rel="apple-touch-icon" sizes="180x180" href="/hello99/assets/apple-touch-icon-v2.png?v=20261207v31">
+  <link rel="icon" type="image/svg+xml" href="/hello99/assets/sai-app-icon.svg?v=20261208slim">
+  <link rel="apple-touch-icon" sizes="180x180" href="/hello99/assets/apple-touch-icon-v2.png?v=20261208slim">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="/hello99/assets/maison-hero-desktop.webp?v=20261207v29" type="image/webp" media="(min-width: 768px)" fetchpriority="high">
@@ -18,7 +18,7 @@
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <script defer src="/sai-analytics.js"></script>
-  <script defer src="/hello96/assets/viewer360.js?v=20261208v36"></script>
+  <script defer src="/hello96/assets/viewer360.js?v=20261208v37"></script>
   <style>
     @font-face {
       font-family: 'Pretendard';
@@ -725,140 +725,35 @@
     }
 
     /* =========================================================================
-       SECTION 03: HARDWARE COMFORT & SPECS (Unboxed · Borderless)
+       SECTION 03: UNIFIED HARDWARE & 360° 3D STUDIO (Pure Studio Black · Borderless)
        ========================================================================= */
     .section-hardware {
-      padding: 44px 0 96px;
-      background: var(--bg-dark);
+      position: relative;
+      width: 100%;
+      padding: clamp(88px, 10vw, 136px) 0 clamp(92px, 10.5vw, 140px);
+      background: #000000;
+      color: #F5F5F7;
     }
 
     .hardware-brand-unified {
       text-align: center;
-      margin-bottom: 36px;
+      margin-bottom: clamp(24px, 3.6vw, 40px);
+    }
+
+    .unified-hw-group .section-tag {
+      color: #DFB899;
     }
 
     .unified-hw-group .section-title {
       font-size: clamp(1.85rem, 3.8vw, 2.65rem);
+      color: #F6F4EF;
       margin-bottom: 14px;
     }
 
     .unified-hw-group .section-desc {
       max-width: 620px;
       margin: 0 auto;
-    }
-
-    .hardware-brand-stage {
-      position: relative;
-      width: 100%;
-      margin: 0 auto;
-      border-radius: 28px;
-      overflow: hidden;
-      background: #E8E5DF;
-    }
-
-    .unified-brand-img {
-      display: block;
-      width: 100%;
-      height: auto;
-      object-fit: cover;
-      transition: transform 0.6s var(--ease-out-expo);
-    }
-
-    .hardware-brand-stage:hover .unified-brand-img {
-      transform: scale(1.02);
-    }
-
-    .bento-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: 18px;
-      margin-top: 22px;
-    }
-
-    @media (min-width: 768px) {
-      .bento-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    }
-
-    .bento-card {
-      background: var(--bg-card);
-      border-radius: 24px;
-      padding: 32px 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.25s ease;
-    }
-
-    .bento-card:hover {
-      transform: translateY(-2px);
-    }
-
-    .bento-header .stat-num {
-      font-family: var(--font-sans);
-      font-size: clamp(2.5rem, 5vw, 3.7rem);
-      font-weight: 800;
-      line-height: 1.1;
-      letter-spacing: -0.04em;
-      font-variant-numeric: tabular-nums;
-      color: var(--text-primary);
-    }
-
-    .bento-header .stat-unit {
-      font-family: var(--font-sans);
-      font-size: 1.12rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      color: var(--accent-rose);
-      margin-left: 5px;
-    }
-
-    .bento-card h3 {
-      font-size: 1.22rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      margin: 14px 0 6px;
-    }
-
-    .bento-card p {
-      font-size: 0.93rem;
-      font-weight: 400;
-      color: var(--text-secondary);
-      line-height: 1.58;
-    }
-
-    @media (max-width: 680px) {
-      .section-hardware { padding: 32px 0 72px; }
-      .hardware-brand-stage { border-radius: 22px; }
-      .bento-card { padding: 26px 22px; border-radius: 20px; }
-    }
-
-    /* =========================================================================
-       3-FINISH 360° STUDIO — 1:1 PORT FROM HELLO98 (#closer-look / viewer360.js)
-       ========================================================================= */
-    .section-atelier-360 {
-      position: relative;
-      width: 100%;
-      padding: clamp(88px, 10vw, 136px) 0;
-      background: #000000;
-      color: #F5F5F7;
-    }
-
-    .section-atelier-360 .section-header {
-      margin-bottom: clamp(28px, 4vw, 44px);
-    }
-
-    .section-atelier-360 .section-tag {
-      color: #DFB899;
-    }
-
-    .section-atelier-360 .section-title {
-      color: #F6F4EF;
-    }
-
-    .section-atelier-360 .section-desc {
       color: rgba(246, 244, 239, 0.72);
-      max-width: 600px;
-      margin: 0 auto;
     }
 
     .studio360-unboxed {
@@ -977,7 +872,70 @@
     .swatch-silver   { background: linear-gradient(135deg, #ffffff 0%, #c2c7ce 55%, #6a7077 100%); }
     .swatch-gold     { background: linear-gradient(135deg, #f5e8cb 0%, #c6ac7a 55%, #7b643b 100%); }
 
+    /* Dark-Studio Tone-Matched Spec Cards (2.7g · 5 ATM · 5-7 DAYS) */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+      margin-top: clamp(44px, 5.5vw, 64px);
+    }
+
+    @media (min-width: 768px) {
+      .bento-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    .bento-card {
+      background: #141417;
+      border-radius: 24px;
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .bento-card:hover {
+      transform: translateY(-2px);
+      background: #1A1A1E;
+    }
+
+    .bento-header .stat-num {
+      font-family: var(--font-sans);
+      font-size: clamp(2.5rem, 5vw, 3.7rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+      font-variant-numeric: tabular-nums;
+      color: #F6F4EF;
+    }
+
+    .bento-header .stat-unit {
+      font-family: var(--font-sans);
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #DFB899;
+      margin-left: 5px;
+    }
+
+    .bento-card h3 {
+      font-size: 1.22rem;
+      font-weight: 600;
+      color: #F6F4EF;
+      margin: 14px 0 6px;
+    }
+
+    .bento-card p {
+      font-size: 0.93rem;
+      font-weight: 400;
+      color: rgba(246, 244, 239, 0.66);
+      line-height: 1.58;
+    }
+
     @media (max-width: 680px) {
+      .section-hardware {
+        padding: 72px 0 80px;
+      }
       .studio360-canvas {
         width: clamp(220px, 58vw, 280px);
       }
@@ -998,6 +956,14 @@
       .s360-pill {
         padding: 7px 12px;
         font-size: 12.5px;
+      }
+      .bento-grid {
+        margin-top: 36px;
+        gap: 14px;
+      }
+      .bento-card {
+        padding: 26px 22px;
+        border-radius: 20px;
       }
     }
 
@@ -2024,6 +1990,9 @@
   <!-- ========================================================
        SECTION 03: HARDWARE COMFORT & SPECS (2.7g Removed from Title · Unboxed)
        ======================================================== -->
+  <!-- ========================================================
+       SECTION 03: UNIFIED HARDWARE COMFORT, 360° 3D STUDIO & SPECS
+       ======================================================== -->
   <section class="section-hardware" id="hardware">
     <div class="container">
       <div class="hardware-brand-unified">
@@ -2036,54 +2005,6 @@
             7.5mm 플랫 브러시드 밴드 안쪽에 정밀 광학 센서를 매끄럽게 수납해 잠들 때나 손을 씻을 때도 이물감 없이 편안합니다.
           </p>
         </div>
-      </div>
-
-      <div class="hardware-brand-stage">
-        <picture>
-          <source srcset="/assets/teaser7/brand-hands-touch.webp" type="image/webp">
-          <img src="/assets/teaser7/brand-hands-touch.jpg" alt="SAI 스마트 커플링 브랜드 이미지" class="unified-brand-img" width="1376" height="768" loading="lazy">
-        </picture>
-      </div>
-
-      <div class="bento-grid">
-        <div class="bento-card">
-          <div class="bento-header">
-            <span class="stat-num">2.7</span><span class="stat-unit">g</span>
-          </div>
-          <h3 id="bento1-title">하루 종일, 가볍게</h3>
-          <p id="bento1-desc">단 2.7g의 가벼움. 일상부터 잠드는 순간까지 편안하게 함께합니다.</p>
-        </div>
-
-        <div class="bento-card">
-          <div class="bento-header">
-            <span class="stat-num">5</span><span class="stat-unit">ATM</span>
-          </div>
-          <h3 id="bento2-title">일상 속에서도 안심</h3>
-          <p id="bento2-desc">5ATM 방수 설계로 손을 씻거나 샤워할 때도 그대로 착용할 수 있습니다.</p>
-        </div>
-
-        <div class="bento-card">
-          <div class="bento-header">
-            <span class="stat-num">5-7</span><span class="stat-unit" id="bento3-unit">DAYS</span>
-          </div>
-          <h3 id="bento3-title">오래도록 이어지는 연결</h3>
-          <p id="bento3-desc">한 번 충전으로 최대 7일. 매일 충전할 번거로움 없이 착용합니다.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================
-       3-FINISH 360° STUDIO — PORTED 1:1 FROM HELLO98 (viewer360.js + Dock)
-       ======================================================== -->
-  <section class="section-atelier-360" id="studio-360">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag" id="studio-tag">3 FINISHES · 360° STUDIO</div>
-        <h2 class="section-title" id="studio-heading">3가지 플랫 브러시드 피니시</h2>
-        <p class="section-desc" id="studio-subdesc">
-          전자기기의 흔적을 지운 7.5mm 무광 헤어라인 밴드. 컬러와 시점을 고르거나 드래그해 실제 마감과 내측 센서 구조를 확인해보세요.
-        </p>
       </div>
 
       <div id="studio360Box" class="studio360-unboxed">
@@ -2117,6 +2038,32 @@
             <button type="button" class="s360-pill" data-s360-pose="side" aria-pressed="false" id="pose-lbl-side">측면</button>
             <button type="button" class="s360-pill" data-s360-pose="inner" aria-pressed="false" id="pose-lbl-inner">내측</button>
           </div>
+        </div>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card">
+          <div class="bento-header">
+            <span class="stat-num">2.7</span><span class="stat-unit">g</span>
+          </div>
+          <h3 id="bento1-title">하루 종일, 가볍게</h3>
+          <p id="bento1-desc">단 2.7g의 가벼움. 일상부터 잠드는 순간까지 편안하게 함께합니다.</p>
+        </div>
+
+        <div class="bento-card">
+          <div class="bento-header">
+            <span class="stat-num">5</span><span class="stat-unit">ATM</span>
+          </div>
+          <h3 id="bento2-title">일상 속에서도 안심</h3>
+          <p id="bento2-desc">5ATM 방수 설계로 손을 씻거나 샤워할 때도 그대로 착용할 수 있습니다.</p>
+        </div>
+
+        <div class="bento-card">
+          <div class="bento-header">
+            <span class="stat-num">5-7</span><span class="stat-unit" id="bento3-unit">DAYS</span>
+          </div>
+          <h3 id="bento3-title">오래도록 이어지는 연결</h3>
+          <p id="bento3-desc">한 번 충전으로 최대 7일. 매일 충전할 번거로움 없이 착용합니다.</p>
         </div>
       </div>
     </div>
@@ -2572,8 +2519,6 @@
         bento3Unit: 'DAYS',
         bento3Desc: '한 번 충전으로 최대 7일. 매일 충전할 번거로움 없이 착용합니다.',
 
-        studioHeading: '3가지 플랫 브러시드 피니시',
-        studioSubdesc: '전자기기의 흔적을 지운 7.5mm 무광 헤어라인 밴드. 컬러와 시점을 고르거나 드래그해 실제 마감과 내측 센서 구조를 확인해보세요.',
         studioDragHint: '스크롤 또는 드래그하여 360° 회전',
         finishNameRg: '로즈골드',
         finishNameSv: '실버',
@@ -2675,8 +2620,6 @@
         bento3Unit: 'DAYS',
         bento3Desc: '1回の充電で最大7日間。毎日の充電の手間なく使えます。',
 
-        studioHeading: '3つのフラットブラッシュド仕上げ',
-        studioSubdesc: '電子機器の気配を消した7.5mmマットヘアラインバンド。カラーと視点を切り替えるかドラッグして質感と内側センサーをご確認ください。',
         studioDragHint: 'スクロールまたはドラッグで360°回転',
         finishNameRg: 'ローズゴールド',
         finishNameSv: 'シルバー',
@@ -2833,8 +2776,6 @@
       setText('bento3-unit', dict.bento3Unit);
       setText('bento3-desc', dict.bento3Desc);
 
-      setText('studio-heading', dict.studioHeading);
-      setText('studio-subdesc', dict.studioSubdesc);
       setText('studioDragHint', dict.studioDragHint);
       setText('finish-name-rg', dict.finishNameRg);
       setText('finish-name-sv', dict.finishNameSv);

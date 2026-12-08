@@ -867,9 +867,9 @@
       state.lastY = e.clientY;
 
       const sensitivity = 0.0095;
-      state.yaw += dx * sensitivity;
-      state.velYaw = dx * sensitivity;
-      state.targetPitch = Math.max(-0.55, Math.min(0.65, state.targetPitch + dy * 0.0055));
+      state.yaw -= dx * sensitivity;
+      state.velYaw = -dx * sensitivity;
+      state.targetPitch = Math.max(-0.55, Math.min(0.65, state.targetPitch - dy * 0.0055));
     });
 
     const endDrag = () => {
