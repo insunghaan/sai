@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, follow">
   <title>SAI 스마트 커플링 | 수면·심박 공유와 둘만의 데이트 기록</title>
-  <meta name="description" content="서로의 수면·심박·컨디션을 공유하고 둘만의 데이트를 기록하는 SAI 스마트 커플링. 싱글 279,000원, 커플 세트 558,000원. 사전예약 20% 할인과 평생 구독료 면제 혜택을 확인하세요.">
+  <meta name="description" content="서로의 수면·심박·컨디션을 공유하고 둘만의 데이트를 기록하는 SAI 스마트 커플링. 커플 세트(2개) 558,000원. 사전예약 20% 할인과 평생 구독료 면제 혜택을 확인하세요.">
   <meta property="og:title" content="SAI 스마트 커플링 | 수면·심박 공유와 둘만의 데이트 기록">
-  <meta property="og:description" content="서로의 수면·심박·컨디션을 공유하고 둘만의 데이트를 기록하는 SAI 스마트 커플링. 싱글 279,000원, 커플 세트 558,000원. 사전예약 20% 할인과 평생 구독료 면제 혜택을 확인하세요.">
+  <meta property="og:description" content="서로의 수면·심박·컨디션을 공유하고 둘만의 데이트를 기록하는 SAI 스마트 커플링. 커플 세트(2개) 558,000원. 사전예약 20% 할인과 평생 구독료 면제 혜택을 확인하세요.">
   <meta property="og:image" content="https://42sai.io/hello96/assets/hero-couple-desktop.webp?v=20261207v31">
   <link rel="icon" type="image/svg+xml" href="/hello99/assets/sai-app-icon.svg?v=20261207v31">
   <link rel="apple-touch-icon" sizes="180x180" href="/hello99/assets/apple-touch-icon-v2.png?v=20261207v31">
@@ -2452,6 +2452,9 @@
     .perk-desc:empty { display: none; }
 
     @media (min-width: 768px) {
+      .perks-grid .perk-card:nth-child(1) .perk-val {
+        margin-bottom: 10px;
+      }
       .perks-grid .perk-card:nth-child(2) .perk-val {
         background: #EFE9DF;
         border: 1px solid var(--border-bronze);
@@ -2460,7 +2463,7 @@
         margin-top: 4px;
         margin-bottom: 10px;
       }
-      .perks-grid .perk-card:nth-child(2) .perk-desc {
+      .perks-grid .perk-card .perk-desc {
         background: #F4F1EA;
         border: 1px solid var(--border-subtle);
         border-radius: 14px;
@@ -3707,19 +3710,9 @@
         <div class="perk-card featured">
           <span class="perk-badge" id="perk1-badge">20% 특별 할인</span>
           <div class="perk-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><circle cx="7" cy="7" r="1.25"></circle></svg></div>
-          <h3 id="perk1-title">커플링 20% 할인</h3>
+          <h3 id="perk1-title">커플 세트 20% 할인</h3>
           <div class="perk-val" id="perk1-val">
             <div class="perk-price-list">
-              <div class="perk-price-row">
-                <div class="perk-price-head">
-                  <span class="perk-pkg-label">싱글 (1개)</span>
-                  <span class="perk-save-tag">7만원 할인</span>
-                </div>
-                <div class="perk-price-nums">
-                  <span class="perk-price-origin">정가 <s>349,000원</s></span>
-                  <span class="perk-price-sale"><span class="perk-price-arrow" aria-hidden="true">→</span><span class="perk-sale-lbl">할인가</span> <strong>279,000원</strong></span>
-                </div>
-              </div>
               <div class="perk-price-row couple-highlight">
                 <div class="perk-price-head">
                   <span class="perk-pkg-label">커플 세트 (2개)</span>
@@ -3732,7 +3725,9 @@
               </div>
             </div>
           </div>
-          <p class="perk-desc" id="perk1-desc"></p>
+          <p class="perk-desc" id="perk1-desc">
+            두 분을 위한 커플 세트(2개) 전용 구성으로, 정가 대비 14만원 할인이 적용됩니다.
+          </p>
         </div>
 
         <!-- Perk 2 -->
@@ -3922,7 +3917,7 @@
   <div class="mobile-floating-bar" id="mobile-floating-cta-bar">
     <div class="mobile-floating-info">
       <span class="mobile-floating-title" id="m-float-title">SAI 얼리버드 예약</span>
-      <span class="mobile-floating-desc" id="m-float-desc">20% 할인 (27.9만~) + 평생 구독 0원</span>
+      <span class="mobile-floating-desc" id="m-float-desc">커플 세트 20% 할인 + 평생 구독 0원</span>
     </div>
     <a href="#waitlist-section" class="mobile-floating-cta" id="m-float-btn">사전예약</a>
   </div>
@@ -4230,9 +4225,9 @@
         perksTitle: '사전 예약 시 드리는 혜택',
         perksDesc: '정식 런칭 후 유료화되는 모든 구독 혜택을 사전 예약 고객님께만 평생 무료로 제공합니다.',
         perk1Badge: '20% 특별 할인',
-        perk1Title: '커플링 20% 할인',
-        perk1Val: '<div class="perk-price-list"><div class="perk-price-row"><div class="perk-price-head"><span class="perk-pkg-label">싱글 (1개)</span><span class="perk-save-tag">7만원 할인</span></div><div class="perk-price-nums"><span class="perk-price-origin">정가 <s>349,000원</s></span><span class="perk-price-sale"><span class="perk-price-arrow" aria-hidden="true">→</span><span class="perk-sale-lbl">할인가</span> <strong>279,000원</strong></span></div></div><div class="perk-price-row couple-highlight"><div class="perk-price-head"><span class="perk-pkg-label">커플 세트 (2개)</span><span class="perk-save-tag">14만원 할인</span></div><div class="perk-price-nums"><span class="perk-price-origin">정가 <s>698,000원</s></span><span class="perk-price-sale"><span class="perk-price-arrow" aria-hidden="true">→</span><span class="perk-sale-lbl">할인가</span> <strong>558,000원</strong></span></div></div></div>',
-        perk1Desc: '',
+        perk1Title: '커플 세트 20% 할인',
+        perk1Val: '<div class="perk-price-list"><div class="perk-price-row couple-highlight"><div class="perk-price-head"><span class="perk-pkg-label">커플 세트 (2개)</span><span class="perk-save-tag">14만원 할인</span></div><div class="perk-price-nums"><span class="perk-price-origin">정가 <s>698,000원</s></span><span class="perk-price-sale"><span class="perk-price-arrow" aria-hidden="true">→</span><span class="perk-sale-lbl">할인가</span> <strong>558,000원</strong></span></div></div></div>',
+        perk1Desc: '두 분을 위한 커플 세트(2개) 전용 구성으로, 정가 대비 14만원 할인이 적용됩니다.',
         perk2Badge: '평생 무료',
         perk2Title: '데이터 분석 구독료 평생 면제',
         perk2Val: '₩0 / 평생',
@@ -4266,7 +4261,7 @@
         modalOkBtn: '확인',
 
         mFloatTitle: 'SAI 얼리버드 예약',
-        mFloatDesc: '20% 할인 (27.9만~) + 평생 구독 0원',
+        mFloatDesc: '커플 세트 20% 할인 + 평생 구독 0원',
         mFloatBtn: '사전예약'
       },
       ja: {
@@ -4339,9 +4334,9 @@
         perksTitle: '事前登録の特典',
         perksDesc: '正式リリース後は有料となるすべてのサブスクリプション特典を、事前登録のお客様限定で生涯無料で提供いたします。',
         perk1Badge: '20%特別割引',
-        perk1Title: 'ペアリング 20%割引',
-        perk1Val: '<div class="perk-price-list"><div class="perk-price-row"><div class="perk-price-head"><span class="perk-pkg-label">シングル (1個)</span><span class="perk-save-tag">7万ウォン割引</span></div><div class="perk-price-nums"><span class="perk-price-origin">定価 <s>349,000ウォン</s></span><span class="perk-price-sale"><span class="perk-price-arrow" aria-hidden="true">→</span><span class="perk-sale-lbl">特価</span> <strong>279,000ウォン</strong></span></div></div><div class="perk-price-row couple-highlight"><div class="perk-price-head"><span class="perk-pkg-label">ペアセット (2個)</span><span class="perk-save-tag">14万ウォン割引</span></div><div class="perk-price-nums"><span class="perk-price-origin">定価 <s>698,000ウォン</s></span><span class="perk-price-sale"><span class="perk-price-arrow" aria-hidden="true">→</span><span class="perk-sale-lbl">特価</span> <strong>558,000ウォン</strong></span></div></div></div>',
-        perk1Desc: '',
+        perk1Title: 'ペアセット 20%割引',
+        perk1Val: '<div class="perk-price-list"><div class="perk-price-row couple-highlight"><div class="perk-price-head"><span class="perk-pkg-label">ペアセット (2個)</span><span class="perk-save-tag">14万ウォン割引</span></div><div class="perk-price-nums"><span class="perk-price-origin">定価 <s>698,000ウォン</s></span><span class="perk-price-sale"><span class="perk-price-arrow" aria-hidden="true">→</span><span class="perk-sale-lbl">特価</span> <strong>558,000ウォン</strong></span></div></div></div>',
+        perk1Desc: 'おふたりのためのペアセット(2個)専用構成で、定価から14万ウォン割引が適用されます。',
         perk2Badge: '生涯無料',
         perk2Title: 'データ分析のサブスクが生涯無料',
         perk2Val: '¥0 / 生涯',
@@ -4375,7 +4370,7 @@
         modalOkBtn: '確認',
 
         mFloatTitle: 'SAI アーリーバード登録',
-        mFloatDesc: '20%割引 ＋ 生涯サブスク0円',
+        mFloatDesc: 'ペアセット20%割引 ＋ 生涯サブスク0円',
         mFloatBtn: '事前登録'
       }
     };
