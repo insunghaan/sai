@@ -15,7 +15,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="/hello96/assets/hero-couple-desktop.webp?v=20261207v31" type="image/webp" media="(min-width: 768px)" fetchpriority="high">
   <link rel="preload" as="image" href="/hello96/assets/hero-couple-mobile.webp?v=20261207v31" type="image/webp" media="(max-width: 767px)" fetchpriority="high">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <script defer src="/sai-analytics.js"></script>
   <style>
     @font-face {
@@ -33,7 +34,7 @@
     @font-face {
       font-family: 'Pretendard';
       src: url('/hello99/assets/Pretendard-Medium.woff2') format('woff2');
-      font-weight: 500 700;
+      font-weight: 500;
       font-display: swap;
     }
 
@@ -77,13 +78,13 @@
       --shadow-obsidian: 0 24px 60px rgba(9, 9, 11, 0.22);
 
       --font-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans JP', sans-serif;
-      --font-serif: 'Cormorant Garamond', Georgia, serif;
     }
 
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      font-family: var(--font-sans);
       -webkit-tap-highlight-color: transparent;
     }
 
@@ -479,11 +480,12 @@
     }
 
     .app-screen figcaption > span {
-      font-family: var(--font-serif);
+      font-family: var(--font-sans);
       font-size: 13px;
       color: var(--accent-rose);
-      letter-spacing: 0.06em;
-      font-weight: 600;
+      letter-spacing: 0.04em;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
     }
 
     .app-screen-controls { display: none; }
@@ -872,20 +874,22 @@
     }
 
     .bento-header .stat-num {
-      font-family: var(--font-serif);
-      font-size: clamp(2.8rem, 5.2vw, 4.1rem);
-      font-weight: 500;
-      line-height: 1.05;
-      letter-spacing: -0.02em;
+      font-family: var(--font-sans);
+      font-size: clamp(2.5rem, 5vw, 3.8rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+      font-variant-numeric: tabular-nums;
       color: var(--text-primary);
     }
 
     .bento-header .stat-unit {
-      font-size: 1.05rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
+      font-family: var(--font-sans);
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
       color: var(--accent-rose);
-      margin-left: 6px;
+      margin-left: 5px;
     }
 
     .bento-card h3 {
@@ -3348,7 +3352,7 @@
             <span id="row4-legacy">기록 불가 <br class="m-br">(사진에만 의존)</span>
           </div>
           <div class="compare-cell col-sai">
-            <strong id="row4-sai">20초 실시간 심박 ‘이 순간 보내기’, ‘함께 호흡’, 데이트 경로·심박 달력 기록</strong>
+            <strong id="row4-sai">실시간 영상·심박 ‘이 순간 보내기’, ‘함께 호흡’, ‘데이트·운동 기록’</strong>
           </div>
         </div>
       </div>
@@ -3509,29 +3513,29 @@
           <span style="color:var(--accent-rose)">실제 앱 화면으로 확인해보세요.</span>
         </h2>
         <p class="section-desc" id="interact-desc">
-          앱 하단 핫키(♡)에서 바로 시작하는 ‘이 순간 보내기’, ‘함께 호흡’, ‘데이트 기록’, ‘운동 기록하기’의 실제 화면 흐름입니다.
+          하단 핫키(♡)에서 바로 실행하는 핵심 기능 4가지입니다.
         </p>
       </div>
 
       <!-- ======================================================
-           HOTKEY 01 · 이 순간 보내기 (Full-Page Concept · 4 Auto-Sliding Screens)
+           HOTKEY 01 · 이 순간 보내기 (Real-Time Video + 20s Heartbeat · 4 Auto-Sliding Screens)
            ====================================================== -->
       <div class="interaction-card" id="feature-moment-card">
         <div class="interaction-info">
           <span class="interaction-badge" id="feat1-badge">HOTKEY 01 · SEND MOMENT</span>
           <h3 id="feat1-title">이 순간 보내기</h3>
-          <p class="interaction-lead" id="feat1-lead">20초 실시간 심박과 눈앞의 풍경을 풀페이지로 전하는 마음</p>
+          <p class="interaction-lead" id="feat1-lead">실시간 영상에 20초 심박을 담아 전하는 지금</p>
           <p id="feat1-desc">
-            문득 생각나는 순간, 지금 상황을 고르고 짧은 메모와 함께 20초 동안 측정한 실제 심박 파형을 연인의 앱으로 보냅니다. 라이브 배경을 켜면 눈앞의 풍경과 심박 파동이 한 화면으로 기록됩니다.
+            실시간 영상과 20초간의 심박 파형, 한 줄 메모를 연인에게 바로 보냅니다.
           </p>
           <ul class="feature-points-list">
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat1-pt1">상황 선택·간단 메모 작성부터 풀페이지 라이브 심박 측정까지 자연스러운 연결</span>
+              <span id="feat1-pt1">상황·한 줄 메모와 실시간 영상·심박 동시 촬영</span>
             </li>
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat1-pt2">20초 심박 파형이 담긴 라이브 카드를 앨범에 저장하거나 연인과 바로 공유</span>
+              <span id="feat1-pt2">전송한 심박 영상을 앨범 저장 및 외부 공유</span>
             </li>
           </ul>
         </div>
@@ -3543,16 +3547,16 @@
                 <span class="sai-iphone18-island" aria-hidden="true"></span>
                 <div class="sai-screen-track">
                   <div class="sai-screen-slide">
-                    <img src="/hello96/assets/app/hotkey-moment-01.webp?v=20261207v31" alt="이 순간 보내기 — 상황 선택 및 간단 메모" class="sai-screen-img" width="1121" height="2436" decoding="async">
+                    <img src="/hello96/assets/app/hotkey-moment-01.webp?v=20261207v31" alt="이 순간 보내기 — 상황 선택과 한 줄 메모" class="sai-screen-img" width="1121" height="2436" decoding="async">
                   </div>
                   <div class="sai-screen-slide">
-                    <img src="/hello96/assets/app/hotkey-moment-02.webp?v=20261207v31" alt="이 순간 보내기 — 풀페이지 라이브 배경 실시간 심박 측정" class="sai-screen-img" width="1121" height="2436" decoding="async">
+                    <img src="/hello96/assets/app/hotkey-moment-02.webp?v=20261207v31" alt="이 순간 보내기 — 실시간 영상 20초 심박 촬영" class="sai-screen-img" width="1121" height="2436" decoding="async">
                   </div>
                   <div class="sai-screen-slide">
-                    <img src="/hello96/assets/app/hotkey-moment-03.webp?v=20261207v31" alt="이 순간 보내기 — 이 순간 공유 및 저장" class="sai-screen-img" width="1121" height="2436" decoding="async">
+                    <img src="/hello96/assets/app/hotkey-moment-03.webp?v=20261207v31" alt="이 순간 보내기 — 심박 영상 저장 및 공유" class="sai-screen-img" width="1121" height="2436" decoding="async">
                   </div>
                   <div class="sai-screen-slide">
-                    <img src="/hello96/assets/app/hotkey-moment-04.webp?v=20261207v31" alt="이 순간 보내기 — 남긴 순간 상세 확인" class="sai-screen-img" width="1121" height="2436" decoding="async">
+                    <img src="/hello96/assets/app/hotkey-moment-04.webp?v=20261207v31" alt="이 순간 보내기 — 남긴 순간 다시 보기" class="sai-screen-img" width="1121" height="2436" decoding="async">
                   </div>
                 </div>
               </div>
@@ -3564,31 +3568,31 @@
                 <button type="button" class="sai-slider-dot" data-slide-to="2" aria-label="3번 화면"></button>
                 <button type="button" class="sai-slider-dot" data-slide-to="3" aria-label="4번 화면"></button>
               </div>
-              <p class="sai-slider-caption" data-slider-caption>1 / 4 · 상황 선택과 간단 메모</p>
+              <p class="sai-slider-caption" data-slider-caption>1 / 4 · 상황 선택과 한 줄 메모</p>
             </div>
           </div>
         </div>
       </div>
 
       <!-- ======================================================
-           HOTKEY 02 · 함께 호흡 (Full-Page Light-Field from 04 · 추가기능 · 4 Auto-Sliding Screens)
+           HOTKEY 02 · 함께 호흡 (04 · 추가기능 · 4 Auto-Sliding Screens)
            ====================================================== -->
       <div class="interaction-card reversed" id="feature-breathe-card">
         <div class="interaction-info">
           <span class="interaction-badge" id="feat2-badge">HOTKEY 02 · BREATHE TOGETHER</span>
           <h3 id="feat2-title">함께 호흡</h3>
-          <p class="interaction-lead" id="feat2-lead">풀페이지 빛의 파동 속에서 두 사람이 맞추는 숨과 심박</p>
+          <p class="interaction-lead" id="feat2-lead">서로의 실시간 심박을 보며 맞추는 호흡 리듬</p>
           <p id="feat2-desc">
-            클래식·밸런스·바디힐링 중 원하는 호흡 리듬을 고르면 화면 전체가 부드러운 빛의 파동으로 채워집니다. 멀리 떨어져 있어도 두 사람의 실시간 심박 흐름을 보며 편안하게 숨을 맞춥니다.
+            원하는 리듬을 고르고 두 사람의 실시간 심박을 보며 함께 숨을 고릅니다.
           </p>
           <ul class="feature-points-list">
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat2-pt1">풀페이지 라이트필드 화면에서 들숨·날숨 타이밍과 두 사람의 실시간 BPM 동시 확인</span>
+              <span id="feat2-pt1">클래식·밸런스·바디힐링 3가지 호흡 리듬</span>
             </li>
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat2-pt2">호흡을 마치면 함께한 시간과 평균 심박수가 한 장의 카드로 남아 순간에 저장</span>
+              <span id="feat2-pt2">실시간 심박(BPM) 동기화와 완료 카드 저장</span>
             </li>
           </ul>
         </div>
@@ -3600,13 +3604,13 @@
                 <span class="sai-iphone18-island" aria-hidden="true"></span>
                 <div class="sai-screen-track">
                   <div class="sai-screen-slide">
-                    <img src="/hello96/assets/app/hotkey-breathe-01.webp?v=20261207v31" alt="함께 호흡 — 풀페이지 클래식 리듬 선택" class="sai-screen-img" width="1121" height="2436" decoding="async">
+                    <img src="/hello96/assets/app/hotkey-breathe-01.webp?v=20261207v31" alt="함께 호흡 — 클래식 리듬 선택" class="sai-screen-img" width="1121" height="2436" decoding="async">
                   </div>
                   <div class="sai-screen-slide">
-                    <img src="/hello96/assets/app/hotkey-breathe-02.webp?v=20261207v31" alt="함께 호흡 — 풀페이지 밸런스 리듬 선택" class="sai-screen-img" width="1121" height="2436" decoding="async">
+                    <img src="/hello96/assets/app/hotkey-breathe-02.webp?v=20261207v31" alt="함께 호흡 — 밸런스 리듬 선택" class="sai-screen-img" width="1121" height="2436" decoding="async">
                   </div>
                   <div class="sai-screen-slide">
-                    <img src="/hello96/assets/app/hotkey-breathe-03.webp?v=20261207v31" alt="함께 호흡 — 실시간 심박 동조 호흡 진행" class="sai-screen-img" width="1121" height="2436" decoding="async">
+                    <img src="/hello96/assets/app/hotkey-breathe-03.webp?v=20261207v31" alt="함께 호흡 — 실시간 심박 동조 호흡" class="sai-screen-img" width="1121" height="2436" decoding="async">
                   </div>
                   <div class="sai-screen-slide">
                     <img src="/hello96/assets/app/hotkey-breathe-04.webp?v=20261207v31" alt="함께 호흡 — 함께한 숨 완료 카드" class="sai-screen-img" width="1121" height="2436" decoding="async">
@@ -3634,18 +3638,18 @@
         <div class="interaction-info">
           <span class="interaction-badge" id="feat3-badge">HOTKEY 03 · DATE RECORD</span>
           <h3 id="feat3-title">데이트 기록</h3>
-          <p class="interaction-lead" id="feat3-lead">함께 걷고 머문 길 위의 실시간 심박과 이동 경로 기록</p>
+          <p class="interaction-lead" id="feat3-lead">함께 걸은 경로와 두 사람의 심박 기록</p>
           <p id="feat3-desc">
-            두 사람이 함께 보낸 시간 동안 실시간 심박 변화와 이동 경로, 걸음 수가 나란히 기록됩니다. 마친 기록은 둘만의 순간 달력에서 날짜별로 다시 꺼내 볼 수 있습니다.
+            만나는 동안 실시간 심박과 이동 경로, 걸음 수를 순간 달력에 남깁니다.
           </p>
           <ul class="feature-points-list">
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat3-pt1">‘심박’과 ‘경로’ 화면을 자유롭게 오가며 두 사람의 심박·걸음 실시간 확인</span>
+              <span id="feat3-pt1">‘심박’·‘경로’ 전환으로 실시간 심박과 걸음 확인</span>
             </li>
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat3-pt2">만남이 끝난 뒤 순간 달력에 날짜별 추억으로 자동 정리</span>
+              <span id="feat3-pt2">종료 후 둘만의 순간 달력에 날짜별 자동 저장</span>
             </li>
           </ul>
         </div>
@@ -3687,18 +3691,18 @@
         <div class="interaction-info">
           <span class="interaction-badge" id="feat4-badge">HOTKEY 04 · WORKOUT RECORD</span>
           <h3 id="feat4-title">운동 기록하기</h3>
-          <p class="interaction-lead" id="feat4-lead">7가지 운동 종목 지원, 나란히 달리며 맞추는 페이스와 심박 리듬</p>
+          <p class="interaction-lead" id="feat4-lead">7가지 운동 코스와 두 사람의 심박 리듬</p>
           <p id="feat4-desc">
-            실외 걷기, 실내 걷기, 야외 달리기, 고강도 인터벌 트레이닝, 트레킹·등산, 자전거, 수영까지 7가지 운동을 지원합니다. 연인과 함께 운동할 때는 풀스크린 경로와 두 사람의 심박 리듬이 함께 기록됩니다.
+            걷기·달리기·등산·수영 등 7가지 운동의 코스와 심박 리듬을 함께 기록합니다.
           </p>
           <ul class="feature-points-list">
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat4-pt1">운동 중 실시간 심박 파형과 이동 거리·평균 페이스를 보여주는 풀스크린 경로 전환</span>
+              <span id="feat4-pt1">실시간 심박 파형과 이동 거리·평균 페이스 확인</span>
             </li>
             <li class="feature-point-item">
               <span class="feature-point-dot"></span>
-              <span id="feat4-pt2">완주 코스와 구간 페이스, 두 사람의 심박 동조 그래프를 담은 운동 결과 리포트</span>
+              <span id="feat4-pt2">완주 코스와 심박 동조 그래프 리포트 제공</span>
             </li>
           </ul>
         </div>
@@ -3716,10 +3720,10 @@
                     <img src="/hello96/assets/app/hotkey-workout-02.webp?v=20261207v31" alt="운동 기록하기 — 야외 달리기 실시간 심박" class="sai-screen-img" width="1121" height="2436" decoding="async">
                   </div>
                   <div class="sai-screen-slide">
-                    <img src="/hello96/assets/app/hotkey-workout-03.webp?v=20261207v31" alt="운동 기록하기 — 함께 야외 달리기 경로" class="sai-screen-img" width="1121" height="2436" decoding="async">
+                    <img src="/hello96/assets/app/hotkey-workout-03.webp?v=20261207v31" alt="운동 기록하기 — 함께 달리기 이동 경로" class="sai-screen-img" width="1121" height="2436" decoding="async">
                   </div>
                   <div class="sai-screen-slide">
-                    <img src="/hello96/assets/app/hotkey-workout-04.webp?v=20261207v31" alt="운동 기록하기 — 완주 경로 및 심박 리듬 결과" class="sai-screen-img" width="1121" height="2436" decoding="async">
+                    <img src="/hello96/assets/app/hotkey-workout-04.webp?v=20261207v31" alt="운동 기록하기 — 완주 코스와 심박 리포트" class="sai-screen-img" width="1121" height="2436" decoding="async">
                   </div>
                 </div>
               </div>
@@ -3731,7 +3735,7 @@
                 <button type="button" class="sai-slider-dot" data-slide-to="2" aria-label="3번 화면"></button>
                 <button type="button" class="sai-slider-dot" data-slide-to="3" aria-label="4번 화면"></button>
               </div>
-              <p class="sai-slider-caption" data-slider-caption>1 / 4 · 시작할 운동 종류 선택</p>
+              <p class="sai-slider-caption" data-slider-caption>1 / 4 · 7가지 운동 종목 선택</p>
             </div>
           </div>
         </div>
@@ -4242,7 +4246,7 @@
         row3Sai: '아침 기분 체크인과 직접 고른 수면·걸음·심박 공유, 배려 시기 알림',
         row4Feature: '마음 전달과 공동 기록',
         row4Legacy: '기록 불가 <br class="m-br">(사진에만 의존)',
-        row4Sai: '‘이 순간 보내기’, ‘함께 호흡’, ‘데이트 기록’, ‘운동 기록하기’ 실시간 공유',
+        row4Sai: '실시간 영상·심박 ‘이 순간 보내기’, ‘함께 호흡’, ‘데이트·운동 기록’',
 
         hwTag: 'PRECISION ENGINEERING',
         hwTitle: '하루 종일 편하게 끼는 <br class="m-br">2.7g 스마트 커플링.',
@@ -4267,27 +4271,27 @@
 
         interactTag: 'HOTKEY CORE FEATURES',
         interactTitle: '하트 버튼 하나로 여는 네 가지 순간.<br><span style="color:var(--accent-rose)">실제 앱 화면으로 확인해보세요.</span>',
-        interactDesc: '앱 하단 핫키(♡)에서 바로 시작하는 ‘이 순간 보내기’, ‘함께 호흡’, ‘데이트 기록’, ‘운동 기록하기’의 실제 화면 흐름입니다.',
+        interactDesc: '하단 핫키(♡)에서 바로 실행하는 핵심 기능 4가지입니다.',
         feat1Title: '이 순간 보내기',
-        feat1Lead: '20초 실시간 심박과 눈앞의 풍경을 풀페이지로 전하는 마음',
-        feat1Desc: '문득 생각나는 순간, 지금 상황을 고르고 짧은 메모와 함께 20초 동안 측정한 실제 심박 파형을 연인의 앱으로 보냅니다. 라이브 배경을 켜면 눈앞의 풍경과 심박 파동이 한 화면으로 기록됩니다.',
-        feat1Pt1: '상황 선택·간단 메모 작성부터 풀페이지 라이브 심박 측정까지 자연스러운 연결',
-        feat1Pt2: '20초 심박 파형이 담긴 라이브 카드를 앨범에 저장하거나 연인과 바로 공유',
+        feat1Lead: '실시간 영상에 20초 심박을 담아 전하는 지금',
+        feat1Desc: '실시간 영상과 20초간의 심박 파형, 한 줄 메모를 연인에게 바로 보냅니다.',
+        feat1Pt1: '상황·한 줄 메모와 실시간 영상·심박 동시 촬영',
+        feat1Pt2: '전송한 심박 영상을 앨범 저장 및 외부 공유',
         feat2Title: '함께 호흡',
-        feat2Lead: '풀페이지 빛의 파동 속에서 두 사람이 맞추는 숨과 심박',
-        feat2Desc: '클래식·밸런스·바디힐링 중 원하는 호흡 리듬을 고르면 화면 전체가 부드러운 빛의 파동으로 채워집니다. 멀리 떨어져 있어도 두 사람의 실시간 심박 흐름을 보며 편안하게 숨을 맞춥니다.',
-        feat2Pt1: '풀페이지 라이트필드 화면에서 들숨·날숨 타이밍과 두 사람의 실시간 BPM 동시 확인',
-        feat2Pt2: '호흡을 마치면 함께한 시간과 평균 심박수가 한 장의 카드로 남아 순간에 저장',
+        feat2Lead: '서로의 실시간 심박을 보며 맞추는 호흡 리듬',
+        feat2Desc: '원하는 리듬을 고르고 두 사람의 실시간 심박을 보며 함께 숨을 고릅니다.',
+        feat2Pt1: '클래식·밸런스·바디힐링 3가지 호흡 리듬',
+        feat2Pt2: '실시간 심박(BPM) 동기화와 완료 카드 저장',
         feat3Title: '데이트 기록',
-        feat3Lead: '함께 걷고 머문 길 위의 실시간 심박과 이동 경로 기록',
-        feat3Desc: '두 사람이 함께 보낸 시간 동안 실시간 심박 변화와 이동 경로, 걸음 수가 나란히 기록됩니다. 마친 기록은 둘만의 순간 달력에서 날짜별로 다시 꺼내 볼 수 있습니다.',
-        feat3Pt1: '‘심박’과 ‘경로’ 화면을 자유롭게 오가며 두 사람의 심박·걸음 실시간 확인',
-        feat3Pt2: '만남이 끝난 뒤 순간 달력에 날짜별 추억으로 자동 정리',
+        feat3Lead: '함께 걸은 경로와 두 사람의 심박 기록',
+        feat3Desc: '만나는 동안 실시간 심박과 이동 경로, 걸음 수를 순간 달력에 남깁니다.',
+        feat3Pt1: '‘심박’·‘경로’ 전환으로 실시간 심박과 걸음 확인',
+        feat3Pt2: '종료 후 둘만의 순간 달력에 날짜별 자동 저장',
         feat4Title: '운동 기록하기',
-        feat4Lead: '7가지 운동 종목 지원, 나란히 달리며 맞추는 페이스와 심박 리듬',
-        feat4Desc: '실외 걷기, 실내 걷기, 야외 달리기, 고강도 인터벌 트레이닝, 트레킹·등산, 자전거, 수영까지 7가지 운동을 지원합니다. 연인과 함께 운동할 때는 풀스크린 경로와 두 사람의 심박 리듬이 함께 기록됩니다.',
-        feat4Pt1: '운동 중 실시간 심박 파형과 이동 거리·평균 페이스를 보여주는 풀스크린 경로 전환',
-        feat4Pt2: '완주 코스와 구간 페이스, 두 사람의 심박 동조 그래프를 담은 운동 결과 리포트',
+        feat4Lead: '7가지 운동 코스와 두 사람의 심박 리듬',
+        feat4Desc: '걷기·달리기·등산·수영 등 7가지 운동의 코스와 심박 리듬을 함께 기록합니다.',
+        feat4Pt1: '실시간 심박 파형과 이동 거리·평균 페이스 확인',
+        feat4Pt2: '완주 코스와 심박 동조 그래프 리포트 제공',
 
         perksTag: 'EXCLUSIVE LAUNCH PRIVILEGES',
         perksTitle: '사전 예약 시 드리는 혜택',
@@ -4356,7 +4360,7 @@
         row3Sai: '朝の気分チェックインと選んだ項目（睡眠・歩数・心拍・配慮時期）の共有',
         row4Feature: '想いの伝達と共同記録',
         row4Legacy: '記録不可（写真だけに依存）',
-        row4Sai: '20秒リアルタイム心拍送信・一緒に呼吸・デート経路カレンダー記録',
+        row4Sai: 'リアルタイム映像・心拍送信・一緒に呼吸・デート＆運動記録',
 
         hwTag: 'PRECISION ENGINEERING',
         hwTitle: '一日中快適に着けられる<br class="m-br">2.7g スマートペアリング。',
@@ -4381,27 +4385,27 @@
 
         interactTag: 'HOTKEY CORE FEATURES',
         interactTitle: 'ハートボタンひとつで開く4つの瞬間。<br><span style="color:var(--accent-rose)">実際のアプリ画面でご確認ください。</span>',
-        interactDesc: 'アプリ下部のホットキー(♡)からすぐに始められる「この瞬間を送る」「一緒に呼吸」「デート記録」「運動を記録する」の実際の画面フローです。',
+        interactDesc: '下部ホットキー(♡)からすぐ使える4つのコア機能です。',
         feat1Title: 'この瞬間を送る',
-        feat1Lead: '20秒のリアルタイム心拍と目の前の風景をフルページで届ける想い',
-        feat1Desc: 'ふと思い出した瞬間、今の状況と短いメモを添えて、20秒間計測した実際の心拍波形をパートナーのアプリへ送ります。ライブ背景をオンにすれば風景と心拍がひとつの画面に残ります。',
-        feat1Pt1: '状況選択・ひとことメモからフルページのライブ心拍計測までスムーズに連動',
-        feat1Pt2: '20秒の心拍波形入りライブカードをアルバム保存やパートナーへ共有',
+        feat1Lead: 'リアルタイム映像に20秒の心拍をのせて届けるいま',
+        feat1Desc: 'いまの瞬間をリアルタイム映像で撮りながら、20秒間の心拍波形と短いメモをパートナーへすぐ送ります。',
+        feat1Pt1: '状況・ひとことメモとリアルタイム映像・心拍を同時撮影',
+        feat1Pt2: '送った心拍映像をアルバム保存・外部シェア',
         feat2Title: '一緒に呼吸',
-        feat2Lead: 'フルページの光の波動の中でふたりが合わせる呼吸と心拍',
-        feat2Desc: 'クラシック・バランス・ボディヒーリングからリズムを選ぶと、画面全体が柔らかな光の波動で満たされます。離れていてもお互いのリアルタイム心拍を見ながら穏やかに呼吸を合わせます。',
-        feat2Pt1: 'フルページ画面で吸気・呼気のタイミングとふたりのリアルタイムBPMを同時確認',
-        feat2Pt2: '呼吸を終えると一緒の時間と平均心拍数が1枚のカードとして瞬間に保存',
+        feat2Lead: 'お互いのリアルタイム心拍を見ながら合わせる呼吸',
+        feat2Desc: '好みのリズムを選び、離れていてもふたりのリアルタイム心拍を見ながら一緒に呼吸を整えます。',
+        feat2Pt1: 'クラシック・バランス・ボディヒーリングの3リズム',
+        feat2Pt2: 'リアルタイム心拍(BPM)同期と完了カード保存',
         feat3Title: 'デート記録',
-        feat3Lead: '一緒に歩いた道のりとお互いのリアルタイム心拍・移動経路を記録',
-        feat3Desc: 'ふたりが一緒に過ごした時間のリアルタイム心拍変化と移動ルート、歩数が並んで記録されます。終えた記録は瞬間カレンダーから日付ごとに振り返れます。',
-        feat3Pt1: '「心拍」と「経路」を自在に切り替えながらふたりの心拍・歩数をリアルタイム確認',
-        feat3Pt2: 'デート終了後はふたりの瞬間カレンダーへ日付ごとに自動整理',
+        feat3Lead: '一緒に歩いた道とふたりの心拍を残す時間',
+        feat3Desc: '一緒に過ごす間のリアルタイム心拍と移動経路、歩数を記録し、瞬間カレンダーに残します。',
+        feat3Pt1: '「心拍」・「経路」切替で心拍と歩数をリアルタイム確認',
+        feat3Pt2: '終了後はふたりの瞬間カレンダーへ日付別自動保存',
         feat4Title: '運動を記録する',
-        feat4Lead: '7種類のワークアウト対応、並んで走りながら合わせるペースと心拍リズム',
-        feat4Desc: '屋外ウォーキング・室内ウォーキング・屋外ランニング・HIIT・登山・自転車・水泳の7種目に対応。パートナーと一緒に走るときはフルスクリーン経路とふたりの心拍リズムが記録されます。',
-        feat4Pt1: '運動中のリアルタイム心拍波形と距離・平均ペースを示すフルスクリーン経路切り替え',
-        feat4Pt2: '完走コースや区間ペース、ふたりの心拍同調グラフを収めた結果レポート',
+        feat4Lead: '7種目対応、一緒に走りながら残すコースと心拍',
+        feat4Desc: 'ウォーキング・ランニング・登山・自転車・水泳など7種目のコースとふたりの心拍リズムを記録します。',
+        feat4Pt1: 'リアルタイム心拍波形と移動距離・平均ペース確認',
+        feat4Pt2: '完走コースと心拍同調グラフレポート提供',
 
         perksTag: '事前登録限定特典',
         perksTitle: '事前登録の特典',
@@ -4868,29 +4872,29 @@
       const SLIDE_CAPTIONS = {
         moment: {
           ko: [
-            '1 / 4 · 상황 선택과 간단 메모',
-            '2 / 4 · 풀페이지 라이브 20초 심박 측정',
-            '3 / 4 · 이 순간 공유 및 저장',
-            '4 / 4 · 남긴 순간 상세 확인'
+            '1 / 4 · 상황 선택과 한 줄 메모',
+            '2 / 4 · 실시간 영상 · 20초 심박 촬영',
+            '3 / 4 · 심박 영상 저장 및 공유',
+            '4 / 4 · 남긴 순간 다시 보기'
           ],
           ja: [
             '1 / 4 · 状況選択とひとことメモ',
-            '2 / 4 · フルページライブ20秒心拍計測',
-            '3 / 4 · この瞬間の共有・保存',
-            '4 / 4 · 残した瞬間の詳細確認'
+            '2 / 4 · リアルタイム映像・20秒心拍撮影',
+            '3 / 4 · 心拍映像の保存・共有',
+            '4 / 4 · 残した瞬間を見返す'
           ]
         },
         breathe: {
           ko: [
-            '1 / 4 · 풀페이지 클래식 리듬 선택',
-            '2 / 4 · 풀페이지 밸런스 리듬 선택',
-            '3 / 4 · 실시간 심박 동조 함께 호흡',
+            '1 / 4 · 클래식 리듬 선택',
+            '2 / 4 · 밸런스 리듬 선택',
+            '3 / 4 · 실시간 심박 동조 호흡',
             '4 / 4 · 함께한 숨 완료 카드'
           ],
           ja: [
-            '1 / 4 · フルページ・クラシック選択',
-            '2 / 4 · フルページ・バランス選択',
-            '3 / 4 · リアルタイム心拍同調・一緒に呼吸',
+            '1 / 4 · クラシックリズム選択',
+            '2 / 4 · バランスリズム選択',
+            '3 / 4 · リアルタイム心拍同調呼吸',
             '4 / 4 · 一緒に整えた呼吸カード'
           ]
         },
@@ -4898,26 +4902,26 @@
           ko: [
             '1 / 3 · 함께하는 중 실시간 심박',
             '2 / 3 · 함께하는 중 이동 경로',
-            '3 / 3 · 순간 달력에 날짜별 저장'
+            '3 / 3 · 순간 달력 저장 기록'
           ],
           ja: [
             '1 / 3 · 一緒にいる間のリアルタイム心拍',
             '2 / 3 · 一緒に歩いた移動経路',
-            '3 / 3 · 瞬間カレンダーへ日付別保存'
+            '3 / 3 · 瞬間カレンダー保存記録'
           ]
         },
         workout: {
           ko: [
             '1 / 4 · 7가지 운동 종목 선택',
             '2 / 4 · 야외 달리기 실시간 심박',
-            '3 / 4 · 함께 달리기 풀스크린 경로',
-            '4 / 4 · 완주 코스와 심박 리듬 결과'
+            '3 / 4 · 함께 달리기 이동 경로',
+            '4 / 4 · 완주 코스와 심박 리포트'
           ],
           ja: [
             '1 / 4 · 7種類のワークアウト選択',
             '2 / 4 · 屋外ランニング・リアルタイム心拍',
-            '3 / 4 · 一緒に走るフルスクリーン経路',
-            '4 / 4 · 完走コースと心拍リズム結果'
+            '3 / 4 · 一緒に走る移動経路',
+            '4 / 4 · 完走コースと心拍レポート'
           ]
         }
       };
