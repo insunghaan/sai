@@ -23,7 +23,7 @@ class MemoryDb {
     this.tail = work.catch(() => {}); return work;
   }
 }
-const settings = { apiKey: 'test-only', replyTo: 'youngminlee@ubeeslab.com' };
+const settings = { apiKey: 'test-only', replyTo: 'us@42sai.io' };
 const email = 'example@example.com';
 const data = language => ({ language, market: language === 'ja' ? 'JP' : 'KR', geo_location: { country_code: null } });
 
@@ -95,7 +95,7 @@ test('Brevo payload contains only recipient and confirmation content', async () 
     assert.equal(request.headers['api-key'], 'test-only');
     return { ok: true, status: 201, json: async () => ({ messageId: 'abc' }) };
   });
-  assert.equal(result.status, 'accepted'); assert.equal(payload.sender.email, 'welcome@42sai.io');
+  assert.equal(result.status, 'accepted'); assert.equal(payload.sender.email, 'us@42sai.io');
   assert.equal(payload.replyTo.email, settings.replyTo); assert(payload.htmlContent.includes('lang="ja"'));
   assert(!JSON.stringify(payload).includes('DO_NOT_SEND'));
 });
@@ -111,4 +111,8 @@ test('retry authorization rejects missing, short and incorrect secrets', () => {
   const secret = 'x'.repeat(48);
   assert(!welcome.authorized(undefined, secret)); assert(!welcome.authorized('Bearer wrong', secret));
   assert(!welcome.authorized('Bearer short', 'short')); assert(welcome.authorized(`Bearer ${secret}`, secret));
+});
+
+test('SAI welcome replies use the same mailbox as the sender', () => {
+  assert.equal(welcome.config({SAI_WELCOME_ENABLED:'true', BREVO_API_KEY:'mock'}).replyTo, 'us@42sai.io');
 });

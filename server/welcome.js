@@ -6,7 +6,7 @@ const welcomeId = email => createHash('sha256').update(email.trim().toLowerCase(
 
 function config(env = process.env) {
   if (env.SAI_WELCOME_ENABLED !== 'true' || !env.BREVO_API_KEY?.trim()) return null;
-  return { apiKey: env.BREVO_API_KEY.trim(), replyTo: 'youngminlee@ubeeslab.com' };
+  return { apiKey: env.BREVO_API_KEY.trim(), replyTo: 'us@42sai.io' };
 }
 
 function message(language) {
@@ -32,7 +32,7 @@ async function sendWelcome(job, settings, fetcher = fetch) {
       headers: { 'api-key': settings.apiKey, 'Content-Type': 'application/json', Accept: 'application/json', 'User-Agent': 'SAI-Mailer/1.0' },
       signal: AbortSignal.timeout(10000),
       body: JSON.stringify({
-        sender: { name: 'SAI', email: 'welcome@42sai.io' },
+        sender: { name: 'SAI', email: 'us@42sai.io' },
         to: [{ email: job.email }], replyTo: { email: settings.replyTo, name: 'SAI' },
         ...message(job.language), headers: { idempotencyKey: job.idempotency_key },
         tags: ['sai-waitlist-welcome-v1', job.language === 'ja' ? 'ja' : 'ko']

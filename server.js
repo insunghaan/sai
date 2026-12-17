@@ -608,6 +608,7 @@ const server = http.createServer(async (req, res) => {
 
     const ext = path.extname(filePath).toLowerCase();
     const contentType = MIME_TYPES[ext] || 'application/octet-stream';
+    if (safePath === 'assets/mail/showcase-v7/PretendardVariable.woff2') res.setHeader('Access-Control-Allow-Origin', '*');
 
     if (targetFile.startsWith('archive/') || /^(teaser|pair|mobile-single|hello|detail|imweb-|ja\/)/.test(targetFile)) res.setHeader('X-Robots-Tag', 'noindex, follow');
 

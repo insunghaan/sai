@@ -1,6 +1,6 @@
 # SAI welcome emails
 
-Sender: SAI <welcome@42sai.io>. Reply-To: youngminlee@ubeeslab.com.
+Sender: SAI <us@42sai.io>. Reply-To: us@42sai.io.
 Brevo account: youngminlee@b4play.io. GA and Clarity remain unchanged.
 
 Set SAI_WELCOME_ENABLED=true only after domain/sender verification. Mount BREVO_API_KEY from Secret Manager sai-brevo-api-key (a pinned version), and SAI_MAIL_WORKER_TOKEN from sai-mail-worker-token. Never commit or log either value.
