@@ -566,8 +566,6 @@ const server = http.createServer(async (req, res) => {
     targetFile = pathname.replace(/^\/+|\/+$/g, '') + '.html';
   } else if (['/teaser-review', '/teaser-review/'].includes(pathname)) {
     targetFile = 'teaser-review.html';
-  } else if (pathname === '/favicon.ico') {
-    targetFile = 'hello/favicon.ico';
   } else {
     targetFile = pathname.replace(/^\/+/, '');
   }
