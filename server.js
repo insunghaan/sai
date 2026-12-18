@@ -446,6 +446,7 @@ const server = http.createServer(async (req, res) => {
           budget_label: typeof data.budget_label === 'string' ? data.budget_label.trim() : undefined,
           geo_location: geoLocation,
           source: 'sai_landing',
+          showcase_email: data.showcase_email === true,
           consent_version: '2026-09-17',
           utm_source: typeof data.utm_source === 'string' ? data.utm_source.trim() : undefined,
           utm_medium: typeof data.utm_medium === 'string' ? data.utm_medium.trim() : undefined,

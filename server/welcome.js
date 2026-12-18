@@ -9,19 +9,16 @@ function config(env = process.env) {
   return { apiKey: env.BREVO_API_KEY.trim(), replyTo: 'us@42sai.io' };
 }
 
-function message(language) {
-  const ja = language === 'ja';
-  const url = `https://42sai.io/?lang=${ja ? 'ja' : 'ko'}&utm_source=brevo&utm_medium=email&utm_campaign=waitlist_welcome`;
-  const subject = ja ? 'SAIへようこそ。事前登録を受け付けました。' : 'SAI에 오신 것을 환영해요. 사전 신청이 완료됐어요.';
-  const heading = ja ? 'ふたりの小さな毎日へ、ようこそ。' : '둘만의 작은 일상, SAI에 오신 걸 환영해요.';
-  const body = ja ? 'SAIに関心をお寄せいただき、ありがとうございます。事前登録を受け付けました。準備が整いましたら、このメールアドレスにお知らせします。' : 'SAI에 관심을 가져주셔서 감사해요. 사전 신청이 정상적으로 접수됐습니다. 준비가 되면 등록하신 이메일로 소식을 전해드릴게요.';
-  const action = ja ? 'SAIを見る' : 'SAI 둘러보기';
-  const footer = ja ? 'このメールは、SAIに事前登録された方への確認メールです。お心当たりがない場合や登録の取り消しをご希望の場合は、このメールにご返信ください。' : '이 메일은 SAI 사전 신청을 확인하기 위해 발송됐습니다. 직접 신청하지 않으셨거나 신청 취소를 원하시면 이 메일에 답장해 주세요.';
-  return {
-    subject,
-    textContent: `${heading}\n\n${body}\n\n${action}: ${url}\n\n${footer}`,
-    htmlContent: `<!doctype html><html lang="${ja ? 'ja' : 'ko'}"><body style="margin:0;background:#f9faf5;color:#354c3b;font-family:Arial,sans-serif"><table role="presentation" width="100%"><tr><td align="center" style="padding:40px 16px"><table role="presentation" width="600" style="width:100%;max-width:600px"><tr><td style="padding:24px;text-align:center;font-size:32px;font-weight:bold">SAI</td></tr><tr><td style="background:#e1ebc9;border-radius:24px;padding:40px 28px;text-align:center"><h1 style="font-size:26px;line-height:1.5">${heading}</h1><p style="font-size:16px;line-height:1.9">${body}</p><a href="${url.replaceAll('&', '&amp;')}" style="display:inline-block;margin-top:20px;padding:14px 24px;background:#354c3b;color:#fff;border-radius:24px;text-decoration:none">${action}</a></td></tr><tr><td style="padding:24px;font-size:12px;line-height:1.8;text-align:center">${footer}</td></tr></table></td></tr></table></body></html>`
-  };
+const SHOWCASE_END = Date.parse('2027-01-01T00:00:00+09:00');
+const SHOWCASE_OPT_IN = 'showcase-20261218-v1';
+
+// Brevo templates in the SAI account. Keep HTML snapshots for recovery only.
+const DEFAULT_TEMPLATE = 2;
+const SHOWCASE_TEMPLATE = 3;
+function message(language, optIn, now = Date.now()) {
+  if (language === 'ja') return require('./welcome-ja.json');
+  const showcase = language === 'ko' && optIn === SHOWCASE_OPT_IN && now < SHOWCASE_END;
+  return { templateId: showcase ? SHOWCASE_TEMPLATE : DEFAULT_TEMPLATE };
 }
 
 async function sendWelcome(job, settings, fetcher = fetch) {
@@ -34,7 +31,7 @@ async function sendWelcome(job, settings, fetcher = fetch) {
       body: JSON.stringify({
         sender: { name: 'SAI', email: 'us@42sai.io' },
         to: [{ email: job.email }], replyTo: { email: settings.replyTo, name: 'SAI' },
-        ...message(job.language), headers: { idempotencyKey: job.idempotency_key },
+        ...message(job.language, job.showcase_opt_in), headers: { idempotencyKey: job.idempotency_key },
         tags: ['sai-waitlist-welcome-v1', job.language === 'ja' ? 'ja' : 'ko']
       })
     });
@@ -58,12 +55,17 @@ async function saveSignup(db, collection, email, data, enabled = !!config()) {
   const now = new Date();
   const candidate = { email, language: data.language, status: 'pending', attempts: 0,
     next_attempt_at: now.getTime(), created_at: now.toISOString(), idempotency_key: randomUUID() };
+  if (data.language === 'ko' && data.showcase_email === true && now.getTime() < SHOWCASE_END) {
+    // Freeze the one-time opt-in on the new outbox record with its creation timestamp.
+    candidate.showcase_opt_in = SHOWCASE_OPT_IN;
+  }
   return db.runTransaction(async tx => {
     const existing = await tx.get(ref);
     const otherExisting = await tx.get(other);
     const existingJob = await tx.get(jobRef);
     const old = existing.data() || {};
     const record = { ...data, email, created_at: old.created_at || now, updated_at: now };
+    delete record.showcase_email;
     record.geo_location = { ...old.geo_location, ...Object.fromEntries(Object.entries(data.geo_location || {}).map(([key, value]) => [key, value || old.geo_location?.[key] || null])) };
     for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']) {
       if (!record[key] && old[key]) record[key] = old[key];

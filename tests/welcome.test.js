@@ -29,7 +29,7 @@ const data = language => ({ language, market: language === 'ja' ? 'JP' : 'KR', g
 
 test('Korean/Japanese content uses the matching site language and no unsupported promises', () => {
   for (const language of ['ko', 'ja']) {
-    const msg = welcome.message(language);
+    const msg = language === 'ko' ? require('../server/welcome-default.json') : welcome.message(language);
     assert(msg.htmlContent.includes(`lang="${language}"`));
     assert(msg.textContent.includes(`lang=${language}&utm_source=brevo`));
     assert(msg.subject.length > 0);
@@ -115,4 +115,37 @@ test('retry authorization rejects missing, short and incorrect secrets', () => {
 
 test('SAI welcome replies use the same mailbox as the sender', () => {
   assert.equal(welcome.config({SAI_WELCOME_ENABLED:'true', BREVO_API_KEY:'mock'}).replyTo, 'us@42sai.io');
+});
+
+test('showcase opt-in is explicit, new signup only, and expires at KST midnight', async () => {
+  const end = Date.parse('2027-01-01T00:00:00+09:00');
+  const opt = 'showcase-20261218-v1';
+  assert.deepEqual(welcome.message('ko',opt,end-1),{templateId:3});
+  assert.deepEqual(welcome.message('ko',undefined,end-1),{templateId:2});
+  assert.deepEqual(welcome.message('ko',opt,end),{templateId:2});
+  const msg = require('../server/welcome-showcase.json');
+  assert.match(msg.subject, /^\(광고\)/);
+  for (const part of [msg.htmlContent, msg.textContent]) {
+    for (const key of ['정식 출시에 맞춰','묘사서울','map.naver.com','calendar.google.com','us@42sai.io']) assert(part.includes(key),key);
+    assert(!part.includes('base64,'));
+    assert.doesNotMatch(part,/수신거부|070-4786-1360|아차산로|유비스랩/);
+  }
+  assert.equal((msg.htmlContent.match(/assets\/mail\/showcase-v7\//g)||[]).length, 6);
+  assert.deepEqual(welcome.message('ko',opt,end),welcome.message('ko'));
+  assert.deepEqual(welcome.message('ja',opt,end-1),welcome.message('ja'));
+  for (const val of [undefined,false,'true',true]) {
+    const db = new MemoryDb();
+    const signup = value => welcome.saveSignup(db,'sai_waitlist_kr',email,{...data('ko'),showcase_email:value},true);
+    assert.equal((await signup(val)).queued,true);
+    assert.equal((await signup(true)).queued,false);
+    const job = db.docs.get(welcome.OUTBOX+'/'+welcome.welcomeId(email));
+    assert.equal(job.showcase_opt_in,val===true && Date.parse(job.created_at)<end ? opt : undefined);
+    await welcome.sendWelcome(job,settings,async (_,req)=>{
+      const body=JSON.parse(req.body);
+      assert.equal(body.templateId,welcome.message('ko',job.showcase_opt_in).templateId);
+      for (const key of ['subject','htmlContent','textContent','params']) assert(!(key in body));
+      assert.equal(body.to.length,1);
+      return {ok:true,json:async()=>({messageId:'mock'})};
+    });
+  }
 });
