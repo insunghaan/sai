@@ -132,3 +132,17 @@ test('Korean showcase choice reaches Brevo only for the first submission',async(
     assert.equal(mails[0].body.templateId,value===true && active ? 3 : 2);
   }
 });
+
+test('combined signup sends the invite once, preserving legacy choices',async()=>{
+  for(const [extra,invite] of [[{},true],[{showcase_email:false},false],[{welcome_request:'other'},false]]){
+    const a=app();
+    const form={...payload('ko'),welcome_request:'signup-and-invite-v1',...extra};
+    assert.equal((await a.submit(form)).status,200);
+    await a.submit(form);
+    const mails=a.calls.filter(c=>c.url?.includes('brevo'));
+    assert.equal(mails.length,1);
+    assert.equal(mails[0].body.templateId,invite && Date.now()<Date.parse('2027-01-01T00:00:00+09:00') ? 3 : 2);
+    const job=a.db.docs.get(welcome.OUTBOX+'/'+welcome.welcomeId(form.email));
+    assert.equal(job.showcase_opt_in,undefined);
+  }
+});

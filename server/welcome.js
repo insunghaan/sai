@@ -11,13 +11,14 @@ function config(env = process.env) {
 
 const SHOWCASE_END = Date.parse('2027-01-01T00:00:00+09:00');
 const SHOWCASE_OPT_IN = 'showcase-20261218-v1';
+const INVITE_REQUEST = 'signup-and-invite-v1';
 
 // Brevo templates in the SAI account. Keep HTML snapshots for recovery only.
 const DEFAULT_TEMPLATE = 2;
 const SHOWCASE_TEMPLATE = 3;
 function message(language, optIn, now = Date.now()) {
   if (language === 'ja') return require('./welcome-ja.json');
-  const showcase = language === 'ko' && optIn === SHOWCASE_OPT_IN && now < SHOWCASE_END;
+  const showcase = language === 'ko' && [SHOWCASE_OPT_IN, INVITE_REQUEST].includes(optIn) && now < SHOWCASE_END;
   return { templateId: showcase ? SHOWCASE_TEMPLATE : DEFAULT_TEMPLATE };
 }
 
@@ -31,7 +32,7 @@ async function sendWelcome(job, settings, fetcher = fetch) {
       body: JSON.stringify({
         sender: { name: 'SAI', email: 'us@42sai.io' },
         to: [{ email: job.email }], replyTo: { email: settings.replyTo, name: 'SAI' },
-        ...message(job.language, job.showcase_opt_in), headers: { idempotencyKey: job.idempotency_key },
+        ...message(job.language, job.welcome_request || job.showcase_opt_in), headers: { idempotencyKey: job.idempotency_key },
         tags: ['sai-waitlist-welcome-v1', job.language === 'ja' ? 'ja' : 'ko']
       })
     });
@@ -55,9 +56,10 @@ async function saveSignup(db, collection, email, data, enabled = !!config()) {
   const now = new Date();
   const candidate = { email, language: data.language, status: 'pending', attempts: 0,
     next_attempt_at: now.getTime(), created_at: now.toISOString(), idempotency_key: randomUUID() };
-  if (data.language === 'ko' && data.showcase_email === true && now.getTime() < SHOWCASE_END) {
-    // Freeze the one-time opt-in on the new outbox record with its creation timestamp.
-    candidate.showcase_opt_in = SHOWCASE_OPT_IN;
+  if (data.language === 'ko' && now.getTime() < SHOWCASE_END) {
+    // Record the combined signup request separately from the previous checkbox.
+    if (data.welcome_request === INVITE_REQUEST) candidate.welcome_request = INVITE_REQUEST;
+    else if (data.showcase_email === true) candidate.showcase_opt_in = SHOWCASE_OPT_IN;
   }
   return db.runTransaction(async tx => {
     const existing = await tx.get(ref);
@@ -66,6 +68,7 @@ async function saveSignup(db, collection, email, data, enabled = !!config()) {
     const old = existing.data() || {};
     const record = { ...data, email, created_at: old.created_at || now, updated_at: now };
     delete record.showcase_email;
+    delete record.welcome_request;
     record.geo_location = { ...old.geo_location, ...Object.fromEntries(Object.entries(data.geo_location || {}).map(([key, value]) => [key, value || old.geo_location?.[key] || null])) };
     for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']) {
       if (!record[key] && old[key]) record[key] = old[key];

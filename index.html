@@ -2323,12 +2323,9 @@
             </div>
           </div>
 
-          <div id="showcase-option" hidden>
-            <label style="display:flex;align-items:flex-start;gap:9px;margin:12px 0 18px;font-size:14px;line-height:1.55;cursor:pointer;word-break:keep-all">
-              <input type="checkbox" id="showcase-email" autocomplete="off" style="width:17px;height:17px;margin:2px 0 0;flex:none">
-              <span>(선택) 사전 신청 확인 메일로 SAI 프리런칭 쇼케이스 광고성 안내를 1회 받는 데 동의합니다.</span>
-            </label>
-          </div>
+          <p id="showcase-notice" hidden style="margin:12px 0 16px;font-size:14px;line-height:1.55;word-break:keep-all">
+            신청하시면 사전 신청 확인과 함께 SAI 프리런칭 쇼케이스 초대장(광고)을 이메일로 한 번 보내드립니다.
+          </p>
           <button type="submit" class="form-submit-btn" id="submit-btn">
             <span id="submit-btn-text">20% 할인 & 평생 구독료<br class="btn-br"> 무료 신청하기</span>
           </button>
@@ -2868,7 +2865,9 @@
       });
       setHtml('submit-btn-text', dict.submitBtnText);
       setText('form-note', dict.formNote);
-      document.getElementById('showcase-option').hidden = lang !== 'ko' || Date.now() >= Date.parse('2027-01-01T00:00:00+09:00');
+      const invite = lang === 'ko' && Date.now() < Date.parse('2027-01-01T00:00:00+09:00');
+      document.getElementById('showcase-notice').hidden = !invite;
+      if (invite) setHtml('submit-btn-text', '20% 할인 & 평생 구독료 무료<br>사전 신청하고 쇼케이스 초대장 받기');
 
       setText('faq-title', dict.faqTitle);
       setText('faq-q1', dict.faqQ1);
@@ -2943,7 +2942,7 @@
         source: 'sai_homepage',
         page_source: window.location.pathname || '/',
         headline_preset_index: currentHeadlineIdx,
-        showcase_email: currentLang === 'ko' && document.getElementById('showcase-email').checked,
+        welcome_request: !document.getElementById('showcase-notice').hidden ? 'signup-and-invite-v1' : undefined,
         consent: true,
         consent_version: '2026-09-17',
         utm_source: urlParams.get('utm_source') || getStoredUtm('utm_source'),
@@ -2968,7 +2967,6 @@
 
         document.getElementById('success-modal').classList.add('open');
         emailInput.value = '';
-        document.getElementById('showcase-email').checked = false;
 
         if (typeof window.gtag === 'function') {
           window.gtag('event', 'sign_up', {

@@ -120,6 +120,8 @@ test('SAI welcome replies use the same mailbox as the sender', () => {
 test('showcase opt-in is explicit, new signup only, and expires at KST midnight', async () => {
   const end = Date.parse('2027-01-01T00:00:00+09:00');
   const opt = 'showcase-20261218-v1';
+  assert.deepEqual(welcome.message('ko','signup-and-invite-v1',end-1),{templateId:3});
+  assert.deepEqual(welcome.message('ko','signup-and-invite-v1',end),{templateId:2});
   assert.deepEqual(welcome.message('ko',opt,end-1),{templateId:3});
   assert.deepEqual(welcome.message('ko',undefined,end-1),{templateId:2});
   assert.deepEqual(welcome.message('ko',opt,end),{templateId:2});
