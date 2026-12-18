@@ -446,9 +446,8 @@ const server = http.createServer(async (req, res) => {
           budget_label: typeof data.budget_label === 'string' ? data.budget_label.trim() : undefined,
           geo_location: geoLocation,
           source: 'sai_landing',
-          showcase_email: data.showcase_email === true,
-          welcome_request: data.showcase_email === undefined && data.welcome_request === 'signup-and-invite-v1'
-            ? data.welcome_request : undefined,
+          // Respect a negative choice from a cached older form.
+          skip_showcase: data.showcase_email === false,
           consent_version: '2026-09-17',
           utm_source: typeof data.utm_source === 'string' ? data.utm_source.trim() : undefined,
           utm_medium: typeof data.utm_medium === 'string' ? data.utm_medium.trim() : undefined,

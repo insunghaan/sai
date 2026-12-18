@@ -56,7 +56,7 @@ for(const language of ['ko','ja'])test(`complete ${language} signup persists sur
  const a=app(),result=await a.submit(payload(language));assert.equal(result.status,200);assert.equal(result.slackCompleted,true);
  const saved=a.db.docs.get(`sai_waitlist_${language==='ja'?'jp':'kr'}/test@example.com`);
  assert.equal(saved.age_group,'25-30');assert.equal(saved.subscription_plan,'premium');assert.equal(saved.country,null);assert.deepEqual(saved.features,['sleep_share','timeline_archive']);
- const mail=a.calls.find(c=>c.url?.includes('brevo'));if(language==='ko')assert.equal(mail.body.templateId,2);else assert(mail.body.htmlContent.includes(`lang="${language}"`));
+ const mail=a.calls.find(c=>c.url?.includes('brevo'));if(language==='ko')assert.equal(mail.body.templateId,Date.now()<Date.parse('2027-01-01T00:00:00+09:00') ? 3 : 2);else assert(mail.body.htmlContent.includes(`lang="${language}"`));
  assert.equal(a.db.docs.get(`${welcome.OUTBOX}/${welcome.welcomeId('test@example.com')}`).status,'accepted');
  const slack=a.calls.find(c=>c.url?.includes('slack'));assert(slack.body.blocks[1].text.text.includes('25-30'));assert(slack.body.blocks[1].text.text.includes('프리미엄'));
  await a.submit(payload(language));assert.equal(a.calls.filter(c=>c.url?.includes('brevo')).length,1);
@@ -129,14 +129,14 @@ test('Korean showcase choice reaches Brevo only for the first submission',async(
     const mails=a.calls.filter(c=>c.url?.includes('brevo'));
     assert.equal(mails.length,1);
     const active=Date.now()<Date.parse('2027-01-01T00:00:00+09:00');
-    assert.equal(mails[0].body.templateId,value===true && active ? 3 : 2);
+    assert.equal(mails[0].body.templateId,value!==false && active ? 3 : 2);
   }
 });
 
-test('combined signup sends the invite once, preserving legacy choices',async()=>{
-  for(const [extra,invite] of [[{},true],[{showcase_email:false},false],[{welcome_request:'other'},false]]){
+test('unmodified homepage sends the seasonal welcome once',async()=>{
+  for(const [extra,invite] of [[{},true],[{showcase_email:false},false],[{welcome_request:'other'},true]]){
     const a=app();
-    const form={...payload('ko'),welcome_request:'signup-and-invite-v1',...extra};
+    const form={...payload('ko'),...extra};
     assert.equal((await a.submit(form)).status,200);
     await a.submit(form);
     const mails=a.calls.filter(c=>c.url?.includes('brevo'));

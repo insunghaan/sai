@@ -117,9 +117,11 @@ test('SAI welcome replies use the same mailbox as the sender', () => {
   assert.equal(welcome.config({SAI_WELCOME_ENABLED:'true', BREVO_API_KEY:'mock'}).replyTo, 'us@42sai.io');
 });
 
-test('showcase opt-in is explicit, new signup only, and expires at KST midnight', async () => {
+test('seasonal welcome is selected on the server, new signup only, and expires at KST midnight', async () => {
   const end = Date.parse('2027-01-01T00:00:00+09:00');
   const opt = 'showcase-20261218-v1';
+  assert.deepEqual(welcome.message('ko',3,end-1),{templateId:3});
+  assert.deepEqual(welcome.message('ko',3,end),{templateId:2});
   assert.deepEqual(welcome.message('ko','signup-and-invite-v1',end-1),{templateId:3});
   assert.deepEqual(welcome.message('ko','signup-and-invite-v1',end),{templateId:2});
   assert.deepEqual(welcome.message('ko',opt,end-1),{templateId:3});
@@ -137,14 +139,15 @@ test('showcase opt-in is explicit, new signup only, and expires at KST midnight'
   assert.deepEqual(welcome.message('ja',opt,end-1),welcome.message('ja'));
   for (const val of [undefined,false,'true',true]) {
     const db = new MemoryDb();
-    const signup = value => welcome.saveSignup(db,'sai_waitlist_kr',email,{...data('ko'),showcase_email:value},true);
+    const signup = value => welcome.saveSignup(db,'sai_waitlist_kr',email,{...data('ko'),skip_showcase:value===false},true);
     assert.equal((await signup(val)).queued,true);
     assert.equal((await signup(true)).queued,false);
     const job = db.docs.get(welcome.OUTBOX+'/'+welcome.welcomeId(email));
-    assert.equal(job.showcase_opt_in,val===true && Date.parse(job.created_at)<end ? opt : undefined);
+    assert.equal(job.showcase_opt_in,undefined);
+    assert.equal(job.template_id,val!==false && Date.parse(job.created_at)<end ? 3 : 2);
     await welcome.sendWelcome(job,settings,async (_,req)=>{
       const body=JSON.parse(req.body);
-      assert.equal(body.templateId,welcome.message('ko',job.showcase_opt_in).templateId);
+      assert.equal(body.templateId,welcome.message('ko',job.template_id).templateId);
       for (const key of ['subject','htmlContent','textContent','params']) assert(!(key in body));
       assert.equal(body.to.length,1);
       return {ok:true,json:async()=>({messageId:'mock'})};
